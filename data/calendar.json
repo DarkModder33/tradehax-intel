@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-11-28T04:17:54.306Z",
+    "asOf": "2026-11-28T20:53:25.306Z",
     "source": "Nasdaq calendars",
-    "rows": 51,
+    "rows": 52,
     "delay": "daily",
     "unavailable": false
   },
@@ -10,8 +10,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "11/07/2025",
-      "lastYearEPS": "$0.59",
+      "eps": "$0.59",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "KT",
       "name": "KT Corporation",
@@ -23,8 +23,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "11/28/2025",
-      "lastYearEPS": "($0.01)",
+      "eps": "($0.01)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "NAT",
       "name": "Nordic American Tankers Limited",
@@ -36,8 +36,21 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.24)",
+      "eps": "($0.62)",
+      "surprise": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "XYF",
+      "name": "X Financial",
+      "marketCap": "$287,609,920",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-11-27",
+      "eps": "($0.24)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SIDU",
       "name": "Sidus Space, Inc.",
@@ -49,8 +62,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($0.07)",
+      "eps": "($0.07)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AREC",
       "name": "American Resources Corporation",
@@ -62,8 +75,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "PVL",
       "name": "Permianville Royalty Trust",
@@ -75,8 +88,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.08)",
+      "eps": "($0.08)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "NORD",
       "name": "Nordicus Partners Corporation",
@@ -88,8 +101,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AAME",
       "name": "Atlantic American Corporation",
@@ -101,8 +114,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.88)",
+      "eps": "($0.88)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "CELU",
       "name": "Celularity Inc.",
@@ -114,8 +127,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.15)",
+      "eps": "$0.08",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "LEDS",
       "name": "SemiLEDS Corporation",
@@ -127,8 +140,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($22.17)",
+      "eps": "($22.17)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SCLX",
       "name": "Scilex Holding Company",
@@ -140,8 +153,8 @@
     {
       "kind": "earnings",
       "date": "2026-11-27",
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($21.59)",
+      "eps": "($21.59)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "ENLV",
       "name": "Enlivex Ltd.",
@@ -593,15 +606,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-11-28T04:17:54.306Z",
+      "asOf": "2026-11-28T20:53:25.306Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 11,
+      "rows": 12,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-11-28T04:17:54.693Z",
+      "asOf": "2026-11-28T20:53:25.329Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
