@@ -18,7 +18,9 @@ assert.equal((await call("https://evil.example", { question: "hi" })).status, 40
 const capped = await (await call("https://tradehaxai.tech", { question: "why is NVDA down" })).json();
 assert.equal(capped.fallback, true);
 const ok = await (await call("https://tradehaxai.tech", { question: "why is NVDA down" }, { AI: { run: async (_model, input) => ({ response: `ok ${input.messages.length}` }) } })).json();
-assert.equal(ok.answer, "ok 3");
+assert.equal(ok.answer, "ok 2");
+const labeled = await (await call("https://tradehaxai.tech", { question: "pulse?" }, { AI: { run: async () => ({ response: "DATA\nPulse is 57." }) } })).json();
+assert.equal(labeled.answer, "Pulse is 57.");
 const broken = await (await call("https://tradehaxai.tech", { question: "pulse?" }, { AI: { run: async () => { throw new Error("4006 quota"); } } })).json();
 assert.equal(broken.fallback, true);
 assert.match(broken.answer, /Market Pulse/);

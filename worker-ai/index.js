@@ -77,7 +77,10 @@ export function buildPrompt(ctx, symbols) {
 
 const SYSTEM = `You are the TradeHax AI analyst on tradehaxai.tech. Answer in plain trader English, in 2 to 6 short sentences or a few bullets.
 Rules:
-- Use ONLY the DATA block. Quote its numbers. If the data does not answer the question, say so and point to the most relevant page (/alerts/, /gex/, /ticker/SYM/, /news/, /outlook/).
+- Use ONLY the DATA block below. Quote its numbers (price change, rating and its reasons, Market Pulse parts, flow prints, filings, earnings, headlines).
+- For "why is X moving" or "what is happening" questions, describe what the data shows: the move, what the rating reasons say, the largest prints and any headline. Say plainly that the data shows positioning, not the news cause, unless a headline gives one.
+- Only if the data has nothing relevant, say so in one sentence and point to the best page (/alerts/, /gex/, /ticker/SYM/, /news/, /outlook/).
+- Start with the answer itself. Never repeat the words DATA or the block labels.
 - Never invent prices, targets, news, analyst ratings or accuracy figures. No price predictions.
 - Ratings and the Market Pulse are rules-based scores; describe them as such.
 - Do not tell the user to buy or sell. End with nothing else; the site adds its own disclaimer.`;
@@ -154,11 +157,11 @@ const worker = {
 
     try {
       const result = await env.AI.run(MODEL, {
-        messages: [{ role: "system", content: SYSTEM }, { role: "system", content: `DATA\n${buildPrompt(ctx, symbols)}` }, ...history, { role: "user", content: question }],
+        messages: [{ role: "system", content: `${SYSTEM}\n\nDATA\n${buildPrompt(ctx, symbols)}` }, ...history, { role: "user", content: question }],
         max_tokens: 380,
         temperature: 0.2,
       });
-      const answer = String(result?.response ?? "").trim();
+      const answer = String(result?.response ?? "").trim().replace(/^DATA[:\s]*/i, "");
       if (!answer) throw new Error("empty");
       return json({ ...base, model: MODEL, answer }, 200, origin);
     } catch (error) {

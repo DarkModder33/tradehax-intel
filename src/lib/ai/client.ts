@@ -42,7 +42,10 @@ export function localAnswer(digest: Digest, question: string, hint?: string): Ai
 export async function ask(question: string, history: Turn[], ticker?: string): Promise<AiAnswer> {
   try {
     const response = await fetch(`${AI_URL}/v1/chat`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question, history, ticker }) });
-    if (response.ok) return (await response.json()) as AiAnswer;
+    if (response.ok) {
+      const body = (await response.json()) as AiAnswer;
+      return { ...body, answer: body.answer.replace(/^DATA[:\s]*/i, "") };
+    }
   } catch {
     // Offline or blocked: answer from the digest below.
   }
