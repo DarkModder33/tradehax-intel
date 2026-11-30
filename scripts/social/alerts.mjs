@@ -46,6 +46,8 @@ export function pickAlerts(alerts, ledger, options = {}) {
   const perType = new Map();
   const eligible = [...(alerts ?? [])].sort((a, b) => weight(b) - weight(a)).filter((alert) => {
     if (validateAlert(alert, now).length) return false;
+    // Off-exchange prints carry no side; they stay on the site and are not posted.
+    if (alert.type === "darkpool") return false;
     if ((posted[ledgerKey(alert)] ?? []).length) return false;
     const at = Date.parse(alert.at);
     const seen = Date.parse(alert.seenAt ?? alert.at);

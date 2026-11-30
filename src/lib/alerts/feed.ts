@@ -4,7 +4,7 @@
  * `node --experimental-strip-types`.
  */
 
-export const ALERT_TYPES = ["sweep", "block", "flow-spike", "gamma-flip", "insider", "short", "congress", "earnings", "mover"] as const;
+export const ALERT_TYPES = ["sweep", "block", "darkpool", "flow-spike", "gamma-flip", "insider", "short", "congress", "earnings", "mover"] as const;
 export type AlertType = (typeof ALERT_TYPES)[number];
 export type AlertSentiment = "Bullish" | "Bearish" | "Neutral";
 
@@ -24,11 +24,22 @@ export interface Alert {
   href: string;
   /** Dollar premium for tape alerts; used to rank and gate social posts. */
   amount?: number;
+  /** Structured contract fields for tape alerts (sweeps and blocks). Older rows parse them from the id. */
+  flow?: FlowFields;
+}
+
+export interface FlowFields {
+  expiry: string;
+  strike: number;
+  right: "call" | "put";
+  side: "ASK" | "BID" | "MID";
+  size: number;
 }
 
 export const ALERT_LABELS: Record<AlertType, string> = {
   sweep: "Sweeps",
   block: "Blocks",
+  darkpool: "Off-exchange prints",
   "flow-spike": "Flow spikes",
   "gamma-flip": "Gamma flips",
   insider: "Insider clusters",
@@ -54,7 +65,12 @@ export const ALERT_RULES = {
   earningsMinGap: 0.02,
   earningsMaxAgeDays: 4,
   moverMinPct: 4,
+  /** Off-exchange (FINRA TRF) prints: index ETFs need $100M, everything else $10M. */
+  darkpoolIndexMin: 100_000_000,
+  darkpoolMin: 10_000_000,
 } as const;
+
+const INDEX_ETFS = new Set(["SPY", "QQQ", "IWM", "DIA"]);
 
 const TICKER = /^[A-Z][A-Z0-9.]{0,9}$/;
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -156,6 +172,42 @@ export function flowAlerts(prints: PrintLike[], now = new Date()): Alert[] {
       source: "Alpaca options tape via worker, about 15 min delayed",
       href: `/flow/?symbol=${encodeURIComponent(print.root)}`,
       amount: premium,
+      flow: { expiry: print.expiry, strike: print.strike, right, side: print.side === "ASK" ? "ASK" : print.side === "BID" ? "BID" : "MID", size: Math.round(print.size) },
+    });
+  }
+  return out;
+}
+
+export interface OffexPrintLike {
+  time: string;
+  symbol: string;
+  price: number;
+  size: number;
+  notional: number;
+}
+
+/** Large prints reported to a FINRA TRF. Public data has no side, so they are Neutral. */
+export function offexAlerts(prints: OffexPrintLike[]): Alert[] {
+  const out: Alert[] = [];
+  for (const print of prints ?? []) {
+    const symbol = String(print.symbol ?? "").toUpperCase();
+    const notional = num(print.notional);
+    const price = num(print.price);
+    const size = num(print.size);
+    if (!TICKER.test(symbol) || notional == null || price == null || size == null) continue;
+    if (notional < (INDEX_ETFS.has(symbol) ? ALERT_RULES.darkpoolIndexMin : ALERT_RULES.darkpoolMin)) continue;
+    out.push({
+      id: `darkpool|${symbol}|${print.time}|${Math.round(size)}`,
+      at: iso(print.time),
+      ticker: symbol,
+      type: "darkpool",
+      label: "Off-exchange print",
+      value: money(notional),
+      detail: `${Math.round(size).toLocaleString("en-US")} sh at ${round(price, 2)}`,
+      sentiment: "Neutral",
+      source: "Alpaca SIP prints reported to a FINRA TRF, about 15 min delayed",
+      href: `/offex/?symbol=${encodeURIComponent(symbol)}`,
+      amount: notional,
     });
   }
   return out;
@@ -453,7 +505,7 @@ export function validateAlert(alert: Partial<Alert>, now = new Date(), maxAgeDay
 }
 
 /** Merge new alerts into the stored feed: keep first-seen times, drop old and invalid ones, newest first. */
-export function mergeAlerts(previous: Alert[], next: Alert[], now = new Date(), keepDays = 7, limit = 600): Alert[] {
+export function mergeAlerts(previous: Alert[], next: Alert[], now = new Date(), keepDays = 7, limit = 800): Alert[] {
   const byId = new Map<string, Alert>();
   for (const alert of previous ?? []) if (alert?.id) byId.set(alert.id, alert);
   const stamp = now.toISOString();
@@ -471,7 +523,7 @@ export function mergeAlerts(previous: Alert[], next: Alert[], now = new Date(), 
 export function alertTime(alert: Pick<Alert, "at" | "type">): string {
   const date = new Date(alert.at);
   if (Number.isNaN(date.getTime())) return "--:--";
-  if (alert.type === "sweep" || alert.type === "block") {
+  if (alert.type === "sweep" || alert.type === "block" || alert.type === "darkpool") {
     return new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "2-digit", minute: "2-digit", hour12: false }).format(date);
   }
   return new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "short", day: "numeric" }).format(date);
