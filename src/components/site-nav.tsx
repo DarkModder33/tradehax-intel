@@ -3,12 +3,12 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from "react";
-import { Bell, ChevronDown, LayoutDashboard, Menu, Newspaper, Activity, Search, X } from "lucide-react";
+import { Bell, ChevronDown, LayoutDashboard, Menu, Newspaper, Activity, Search, Sparkles, X } from "lucide-react";
 import { BrandLink } from "@/components/brand";
 import { HOVER_CLOSE_MS, HOVER_OPEN_MS, MENU_CLOSED, isInside, menuReducer } from "@/lib/nav/menu-state";
 import { NAV_GROUPS, NAV_RIGHT, fuzzyScore, matchShortcut, type KeyEvent } from "@/lib/nav/model";
 import { DEFAULT_UNIVERSE } from "@/lib/live/universe";
-import { chartPath, tickerPath } from "@/lib/ticker/route";
+import { chartPath, staticTickerPath, tickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
 
 const TICKER = /^[A-Z][A-Z0-9.]{0,9}$/;
@@ -16,9 +16,12 @@ const PALETTE = "palette";
 const DRAWER = "drawer";
 
 function isActive(pathname: string, href: string) {
-  if (href === "/") return pathname === "/";
-  return pathname === href || pathname.startsWith(href);
+  const path = href.split("?")[0];
+  if (path === "/") return pathname === "/";
+  return pathname === path || pathname.startsWith(path);
 }
+
+const COVERED = new Set<string>(DEFAULT_UNIVERSE);
 
 export function SiteNav() {
   const pathname = usePathname() ?? "/";
@@ -67,7 +70,7 @@ export function SiteNav() {
   const commands = useMemo(() => {
     const pages = [...NAV_GROUPS.flatMap((group) => group.items), ...NAV_RIGHT].map((item) => ({ href: item.href, label: item.label }));
     const tickers = DEFAULT_UNIVERSE.flatMap((symbol) => [
-      { href: tickerPath(symbol), label: `${symbol} Overview` },
+      { href: staticTickerPath(symbol), label: `${symbol} Overview` },
       { href: chartPath(symbol), label: `${symbol} Chart` },
       { href: `/flow/?symbol=${symbol}`, label: `${symbol} Flow` },
       { href: `/gex/?s=${symbol}`, label: `${symbol} Gamma` },
@@ -78,13 +81,16 @@ export function SiteNav() {
       .sort((a, b) => (b.score ?? 0) - (a.score ?? 0))
       .slice(0, 8);
     const typed = query.trim().toUpperCase();
+    // Phrases ("why is NVDA down", "best call flow today") go to full search, which routes them to filters.
+    const everything = query.trim() ? [{ href: `/search/?q=${encodeURIComponent(query.trim())}`, label: `Search everything for "${query.trim()}"`, score: 0 }] : [];
+    if (query.trim().includes(" ")) return [...everything, ...ranked].slice(0, 8);
     if (TICKER.test(typed) && !ranked.some((item) => item.label === `${typed} Overview`)) {
-      const ticker = { href: tickerPath(typed), label: `${typed} Overview`, score: 99 };
+      const ticker = { href: COVERED.has(typed) ? staticTickerPath(typed) : tickerPath(typed), label: `${typed} Overview`, score: 99 };
       // "gamma" means the page; "GME" means the ticker. A page whose name contains the text wins.
       const pageHit = ranked.find((item) => !item.label.endsWith("Overview") && item.label.toLowerCase().includes(query.trim().toLowerCase()));
-      return (pageHit ? [pageHit, ticker, ...ranked.filter((item) => item !== pageHit)] : [ticker, ...ranked]).slice(0, 8);
+      return (pageHit ? [pageHit, ticker, ...ranked.filter((item) => item !== pageHit)] : [ticker, ...ranked, ...everything]).slice(0, 8);
     }
-    return ranked;
+    return [...ranked.slice(0, 7), ...everything];
   }, [query]);
 
   useEffect(() => {
@@ -128,12 +134,12 @@ export function SiteNav() {
 
   return (
     <>
-      <header ref={headerRef} className="sticky top-0 z-40 border-b border-white/[0.06] bg-[#08090b]/90 backdrop-blur-md">
-        <div className="mx-auto flex h-12 max-w-[1440px] items-center gap-6 px-4 md:px-6">
+      <header ref={headerRef} className="sticky top-0 z-40 border-b border-white/[0.06] bg-[#08090b]/80 backdrop-blur-xl">
+        <div className="mx-auto flex h-14 max-w-[1440px] items-center gap-6 px-4 md:px-6">
           <BrandLink />
           <nav aria-label="Sections" className="hidden h-full items-center lg:flex">
             {NAV_GROUPS.map((group) => {
-              if (group.items.length === 1 || group.label === "News") {
+              if (group.items.length === 1) {
                 const item = group.items[0];
                 return (
                   <Link key={group.label} href={item.href} onClick={select} className={cn("nav-link", isActive(pathname, item.href) && "nav-link-active")}>
@@ -201,7 +207,7 @@ export function SiteNav() {
                       if (!event.currentTarget.parentElement?.contains(event.relatedTarget as Node | null)) dispatch({ type: "close", id: group.label });
                     }}
                   >
-                    <div className="grid w-56 gap-px rounded-md border border-white/[0.08] bg-[#0f1115] p-1 shadow-xl shadow-black/60">
+                    <div className={cn("grid gap-px rounded-xl border border-white/[0.08] bg-[#0f1115]/95 p-1.5 shadow-2xl shadow-black/60 backdrop-blur-xl", group.items.length > 6 ? "w-[34rem] grid-cols-2" : "w-72")}>
                       {group.items.map((item) => (
                         <Link
                           key={item.href}
@@ -210,11 +216,12 @@ export function SiteNav() {
                           tabIndex={expanded ? 0 : -1}
                           onClick={select}
                           className={cn(
-                            "rounded px-3 py-1.5 text-[13px] text-foreground/80 transition-colors hover:bg-white/[0.05] hover:text-foreground focus-visible:bg-white/[0.05] focus-visible:outline-none",
-                            pathname === item.href && "text-gold",
+                            "rounded-lg px-3 py-2 text-[13px] text-foreground/85 transition-colors hover:bg-white/[0.05] hover:text-foreground focus-visible:bg-white/[0.05] focus-visible:outline-none",
+                            pathname === item.href.split("?")[0] && "text-gold",
                           )}
                         >
-                          {item.label}
+                          <span className="block font-medium">{item.label}</span>
+                          {(item as { hint?: string }).hint ? <span className="mt-0.5 block text-[11.5px] leading-snug text-muted-foreground">{(item as { hint?: string }).hint}</span> : null}
                         </Link>
                       ))}
                     </div>
@@ -224,6 +231,10 @@ export function SiteNav() {
             })}
           </nav>
           <div className="ml-auto flex items-center gap-2">
+            <Link href="/terminal/" onClick={select} className="hidden h-8 items-center gap-1.5 rounded-md border border-[oklch(0.84_0.12_88/0.35)] bg-[oklch(0.84_0.12_88/0.08)] px-2.5 text-xs font-medium text-gold transition-colors hover:bg-[oklch(0.84_0.12_88/0.16)] sm:flex">
+              <Sparkles className="size-3.5" />
+              Ask AI
+            </Link>
             <button
               type="button"
               onClick={() => dispatch({ type: "toggle", id: PALETTE })}
@@ -311,7 +322,7 @@ export function SiteNav() {
                     href={item.href}
                     tabIndex={open === DRAWER ? 0 : -1}
                     onClick={select}
-                    className={cn("rounded px-2 py-2 text-sm text-foreground/85 hover:bg-white/[0.04]", pathname === item.href && "text-gold")}
+                    className={cn("rounded px-2 py-2 text-sm text-foreground/85 hover:bg-white/[0.04]", pathname === item.href.split("?")[0] && "text-gold")}
                   >
                     {item.label}
                   </Link>
@@ -358,7 +369,7 @@ export function SiteNav() {
               value={query}
               tabIndex={open === PALETTE ? 0 : -1}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Ticker (NVDA) or page (gamma)"
+              placeholder="NVDA, gamma, or ask: best call flow today"
               aria-label="Search tickers and pages"
               className="h-12 w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
             />

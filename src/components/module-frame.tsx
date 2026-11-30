@@ -1,13 +1,38 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { BrandLink } from "@/components/brand";
 import { SiteNav } from "@/components/site-nav";
+
+const FOOTER_COLUMNS = [
+  { title: "Markets", links: [["/markets/", "Overview"], ["/screener/", "Movers"], ["/map/", "Heatmap"], ["/watchlist/", "Watchlists"], ["/outlook/", "Daily outlook"]] },
+  { title: "Flow", links: [["/alerts/", "Smart money alerts"], ["/flow/", "Options flow"], ["/offex/", "Dark pool"], ["/gex/", "Gamma"]] },
+  { title: "Intelligence", links: [["/terminal/", "AI Terminal"], ["/news/", "Market news"], ["/tickers/", "Ticker pages"], ["/earnings/", "Earnings"], ["/congress/", "Congress trades"]] },
+  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Plans"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"]] },
+] as const;
 
 export function SiteFooter() {
   return (
-    <footer className="mt-8 border-t border-white/[0.05] pt-4">
-      <p className="max-w-3xl text-[11px] leading-relaxed text-muted-foreground">
-        Not investment advice. Delayed and inferred data. Dealer gamma uses the naive open-interest sign: calls positive, puts negative.{" "}
-        <Link href="/about/" className="hover:text-foreground">About</Link> · <Link href="/about/methodology/" className="hover:text-foreground">Methodology</Link> · <Link href="/status/" className="hover:text-foreground">Status</Link>
+    <footer className="mt-12 border-t border-white/[0.06] pt-8 pb-4">
+      <div className="grid gap-8 md:grid-cols-[16rem_minmax(0,1fr)]">
+        <div>
+          <BrandLink size="lg" />
+          <p className="mt-3 text-[12px] leading-relaxed text-muted-foreground">Institutional market intelligence for retail traders. Free during beta.</p>
+        </div>
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-6 sm:grid-cols-4">
+          {FOOTER_COLUMNS.map((column) => (
+            <div key={column.title}>
+              <p className="eyebrow uppercase">{column.title}</p>
+              <ul className="mt-2 grid gap-1.5">
+                {column.links.map(([href, label]) => (
+                  <li key={href}><Link href={href} className="text-[13px] text-foreground/80 hover:text-foreground">{label}</Link></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
+      </div>
+      <p className="mt-8 max-w-4xl text-[11px] leading-relaxed text-muted-foreground">
+        Not investment advice. Quotes and the options tape are delayed about 15 minutes; filings are delayed by their sources. Dealer gamma uses the naive open-interest sign (calls dealer-long, puts dealer-short) and is an estimate. Scores and ratings are rule-based descriptions of current data, not forecasts.
       </p>
     </footer>
   );
@@ -17,10 +42,10 @@ export function ModuleFrame({ title, lede, children }: { title: string; lede: st
   return (
     <div className="min-h-dvh pb-16 md:pb-0">
       <SiteNav />
-      <main className="mx-auto flex w-full max-w-[1440px] min-w-0 flex-col gap-4 px-4 py-5 md:px-6 md:py-6">
+      <main className="mx-auto flex w-full max-w-[1440px] min-w-0 flex-col gap-5 px-4 py-6 md:px-6 md:py-8">
         <header className="pb-1">
-          <h1 className="text-xl font-semibold tracking-tight md:text-2xl">{title}</h1>
-          <p className="mt-1 max-w-3xl text-[13px] leading-relaxed text-muted-foreground">{lede}</p>
+          <h1 className="text-[26px] leading-tight font-bold tracking-[-0.025em] md:text-[34px]">{title}</h1>
+          <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-muted-foreground md:text-[15px]">{lede}</p>
         </header>
         {children}
         <SiteFooter />

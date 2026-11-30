@@ -33,7 +33,9 @@ describe("menu state", () => {
   });
 
   it("groups the nav into six sections with unique links", () => {
-    expect(NAV_GROUPS.map((group) => group.label)).toEqual(["Markets", "Flow", "Options", "Research", "News", "Alerts"]);
+    expect(NAV_GROUPS.map((group) => group.label)).toEqual(["Markets", "Flow", "Intelligence", "Research", "Community", "Plans"]);
     expect(new Set(NAV_HREFS).size).toBe(NAV_HREFS.length);
+    const links = NAV_GROUPS.flatMap((group) => group.items.map((item) => item.href));
+    expect(new Set(links).size).toBe(links.length);
   });
 });

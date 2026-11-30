@@ -7,7 +7,7 @@ import { PanelState } from "@/components/panel-state";
 import { amountMid, isBuy, partyLetter, topTickers, type CongressRow } from "@/lib/datasets/congress-view";
 import { formatCompact } from "@/lib/format";
 import { datasetUrl, type DatasetMeta } from "@/lib/sources/manifest";
-import { tickerPath } from "@/lib/ticker/route";
+import { bestTickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
 
 interface CongressFile {
@@ -178,7 +178,7 @@ export function CongressTrades() {
                     </span>
                   </td>
                   <td className="px-3 py-2">
-                    <Link href={tickerPath(row.ticker)} className="font-mono font-semibold text-gold hover:underline">{row.ticker}</Link>
+                    <Link href={bestTickerPath(row.ticker)} className="font-mono font-semibold text-gold hover:underline">{row.ticker}</Link>
                     <span className="block max-w-[16rem] truncate text-[11px] text-muted-foreground" title={row.asset}>{row.asset}</span>
                   </td>
                   <td className={cn("px-3 py-2 whitespace-nowrap", isBuy(row.type) ? "text-bullish" : "text-bearish")}>{row.type}</td>

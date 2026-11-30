@@ -7,7 +7,7 @@ import { PanelState } from "@/components/panel-state";
 import type { EarningsRow, UpcomingRow } from "@/lib/datasets/earnings-history";
 import { formatDigits, formatSignedPercent } from "@/lib/format";
 import { datasetUrl, type DatasetMeta } from "@/lib/sources/manifest";
-import { tickerPath } from "@/lib/ticker/route";
+import { bestTickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
 
 interface EarningsFile {
@@ -155,7 +155,7 @@ export function EarningsMoves() {
                   return (
                     <tr key={`${row.sym}-${row.reportDate}`} className="border-t border-white/[0.05]">
                       <td className="px-3 py-2 font-mono whitespace-nowrap">{row.reportDate}<span className="block text-[10px] text-muted-foreground">{row.fiscalQuarter ?? ""}</span></td>
-                      <td className="px-3 py-2"><Link href={tickerPath(row.sym)} className="font-mono font-semibold text-gold hover:underline">{row.sym}</Link></td>
+                      <td className="px-3 py-2"><Link href={bestTickerPath(row.sym)} className="font-mono font-semibold text-gold hover:underline">{row.sym}</Link></td>
                       <td className={cn("px-3 py-2 text-right font-mono", (row.surprisePct ?? 0) > 0 ? "text-bullish" : (row.surprisePct ?? 0) < 0 ? "text-bearish" : "")}>{row.surprisePct == null ? "—" : `${row.surprisePct > 0 ? "+" : ""}${row.surprisePct}%`}</td>
                       <td className="px-3 py-2 text-right font-mono" title={row.impliedSource ?? "Not captured"}>{row.implied == null ? <span className="text-muted-foreground">not captured</span> : `±${pct(row.implied)}`}</td>
                       <td className={cn("px-3 py-2 text-right font-mono", row.realized >= 0 ? "text-bullish" : "text-bearish")} title={`${row.beforeDate} close ${row.closeBefore} → ${row.afterDate} close ${row.closeAfter}`}>{signed(row.realized)}</td>
