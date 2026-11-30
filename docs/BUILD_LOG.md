@@ -181,3 +181,17 @@ Data run 45287777424 ✅: 6 desk stories, 52 alerts, 4 desk stories and 2 alert 
 | 5:51 PM | 00c58ea | Feeds carry the TradeHax AI name. |
 
 Checks before the merge: lint and `tsc` clean, vitest 76 files / 250 tests, `worker-ai/test.mjs`, build with the bundle budget (home first-load JS 550 KB of 600 KB), internal links 178 pages / 0 broken, and 1280 + 390 screenshots of every route (`/workspace/tradehax-shots/launch/`).
+
+**Merge and follow-ups (Nov 30 evening)**
+
+| Time | SHA | Change |
+|---|---|---|
+| 6:09 PM | b2f5eb1 | Mobile fix: the key-numbers table on older stories made phones scroll sideways (27 px). It now scrolls in its own box, and As of shows a New York date. |
+| 6:09 PM | ba0f4f5 | **Merge `feat/launch` into `main`.** Pages run 46534061893 ✅. |
+| 6:10 PM | e33b2d6 | Pages builds the AI digest (`ai-context.json`) when the data branch does not have one yet, so the terminal works before the first data run on the new code. Run 46534187600 ✅. |
+| 6:16 PM | 06057c0 | Alerts reserve one screen of height for the live feed. Lighthouse CLS on `/alerts/` went from 0.153 to 0.025. Run 46535196452 ✅. |
+| 6:20 PM | 80fa879 | AI analyst: a single grounded prompt that explains moves from the data instead of refusing, and strips a leaked `DATA` label. Run 46535783123 ✅. |
+| 6:31 PM | bf02905 | AI analyst: the prompt says what long and short dealer gamma mean, because the 8B model was contradicting the data. |
+| 6:33 PM | 3d78d4e | AI analyst: the first 60 answers a day use Llama 3.3 70B, the rest Llama 3.1 8B. That is about 9,000 of the 10,000 free daily neurons. The Worker was redeployed through the Cloudflare API at 6:32 PM ET, after the API returned 500/503 errors for about 10 minutes. |
+
+Live checks (`curl --resolve tradehaxai.tech:443:185.199.108.153`): every route returns 200, the sitemap has 51 `/ticker/` URLs, `/data/ai-context.json` is served, `/ads.txt` returns 404 while AdSense is unset, and the AI Worker answers the site origin and returns 403 to any other origin.
