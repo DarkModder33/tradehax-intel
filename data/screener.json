@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T16:49:24.539Z",
+    "asOf": "2026-11-30T17:19:44.169Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -10,94 +10,115 @@
   "rows": [
     {
       "symbol": "ANT",
-      "price": 99.17,
-      "change": 7.9342637,
-      "volume": 107787993,
+      "price": 102.647,
+      "change": 11.718553,
+      "volume": 125186375,
       "name": "Anthropic, PBC"
     },
     {
       "symbol": "NVDA",
-      "price": 150.245,
-      "change": -0.1628084,
-      "volume": 99744978,
+      "price": 152.095,
+      "change": 1.0665132,
+      "volume": 115682150,
       "name": "NVIDIA Corporation"
     },
     {
       "symbol": "SNDK",
-      "price": 89.39,
-      "change": 4.7211795,
-      "volume": 75660826,
+      "price": 90.165,
+      "change": 5.629101,
+      "volume": 81893239,
       "name": "Sandisk Corporation"
     },
     {
       "symbol": "IREN",
-      "price": 14.83,
-      "change": 8.964,
-      "volume": 53339358,
+      "price": 14.955,
+      "change": 9.8824415,
+      "volume": 57507947,
       "name": "IREN LIMITED"
     },
     {
       "symbol": "SPCX",
-      "price": 135.63,
-      "change": 1.5270668,
-      "volume": 42923816,
+      "price": 136.165,
+      "change": 1.9275372,
+      "volume": 46546123,
       "name": "Space Exploration Technologies "
     },
     {
       "symbol": "INTC",
-      "price": 58.675,
-      "change": 2.2212503,
-      "volume": 37151104,
+      "price": 59.335,
+      "change": 3.3710759,
+      "volume": 41518010,
       "name": "Intel Corporation"
     },
     {
       "symbol": "SMMT",
-      "price": 20.29,
-      "change": 90.874886,
-      "volume": 35686332,
+      "price": 20.41,
+      "change": 92.00376,
+      "volume": 38829284,
       "name": "Summit Therapeutics Inc."
     },
     {
       "symbol": "STLA",
       "price": 3.715,
       "change": -4.498719,
-      "volume": 32806780,
+      "volume": 36378980,
       "name": "Stellantis N.V."
     },
     {
-      "symbol": "CRWV",
-      "price": 47.76,
-      "change": 8.176663,
-      "volume": 32278474,
-      "name": "CoreWeave, Inc."
-    },
-    {
       "symbol": "GRAB",
-      "price": 2.85,
-      "change": -0.6960147,
-      "volume": 31016343,
+      "price": 2.8435,
+      "change": -0.9228622,
+      "volume": 36671089,
       "name": "Grab Holdings Limited"
     },
     {
       "symbol": "BBD",
-      "price": 2.8091,
-      "change": 0.32605827,
-      "volume": 30342544,
+      "price": 2.8,
+      "change": 0,
+      "volume": 35216495,
       "name": "Banco Bradesco Sa"
     },
     {
+      "symbol": "CRWV",
+      "price": 48.04,
+      "change": 8.81087,
+      "volume": 34452575,
+      "name": "CoreWeave, Inc."
+    },
+    {
       "symbol": "NOK",
-      "price": 7.915,
-      "change": 4.4195256,
-      "volume": 29331123,
+      "price": 7.965,
+      "change": 5.0758777,
+      "volume": 33774271,
       "name": "Nokia Corporation Sponsored"
     },
     {
       "symbol": "NIO",
-      "price": 2.89,
-      "change": 1.4035158,
-      "volume": 21614112,
+      "price": 2.8699,
+      "change": 0.69824857,
+      "volume": 29534647,
       "name": "NIO Inc."
+    },
+    {
+      "symbol": "RIG",
+      "price": 5.1795,
+      "change": -0.009647207,
+      "volume": 22800207,
+      "name": "Transocean Ltd (Switzerland)"
+    },
+    {
+      "symbol": "F",
+      "price": 12.25,
+      "change": -0.6488234,
+      "volume": 22330445,
+      "name": "Ford Motor Company"
+    },
+    {
+      "symbol": "GOOGL",
+      "price": 291.7,
+      "change": 6.088166,
+      "volume": 21606321,
+      "name": "Alphabet Inc."
     },
     {
       "symbol": "DV",
@@ -107,81 +128,60 @@
       "name": "DoubleVerify Holdings, Inc."
     },
     {
-      "symbol": "RIG",
-      "price": 5.185,
-      "change": 0.09652731,
-      "volume": 19831408,
-      "name": "Transocean Ltd (Switzerland)"
-    },
-    {
-      "symbol": "F",
-      "price": 12.24,
-      "change": -0.72992826,
-      "volume": 19204620,
-      "name": "Ford Motor Company"
-    },
-    {
-      "symbol": "TSLA",
-      "price": 406.1,
-      "change": 1.5250015,
-      "volume": 18808559,
-      "name": "Tesla, Inc."
-    },
-    {
-      "symbol": "GOOGL",
-      "price": 289.685,
-      "change": 5.3553267,
-      "volume": 18812332,
-      "name": "Alphabet Inc."
-    },
-    {
       "symbol": "WULF",
-      "price": 11.885,
-      "change": 10.352829,
-      "volume": 18497437,
+      "price": 12.006,
+      "change": 11.476315,
+      "volume": 20778832,
       "name": "TeraWulf Inc."
     },
     {
+      "symbol": "TSLA",
+      "price": 408.39,
+      "change": 2.0975037,
+      "volume": 20310042,
+      "name": "Tesla, Inc."
+    },
+    {
+      "symbol": "NU",
+      "price": 12.955,
+      "change": 0.3485676,
+      "volume": 20083899,
+      "name": "Nu Holdings Ltd."
+    },
+    {
       "symbol": "CIFR",
-      "price": 6.235,
-      "change": 9.771132,
-      "volume": 18248341,
+      "price": 6.2601,
+      "change": 10.21303,
+      "volume": 19712261,
       "name": "Cipher Digital Inc."
     },
     {
       "symbol": "MU",
-      "price": 690.515,
-      "change": 6.7332296,
-      "volume": 17630465,
+      "price": 697.93,
+      "change": 7.880049,
+      "volume": 19478845,
       "name": "Micron Technology, Inc."
     },
     {
+      "symbol": "AAL",
+      "price": 12.895,
+      "change": 0.66354436,
+      "volume": 19579949,
+      "name": "American Airlines Group, Inc."
+    },
+    {
       "symbol": "NBIS",
-      "price": 97.37,
-      "change": 8.841945,
-      "volume": 17489381,
+      "price": 98.11,
+      "change": 9.669127,
+      "volume": 18685857,
       "name": "Nebius Group N.V."
     },
     {
-      "symbol": "NU",
-      "price": 12.93,
-      "change": 0.15492222,
-      "volume": 16609024,
-      "name": "Nu Holdings Ltd."
-    },
-    {
       "symbol": "ONDS",
-      "price": 4.105,
-      "change": 0.12180547,
-      "volume": 15284845,
+      "price": 4.165,
+      "change": 1.5853673,
+      "volume": 17465215,
       "name": "Ondas Inc"
-    },
-    {
-      "symbol": "AAL",
-      "price": 12.795,
-      "change": -0.1170987,
-      "volume": 15159672,
-      "name": "American Airlines Group, Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
