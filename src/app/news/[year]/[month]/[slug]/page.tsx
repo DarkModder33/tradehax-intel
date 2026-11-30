@@ -174,7 +174,8 @@ export default async function Page({ params }: { params: Promise<{ year: string;
           <div className="max-w-3xl space-y-3 text-[15px] leading-relaxed">
             {story.body.slice(1).map((paragraph) => <p key={paragraph.slice(0, 48)}>{paragraph}</p>)}
           </div>
-          <table className="w-full max-w-3xl text-sm">
+          <div className="max-w-3xl overflow-x-auto">
+          <table className="w-full text-sm">
             <caption className="sr-only">Key numbers</caption>
             <thead>
               <tr>
@@ -190,11 +191,12 @@ export default async function Page({ params }: { params: Promise<{ year: string;
                   <td className="py-1 pr-3">{item.label}</td>
                   <td className="py-1 pr-3 font-mono">{item.value}</td>
                   <td className="py-1 pr-3">{item.source}</td>
-                  <td className="py-1">{item.asOf}</td>
+                  <td className="whitespace-nowrap py-1">{asOfLabel(item.asOf)}</td>
                 </tr>
               ))}
             </tbody>
           </table>
+          </div>
           <p className="text-xs text-muted-foreground">{story.disclaimer} <Link href={story.methodology} className="hover:text-foreground">Methodology</Link></p>
         </>
       )}
@@ -202,4 +204,11 @@ export default async function Page({ params }: { params: Promise<{ year: string;
       <AffiliateBlock />
     </ModuleFrame>
   );
+}
+
+/** ISO timestamps read as a New York date; anything else is shown as stored. */
+function asOfLabel(value: string): string {
+  const ms = Date.parse(value);
+  if (!/^\d{4}-\d{2}-\d{2}T/.test(value) || Number.isNaN(ms)) return value;
+  return new Date(ms).toLocaleDateString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric" });
 }
