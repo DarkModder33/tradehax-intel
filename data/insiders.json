@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T14:47:50.689Z",
+    "asOf": "2026-11-30T15:17:49.101Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "J",
         "shares": 53,
         "price": 19.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976329-26-000005:primarydocument.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Sems Richard M  (CIK 0001976329)",
+        "EQUITY BANCSHARES INC  (CIK 0001227500)"
+      ],
+      "trade": {
+        "owner": "Sems Richard M",
+        "ticker": "EQBK",
+        "code": "P",
+        "shares": 110,
+        "price": 47.08,
         "acquired": true,
         "form": "4"
       }
@@ -281,6 +298,23 @@
       }
     },
     {
+      "id": "0001193125-26-481051:ownership.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Nishino Hideaki  (CIK 0002100487)",
+        "Sony Group Corp  (CIK 0000313838)"
+      ],
+      "trade": {
+        "owner": "Nishino Hideaki",
+        "ticker": "SONY",
+        "code": "A",
+        "shares": 97050,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-481046:ownership.xml",
       "filed": "2026-11-25",
       "names": [
@@ -311,6 +345,23 @@
         "shares": 10000,
         "price": null,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-132657:tm2630823-1_4seq1.xml",
+      "filed": "2026-11-06",
+      "names": [
+        "Kantamneni SriRaj  (CIK 0002146728)",
+        "Bank First Corp  (CIK 0001746109)"
+      ],
+      "trade": {
+        "owner": "Kantamneni SriRaj",
+        "ticker": "BFC",
+        "code": "P",
+        "shares": 464,
+        "price": 148.88,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -378,57 +429,6 @@
         "code": "P",
         "shares": 30000,
         "price": 3.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002155883-26-000006:form4-11272026_101101.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Fink Christopher  (CIK 0002155883)",
-        "PURE CYCLE CORP  (CIK 0000276720)"
-      ],
-      "trade": {
-        "owner": "Fink Christopher",
-        "ticker": "PCYO",
-        "code": "P",
-        "shares": 2500,
-        "price": 10.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002149827-26-000005:wk-form4_1795805123.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Risner Brandon  (CIK 0002149827)",
-        "COMPASS MINERALS INTERNATIONAL INC  (CIK 0001227654)"
-      ],
-      "trade": {
-        "owner": "Risner Brandon",
-        "ticker": "CMP",
-        "code": "M",
-        "shares": 3343,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141696-26-000002:primarydocument.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Cook Jamie Leigh  (CIK 0002141696)",
-        "MOTORCAR PARTS OF AMERICA INC  (CIK 0000918251)"
-      ],
-      "trade": {
-        "owner": "Cook Jamie Leigh",
-        "ticker": "MPAA",
-        "code": "M",
-        "shares": 1446,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
