@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T19:17:58.672Z",
+    "asOf": "2026-11-30T19:47:48.550Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,74 @@
         "code": "S",
         "shares": 800,
         "price": 67.9888,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115436-26-000052:form4.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Talley Darrin L  (CIK 0001918108)",
+        "ExxonMobil Holdings Corp  (CIK 0002115436)"
+      ],
+      "trade": {
+        "owner": "Talley Darrin L",
+        "ticker": "XOM",
+        "code": "F",
+        "shares": 4880,
+        "price": 158.2673,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115436-26-000050:form4.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Buchanan Susan Elaine  (CIK 0002133453)",
+        "ExxonMobil Holdings Corp  (CIK 0002115436)"
+      ],
+      "trade": {
+        "owner": "Buchanan Susan Elaine",
+        "ticker": "XOM",
+        "code": "F",
+        "shares": 329,
+        "price": 158.2673,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115436-26-000048:form4.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Gjervik Staale  (CIK 0002098746)",
+        "ExxonMobil Holdings Corp  (CIK 0002115436)"
+      ],
+      "trade": {
+        "owner": "Gjervik Staale",
+        "ticker": "XOM",
+        "code": "F",
+        "shares": 3798,
+        "price": 158.2673,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115436-26-000046:form4.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Crocker Matthew Richard  (CIK 0002068398)",
+        "ExxonMobil Holdings Corp  (CIK 0002115436)"
+      ],
+      "trade": {
+        "owner": "Crocker Matthew Richard",
+        "ticker": "XOM",
+        "code": "F",
+        "shares": 3506,
+        "price": 158.2673,
         "acquired": false,
         "form": "4"
       }
@@ -247,6 +315,23 @@
       }
     },
     {
+      "id": "0001932848-26-000024:primarydocument.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Weakley Monica  (CIK 0001932848)",
+        "AGNT, Inc.  (CIK 0001495932)"
+      ],
+      "trade": {
+        "owner": "Weakley Monica",
+        "ticker": "AGNT",
+        "code": "M",
+        "shares": 34,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001923467-26-000010:wk-form4_1796057026.xml",
       "filed": "2026-11-25",
       "names": [
@@ -345,91 +430,6 @@
         "shares": 11814,
         "price": 11.81,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001813570-26-000011:wk-form4_1796054997.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Sorrentini Lucy  (CIK 0001813570)",
-        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
-      ],
-      "trade": {
-        "owner": "Sorrentini Lucy",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 77.9137,
-        "price": 10.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001810673-26-000007:wk-form4_1796046798.xml",
-      "filed": "2026-11-16",
-      "names": [
-        "VIOZZI VINCENT ANTHONY  (CIK 0001810673)",
-        "DONEGAL GROUP INC  (CIK 0000800457)"
-      ],
-      "trade": {
-        "owner": "VIOZZI VINCENT ANTHONY",
-        "ticker": "DGICA",
-        "code": "J",
-        "shares": 32,
-        "price": 19.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001804353-26-000012:wk-form4_1796059231.xml",
-      "filed": "2026-11-26",
-      "names": [
-        "Parker, Jr. Elton C.  (CIK 0001804353)",
-        "INVESTORS TITLE CO  (CIK 0000720858)"
-      ],
-      "trade": {
-        "owner": "Parker, Jr. Elton C.",
-        "ticker": "ITIC",
-        "code": "A",
-        "shares": 404,
-        "price": 122.8,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753926-26-002260:form4.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Williams Gregg  (CIK 0001624919)",
-        "Vivani Medical, Inc.  (CIK 0001266806)"
-      ],
-      "trade": {
-        "owner": "Williams Gregg",
-        "ticker": "VANI",
-        "code": "P",
-        "shares": 20104,
-        "price": 1.32,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001752640-26-000015:wk-form4_1796055034.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Schlesinger Allyson Katz  (CIK 0001752640)",
-        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
-      ],
-      "trade": {
-        "owner": "Schlesinger Allyson Katz",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 137.3903,
-        "price": 10.89,
-        "acquired": true,
         "form": "4"
       }
     }
