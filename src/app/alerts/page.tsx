@@ -15,7 +15,10 @@ export default function Page() {
       title="Smart money alerts"
       lede="Track where smart money is positioning. Each options print gets a Smart Money Score from a public checklist, plus a one-line read. Filings and dark-pool prints sit in the same feed. For context and analysis, read the news."
     >
-      <AlertsFeed meta={tickerMetaMap()} />
+      {/* Reserve a screen of height so the footer does not jump when the live feed arrives (CLS). */}
+      <div className="min-h-[100svh]">
+        <AlertsFeed meta={tickerMetaMap()} />
+      </div>
       <p className="mt-2 text-xs text-muted-foreground">
         Browser alert rules for your own watchlist are on the <Link href="/alerts/rules/" className="underline hover:text-foreground">rules page</Link>.
       </p>
