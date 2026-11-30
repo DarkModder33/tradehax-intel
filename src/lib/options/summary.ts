@@ -18,6 +18,8 @@ export interface ChainSummary {
   /** Slope of ATM IV from the front expiry to the expiry nearest 60 days, in vol points. */
   termSlope: number | null;
   near: StrikeExposure[];
+  /** Net dealer gamma per 1% move, repriced at hypothetical spots. Older workers omit it. */
+  profile?: { spot: number; netGex: number }[];
   heatmap: { expiry: string; strike: number; netGex: number }[];
 }
 
@@ -53,6 +55,7 @@ export function summarizeChain(chain: ChainSnapshot, asOf: Date, source: string 
     term,
     termSlope,
     near,
+    profile: book.profile,
     heatmap: cells.filter((cell) => expiries.includes(cell.expiry)),
   };
 }

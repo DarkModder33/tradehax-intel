@@ -33,6 +33,8 @@ export interface GammaLevels {
 }
 
 export interface ExposureBook {
+  /** Net dealer gamma repriced on a spot grid (85%-115% of spot). */
+  profile: { spot: number; netGex: number }[];
   byStrike: StrikeExposure[];
   byExpiry: ExpiryExposure[];
   levels: GammaLevels;
@@ -106,6 +108,7 @@ export function buildExposure(chain: ChainSnapshot, asOf: Date): ExposureBook {
   const flip = gammaFlips(chain, asOf);
 
   return {
+    profile: flip.profile,
     byStrike,
     byExpiry: [...expiries.values()].sort((a, b) => a.expiry.localeCompare(b.expiry)),
     levels: {
@@ -142,7 +145,7 @@ export function heatmap(chain: ChainSnapshot, band = 0.05): HeatCell[] {
   return [...cells.values()];
 }
 
-export function gammaFlips(chain: ChainSnapshot, asOf: Date, step = 0.0025): { primary: number | null; all: number[] } {
+export function gammaFlips(chain: ChainSnapshot, asOf: Date, step = 0.0025): { primary: number | null; all: number[]; profile: { spot: number; netGex: number }[] } {
   const spots: number[] = [];
   const nets: number[] = [];
   for (let ratio = 0.85; ratio <= 1.15001; ratio += step) {
@@ -168,5 +171,5 @@ export function gammaFlips(chain: ChainSnapshot, asOf: Date, step = 0.0025): { p
     }
   }
   const primary = crosses.slice().sort((a, b) => Math.abs(a - chain.spot) - Math.abs(b - chain.spot))[0] ?? null;
-  return { primary, all: crosses.slice(0, 5) };
+  return { primary, all: crosses.slice(0, 5), profile: spots.map((spot, index) => ({ spot: Math.round(spot * 100) / 100, netGex: Math.round(nets[index]) })) };
 }
