@@ -84,6 +84,10 @@ jobs:
         run: |
           mkdir -p out/data
           if [ -d data-branch/data ]; then cp -a data-branch/data/. out/data/; fi
+          # The data job writes ai-context.json; until its first run on this code, build the AI digest here.
+          if [ ! -f out/data/ai-context.json ] && [ -f out/data/universe.json ]; then
+            DATA_DIR=out/data node --experimental-strip-types scripts/intel/log.mjs || echo "AI digest skipped"
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
