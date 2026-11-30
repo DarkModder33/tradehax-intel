@@ -52,7 +52,7 @@ function tickerBlock(symbol, row) {
   const lines = [`${symbol} (${row.name}, ${row.sector ?? "n/a"}): price ${row.price ?? "n/a"} (${row.change != null ? `${row.change >= 0 ? "+" : ""}${row.change}% last session` : "change n/a"}).`];
   lines.push(`Rating ${row.rating ?? "not rated"}/10 ${row.label ?? ""}. Factors: ${row.reasons.join(" | ") || "none"}.`);
   lines.push(`RSI14 ${row.rsi14 ?? "n/a"}, 50-day ${row.sma50 ?? "n/a"}, 200-day ${row.sma200 ?? "n/a"}, 1-month ${row.ret1mPct ?? "n/a"}%, from 52w high ${row.fromHighPct ?? "n/a"}%.`);
-  if (row.options) lines.push(`Options ${row.options.date}: call premium ${fmt(row.options.callPremium)}, put premium ${fmt(row.options.putPremium)}, net gamma per 1% ${fmt(row.options.netGexPer1pct)}, gamma flip ${row.options.flip ?? "n/a"}, dealers ${row.options.regime ?? "n/a"} gamma.`);
+  if (row.options) lines.push(`Options ${row.options.date}: call premium ${fmt(row.options.callPremium)}, put premium ${fmt(row.options.putPremium)}, net gamma per 1% ${fmt(row.options.netGexPer1pct)}, gamma flip ${row.options.flip ?? "n/a"}, dealers ${row.options.regime ?? "n/a"} gamma${row.options.regime === "long" ? " (their hedging tends to dampen moves: they sell rallies and buy dips)" : row.options.regime === "short" ? " (their hedging tends to amplify moves: they buy rallies and sell dips)" : ""}.`);
   return lines.join("\n");
 }
 
