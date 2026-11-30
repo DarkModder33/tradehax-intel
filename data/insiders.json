@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T14:17:54.625Z",
+    "asOf": "2026-11-30T14:47:50.689Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -281,6 +281,23 @@
       }
     },
     {
+      "id": "0001193125-26-481046:ownership.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Iwakami Atsuhiro  (CIK 0002124845)",
+        "Sony Group Corp  (CIK 0000313838)"
+      ],
+      "trade": {
+        "owner": "Iwakami Atsuhiro",
+        "ticker": "SONY",
+        "code": "A",
+        "shares": 14090,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001178913-26-005415:ownership.xml",
       "filed": "2026-11-25",
       "names": [
@@ -412,23 +429,6 @@
         "code": "M",
         "shares": 1446,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002130035-26-000012:primary_doc.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Diaz-Pedrosa Abigail Marshall  (CIK 0002069267)",
-        "TYLER TECHNOLOGIES INC  (CIK 0000860731)"
-      ],
-      "trade": {
-        "owner": "Diaz-Pedrosa Abigail Marshall",
-        "ticker": "TYL",
-        "code": "M",
-        "shares": 1600,
-        "price": 345.87,
         "acquired": true,
         "form": "4"
       }
