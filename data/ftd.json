@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-11-30T12:49:12.390Z",
+    "asOf": "2026-11-30T13:19:06.672Z",
     "source": "SEC fails-to-deliver",
-    "rows": 421,
+    "rows": 344,
     "delay": "about 3 weeks",
     "stale": false,
     "unavailable": false,
@@ -10,2952 +10,2413 @@
   },
   "rows": [
     {
-      "date": "2026-10-15",
+      "date": "2026-11-02",
       "symbol": "ABBV",
-      "quantity": 5900,
+      "quantity": 4904,
       "description": "ABBVIE INC COM STK (DE)",
-      "price": 283.48
+      "price": 294.89
     },
     {
-      "date": "2026-10-15",
-      "symbol": "AMD",
-      "quantity": 29,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 570.82
-    },
-    {
-      "date": "2026-10-15",
+      "date": "2026-11-02",
       "symbol": "GOOGL",
-      "quantity": 807,
+      "quantity": 6901,
       "description": "ALPHABET INC CAP STK CL A",
-      "price": 347.64
+      "price": 279.84
     },
     {
-      "date": "2026-10-15",
+      "date": "2026-11-02",
       "symbol": "AMZN",
-      "quantity": 40,
+      "quantity": 960,
       "description": "AMAZON COM INC;COM USD0.01",
-      "price": 254.08
+      "price": 240.35
     },
     {
-      "date": "2026-10-15",
+      "date": "2026-11-02",
       "symbol": "AAPL",
-      "quantity": 231,
+      "quantity": 5794,
       "description": "APPLE INC;COM NPV",
-      "price": 342.96
+      "price": 344.63
     },
     {
-      "date": "2026-10-15",
-      "symbol": "BAC",
-      "quantity": 20,
-      "description": "BANK OF AMERICA CORP",
-      "price": 51.39
-    },
-    {
-      "date": "2026-10-15",
+      "date": "2026-11-02",
       "symbol": "BRKB",
-      "quantity": 3283,
+      "quantity": 200,
       "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 526.35
+      "price": 542.49
     },
     {
-      "date": "2026-10-15",
+      "date": "2026-11-02",
       "symbol": "BA",
-      "quantity": 1198,
+      "quantity": 1917,
       "description": "BOEING CO;COM USD5",
-      "price": 184.66
+      "price": 171.55
     },
     {
-      "date": "2026-10-15",
-      "symbol": "CVX",
-      "quantity": 13,
-      "description": "CHEVRON CORPORATION",
-      "price": 222.04
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "COIN",
-      "quantity": 68,
-      "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 172.89
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "META",
-      "quantity": 94,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 737.54
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "HD",
-      "quantity": 450,
-      "description": "HOME DEPOT INC",
-      "price": 295.51
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "TLT",
-      "quantity": 40930,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 78.89
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "IWM",
-      "quantity": 508235,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 271.37
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "HYG",
-      "quantity": 6,
-      "description": "ISHARES TR",
-      "price": 76.81
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "JPM",
-      "quantity": 1277,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 335.28
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "JNJ",
-      "quantity": 173,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 253.91
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "MRK",
-      "quantity": 6795,
-      "description": "MERCK & CO INC;COM USD0.01",
-      "price": 147.37
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "MSTR",
-      "quantity": 55223,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 143.24
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "NFLX",
-      "quantity": 4539,
-      "description": "NETFLIX COM INC",
-      "price": 70.57
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "NVDA",
-      "quantity": 4871,
-      "description": "NVIDIA CORP",
-      "price": 221.3
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "ORCL",
-      "quantity": 575,
-      "description": "ORACLE CORPORATION",
-      "price": 130.55
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "PLTR",
-      "quantity": 196,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 200.97
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "SPY",
-      "quantity": 3944,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 769.6
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "GLD",
-      "quantity": 44723,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 375.99
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "DIA",
-      "quantity": 35387,
-      "description": "STATE STR SPDR DOW JONES INDL",
-      "price": 515.63
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLB",
-      "quantity": 970,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 49.67
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLV",
-      "quantity": 2436,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 173.96
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLE",
-      "quantity": 396,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 67.63
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLF",
-      "quantity": 1150566,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 54.52
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLI",
-      "quantity": 3500,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 167.04
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLK",
-      "quantity": 2362,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 190.43
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "XLC",
-      "quantity": 97,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 110.82
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "SMH",
-      "quantity": 2,
-      "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 564.74
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "V",
-      "quantity": 89,
-      "description": "VISA INC CLASS A COM",
-      "price": 391.43
-    },
-    {
-      "date": "2026-10-15",
-      "symbol": "WMT",
-      "quantity": 1026,
-      "description": "WAL-MART INC (DE)",
-      "price": 116.16
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "GOOGL",
-      "quantity": 1032,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 349.22
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "AMZN",
-      "quantity": 747,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 254.76
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "BRKB",
-      "quantity": 1228,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 525.68
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "BA",
-      "quantity": 1197,
-      "description": "BOEING CO;COM USD5",
-      "price": 188.73
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "AVGO",
-      "quantity": 500,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 344.33
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "COIN",
-      "quantity": 14102,
-      "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 183.81
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "COST",
-      "quantity": 9,
-      "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 978.01
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XOM",
-      "quantity": 4478,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 174.68
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "META",
-      "quantity": 234,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 736.72
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "HD",
-      "quantity": 726,
-      "description": "HOME DEPOT INC",
-      "price": 308.24
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "QQQ",
-      "quantity": 826126,
-      "description": "INVESCO QQQ TR",
-      "price": 728
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "IWM",
-      "quantity": 3824,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 275.08
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "HYG",
-      "quantity": 13694,
-      "description": "ISHARES TR",
-      "price": 77.13
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "JPM",
-      "quantity": 2870,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 335.53
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "JNJ",
-      "quantity": 183,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 253.28
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "MSFT",
-      "quantity": 49,
-      "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 539.44
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "MSTR",
-      "quantity": 48757,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 151.29
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "NFLX",
-      "quantity": 102839,
-      "description": "NETFLIX COM INC",
-      "price": 72.61
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "NVDA",
-      "quantity": 6388,
-      "description": "NVIDIA CORP",
-      "price": 217.23
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "ORCL",
-      "quantity": 1022,
-      "description": "ORACLE CORPORATION",
-      "price": 134.47
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "PLTR",
-      "quantity": 296,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 200.5
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "SPY",
-      "quantity": 1531365,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 771.79
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "GLD",
-      "quantity": 389235,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 382.71
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "DIA",
-      "quantity": 2328,
-      "description": "STATE STR SPDR DOW JONES INDL",
-      "price": 521.18
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLB",
-      "quantity": 46090,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 50.56
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLV",
-      "quantity": 11092,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 177.19
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLE",
-      "quantity": 2009,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 66.56
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLF",
-      "quantity": 8827,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 55.27
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLI",
-      "quantity": 40080,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 167.89
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLK",
-      "quantity": 2228,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 189.19
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLC",
-      "quantity": 94,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 112.44
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "XLRE",
-      "quantity": 3646,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 41.99
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "SMH",
-      "quantity": 15853,
-      "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 558.84
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "V",
-      "quantity": 62,
-      "description": "VISA INC CLASS A COM",
-      "price": 399.75
-    },
-    {
-      "date": "2026-10-16",
-      "symbol": "WMT",
-      "quantity": 283,
-      "description": "WAL-MART INC (DE)",
-      "price": 117.87
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "AMD",
-      "quantity": 400,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 528.75
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "GOOGL",
-      "quantity": 106903,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 340.59
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "AMZN",
-      "quantity": 7960,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 250
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "AAPL",
-      "quantity": 18204,
-      "description": "APPLE INC;COM NPV",
-      "price": 343.46
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "BAC",
-      "quantity": 400,
-      "description": "BANK OF AMERICA CORP",
-      "price": 51.23
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "BRKB",
-      "quantity": 17273,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 532.02
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "BA",
-      "quantity": 1198,
-      "description": "BOEING CO;COM USD5",
-      "price": 190.21
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "AVGO",
-      "quantity": 2081,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 328.75
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "CVX",
-      "quantity": 4549,
-      "description": "CHEVRON CORPORATION",
-      "price": 224.99
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "COST",
-      "quantity": 10287,
-      "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 989.11
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "XOM",
-      "quantity": 363533,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 178.98
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "META",
-      "quantity": 164175,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 709.33
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "HD",
-      "quantity": 895,
-      "description": "HOME DEPOT INC",
-      "price": 309.63
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "QQQ",
-      "quantity": 73950,
-      "description": "INVESCO QQQ TR",
-      "price": 709.8
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "TLT",
-      "quantity": 211843,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 80.05
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "IWM",
-      "quantity": 108797,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 270.44
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "HYG",
-      "quantity": 161,
-      "description": "ISHARES TR",
-      "price": 76.86
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "JPM",
-      "quantity": 2510,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 339.72
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "JNJ",
-      "quantity": 173,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 255.56
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "LLY",
-      "quantity": 1800,
-      "description": "ELI LILLY AND CO;COM NPV",
-      "price": 1257.03
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "MA",
-      "quantity": 4300,
-      "description": "MASTERCARD INCORPORATED CL A C",
-      "price": 617.42
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "MRK",
-      "quantity": 800,
-      "description": "MERCK & CO INC;COM USD0.01",
-      "price": 145.95
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "MSFT",
-      "quantity": 21134,
-      "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 529.05
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "NFLX",
-      "quantity": 1186,
-      "description": "NETFLIX COM INC",
-      "price": 70.53
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "NVDA",
-      "quantity": 6751,
-      "description": "NVIDIA CORP",
-      "price": 214.13
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "ORCL",
-      "quantity": 2116,
-      "description": "ORACLE CORPORATION",
-      "price": 128.23
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "PLTR",
-      "quantity": 2494,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 186.03
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "PG",
-      "quantity": 27408,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 159.35
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "SPY",
-      "quantity": 1393039,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 763.25
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "GLD",
-      "quantity": 386078,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 382.01
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "DIA",
-      "quantity": 5273,
-      "description": "STATE STR SPDR DOW JONES INDL",
-      "price": 519.1
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "CRM",
-      "quantity": 8835,
-      "description": "SALESFORCE,INC",
-      "price": 240.7
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "XLV",
-      "quantity": 230157,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 176.71
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "XLF",
-      "quantity": 81619,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 55.52
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "XLI",
-      "quantity": 420804,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 167.76
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "XLK",
-      "quantity": 4924,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 183.47
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "XLRE",
-      "quantity": 16,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.16
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "TSLA",
-      "quantity": 604753,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 354.72
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "UNH",
-      "quantity": 6544,
-      "description": "UNITEDHEALTH GROUP INC",
-      "price": 401.43
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "SMH",
-      "quantity": 518860,
-      "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 539.79
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "V",
-      "quantity": 84152,
-      "description": "VISA INC CLASS A COM",
-      "price": 402.61
-    },
-    {
-      "date": "2026-10-19",
-      "symbol": "WMT",
-      "quantity": 103670,
-      "description": "WAL-MART INC (DE)",
-      "price": 118.81
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "ABBV",
-      "quantity": 94,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 282.68
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "AMD",
-      "quantity": 227,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 538.05
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "GOOGL",
-      "quantity": 144932,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 344.18
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "AMZN",
-      "quantity": 227760,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 262.45
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "BAC",
-      "quantity": 10804,
-      "description": "BANK OF AMERICA CORP",
-      "price": 50.39
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "BA",
-      "quantity": 1177,
-      "description": "BOEING CO;COM USD5",
-      "price": 191.42
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "AVGO",
-      "quantity": 4539,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 334.59
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "KO",
-      "quantity": 794,
-      "description": "COCA-COLA CO",
-      "price": 93.42
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "COIN",
-      "quantity": 2,
-      "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 168.45
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "COST",
-      "quantity": 9,
-      "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 995.53
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "META",
-      "quantity": 10603,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 705.44
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "HD",
-      "quantity": 693,
-      "description": "HOME DEPOT INC",
-      "price": 309.88
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "QQQ",
-      "quantity": 2311837,
-      "description": "INVESCO QQQ TR",
-      "price": 718.36
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "IWM",
-      "quantity": 832749,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 271.28
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "HYG",
-      "quantity": 951,
-      "description": "ISHARES TR",
-      "price": 76.83
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "JPM",
-      "quantity": 181,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 333.53
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "JNJ",
-      "quantity": 104,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 253.79
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "NFLX",
-      "quantity": 692,
-      "description": "NETFLIX COM INC",
-      "price": 69.85
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "NVDA",
-      "quantity": 1286,
-      "description": "NVIDIA CORP",
-      "price": 217.09
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "ORCL",
-      "quantity": 922,
-      "description": "ORACLE CORPORATION",
-      "price": 129.59
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "PLTR",
-      "quantity": 2533,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 194.15
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "PG",
-      "quantity": 81,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 157.69
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "SPY",
-      "quantity": 18936,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 766.48
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "GLD",
-      "quantity": 3,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 379.69
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "CRM",
-      "quantity": 2,
-      "description": "SALESFORCE,INC",
-      "price": 242.45
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "XLY",
-      "quantity": 183,
-      "description": "STATE STREET CONSUMER DISCRETI",
-      "price": 114.46
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "XLE",
-      "quantity": 250826,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 67.8
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "XLF",
-      "quantity": 69390,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 55.06
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "XLI",
-      "quantity": 59373,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 166.68
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "XLK",
-      "quantity": 47373,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 185.96
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "XLRE",
-      "quantity": 39009,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 41.67
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "TSLA",
-      "quantity": 2700,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 368.06
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "UNH",
-      "quantity": 33,
-      "description": "UNITEDHEALTH GROUP INC",
-      "price": 406.88
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "SMH",
-      "quantity": 145826,
-      "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 548.46
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "V",
-      "quantity": 173,
-      "description": "VISA INC CLASS A COM",
-      "price": 402.92
-    },
-    {
-      "date": "2026-10-20",
-      "symbol": "WMT",
-      "quantity": 27,
-      "description": "WAL-MART INC (DE)",
-      "price": 118.7
-    },
-    {
-      "date": "2026-10-21",
-      "symbol": "AMD",
-      "quantity": 53,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 534.74
-    },
-    {
-      "date": "2026-10-21",
-      "symbol": "GOOGL",
-      "quantity": 26,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 340.28
-    },
-    {
-      "date": "2026-10-21",
-      "symbol": "AMZN",
-      "quantity": 76473,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 262.63
-    },
-    {
-      "date": "2026-10-21",
-      "symbol": "BRKB",
-      "quantity": 15616,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 539.82
-    },
-    {
-      "date": "2026-10-21",
-      "symbol": "BA",
-      "quantity": 2460,
-      "description": "BOEING CO;COM USD5",
-      "price": 190.47
-    },
-    {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "AVGO",
       "quantity": 300,
       "description": "BROADCOM INC COM (DE)",
-      "price": 334.37
+      "price": 326.08
     },
     {
-      "date": "2026-10-21",
-      "symbol": "CVX",
-      "quantity": 72,
-      "description": "CHEVRON CORPORATION",
-      "price": 225.71
-    },
-    {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "KO",
-      "quantity": 503,
+      "quantity": 36987,
       "description": "COCA-COLA CO",
-      "price": 93.49
+      "price": 94.08
     },
     {
-      "date": "2026-10-21",
-      "symbol": "COIN",
-      "quantity": 628,
-      "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 170.85
-    },
-    {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "COST",
-      "quantity": 21898,
+      "quantity": 700,
       "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 994.61
+      "price": 1012.28
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "XOM",
-      "quantity": 18,
+      "quantity": 190,
       "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 177.86
+      "price": 187.25
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "META",
-      "quantity": 13485,
+      "quantity": 2424,
       "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 694.25
+      "price": 614.99
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "HD",
-      "quantity": 621,
+      "quantity": 474,
       "description": "HOME DEPOT INC",
-      "price": 315.11
+      "price": 329.2
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "QQQ",
-      "quantity": 1257592,
+      "quantity": 537,
       "description": "INVESCO QQQ TR",
-      "price": 717.63
+      "price": 690.49
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "TLT",
-      "quantity": 6,
+      "quantity": 7299,
       "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 80.13
+      "price": 81.84
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "IWM",
-      "quantity": 105602,
+      "quantity": 424921,
       "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 275.78
+      "price": 279.33
     },
     {
-      "date": "2026-10-21",
-      "symbol": "HYG",
-      "quantity": 56,
-      "description": "ISHARES TR",
-      "price": 76.83
-    },
-    {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "JNJ",
-      "quantity": 70,
+      "quantity": 391,
       "description": "JOHNSON AND JOHNSON",
-      "price": 259.36
+      "price": 273.2
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "LLY",
-      "quantity": 2847,
+      "quantity": 6300,
       "description": "ELI LILLY AND CO;COM NPV",
-      "price": 1283.66
+      "price": 1417.54
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
+      "symbol": "MA",
+      "quantity": 285,
+      "description": "MASTERCARD INCORPORATED CL A C",
+      "price": 638.01
+    },
+    {
+      "date": "2026-11-02",
       "symbol": "MSFT",
-      "quantity": 44,
+      "quantity": 2911,
       "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 531.87
+      "price": 521.91
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
+      "symbol": "MSTR",
+      "quantity": 12,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 130.51
+    },
+    {
+      "date": "2026-11-02",
       "symbol": "NFLX",
-      "quantity": 1423,
+      "quantity": 333950,
       "description": "NETFLIX COM INC",
-      "price": 68.69
+      "price": 62.08
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
+      "symbol": "NVDA",
+      "quantity": 6771,
+      "description": "NVIDIA CORP",
+      "price": 204.64
+    },
+    {
+      "date": "2026-11-02",
       "symbol": "ORCL",
-      "quantity": 187,
+      "quantity": 473,
       "description": "ORACLE CORPORATION",
-      "price": 131.14
+      "price": 130.67
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "PLTR",
-      "quantity": 500,
+      "quantity": 2302,
       "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 192.6
+      "price": 184.11
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "PG",
-      "quantity": 280,
+      "quantity": 2,
       "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 159.32
+      "price": 161.57
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "SPY",
-      "quantity": 407,
+      "quantity": 237,
       "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 769.05
+      "price": 755.72
     },
     {
-      "date": "2026-10-21",
-      "symbol": "CRM",
-      "quantity": 233,
-      "description": "SALESFORCE,INC",
-      "price": 242.43
+      "date": "2026-11-02",
+      "symbol": "GLD",
+      "quantity": 135897,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 355.78
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "XLB",
-      "quantity": 158096,
+      "quantity": 2000,
       "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 51.23
+      "price": 52.74
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
+      "symbol": "XLY",
+      "quantity": 950,
+      "description": "STATE STREET CONSUMER DISCRETI",
+      "price": 115.38
+    },
+    {
+      "date": "2026-11-02",
       "symbol": "XLE",
-      "quantity": 116472,
+      "quantity": 4631,
       "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 67.97
+      "price": 70.02
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "XLF",
-      "quantity": 8828,
+      "quantity": 50528,
       "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 55.72
+      "price": 56.51
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
+      "symbol": "XLI",
+      "quantity": 97040,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 167.4
+    },
+    {
+      "date": "2026-11-02",
       "symbol": "XLK",
-      "quantity": 279111,
+      "quantity": 1125,
       "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 185.44
+      "price": 179.51
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "XLC",
-      "quantity": 2259,
+      "quantity": 3691,
       "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 110.19
+      "price": 99.9
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
+      "symbol": "XLU",
+      "quantity": 11852,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.43
+    },
+    {
+      "date": "2026-11-02",
       "symbol": "TSLA",
-      "quantity": 2915,
+      "quantity": 6070,
       "description": "TESLA INC COM STK (TX)",
-      "price": 373.71
+      "price": 399.81
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "SMH",
-      "quantity": 1130,
+      "quantity": 22337,
       "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 546.36
+      "price": 522.49
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "V",
-      "quantity": 6884,
+      "quantity": 7440,
       "description": "VISA INC CLASS A COM",
-      "price": 406.57
+      "price": 413.59
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-11-02",
       "symbol": "WMT",
-      "quantity": 33639,
+      "quantity": 13088,
       "description": "WAL-MART INC (DE)",
-      "price": 117.85
+      "price": 123.51
     },
     {
-      "date": "2026-10-22",
-      "symbol": "ABBV",
-      "quantity": 91,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 284.8
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "AMD",
-      "quantity": 721,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 552.72
-    },
-    {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "GOOGL",
-      "quantity": 10,
+      "quantity": 1709,
       "description": "ALPHABET INC CAP STK CL A",
-      "price": 334.76
+      "price": 278.99
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "AMZN",
-      "quantity": 377,
+      "quantity": 2500,
       "description": "AMAZON COM INC;COM USD0.01",
-      "price": 262.37
+      "price": 245.63
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "BA",
-      "quantity": 774,
+      "quantity": 1950,
       "description": "BOEING CO;COM USD5",
-      "price": 192.28
+      "price": 175.4
     },
     {
-      "date": "2026-10-22",
-      "symbol": "CVX",
-      "quantity": 11977,
-      "description": "CHEVRON CORPORATION",
-      "price": 226.78
-    },
-    {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "KO",
-      "quantity": 783,
+      "quantity": 31062,
       "description": "COCA-COLA CO",
-      "price": 92.68
+      "price": 95.83
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "COIN",
-      "quantity": 36500,
+      "quantity": 2207,
       "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 177.08
+      "price": 137.83
     },
     {
-      "date": "2026-10-22",
-      "symbol": "COST",
-      "quantity": 10,
-      "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 998.31
-    },
-    {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "XOM",
-      "quantity": 281,
+      "quantity": 2229,
       "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 178.09
+      "price": 179.67
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "META",
-      "quantity": 7806,
+      "quantity": 35,
       "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 697.52
+      "price": 606.73
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "HD",
-      "quantity": 693,
+      "quantity": 1,
       "description": "HOME DEPOT INC",
-      "price": 314.14
+      "price": 341.15
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "QQQ",
-      "quantity": 557486,
+      "quantity": 208316,
       "description": "INVESCO QQQ TR",
-      "price": 725.2
+      "price": 681.09
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "TLT",
-      "quantity": 8000,
+      "quantity": 150630,
       "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 80.24
+      "price": 81.73
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "IWM",
-      "quantity": 981019,
+      "quantity": 85316,
       "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 276.48
+      "price": 279.14
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-03",
       "symbol": "HYG",
-      "quantity": 21,
+      "quantity": 112049,
+      "description": "ISHARES TR",
+      "price": 76.89
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "MA",
+      "quantity": 35,
+      "description": "MASTERCARD INCORPORATED CL A C",
+      "price": 658.1
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "MSFT",
+      "quantity": 34013,
+      "description": "MICROSOFT CORP;COM USD0.000012",
+      "price": 507.12
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "MSTR",
+      "quantity": 174,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 130.76
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "NVDA",
+      "quantity": 2709,
+      "description": "NVIDIA CORP",
+      "price": 202.06
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "ORCL",
+      "quantity": 2317,
+      "description": "ORACLE CORPORATION",
+      "price": 119.22
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "PG",
+      "quantity": 1496,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 163.56
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "SPY",
+      "quantity": 230,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 752.1
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "GLD",
+      "quantity": 49421,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 361.65
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "DIA",
+      "quantity": 1,
+      "description": "STATE STR SPDR DOW JONES INDL",
+      "price": 519.34
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "CRM",
+      "quantity": 254,
+      "description": "SALESFORCE,INC",
+      "price": 226.18
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLB",
+      "quantity": 75744,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 53.67
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLV",
+      "quantity": 946,
+      "description": "SELECT SECTOR SPDR TR ST ST HE",
+      "price": 184.6
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLY",
+      "quantity": 77,
+      "description": "STATE STREET CONSUMER DISCRETI",
+      "price": 118.16
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLF",
+      "quantity": 216784,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 57.56
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLI",
+      "quantity": 99586,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 169.71
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLK",
+      "quantity": 1125,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 174.22
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLRE",
+      "quantity": 21687,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.64
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "XLU",
+      "quantity": 2,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.67
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "TSLA",
+      "quantity": 248071,
+      "description": "TESLA INC COM STK (TX)",
+      "price": 403.82
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "SMH",
+      "quantity": 17865,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 508.31
+    },
+    {
+      "date": "2026-11-03",
+      "symbol": "V",
+      "quantity": 413,
+      "description": "VISA INC CLASS A COM",
+      "price": 425.51
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "AMD",
+      "quantity": 857,
+      "description": "ADVANCED MICRO DEVICES",
+      "price": 483.9
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "GOOGL",
+      "quantity": 58796,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 280.03
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "AMZN",
+      "quantity": 1448,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 250.69
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "BA",
+      "quantity": 1972,
+      "description": "BOEING CO;COM USD5",
+      "price": 173.31
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "KO",
+      "quantity": 434882,
+      "description": "COCA-COLA CO",
+      "price": 94.8
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "COIN",
+      "quantity": 7320,
+      "description": "COINBASE GLOBAL INC COM CL A (",
+      "price": 145.45
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "XOM",
+      "quantity": 1765,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 177.46
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "META",
+      "quantity": 12,
+      "description": "META PLATFORMS, INC. CLASS A C",
+      "price": 621.03
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "HD",
+      "quantity": 39,
+      "description": "HOME DEPOT INC",
+      "price": 333.66
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "QQQ",
+      "quantity": 9033,
+      "description": "INVESCO QQQ TR",
+      "price": 685.28
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "JPM",
+      "quantity": 26,
+      "description": "JPMORGAN CHASE & CO COM STK",
+      "price": 337.98
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "MSFT",
+      "quantity": 8127,
+      "description": "MICROSOFT CORP;COM USD0.000012",
+      "price": 520.99
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "MSTR",
+      "quantity": 39,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 135.63
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "NFLX",
+      "quantity": 1398,
+      "description": "NETFLIX COM INC",
+      "price": 63.42
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "NVDA",
+      "quantity": 3600,
+      "description": "NVIDIA CORP",
+      "price": 206.69
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "ORCL",
+      "quantity": 158,
+      "description": "ORACLE CORPORATION",
+      "price": 126.19
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "PLTR",
+      "quantity": 132302,
+      "description": "PALANTIR TECHNOLOGIES INC CL A",
+      "price": 175.4
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "PG",
+      "quantity": 1584,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 162.06
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "SPY",
+      "quantity": 157504,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 754.35
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "GLD",
+      "quantity": 139478,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 359.26
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "DIA",
+      "quantity": 123246,
+      "description": "STATE STR SPDR DOW JONES INDL",
+      "price": 517.06
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "XLV",
+      "quantity": 32028,
+      "description": "SELECT SECTOR SPDR TR ST ST HE",
+      "price": 184.02
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "XLE",
+      "quantity": 8,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 66.68
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "XLC",
+      "quantity": 75,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 101.44
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "XLRE",
+      "quantity": 1362,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.67
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "XLU",
+      "quantity": 110305,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.42
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "SMH",
+      "quantity": 902,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 518.52
+    },
+    {
+      "date": "2026-11-04",
+      "symbol": "V",
+      "quantity": 227,
+      "description": "VISA INC CLASS A COM",
+      "price": 420.42
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "GOOGL",
+      "quantity": 19832,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 288.93
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "AMZN",
+      "quantity": 12479,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 266.03
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "AAPL",
+      "quantity": 3200,
+      "description": "APPLE INC;COM NPV",
+      "price": 349.51
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "BA",
+      "quantity": 739,
+      "description": "BOEING CO;COM USD5",
+      "price": 177
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "AVGO",
+      "quantity": 400,
+      "description": "BROADCOM INC COM (DE)",
+      "price": 325.48
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "CVX",
+      "quantity": 11,
+      "description": "CHEVRON CORPORATION",
+      "price": 216.96
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "KO",
+      "quantity": 90845,
+      "description": "COCA-COLA CO",
+      "price": 95.8
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "COIN",
+      "quantity": 13908,
+      "description": "COINBASE GLOBAL INC COM CL A (",
+      "price": 151.5
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "COST",
+      "quantity": 5927,
+      "description": "COSTCO WHOLESALE CORP-NEW",
+      "price": 1046.47
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XOM",
+      "quantity": 16190,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 169.27
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "META",
+      "quantity": 2800,
+      "description": "META PLATFORMS, INC. CLASS A C",
+      "price": 630
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "HD",
+      "quantity": 6,
+      "description": "HOME DEPOT INC",
+      "price": 355.44
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "QQQ",
+      "quantity": 1408572,
+      "description": "INVESCO QQQ TR",
+      "price": 691.95
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "IWM",
+      "quantity": 65131,
+      "description": "ISHARES RUSSELL 2000 ETF",
+      "price": 284.02
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "HYG",
+      "quantity": 96546,
+      "description": "ISHARES TR",
+      "price": 77.52
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "MSFT",
+      "quantity": 3600,
+      "description": "MICROSOFT CORP;COM USD0.000012",
+      "price": 555.8
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "MSTR",
+      "quantity": 624,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 142.54
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "NFLX",
+      "quantity": 691030,
+      "description": "NETFLIX COM INC",
+      "price": 66.39
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "NVDA",
+      "quantity": 2453,
+      "description": "NVIDIA CORP",
+      "price": 200.13
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "ORCL",
+      "quantity": 717,
+      "description": "ORACLE CORPORATION",
+      "price": 123.73
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "PG",
+      "quantity": 209495,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 167.32
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "SPY",
+      "quantity": 14219,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 766.81
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "GLD",
+      "quantity": 6870,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 372.49
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLB",
+      "quantity": 1282654,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 53.9
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLV",
+      "quantity": 13581,
+      "description": "SELECT SECTOR SPDR TR ST ST HE",
+      "price": 189.66
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLY",
+      "quantity": 75431,
+      "description": "STATE STREET CONSUMER DISCRETI",
+      "price": 122.33
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLE",
+      "quantity": 347762,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 63.52
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLF",
+      "quantity": 834453,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 59.2
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLI",
+      "quantity": 1383,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 169.46
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLC",
+      "quantity": 96646,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 104.96
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "XLRE",
+      "quantity": 14755,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 45.12
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "SMH",
+      "quantity": 78,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 504.27
+    },
+    {
+      "date": "2026-11-05",
+      "symbol": "V",
+      "quantity": 8411,
+      "description": "VISA INC CLASS A COM",
+      "price": 436.57
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "ABBV",
+      "quantity": 5217,
+      "description": "ABBVIE INC COM STK (DE)",
+      "price": 288.24
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "AMD",
+      "quantity": 89142,
+      "description": "ADVANCED MICRO DEVICES",
+      "price": 404.4
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "GOOGL",
+      "quantity": 31216,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 282.57
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "AMZN",
+      "quantity": 1292,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 260.21
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "BA",
+      "quantity": 111,
+      "description": "BOEING CO;COM USD5",
+      "price": 172.5
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "AVGO",
+      "quantity": 9458,
+      "description": "BROADCOM INC COM (DE)",
+      "price": 291.53
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "KO",
+      "quantity": 4532,
+      "description": "COCA-COLA CO",
+      "price": 95.73
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "COST",
+      "quantity": 33709,
+      "description": "COSTCO WHOLESALE CORP-NEW",
+      "price": 1065.59
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XOM",
+      "quantity": 251,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 165.3
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "HD",
+      "quantity": 330,
+      "description": "HOME DEPOT INC",
+      "price": 349.94
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "QQQ",
+      "quantity": 10249076,
+      "description": "INVESCO QQQ TR",
+      "price": 647.05
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "TLT",
+      "quantity": 819696,
+      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
+      "price": 81.93
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "IWM",
+      "quantity": 6363,
+      "description": "ISHARES RUSSELL 2000 ETF",
+      "price": 270.98
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "HYG",
+      "quantity": 1763,
+      "description": "ISHARES TR",
+      "price": 77.28
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "JPM",
+      "quantity": 799,
+      "description": "JPMORGAN CHASE & CO COM STK",
+      "price": 337.34
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "MA",
+      "quantity": 8,
+      "description": "MASTERCARD INCORPORATED CL A C",
+      "price": 655.92
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "MRK",
+      "quantity": 906,
+      "description": "MERCK & CO INC;COM USD0.01",
+      "price": 146.94
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "MSTR",
+      "quantity": 15435,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 129.3
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "NFLX",
+      "quantity": 1522930,
+      "description": "NETFLIX COM INC",
+      "price": 65.56
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "NVDA",
+      "quantity": 4275,
+      "description": "NVIDIA CORP",
+      "price": 181.6
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "ORCL",
+      "quantity": 2009,
+      "description": "ORACLE CORPORATION",
+      "price": 115.16
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "PLTR",
+      "quantity": 1201,
+      "description": "PALANTIR TECHNOLOGIES INC CL A",
+      "price": 154.99
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "PG",
+      "quantity": 1491,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 167.1
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "SPY",
+      "quantity": 404059,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 733
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "GLD",
+      "quantity": 96118,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 375.49
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "DIA",
+      "quantity": 590867,
+      "description": "STATE STR SPDR DOW JONES INDL",
+      "price": 514.27
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLB",
+      "quantity": 187190,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 52.33
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLV",
+      "quantity": 345,
+      "description": "SELECT SECTOR SPDR TR ST ST HE",
+      "price": 184.91
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLY",
+      "quantity": 28,
+      "description": "STATE STREET CONSUMER DISCRETI",
+      "price": 117.64
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLF",
+      "quantity": 1636843,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 57.5
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLI",
+      "quantity": 76007,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 162.47
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLK",
+      "quantity": 69988,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 162.38
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLC",
+      "quantity": 30654,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 104.34
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLRE",
+      "quantity": 49,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 44.3
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "XLU",
+      "quantity": 641889,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.3
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "SMH",
+      "quantity": 937,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 447.73
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "V",
+      "quantity": 100,
+      "description": "VISA INC CLASS A COM",
+      "price": 422.59
+    },
+    {
+      "date": "2026-11-06",
+      "symbol": "WMT",
+      "quantity": 560,
+      "description": "WAL-MART INC (DE)",
+      "price": 127.72
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "AMD",
+      "quantity": 35378,
+      "description": "ADVANCED MICRO DEVICES",
+      "price": 449.04
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "GOOGL",
+      "quantity": 1377,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 284.78
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "AMZN",
+      "quantity": 1376,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 259.3
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "AAPL",
+      "quantity": 2195,
+      "description": "APPLE INC;COM NPV",
+      "price": 342.37
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "BA",
+      "quantity": 368,
+      "description": "BOEING CO;COM USD5",
+      "price": 173.4
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "AVGO",
+      "quantity": 140,
+      "description": "BROADCOM INC COM (DE)",
+      "price": 293.69
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "KO",
+      "quantity": 10000,
+      "description": "COCA-COLA CO",
+      "price": 95.67
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "COIN",
+      "quantity": 1161,
+      "description": "COINBASE GLOBAL INC COM CL A (",
+      "price": 134.76
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "COST",
+      "quantity": 2200,
+      "description": "COSTCO WHOLESALE CORP-NEW",
+      "price": 1053.56
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "XOM",
+      "quantity": 257,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 165.87
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "META",
+      "quantity": 81,
+      "description": "META PLATFORMS, INC. CLASS A C",
+      "price": 610.15
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "HD",
+      "quantity": 3595,
+      "description": "HOME DEPOT INC",
+      "price": 343.47
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "QQQ",
+      "quantity": 24278,
+      "description": "INVESCO QQQ TR",
+      "price": 656.1
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "TLT",
+      "quantity": 1412944,
+      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
+      "price": 81.92
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "IWM",
+      "quantity": 100,
+      "description": "ISHARES RUSSELL 2000 ETF",
+      "price": 273.67
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "HYG",
+      "quantity": 11797,
+      "description": "ISHARES TR",
+      "price": 77.23
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "JPM",
+      "quantity": 200,
+      "description": "JPMORGAN CHASE & CO COM STK",
+      "price": 334.49
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "JNJ",
+      "quantity": 2900,
+      "description": "JOHNSON AND JOHNSON",
+      "price": 276.22
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "MA",
+      "quantity": 2615,
+      "description": "MASTERCARD INCORPORATED CL A C",
+      "price": 652.7
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "MSTR",
+      "quantity": 187,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 128.93
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "NFLX",
+      "quantity": 1189608,
+      "description": "NETFLIX COM INC",
+      "price": 63.41
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "NVDA",
+      "quantity": 6663,
+      "description": "NVIDIA CORP",
+      "price": 186.64
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "ORCL",
+      "quantity": 802,
+      "description": "ORACLE CORPORATION",
+      "price": 116.1
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "PLTR",
+      "quantity": 1961,
+      "description": "PALANTIR TECHNOLOGIES INC CL A",
+      "price": 160.38
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "PG",
+      "quantity": 1177,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 165.4
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "SPY",
+      "quantity": 2126709,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 735.29
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "XLB",
+      "quantity": 89107,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 51.95
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "XLE",
+      "quantity": 10969,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 61.62
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "XLF",
+      "quantity": 12587,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 57.16
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "XLI",
+      "quantity": 77918,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 162.67
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "XLU",
+      "quantity": 60190,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.13
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "TSLA",
+      "quantity": 386,
+      "description": "TESLA INC COM STK (TX)",
+      "price": 358.22
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "SMH",
+      "quantity": 5068,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 463.96
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "V",
+      "quantity": 7554,
+      "description": "VISA INC CLASS A COM",
+      "price": 422.65
+    },
+    {
+      "date": "2026-11-09",
+      "symbol": "WMT",
+      "quantity": 156151,
+      "description": "WAL-MART INC (DE)",
+      "price": 125.52
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "AMD",
+      "quantity": 4460,
+      "description": "ADVANCED MICRO DEVICES",
+      "price": 508.58
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "GOOGL",
+      "quantity": 1782,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 288.15
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "AMZN",
+      "quantity": 866,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 266.93
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "AAPL",
+      "quantity": 700,
+      "description": "APPLE INC;COM NPV",
+      "price": 350.69
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "BAC",
+      "quantity": 11906,
+      "description": "BANK OF AMERICA CORP",
+      "price": 50.55
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "BA",
+      "quantity": 49990,
+      "description": "BOEING CO;COM USD5",
+      "price": 172.38
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "AVGO",
+      "quantity": 100,
+      "description": "BROADCOM INC COM (DE)",
+      "price": 319.48
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "COIN",
+      "quantity": 6427,
+      "description": "COINBASE GLOBAL INC COM CL A (",
+      "price": 136.1
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XOM",
+      "quantity": 269,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 164.73
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "META",
+      "quantity": 823,
+      "description": "META PLATFORMS, INC. CLASS A C",
+      "price": 641.37
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "HD",
+      "quantity": 564,
+      "description": "HOME DEPOT INC",
+      "price": 353.42
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "QQQ",
+      "quantity": 164137,
+      "description": "INVESCO QQQ TR",
+      "price": 679.35
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "TLT",
+      "quantity": 13665,
+      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
+      "price": 81.96
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "IWM",
+      "quantity": 5206,
+      "description": "ISHARES RUSSELL 2000 ETF",
+      "price": 282.51
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "JPM",
+      "quantity": 98631,
+      "description": "JPMORGAN CHASE & CO COM STK",
+      "price": 342.08
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "JNJ",
+      "quantity": 366,
+      "description": "JOHNSON AND JOHNSON",
+      "price": 282.11
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "LLY",
+      "quantity": 19154,
+      "description": "ELI LILLY AND CO;COM NPV",
+      "price": 1411.95
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "MRK",
+      "quantity": 12,
+      "description": "MERCK & CO INC;COM USD0.01",
+      "price": 148.76
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "MSFT",
+      "quantity": 2428,
+      "description": "MICROSOFT CORP;COM USD0.000012",
+      "price": 545.18
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "MSTR",
+      "quantity": 223432,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 125.59
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "NFLX",
+      "quantity": 946169,
+      "description": "NETFLIX COM INC",
+      "price": 63.95
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "NVDA",
+      "quantity": 4848,
+      "description": "NVIDIA CORP",
+      "price": 178.67
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "ORCL",
+      "quantity": 723,
+      "description": "ORACLE CORPORATION",
+      "price": 119.79
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "PLTR",
+      "quantity": 51,
+      "description": "PALANTIR TECHNOLOGIES INC CL A",
+      "price": 169.2
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "PG",
+      "quantity": 975,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 168.32
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "SPY",
+      "quantity": 3475198,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 752.69
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "GLD",
+      "quantity": 5840,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 379.53
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLB",
+      "quantity": 8323,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 52.94
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLE",
+      "quantity": 4247,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 61.94
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLF",
+      "quantity": 50827,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 57.99
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLI",
+      "quantity": 57459,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 168.89
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLK",
+      "quantity": 3618,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 170.88
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLC",
+      "quantity": 284,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 107.36
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLRE",
+      "quantity": 10174,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 44.64
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "XLU",
+      "quantity": 59808,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.79
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "TSLA",
+      "quantity": 9305,
+      "description": "TESLA INC COM STK (TX)",
+      "price": 378.05
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "SMH",
+      "quantity": 4554,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 487.41
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "V",
+      "quantity": 17618,
+      "description": "VISA INC CLASS A COM",
+      "price": 422.16
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "WMT",
+      "quantity": 513768,
+      "description": "WAL-MART INC (DE)",
+      "price": 125.66
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "ABBV",
+      "quantity": 202,
+      "description": "ABBVIE INC COM STK (DE)",
+      "price": 294.98
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "AMD",
+      "quantity": 470865,
+      "description": "ADVANCED MICRO DEVICES",
+      "price": 552.9
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "GOOGL",
+      "quantity": 42907,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 293.45
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "AMZN",
+      "quantity": 75527,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 266.17
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "AAPL",
+      "quantity": 43856,
+      "description": "APPLE INC;COM NPV",
+      "price": 355.63
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "BAC",
+      "quantity": 1470,
+      "description": "BANK OF AMERICA CORP",
+      "price": 50.67
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "BRKB",
+      "quantity": 105893,
+      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
+      "price": 588.24
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "BA",
+      "quantity": 2962,
+      "description": "BOEING CO;COM USD5",
+      "price": 174.54
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "AVGO",
+      "quantity": 17215,
+      "description": "BROADCOM INC COM (DE)",
+      "price": 345.22
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "CVX",
+      "quantity": 22493,
+      "description": "CHEVRON CORPORATION",
+      "price": 213.28
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "KO",
+      "quantity": 2671,
+      "description": "COCA-COLA CO",
+      "price": 97.57
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "COIN",
+      "quantity": 9533,
+      "description": "COINBASE GLOBAL INC COM CL A (",
+      "price": 136.27
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "COST",
+      "quantity": 34584,
+      "description": "COSTCO WHOLESALE CORP-NEW",
+      "price": 1087.61
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XOM",
+      "quantity": 495,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 166.71
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "META",
+      "quantity": 133,
+      "description": "META PLATFORMS, INC. CLASS A C",
+      "price": 628.77
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "HD",
+      "quantity": 913,
+      "description": "HOME DEPOT INC",
+      "price": 351.31
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "QQQ",
+      "quantity": 20689,
+      "description": "INVESCO QQQ TR",
+      "price": 690.38
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "TLT",
+      "quantity": 1264232,
+      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
+      "price": 80.92
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "IWM",
+      "quantity": 196500,
+      "description": "ISHARES RUSSELL 2000 ETF",
+      "price": 283.09
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "HYG",
+      "quantity": 870,
+      "description": "ISHARES TR",
+      "price": 77.35
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "JPM",
+      "quantity": 60442,
+      "description": "JPMORGAN CHASE & CO COM STK",
+      "price": 343.39
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "JNJ",
+      "quantity": 1555,
+      "description": "JOHNSON AND JOHNSON",
+      "price": 280.41
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "LLY",
+      "quantity": 78,
+      "description": "ELI LILLY AND CO;COM NPV",
+      "price": 1437.29
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "MA",
+      "quantity": 121,
+      "description": "MASTERCARD INCORPORATED CL A C",
+      "price": 660.73
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "MRK",
+      "quantity": 1315,
+      "description": "MERCK & CO INC;COM USD0.01",
+      "price": 147.18
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "MSFT",
+      "quantity": 1040,
+      "description": "MICROSOFT CORP;COM USD0.000012",
+      "price": 521.13
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "MSTR",
+      "quantity": 290993,
+      "description": "STRATEGY INC COMMON STOCK CLAS",
+      "price": 122.35
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "NFLX",
+      "quantity": 1130408,
+      "description": "NETFLIX COM INC",
+      "price": 64.54
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "NVDA",
+      "quantity": 105370,
+      "description": "NVIDIA CORP",
+      "price": 173.73
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "ORCL",
+      "quantity": 707801,
+      "description": "ORACLE CORPORATION",
+      "price": 128.38
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "PLTR",
+      "quantity": 886880,
+      "description": "PALANTIR TECHNOLOGIES INC CL A",
+      "price": 172.4
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "PG",
+      "quantity": 209595,
+      "description": "PROCTER & GAMBLE;COM NPV",
+      "price": 167.67
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "SPY",
+      "quantity": 2330,
+      "description": "STATE STREET SPDR S&P 500 ETF",
+      "price": 759.81
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "GLD",
+      "quantity": 65224,
+      "description": "SPDR GOLD TR, SPDR GOLD SHS",
+      "price": 365.17
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "DIA",
+      "quantity": 16359,
+      "description": "STATE STR SPDR DOW JONES INDL",
+      "price": 524.44
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "CRM",
+      "quantity": 20,
+      "description": "SALESFORCE,INC",
+      "price": 218.01
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLB",
+      "quantity": 396832,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 53.02
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLV",
+      "quantity": 141,
+      "description": "SELECT SECTOR SPDR TR ST ST HE",
+      "price": 188.95
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLY",
+      "quantity": 99704,
+      "description": "STATE STREET CONSUMER DISCRETI",
+      "price": 120.99
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLE",
+      "quantity": 1317680,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 63.37
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLF",
+      "quantity": 176536,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 58.63
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLI",
+      "quantity": 433592,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 170.97
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLC",
+      "quantity": 147867,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 108.6
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "XLU",
+      "quantity": 1305,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.82
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "TSLA",
+      "quantity": 19225,
+      "description": "TESLA INC COM STK (TX)",
+      "price": 390.84
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "UNH",
+      "quantity": 5,
+      "description": "UNITEDHEALTH GROUP INC",
+      "price": 402.94
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "SMH",
+      "quantity": 117220,
+      "description": "VANECK ETF TR SEMICONDUCTOR ET",
+      "price": 506.96
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "V",
+      "quantity": 80,
+      "description": "VISA INC CLASS A COM",
+      "price": 425.55
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "WMT",
+      "quantity": 660154,
+      "description": "WAL-MART INC (DE)",
+      "price": 125.67
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "ABBV",
+      "quantity": 25350,
+      "description": "ABBVIE INC COM STK (DE)",
+      "price": 294.45
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "AMD",
+      "quantity": 7472,
+      "description": "ADVANCED MICRO DEVICES",
+      "price": 585.3
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "GOOGL",
+      "quantity": 21513,
+      "description": "ALPHABET INC CAP STK CL A",
+      "price": 298.7
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "AMZN",
+      "quantity": 17170,
+      "description": "AMAZON COM INC;COM USD0.01",
+      "price": 267.44
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "AAPL",
+      "quantity": 134357,
+      "description": "APPLE INC;COM NPV",
+      "price": 354.88
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "BAC",
+      "quantity": 12757,
+      "description": "BANK OF AMERICA CORP",
+      "price": 50.51
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "BRKB",
+      "quantity": 1769,
+      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
+      "price": 589.83
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "BA",
+      "quantity": 8203,
+      "description": "BOEING CO;COM USD5",
+      "price": 171.55
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "AVGO",
+      "quantity": 4793,
+      "description": "BROADCOM INC COM (DE)",
+      "price": 364.36
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "CVX",
+      "quantity": 4783,
+      "description": "CHEVRON CORPORATION",
+      "price": 216.35
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "KO",
+      "quantity": 6900,
+      "description": "COCA-COLA CO",
+      "price": 97.44
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "COIN",
+      "quantity": 2173,
+      "description": "COINBASE GLOBAL INC COM CL A (",
+      "price": 130.67
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "COST",
+      "quantity": 211,
+      "description": "COSTCO WHOLESALE CORP-NEW",
+      "price": 1092.21
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "XOM",
+      "quantity": 207347,
+      "description": "EXXONMOBIL HLDGS CORPORATION",
+      "price": 169.78
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "META",
+      "quantity": 1518,
+      "description": "META PLATFORMS, INC. CLASS A C",
+      "price": 623.61
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "HD",
+      "quantity": 11062,
+      "description": "HOME DEPOT INC",
+      "price": 348.26
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "QQQ",
+      "quantity": 12814,
+      "description": "INVESCO QQQ TR",
+      "price": 688.17
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "TLT",
+      "quantity": 1106,
+      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
+      "price": 79.72
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "IWM",
+      "quantity": 6836,
+      "description": "ISHARES RUSSELL 2000 ETF",
+      "price": 278.44
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "HYG",
+      "quantity": 1939167,
       "description": "ISHARES TR",
       "price": 76.98
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-13",
       "symbol": "JPM",
-      "quantity": 247,
+      "quantity": 4618,
       "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 335.19
+      "price": 342.82
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-13",
       "symbol": "JNJ",
-      "quantity": 50,
+      "quantity": 12538,
       "description": "JOHNSON AND JOHNSON",
-      "price": 257.78
+      "price": 283.52
     },
     {
-      "date": "2026-10-22",
-      "symbol": "MSFT",
-      "quantity": 1,
-      "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 532.95
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "NVDA",
-      "quantity": 2848,
-      "description": "NVIDIA CORP",
-      "price": 221.97
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "ORCL",
-      "quantity": 499,
-      "description": "ORACLE CORPORATION",
-      "price": 129.13
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "PLTR",
-      "quantity": 177,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 201.72
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "PG",
-      "quantity": 503,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 156.84
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "SPY",
-      "quantity": 3644,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 773.09
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "GLD",
-      "quantity": 2143,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 378.95
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "DIA",
-      "quantity": 52016,
-      "description": "STATE STR SPDR DOW JONES INDL",
-      "price": 527.7
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "CRM",
-      "quantity": 3696,
-      "description": "SALESFORCE,INC",
-      "price": 241.78
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "XLV",
-      "quantity": 2816,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 178.94
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "XLE",
-      "quantity": 421568,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 68.16
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "XLI",
-      "quantity": 2267,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 168.31
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "XLC",
-      "quantity": 2039,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 108.97
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "XLRE",
-      "quantity": 33,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.06
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "XLU",
-      "quantity": 1643797,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "TSLA",
-      "quantity": 4288,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 386.47
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "SMH",
-      "quantity": 31486,
-      "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 556.7
-    },
-    {
-      "date": "2026-10-22",
-      "symbol": "V",
-      "quantity": 54876,
-      "description": "VISA INC CLASS A COM",
-      "price": 407.85
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "ABBV",
-      "quantity": 10227,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 285.19
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "AMD",
-      "quantity": 15032,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 507.93
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "GOOGL",
-      "quantity": 1552,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 324.22
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "AAPL",
-      "quantity": 24,
-      "description": "APPLE INC;COM NPV",
-      "price": 348.22
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "BRKB",
-      "quantity": 4117,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 546.97
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "BA",
-      "quantity": 1702,
-      "description": "BOEING CO;COM USD5",
-      "price": 187.55
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "AVGO",
-      "quantity": 10,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 323.24
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "KO",
-      "quantity": 271,
-      "description": "COCA-COLA CO",
-      "price": 95.34
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "META",
-      "quantity": 283,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 648.85
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "HD",
-      "quantity": 1,
-      "description": "HOME DEPOT INC",
-      "price": 327.73
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "TLT",
-      "quantity": 1222,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 81.74
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "IWM",
-      "quantity": 57916,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 276.67
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "HYG",
-      "quantity": 97998,
-      "description": "ISHARES TR",
-      "price": 77.1
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "JPM",
-      "quantity": 874,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 336.54
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "MSFT",
-      "quantity": 867,
-      "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 521.08
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "MSTR",
-      "quantity": 272,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 145.8
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "NFLX",
-      "quantity": 1073893,
-      "description": "NETFLIX COM INC",
-      "price": 67.05
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "NVDA",
-      "quantity": 509,
-      "description": "NVIDIA CORP",
-      "price": 212.21
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "ORCL",
-      "quantity": 30069,
-      "description": "ORACLE CORPORATION",
-      "price": 125.54
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "PLTR",
-      "quantity": 193,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 196.19
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "PG",
-      "quantity": 71037,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 165.59
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "SPY",
-      "quantity": 251901,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 763.96
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "CRM",
-      "quantity": 1043,
-      "description": "SALESFORCE,INC",
-      "price": 250.29
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "XLF",
-      "quantity": 154349,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 56.65
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "XLI",
-      "quantity": 342754,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 166.73
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "XLRE",
-      "quantity": 16021,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.52
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "XLU",
-      "quantity": 8165,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.87
-    },
-    {
-      "date": "2026-10-23",
-      "symbol": "V",
-      "quantity": 5,
-      "description": "VISA INC CLASS A COM",
-      "price": 414.34
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "ABBV",
-      "quantity": 96,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 285.64
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "AMD",
-      "quantity": 200,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 516.79
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "GOOGL",
-      "quantity": 1823,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 320.21
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "AMZN",
-      "quantity": 1039,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 248
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "AAPL",
-      "quantity": 224675,
-      "description": "APPLE INC;COM NPV",
-      "price": 347.73
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "BAC",
-      "quantity": 16115,
-      "description": "BANK OF AMERICA CORP",
-      "price": 50.56
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "BRKB",
-      "quantity": 200,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 542.19
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "BA",
-      "quantity": 1181,
-      "description": "BOEING CO;COM USD5",
-      "price": 188.35
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "AVGO",
-      "quantity": 3,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 321.68
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "CVX",
-      "quantity": 200,
-      "description": "CHEVRON CORPORATION",
-      "price": 233.21
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "COST",
-      "quantity": 5500,
-      "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 1003.32
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XOM",
-      "quantity": 200,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 183.21
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "META",
-      "quantity": 290,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 642.62
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "HD",
-      "quantity": 484,
-      "description": "HOME DEPOT INC",
-      "price": 319.83
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "QQQ",
-      "quantity": 1159115,
-      "description": "INVESCO QQQ TR",
-      "price": 704.4
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "TLT",
-      "quantity": 119500,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 81.34
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "IWM",
-      "quantity": 13247,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 275.75
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "HYG",
-      "quantity": 113387,
-      "description": "ISHARES TR",
-      "price": 77.05
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "JNJ",
-      "quantity": 4619,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 263.81
-    },
-    {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "LLY",
-      "quantity": 138,
+      "quantity": 4840,
       "description": "ELI LILLY AND CO;COM NPV",
-      "price": 1273.46
+      "price": 1427.28
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "MA",
-      "quantity": 160,
+      "quantity": 1708,
       "description": "MASTERCARD INCORPORATED CL A C",
-      "price": 623.6
+      "price": 652.6
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
+      "symbol": "MRK",
+      "quantity": 11820,
+      "description": "MERCK & CO INC;COM USD0.01",
+      "price": 146.95
+    },
+    {
+      "date": "2026-11-13",
       "symbol": "MSFT",
-      "quantity": 770,
+      "quantity": 33799,
       "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 524.51
+      "price": 523
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "MSTR",
-      "quantity": 55110,
+      "quantity": 351157,
       "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 146.01
+      "price": 114.41
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "NFLX",
-      "quantity": 479,
+      "quantity": 21307,
       "description": "NETFLIX COM INC",
-      "price": 65.85
+      "price": 62.69
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "NVDA",
-      "quantity": 88,
+      "quantity": 305593,
       "description": "NVIDIA CORP",
-      "price": 210.96
+      "price": 166.19
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "ORCL",
-      "quantity": 1226,
+      "quantity": 6437,
       "description": "ORACLE CORPORATION",
-      "price": 126.16
+      "price": 127.11
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "PLTR",
-      "quantity": 12214,
+      "quantity": 10123,
       "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 196.75
+      "price": 171.58
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "PG",
-      "quantity": 4503,
+      "quantity": 15757,
       "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 161.02
+      "price": 168.03
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "SPY",
-      "quantity": 2324860,
+      "quantity": 428,
       "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 759.97
+      "price": 757.12
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-13",
       "symbol": "GLD",
-      "quantity": 228631,
+      "quantity": 170106,
       "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 366.61
+      "price": 354.89
     },
     {
-      "date": "2026-10-26",
-      "symbol": "CRM",
-      "quantity": 800,
-      "description": "SALESFORCE,INC",
-      "price": 248.57
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XLV",
-      "quantity": 53,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 179.28
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XLY",
-      "quantity": 6755,
-      "description": "STATE STREET CONSUMER DISCRETI",
-      "price": 113.1
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XLE",
-      "quantity": 833461,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 69.33
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XLF",
-      "quantity": 19422,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 55.9
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XLC",
-      "quantity": 60958,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 105.51
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "XLU",
-      "quantity": 186,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.56
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "TSLA",
-      "quantity": 28498,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 372.22
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "UNH",
-      "quantity": 8380,
-      "description": "UNITEDHEALTH GROUP INC",
-      "price": 418.09
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "SMH",
-      "quantity": 79459,
-      "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 527.2
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "V",
-      "quantity": 158,
-      "description": "VISA INC CLASS A COM",
-      "price": 407.92
-    },
-    {
-      "date": "2026-10-26",
-      "symbol": "WMT",
-      "quantity": 14294,
-      "description": "WAL-MART INC (DE)",
-      "price": 119.89
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "ABBV",
-      "quantity": 89,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 286.74
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "AMD",
-      "quantity": 200,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 531.28
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "GOOGL",
-      "quantity": 796,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 316.8
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "AMZN",
-      "quantity": 804,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 249.09
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "BRKB",
-      "quantity": 616,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 548.56
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "BA",
-      "quantity": 1198,
-      "description": "BOEING CO;COM USD5",
-      "price": 188.31
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "AVGO",
-      "quantity": 200,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 329.17
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "KO",
-      "quantity": 783,
-      "description": "COCA-COLA CO",
-      "price": 92.7
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "XOM",
-      "quantity": 489,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 184.54
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "META",
-      "quantity": 276,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 630.56
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "HD",
-      "quantity": 728,
-      "description": "HOME DEPOT INC",
-      "price": 319.38
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "QQQ",
-      "quantity": 2409848,
-      "description": "INVESCO QQQ TR",
-      "price": 712.2
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "TLT",
-      "quantity": 15100,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 81.68
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "IWM",
-      "quantity": 788629,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 276.99
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "JPM",
-      "quantity": 2820,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 334.04
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "JNJ",
-      "quantity": 145,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 266.3
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "MSFT",
-      "quantity": 1600,
-      "description": "MICROSOFT CORP;COM USD0.000012",
-      "price": 532.6
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "MSTR",
-      "quantity": 199,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 139.82
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "NFLX",
-      "quantity": 1911,
-      "description": "NETFLIX COM INC",
-      "price": 63.9
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "NVDA",
-      "quantity": 8940,
-      "description": "NVIDIA CORP",
-      "price": 216
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "ORCL",
-      "quantity": 2290,
-      "description": "ORACLE CORPORATION",
-      "price": 126.06
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "PLTR",
-      "quantity": 68,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 198.84
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "PG",
-      "quantity": 1276,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 159.92
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "SPY",
-      "quantity": 400,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 765.37
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "GLD",
-      "quantity": 74106,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 367.82
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "XLV",
-      "quantity": 50299,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 179.28
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "XLY",
-      "quantity": 125,
-      "description": "STATE STREET CONSUMER DISCRETI",
-      "price": 114.26
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "XLE",
-      "quantity": 244547,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 69.64
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "XLF",
-      "quantity": 8929,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 56.02
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "XLRE",
-      "quantity": 1754,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.8
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "TSLA",
-      "quantity": 672,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 391.62
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "UNH",
-      "quantity": 154,
-      "description": "UNITEDHEALTH GROUP INC",
-      "price": 410.7
-    },
-    {
-      "date": "2026-10-27",
-      "symbol": "V",
-      "quantity": 121,
-      "description": "VISA INC CLASS A COM",
-      "price": 404.16
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "ABBV",
-      "quantity": 20724,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 286.39
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "AMD",
-      "quantity": 7173,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 560.26
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "GOOGL",
-      "quantity": 1189,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 320.58
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "AMZN",
-      "quantity": 40760,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 253.1
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "BA",
-      "quantity": 461,
-      "description": "BOEING CO;COM USD5",
-      "price": 168.18
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "CVX",
-      "quantity": 29,
-      "description": "CHEVRON CORPORATION",
-      "price": 228.23
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "KO",
-      "quantity": 786,
-      "description": "COCA-COLA CO",
-      "price": 91.18
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "XOM",
-      "quantity": 107,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 179.91
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "META",
-      "quantity": 76680,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 620.19
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "HD",
-      "quantity": 696,
-      "description": "HOME DEPOT INC",
-      "price": 318.5
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "QQQ",
-      "quantity": 19261,
-      "description": "INVESCO QQQ TR",
-      "price": 721.25
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "TLT",
-      "quantity": 167350,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 81.63
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "IWM",
-      "quantity": 93469,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 280.18
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "JPM",
-      "quantity": 6405,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 335.79
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "JNJ",
-      "quantity": 133,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 268.73
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "MSTR",
-      "quantity": 188,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 141.4
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "NFLX",
-      "quantity": 1793,
-      "description": "NETFLIX COM INC",
-      "price": 62.52
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "NVDA",
-      "quantity": 342927,
-      "description": "NVIDIA CORP",
-      "price": 217.94
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "ORCL",
-      "quantity": 2402,
-      "description": "ORACLE CORPORATION",
-      "price": 130.53
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "PLTR",
-      "quantity": 25,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 198.73
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "PG",
-      "quantity": 1082,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 159.23
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "SPY",
-      "quantity": 13518,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 769.66
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "GLD",
-      "quantity": 70767,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 372.28
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "XLY",
-      "quantity": 276,
-      "description": "STATE STREET CONSUMER DISCRETI",
-      "price": 115.45
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "XLE",
-      "quantity": 65413,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 68.21
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "XLF",
-      "quantity": 26832,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 55.88
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "XLU",
-      "quantity": 24745,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.85
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "TSLA",
-      "quantity": 1,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 407.46
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "UNH",
-      "quantity": 67,
-      "description": "UNITEDHEALTH GROUP INC",
-      "price": 410.39
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "V",
-      "quantity": 30,
-      "description": "VISA INC CLASS A COM",
-      "price": 401.86
-    },
-    {
-      "date": "2026-10-28",
-      "symbol": "WMT",
-      "quantity": 2872,
-      "description": "WAL-MART INC (DE)",
-      "price": 119.32
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "ABBV",
-      "quantity": 97,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 285.99
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "AMD",
-      "quantity": 271,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 578.44
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "GOOGL",
-      "quantity": 1398,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 324.89
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "AMZN",
-      "quantity": 1145,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 254.6
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "BA",
-      "quantity": 1461,
-      "description": "BOEING CO;COM USD5",
-      "price": 167.14
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "AVGO",
-      "quantity": 4,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 351.81
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "KO",
-      "quantity": 153,
-      "description": "COCA-COLA CO",
-      "price": 91.73
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "COIN",
-      "quantity": 2714,
-      "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 162.32
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XOM",
-      "quantity": 690,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 182.02
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "META",
-      "quantity": 221735,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 612.49
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "HD",
-      "quantity": 696,
-      "description": "HOME DEPOT INC",
-      "price": 317.56
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "QQQ",
-      "quantity": 22255,
-      "description": "INVESCO QQQ TR",
-      "price": 725.61
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "TLT",
-      "quantity": 249454,
-      "description": "ISHARES BARCLAYS 20+ YEAR TREA",
-      "price": 80.99
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "IWM",
-      "quantity": 47878,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 281.29
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "HYG",
-      "quantity": 261379,
-      "description": "ISHARES TR",
-      "price": 77.59
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "JPM",
-      "quantity": 243,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 339.3
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "JNJ",
-      "quantity": 1879,
-      "description": "JOHNSON AND JOHNSON",
-      "price": 271.04
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "MSTR",
-      "quantity": 620,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 145.16
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "NFLX",
-      "quantity": 1148,
-      "description": "NETFLIX COM INC",
-      "price": 61.99
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "NVDA",
-      "quantity": 3345,
-      "description": "NVIDIA CORP",
-      "price": 215.38
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "ORCL",
-      "quantity": 1165,
-      "description": "ORACLE CORPORATION",
-      "price": 144.54
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "PLTR",
-      "quantity": 668,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 196.81
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "PG",
-      "quantity": 1082,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 158.26
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "SPY",
-      "quantity": 35274,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 772.31
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "GLD",
-      "quantity": 42118,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 373.51
-    },
-    {
-      "date": "2026-10-29",
+      "date": "2026-11-13",
       "symbol": "DIA",
-      "quantity": 41,
+      "quantity": 7,
       "description": "STATE STR SPDR DOW JONES INDL",
-      "price": 524.68
+      "price": 522.47
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-11-13",
+      "symbol": "CRM",
+      "quantity": 1974,
+      "description": "SALESFORCE,INC",
+      "price": 217.57
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "XLB",
+      "quantity": 155,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 52.34
+    },
+    {
+      "date": "2026-11-13",
       "symbol": "XLV",
-      "quantity": 30589,
+      "quantity": 214233,
       "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 179.72
+      "price": 187.83
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-11-13",
       "symbol": "XLY",
-      "quantity": 87,
+      "quantity": 3308,
       "description": "STATE STREET CONSUMER DISCRETI",
-      "price": 115.33
+      "price": 120.46
     },
     {
-      "date": "2026-10-29",
-      "symbol": "XLF",
-      "quantity": 36628,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 56.13
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLI",
-      "quantity": 31436,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 168.49
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLK",
-      "quantity": 106,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 191
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLC",
-      "quantity": 16,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 103.14
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLRE",
-      "quantity": 1850,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.13
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLU",
-      "quantity": 2700,
-      "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 42.49
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "TSLA",
-      "quantity": 500,
-      "description": "TESLA INC COM STK (TX)",
-      "price": 404.22
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "V",
-      "quantity": 134,
-      "description": "VISA INC CLASS A COM",
-      "price": 400.6
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "WMT",
-      "quantity": 469,
-      "description": "WAL-MART INC (DE)",
-      "price": 118.77
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "ABBV",
-      "quantity": 381,
-      "description": "ABBVIE INC COM STK (DE)",
-      "price": 290.79
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "AMD",
-      "quantity": 4979,
-      "description": "ADVANCED MICRO DEVICES",
-      "price": 566.42
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "GOOGL",
-      "quantity": 458467,
-      "description": "ALPHABET INC CAP STK CL A",
-      "price": 283.82
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "AMZN",
-      "quantity": 582,
-      "description": "AMAZON COM INC;COM USD0.01",
-      "price": 243.79
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "AAPL",
-      "quantity": 8,
-      "description": "APPLE INC;COM NPV",
-      "price": 348.91
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "BRKB",
-      "quantity": 297519,
-      "description": "BERKSHIRE HATHWY INC(HLDG CO)B",
-      "price": 541.96
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "BA",
-      "quantity": 1815,
-      "description": "BOEING CO;COM USD5",
-      "price": 172.65
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "AVGO",
-      "quantity": 1480,
-      "description": "BROADCOM INC COM (DE)",
-      "price": 345
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "CVX",
-      "quantity": 35,
-      "description": "CHEVRON CORPORATION",
-      "price": 231.46
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "KO",
-      "quantity": 697,
-      "description": "COCA-COLA CO",
-      "price": 92.82
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "COIN",
-      "quantity": 845,
-      "description": "COINBASE GLOBAL INC COM CL A (",
-      "price": 160.59
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "COST",
-      "quantity": 10568,
-      "description": "COSTCO WHOLESALE CORP-NEW",
-      "price": 996.08
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "XOM",
-      "quantity": 190,
-      "description": "EXXONMOBIL HLDGS CORPORATION",
-      "price": 183.29
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "META",
-      "quantity": 2324,
-      "description": "META PLATFORMS, INC. CLASS A C",
-      "price": 624.52
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "HD",
-      "quantity": 465,
-      "description": "HOME DEPOT INC",
-      "price": 328.98
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "IWM",
-      "quantity": 13563,
-      "description": "ISHARES RUSSELL 2000 ETF",
-      "price": 284.01
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "JPM",
-      "quantity": 248,
-      "description": "JPMORGAN CHASE & CO COM STK",
-      "price": 343.58
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "MSTR",
-      "quantity": 403,
-      "description": "STRATEGY INC COMMON STOCK CLAS",
-      "price": 141.62
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "NFLX",
-      "quantity": 4300,
-      "description": "NETFLIX COM INC",
-      "price": 62.05
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "NVDA",
-      "quantity": 3106,
-      "description": "NVIDIA CORP",
-      "price": 213.66
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "ORCL",
-      "quantity": 202,
-      "description": "ORACLE CORPORATION",
-      "price": 139.56
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "PLTR",
-      "quantity": 352,
-      "description": "PALANTIR TECHNOLOGIES INC CL A",
-      "price": 196.42
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "PG",
-      "quantity": 327,
-      "description": "PROCTER & GAMBLE;COM NPV",
-      "price": 160.59
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "SPY",
-      "quantity": 437108,
-      "description": "STATE STREET SPDR S&P 500 ETF",
-      "price": 769.36
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "GLD",
-      "quantity": 306504,
-      "description": "SPDR GOLD TR, SPDR GOLD SHS",
-      "price": 368.57
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "XLV",
-      "quantity": 56733,
-      "description": "SELECT SECTOR SPDR TR ST ST HE",
-      "price": 184.04
-    },
-    {
-      "date": "2026-10-30",
+      "date": "2026-11-13",
       "symbol": "XLE",
-      "quantity": 96103,
+      "quantity": 138909,
       "description": "SELECT SECTOR SPDR TR STATE ST",
-      "price": 68.71
+      "price": 64.33
     },
     {
-      "date": "2026-10-30",
+      "date": "2026-11-13",
+      "symbol": "XLF",
+      "quantity": 8386,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 58.21
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "XLI",
+      "quantity": 3185,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 169.44
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "XLC",
+      "quantity": 3006,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 107.56
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "XLRE",
+      "quantity": 3180,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 44.36
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "XLU",
+      "quantity": 19937,
+      "description": "SELECT SECTOR SPDR TR STATE ST",
+      "price": 43.81
+    },
+    {
+      "date": "2026-11-13",
       "symbol": "TSLA",
-      "quantity": 827,
+      "quantity": 16137,
       "description": "TESLA INC COM STK (TX)",
-      "price": 403.3
+      "price": 397.45
     },
     {
-      "date": "2026-10-30",
+      "date": "2026-11-13",
+      "symbol": "UNH",
+      "quantity": 1679,
+      "description": "UNITEDHEALTH GROUP INC",
+      "price": 405.13
+    },
+    {
+      "date": "2026-11-13",
       "symbol": "SMH",
-      "quantity": 8635,
+      "quantity": 4750,
       "description": "VANECK ETF TR SEMICONDUCTOR ET",
-      "price": 561.67
+      "price": 501.73
     },
     {
-      "date": "2026-10-30",
+      "date": "2026-11-13",
       "symbol": "V",
-      "quantity": 160728,
+      "quantity": 4809,
       "description": "VISA INC CLASS A COM",
-      "price": 410.54
+      "price": 420.31
+    },
+    {
+      "date": "2026-11-13",
+      "symbol": "WMT",
+      "quantity": 73675,
+      "description": "WAL-MART INC (DE)",
+      "price": 126.19
     }
   ],
-  "note": "Half-month file cnsfails202610b, filtered to the liquid universe."
+  "note": "Half-month file cnsfails202611a, filtered to the liquid universe."
 }
