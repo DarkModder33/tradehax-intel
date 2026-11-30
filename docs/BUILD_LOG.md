@@ -165,3 +165,19 @@ Data run 45273858568 ✅: congress 1002 rows, earnings-moves 128 rows (32 names,
 | b1661a3 | The alert job reuses the news job's bars (the worker allows 60 requests a minute per IP), with one retry after a 429. |
 
 Data run 45287777424 ✅: 6 desk stories, 52 alerts, 4 desk stories and 2 alert one-liners posted to Telegram (24–29) and Discord. Menu checks: 13/13 pass live (`/tmp/crawl/menus.mjs`). Screenshots are in `/workspace/tradehax-shots/v2/{before,after}/`.
+
+## Mon 2026-11-30: flow-spike hotfix and the TradeHax AI launch build [GH]
+
+| Time | SHA | Change |
+|---|---|---|
+| 5:00 PM | 1adebe7 | **Fix:** flow-spike stories and options alerts compared today's full chain with sessions captured from the partial fallback, so ordinary days read as 50–600× spikes. Comparisons now use full-chain sessions only. The 12 false Nov 30 flow stories were retracted and the same-day alerts dropped. The Telegram and Discord posts they produced are still up, pending Mike's approval to delete. |
+| 5:51 PM | faeba40 | **Brand:** TradeHax AI icon mark and wordmark (SVG, dark and light), favicon, app icons and manifest, header and footer lockups, a desk byline on every article, 1200×630 share images with the logo for every story, and `docs/BRAND.md`. |
+| 5:51 PM | 50dfacd | **Shell:** glass-card visual system, hero ("Start Free", "View Live Flow"), trust strip, nav groups Markets / Flow / Intelligence / Research / Community / Plans, My Desk for returning visitors, floating Ask AI. Menu state machine from 3433b80 unchanged. |
+| 5:51 PM | 619f738 | **Intelligence:** Smart Money Score (6 rules, 100 points, checklist and summary on every flow alert), client-side filters in the URL, off-exchange print alerts, Market Pulse, six-factor ticker rating, `data/intel-history.json` and `data/ai-context.json` written by every data run. |
+| 5:51 PM | 024fc1c | **Gamma:** interactive GEX by strike, gamma flip and wall map, dealer hedging simulator. Pulse on `/tide/`. |
+| 5:51 PM | 3e0c9eb | **News:** AI Takeaways box, build-time story graphics, AdSense (env-driven, lazy, labeled, CLS-safe: in-article, mid-article, end-of-article; `ads.txt` from the client id). |
+| 5:51 PM | 9969702 | **Ticker pages:** static `/ticker/SYM/` for the 51 covered names (price chart, rating, technicals, flow, options, gamma, dark pool, insiders, Congress, earnings, news, similar), `/tickers/`, sitemap. **Search** with plain-English routing. |
+| 5:51 PM | 7e0448b | **Retention and AI:** `/watchlist/`, `/journal/`, `/outlook/`, `/plans/` (free during beta, no prices), `/community/`, `/learn/`, the rewritten `/about/methodology/`, and `/terminal/` on the `tradehax-ai` Cloudflare Workers AI Worker (6 per minute per IP, 300 answers per day, rules-based fallback). |
+| 5:51 PM | 00c58ea | Feeds carry the TradeHax AI name. |
+
+Checks before the merge: lint and `tsc` clean, vitest 76 files / 250 tests, `worker-ai/test.mjs`, build with the bundle budget (home first-load JS 550 KB of 600 KB), internal links 178 pages / 0 broken, and 1280 + 390 screenshots of every route (`/workspace/tradehax-shots/launch/`).
