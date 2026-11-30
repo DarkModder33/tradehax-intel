@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T20:17:47.995Z",
+    "asOf": "2026-11-30T20:47:48.601Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -158,6 +158,23 @@
         "shares": 53,
         "price": 19.63,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002024911-26-000009:wk-form4_1796071380.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "ENGELHARDT EVA ANETTE  (CIK 0002024911)",
+        "BIO-RAD LABORATORIES, INC.  (CIK 0000012208)"
+      ],
+      "trade": {
+        "owner": "ENGELHARDT EVA ANETTE",
+        "ticker": "BIO BIO.B",
+        "code": "S",
+        "shares": 667,
+        "price": 362.1501,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -413,23 +430,6 @@
         "shares": 11.9,
         "price": 63.03,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001816171-26-000015:wk-form4_1796063972.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Ferencz Garrett  (CIK 0001816171)",
-        "TrueBlue, Inc.  (CIK 0000768899)"
-      ],
-      "trade": {
-        "owner": "Ferencz Garrett",
-        "ticker": "TBI",
-        "code": "S",
-        "shares": 11814,
-        "price": 11.81,
-        "acquired": false,
         "form": "4"
       }
     }
