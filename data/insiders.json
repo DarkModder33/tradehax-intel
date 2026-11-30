@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T12:17:48.448Z",
+    "asOf": "2026-11-30T12:47:48.226Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "P",
         "shares": 12000,
         "price": 2.2861,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001881975-26-000005:primary_doc.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Speth Ralf  (CIK 0001881975)",
+        "SCHMID Group N.V.  (CIK 0001987240)"
+      ],
+      "trade": {
+        "owner": "Speth Ralf",
+        "ticker": "SHMD",
+        "code": "P",
+        "shares": 63689,
+        "price": 1.81,
         "acquired": true,
         "form": "4"
       }
@@ -412,23 +429,6 @@
         "code": "S",
         "shares": 700,
         "price": 22,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002058897-26-000353:wk-form4_1795792652.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Vatnick Silvina  (CIK 0002120729)",
-        "Grupo Cibest S.A.  (CIK 0002058897)"
-      ],
-      "trade": {
-        "owner": "Vatnick Silvina",
-        "ticker": "CIB",
-        "code": "D",
-        "shares": 1480.89,
-        "price": 8.07,
         "acquired": false,
         "form": "4"
       }
