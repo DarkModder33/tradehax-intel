@@ -7,7 +7,7 @@ import { loadNews } from "@/lib/news/load";
 
 export const metadata: Metadata = {
   title: "Market news",
-  description: "Market stories from TradeHax Intel: the move, why it matters, the levels and what to watch. Not investment advice.",
+  description: "Market stories from TradeHax AI: the move, why it matters, the levels and what to watch. Not investment advice.",
   alternates: { canonical: "https://tradehaxai.tech/news/" },
 };
 

@@ -1,5 +1,3 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
 
 export interface AffiliateLink {
   href: string;
@@ -8,9 +6,27 @@ export interface AffiliateLink {
 
 type Env = Record<string, string | undefined>;
 
-export function adsenseConfig(env: Env = process.env): { client: string; slot: string } | null {
-  const client = env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() ?? "";
-  const slot = env.NEXT_PUBLIC_ADSENSE_SLOT?.trim() ?? "";
+export type AdPlacement = "default" | "in-article" | "mid-article" | "end-article";
+
+const PLACEMENT_VARS: Record<AdPlacement, string> = {
+  default: "NEXT_PUBLIC_ADSENSE_SLOT",
+  "in-article": "NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE",
+  "mid-article": "NEXT_PUBLIC_ADSENSE_SLOT_MID",
+  "end-article": "NEXT_PUBLIC_ADSENSE_SLOT_END",
+};
+
+/** A valid ca-pub client id, or null. Anything else (unset, typo) renders no ads at all. */
+export function adsenseClient(raw: string | undefined): string | null {
+  const value = (raw ?? "").trim();
+  if (!value) return null;
+  const id = value.startsWith("ca-") ? value : `ca-${value}`;
+  return /^ca-pub-[0-9]{10,20}$/.test(id) ? id : null;
+}
+
+/** Client and slot for one placement. Placement slots fall back to NEXT_PUBLIC_ADSENSE_SLOT. */
+export function adsenseConfig(env: Env = process.env, placement: AdPlacement = "default"): { client: string; slot: string } | null {
+  const client = adsenseClient(env.NEXT_PUBLIC_ADSENSE_CLIENT);
+  const slot = (env[PLACEMENT_VARS[placement]]?.trim() || env.NEXT_PUBLIC_ADSENSE_SLOT?.trim() || "").replace(/\D/g, "");
   if (!client || !slot) return null;
   return { client, slot };
 }
@@ -40,10 +56,3 @@ export function affiliateLinks(rows: unknown): AffiliateLink[] {
   });
 }
 
-export function loadAffiliates(): AffiliateLink[] {
-  try {
-    return affiliateLinks(JSON.parse(readFileSync(path.join(process.cwd(), "content", "affiliates.json"), "utf8")));
-  } catch {
-    return [];
-  }
-}
