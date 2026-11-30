@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T20:47:48.601Z",
+    "asOf": "2026-11-30T21:17:49.162Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002150555-26-000008:wk-form4_1796072906.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Shauli Avi  (CIK 0002150555)",
+        "RISKIFIED LTD.  (CIK 0001851112)"
+      ],
+      "trade": {
+        "owner": "Shauli Avi",
+        "ticker": "RSKD",
+        "code": "S",
+        "shares": 15000,
+        "price": 10.3832,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002120008-26-000016:wk-form4_1796072633.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Denny Jordan M.  (CIK 0002120008)",
+        "VALVOLINE INC  (CIK 0001674910)"
+      ],
+      "trade": {
+        "owner": "Denny Jordan M.",
+        "ticker": "VVV",
+        "code": "M",
+        "shares": 713,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002117905-26-000054:primary_doc.xml",
       "filed": "2026-11-27",
@@ -94,6 +128,23 @@
       }
     },
     {
+      "id": "0002110450-26-000018:wk-form4_1796072667.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Worsham Adam C.  (CIK 0002110450)",
+        "VALVOLINE INC  (CIK 0001674910)"
+      ],
+      "trade": {
+        "owner": "Worsham Adam C.",
+        "ticker": "VVV",
+        "code": "M",
+        "shares": 793,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002097345-26-000020:form4-11302026_041112.xml",
       "filed": "2026-11-25",
       "names": [
@@ -107,6 +158,40 @@
         "shares": 44272,
         "price": 2.028,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002068995-26-000007:wk-form4_1796072660.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Patel Hitesh C. C.  (CIK 0002068995)",
+        "VALVOLINE INC  (CIK 0001674910)"
+      ],
+      "trade": {
+        "owner": "Patel Hitesh C. C.",
+        "ticker": "VVV",
+        "code": "M",
+        "shares": 3166,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002065340-26-000029:wk-form4_1796073297.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Kirol Charles Peter  (CIK 0002065340)",
+        "PELOTON INTERACTIVE, INC.  (CIK 0001639825)"
+      ],
+      "trade": {
+        "owner": "Kirol Charles Peter",
+        "ticker": "PTON",
+        "code": "S",
+        "shares": 145000,
+        "price": 5.4837,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -175,6 +260,23 @@
         "shares": 667,
         "price": 362.1501,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001996458-26-000010:wk-form4_1796072652.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Fulcher Linne  (CIK 0001996458)",
+        "VALVOLINE INC  (CIK 0001674910)"
+      ],
+      "trade": {
+        "owner": "Fulcher Linne",
+        "ticker": "VVV",
+        "code": "M",
+        "shares": 1383,
+        "price": null,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -315,121 +417,19 @@
       }
     },
     {
-      "id": "0001949911-26-000018:wk-form4_1796055068.xml",
+      "id": "0001973495-26-000008:form4-11302026_091128.xml",
       "filed": "2026-11-25",
       "names": [
-        "Prabhu Manesh Balachandran  (CIK 0001949911)",
-        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+        "Whiteside Janey  (CIK 0001973495)",
+        "Lyft, Inc.  (CIK 0001759509)"
       ],
       "trade": {
-        "owner": "Prabhu Manesh Balachandran",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 10.3701,
-        "price": 10.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001932848-26-000024:primarydocument.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Weakley Monica  (CIK 0001932848)",
-        "AGNT, Inc.  (CIK 0001495932)"
-      ],
-      "trade": {
-        "owner": "Weakley Monica",
-        "ticker": "AGNT",
-        "code": "M",
-        "shares": 34,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001923467-26-000010:wk-form4_1796057026.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Nunez Arturo  (CIK 0001923467)",
-        "ESTEE LAUDER COMPANIES INC  (CIK 0001001250)"
-      ],
-      "trade": {
-        "owner": "Nunez Arturo",
-        "ticker": "EL",
-        "code": "M",
-        "shares": 4094,
-        "price": 63.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001881975-26-000005:primary_doc.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Speth Ralf  (CIK 0001881975)",
-        "SCHMID Group N.V.  (CIK 0001987240)"
-      ],
-      "trade": {
-        "owner": "Speth Ralf",
-        "ticker": "SHMD",
-        "code": "P",
-        "shares": 63689,
-        "price": 1.81,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001875170-26-000007:wk-form4_1796065884.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Mulroy Molly A  (CIK 0001875170)",
-        "WEC ENERGY GROUP, INC.  (CIK 0000783325)"
-      ],
-      "trade": {
-        "owner": "Mulroy Molly A",
-        "ticker": "WEC",
-        "code": "M",
-        "shares": 4345,
-        "price": 66.015,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001839477-26-000018:wk-form4_1796055053.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Lewis Oliver Edward Jr  (CIK 0001839477)",
-        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
-      ],
-      "trade": {
-        "owner": "Lewis Oliver Edward Jr",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 49.7576,
-        "price": 10.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001830165-26-000048:wk-form4_1796057655.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Scheiwer Mark J  (CIK 0001830165)",
-        "SCOTTS MIRACLE-GRO CO  (CIK 0000825542)"
-      ],
-      "trade": {
-        "owner": "Scheiwer Mark J",
-        "ticker": "SMG",
-        "code": "A",
-        "shares": 11.9,
-        "price": 63.03,
-        "acquired": true,
+        "owner": "Whiteside Janey",
+        "ticker": "LYFT",
+        "code": "S",
+        "shares": 5388,
+        "price": 17,
+        "acquired": false,
         "form": "4"
       }
     }
