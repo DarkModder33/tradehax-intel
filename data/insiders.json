@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T15:47:50.218Z",
+    "asOf": "2026-11-30T16:17:49.330Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,91 @@
         "code": "J",
         "shares": 53,
         "price": 19.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001977206-26-000013:wk-form4_1796053804.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Ladwa Akshay  (CIK 0001977206)",
+        "Energy Vault Holdings, Inc.  (CIK 0001828536)"
+      ],
+      "trade": {
+        "owner": "Ladwa Akshay",
+        "ticker": "NRGV",
+        "code": "P",
+        "shares": 7000,
+        "price": 2.955,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000987:primary_doc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Aharon Yaron  (CIK 0002081587)",
+        "Nayax Ltd.  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Aharon Yaron",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 2000,
+        "price": 50,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000986:primary_doc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Omer Gal  (CIK 0002083020)",
+        "Nayax Ltd.  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Omer Gal",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 6687,
+        "price": 49.3,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000985:primary_doc.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Shirazi Oren  (CIK 0002125349)",
+        "TOWER SEMICONDUCTOR LTD  (CIK 0000928876)"
+      ],
+      "trade": {
+        "owner": "Shirazi Oren",
+        "ticker": "TSEM",
+        "code": "A",
+        "shares": 586,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000984:primary_doc.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Racanelli Marco  (CIK 0002127100)",
+        "TOWER SEMICONDUCTOR LTD  (CIK 0000928876)"
+      ],
+      "trade": {
+        "owner": "Racanelli Marco",
+        "ticker": "TSEM",
+        "code": "A",
+        "shares": 3004,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -94,6 +179,23 @@
       }
     },
     {
+      "id": "0001949911-26-000018:wk-form4_1796055068.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Prabhu Manesh Balachandran  (CIK 0001949911)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Prabhu Manesh Balachandran",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 10.3701,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001881975-26-000005:primary_doc.xml",
       "filed": "2026-11-25",
       "names": [
@@ -111,6 +213,40 @@
       }
     },
     {
+      "id": "0001839477-26-000018:wk-form4_1796055053.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Lewis Oliver Edward Jr  (CIK 0001839477)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Lewis Oliver Edward Jr",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 49.7576,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001813570-26-000011:wk-form4_1796054997.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Sorrentini Lucy  (CIK 0001813570)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Sorrentini Lucy",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 77.9137,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001810673-26-000007:wk-form4_1796046798.xml",
       "filed": "2026-11-16",
       "names": [
@@ -123,6 +259,108 @@
         "code": "J",
         "shares": 32,
         "price": 19.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001752640-26-000015:wk-form4_1796055034.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Schlesinger Allyson Katz  (CIK 0001752640)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Schlesinger Allyson Katz",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 137.3903,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001731365-26-000011:wk-form4_1796054974.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Randall Elizabeth E.  (CIK 0001731365)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Randall Elizabeth E.",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 226.7961,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001729897-26-000059:wk-form4_1796055088.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Kemly Thomas J.  (CIK 0001729897)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Kemly Thomas J.",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 713.0487,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001729859-26-000061:wk-form4_1796055015.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Klimowich John  (CIK 0001729859)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Klimowich John",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 96.0257,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001729840-26-000038:wk-form4_1796055129.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Holland Noel R.  (CIK 0001729840)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Holland Noel R.",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 137.0404,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001729835-26-000015:wk-form4_1796055107.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Gibney Dennis E.  (CIK 0001729835)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Gibney Dennis E.",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 19.8154,
+        "price": 10.89,
         "acquired": true,
         "form": "4"
       }
@@ -192,244 +430,6 @@
         "shares": 500000,
         "price": 4.1757,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001527106-26-000007:wk-form4_1796046644.xml",
-      "filed": "2026-11-16",
-      "names": [
-        "BURKE KEVIN GERARD  (CIK 0001527106)",
-        "DONEGAL GROUP INC  (CIK 0000800457)"
-      ],
-      "trade": {
-        "owner": "BURKE KEVIN GERARD",
-        "ticker": "DGICA",
-        "code": "J",
-        "shares": 33,
-        "price": 19.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054589:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 5700,
-        "price": 0.707,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054569:ownership.xml",
-      "filed": "2026-10-16",
-      "names": [
-        "Choo Chee Kong  (CIK 0001970632)",
-        "CytoMed Therapeutics Ltd  (CIK 0001873093)"
-      ],
-      "trade": {
-        "owner": "Choo Chee Kong",
-        "ticker": "GDTC",
-        "code": "P",
-        "shares": 3500,
-        "price": 0.8766,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054567:ownership.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Duff Mark  (CIK 0001678382)",
-        "PERMA FIX ENVIRONMENTAL SERVICES INC  (CIK 0000891532)"
-      ],
-      "trade": {
-        "owner": "Duff Mark",
-        "ticker": "PESI",
-        "code": "P",
-        "shares": 400,
-        "price": 11.55,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-038400:rdgdoc.xml",
-      "filed": "2026-11-20",
-      "names": [
-        "SOMO DAVID M  (CIK 0001263268)",
-        "Ideal Power Inc.  (CIK 0001507957)"
-      ],
-      "trade": {
-        "owner": "SOMO DAVID M",
-        "ticker": "IPWR",
-        "code": "P",
-        "shares": 35000,
-        "price": 1.7,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001435109-26-000171:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Staloch Alison  (CIK 0001867181)",
-        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
-      ],
-      "trade": {
-        "owner": "Staloch Alison",
-        "ticker": "NONE",
-        "code": "P",
-        "shares": 41.9815,
-        "price": 11.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001327749-26-000007:wk-form4_1796046730.xml",
-      "filed": "2026-11-16",
-      "names": [
-        "MILLER JEFFREY DEAN  (CIK 0001327749)",
-        "DONEGAL GROUP INC  (CIK 0000800457)"
-      ],
-      "trade": {
-        "owner": "MILLER JEFFREY DEAN",
-        "ticker": "DGICA",
-        "code": "J",
-        "shares": 417,
-        "price": 19.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009180:doc4.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Stucki Aaron Kyle  (CIK 0001824640)",
-        "TE Connectivity plc  (CIK 0001385157)"
-      ],
-      "trade": {
-        "owner": "Stucki Aaron Kyle",
-        "ticker": "TEL",
-        "code": "G",
-        "shares": 4415.948,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-124653:ownership.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Barnoach Tal  (CIK 0001982625)",
-        "Beamr Imaging Ltd.  (CIK 0001899005)"
-      ],
-      "trade": {
-        "owner": "Barnoach Tal",
-        "ticker": "BMR",
-        "code": "P",
-        "shares": 50000,
-        "price": 0.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-124628:marketforms-74454.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Totah Sami  (CIK 0002046196)",
-        "RADCOM LTD  (CIK 0001016838)"
-      ],
-      "trade": {
-        "owner": "Totah Sami",
-        "ticker": "RDCM",
-        "code": "S",
-        "shares": 1000,
-        "price": 11.0261,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-481136:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "WALSH GEORGE J III  (CIK 0001207140)",
-        "CHEMED CORP  (CIK 0000019584)"
-      ],
-      "trade": {
-        "owner": "WALSH GEORGE J III",
-        "ticker": "CHE",
-        "code": "S",
-        "shares": 300,
-        "price": 559.43,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-481051:ownership.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Nishino Hideaki  (CIK 0002100487)",
-        "Sony Group Corp  (CIK 0000313838)"
-      ],
-      "trade": {
-        "owner": "Nishino Hideaki",
-        "ticker": "SONY",
-        "code": "A",
-        "shares": 97050,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-481046:ownership.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Iwakami Atsuhiro  (CIK 0002124845)",
-        "Sony Group Corp  (CIK 0000313838)"
-      ],
-      "trade": {
-        "owner": "Iwakami Atsuhiro",
-        "ticker": "SONY",
-        "code": "A",
-        "shares": 14090,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005415:ownership.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "SHWED GIL  (CIK 0001218502)",
-        "CHECK POINT SOFTWARE TECHNOLOGIES LTD  (CIK 0001015922)"
-      ],
-      "trade": {
-        "owner": "SHWED GIL",
-        "ticker": "CHKP",
-        "code": "G",
-        "shares": 10000,
-        "price": null,
-        "acquired": false,
         "form": "4"
       }
     }
