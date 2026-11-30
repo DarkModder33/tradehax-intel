@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T15:17:49.101Z",
+    "asOf": "2026-11-30T15:47:50.218Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,40 @@
         "code": "J",
         "shares": 53,
         "price": 19.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000983:primary_doc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Elimelech Arik  (CIK 0002110975)",
+        "ZIM Integrated Shipping Services Ltd.  (CIK 0001654126)"
+      ],
+      "trade": {
+        "owner": "Elimelech Arik",
+        "ticker": "ZIM",
+        "code": "S",
+        "shares": 416,
+        "price": 31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000982:primary_doc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 20000,
+        "price": 2.71,
         "acquired": true,
         "form": "4"
       }
@@ -140,6 +174,23 @@
         "code": "P",
         "shares": 7500,
         "price": 1.95,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076150:wk-form4_1796052685.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Troim Tor Olav  (CIK 0001709630)",
+        "Borr Drilling Ltd  (CIK 0001715497)"
+      ],
+      "trade": {
+        "owner": "Troim Tor Olav",
+        "ticker": "BORR",
+        "code": "P",
+        "shares": 500000,
+        "price": 4.1757,
         "acquired": true,
         "form": "4"
       }
@@ -264,6 +315,23 @@
       }
     },
     {
+      "id": "0001225208-26-009180:doc4.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Stucki Aaron Kyle  (CIK 0001824640)",
+        "TE Connectivity plc  (CIK 0001385157)"
+      ],
+      "trade": {
+        "owner": "Stucki Aaron Kyle",
+        "ticker": "TEL",
+        "code": "G",
+        "shares": 4415.948,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-124653:ownership.xml",
       "filed": "2026-11-25",
       "names": [
@@ -293,6 +361,23 @@
         "code": "S",
         "shares": 1000,
         "price": 11.0261,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-481136:ownership.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "WALSH GEORGE J III  (CIK 0001207140)",
+        "CHEMED CORP  (CIK 0000019584)"
+      ],
+      "trade": {
+        "owner": "WALSH GEORGE J III",
+        "ticker": "CHE",
+        "code": "S",
+        "shares": 300,
+        "price": 559.43,
         "acquired": false,
         "form": "4"
       }
@@ -345,91 +430,6 @@
         "shares": 10000,
         "price": null,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-132657:tm2630823-1_4seq1.xml",
-      "filed": "2026-11-06",
-      "names": [
-        "Kantamneni SriRaj  (CIK 0002146728)",
-        "Bank First Corp  (CIK 0001746109)"
-      ],
-      "trade": {
-        "owner": "Kantamneni SriRaj",
-        "ticker": "BFC",
-        "code": "P",
-        "shares": 464,
-        "price": 148.88,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-132623:tm2630827-1_4seq1.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Luo Peter  (CIK 0001907614)",
-        "Adagene Inc.  (CIK 0001818838)"
-      ],
-      "trade": {
-        "owner": "Luo Peter",
-        "ticker": "ADAG",
-        "code": "P",
-        "shares": 12000,
-        "price": 1.5091,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-132621:tm269071-25_4seq1.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "OBERLANDER MICHAEL I  (CIK 0001227961)",
-        "Freightos Ltd  (CIK 0001927719)"
-      ],
-      "trade": {
-        "owner": "OBERLANDER MICHAEL I",
-        "ticker": "CRGO",
-        "code": "P",
-        "shares": 30000,
-        "price": 0.6025,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-132575:tm2630818-1_4seq1.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Monahan Michael J. U.  (CIK 0002015021)",
-        "Global Net Lease, Inc.  (CIK 0001526113)"
-      ],
-      "trade": {
-        "owner": "Monahan Michael J. U.",
-        "ticker": "GNL",
-        "code": "P",
-        "shares": 10000,
-        "price": 6.499,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000018926-26-000080:wk-form4_1796046503.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Hinshaw John M  (CIK 0001534787)",
-        "Lumen Technologies, Inc.  (CIK 0000018926)"
-      ],
-      "trade": {
-        "owner": "Hinshaw John M",
-        "ticker": "LUMN",
-        "code": "P",
-        "shares": 30000,
-        "price": 3.5,
-        "acquired": true,
         "form": "4"
       }
     }
