@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-29T22:47:46.444Z",
+    "asOf": "2026-11-30T12:17:48.821Z",
     "source": "House Clerk periodic transaction reports",
     "rows": 1190,
     "delay": "daily",
@@ -22619,10 +22619,10 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf"
     }
   ],
-  "note": "1,190 trades parsed from 136 electronic House filings in the last 120 days. 23 scanned paper filings have no text and are linked, not parsed.",
+  "note": "1,190 trades parsed from 135 electronic House filings in the last 120 days. 23 scanned paper filings have no text and are linked, not parsed.",
   "counts": {
-    "filings": 159,
-    "parsed": 136,
+    "filings": 158,
+    "parsed": 135,
     "scanned": 23,
     "errors": 0
   },
@@ -23257,10 +23257,6 @@
     },
     {
       "docId": "20035118",
-      "status": "parsed"
-    },
-    {
-      "docId": "20035106",
       "status": "parsed"
     }
   ],
@@ -24369,13 +24365,6 @@
       "state": "MD06",
       "filed": "2026-08-03",
       "docId": "20035118",
-      "year": 2026
-    },
-    {
-      "name": "Hon. Donald Sternoff Beyer Jr",
-      "state": "VA08",
-      "filed": "2026-08-01",
-      "docId": "20035106",
       "year": 2026
     }
   ],
