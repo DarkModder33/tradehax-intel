@@ -1,70 +1,13 @@
 {
   "meta": {
-    "asOf": "2026-11-30T21:17:49.777Z",
+    "asOf": "2026-11-30T21:47:46.524Z",
     "source": "House Clerk periodic transaction reports",
-    "rows": 1193,
+    "rows": 1190,
     "delay": "daily",
     "stale": false,
     "unavailable": false
   },
   "rows": [
-    {
-      "ticker": "HD",
-      "asset": "Home Depot, Inc. (HD)",
-      "assetType": "ST",
-      "type": "Sale",
-      "owner": "Self",
-      "transactionDate": "2026-11-24",
-      "notifiedDate": "2026-11-25",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-11-29",
-      "docId": "20037919",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
-    },
-    {
-      "ticker": "LRCX",
-      "asset": "Lam Research Corporation - Common Stock (LRCX)",
-      "assetType": "ST",
-      "type": "Purchase",
-      "owner": "Self",
-      "transactionDate": "2026-11-24",
-      "notifiedDate": "2026-11-25",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-11-29",
-      "docId": "20037919",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
-    },
-    {
-      "ticker": "PG",
-      "asset": "Procter & Gamble Company (PG)",
-      "assetType": "ST",
-      "type": "Sale",
-      "owner": "Self",
-      "transactionDate": "2026-11-24",
-      "notifiedDate": "2026-11-25",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-11-29",
-      "docId": "20037919",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
-    },
     {
       "ticker": "VZ",
       "asset": "Verizon Communications Inc. Common Stock (VZ)",
@@ -22676,10 +22619,10 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf"
     }
   ],
-  "note": "1,193 trades parsed from 137 electronic House filings in the last 120 days. 23 scanned paper filings have no text and are linked, not parsed.",
+  "note": "1,190 trades parsed from 135 electronic House filings in the last 120 days. 23 scanned paper filings have no text and are linked, not parsed.",
   "counts": {
-    "filings": 160,
-    "parsed": 137,
+    "filings": 158,
+    "parsed": 135,
     "scanned": 23,
     "errors": 0
   },
@@ -23315,31 +23258,9 @@
     {
       "docId": "20035118",
       "status": "parsed"
-    },
-    {
-      "docId": "20037919",
-      "status": "parsed"
-    },
-    {
-      "docId": "20036857",
-      "status": "parsed"
     }
   ],
   "filings": [
-    {
-      "name": "Hon. David J. Taylor",
-      "state": "OH02",
-      "filed": "2026-11-29",
-      "docId": "20037919",
-      "year": 2026
-    },
-    {
-      "name": "Hon. Suzan K. DelBene",
-      "state": "WA01",
-      "filed": "2026-11-27",
-      "docId": "20036857",
-      "year": 2026
-    },
     {
       "name": "Hon. Robert For Onder",
       "state": "MO03",

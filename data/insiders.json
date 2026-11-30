@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T21:17:49.162Z",
+    "asOf": "2026-11-30T21:47:46.274Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002163108-26-000004:wk-form4_1796073816.xml",
+      "filed": "2026-11-28",
+      "names": [
+        "Schroeder Charles R.  (CIK 0002163108)",
+        "Bandwidth Inc.  (CIK 0001514416)"
+      ],
+      "trade": {
+        "owner": "Schroeder Charles R.",
+        "ticker": "BAND",
+        "code": "A",
+        "shares": 4648,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002154269-26-000005:wk-form4_1796074210.xml",
+      "filed": "2026-11-28",
+      "names": [
+        "Harlan Emily C.  (CIK 0002154269)",
+        "Bandwidth Inc.  (CIK 0001514416)"
+      ],
+      "trade": {
+        "owner": "Harlan Emily C.",
+        "ticker": "BAND",
+        "code": "M",
+        "shares": 930,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002150555-26-000008:wk-form4_1796072906.xml",
       "filed": "2026-11-27",
@@ -21,6 +55,23 @@
         "code": "S",
         "shares": 15000,
         "price": 10.3832,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002130035-26-000013:primary_doc.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "MILLER BRIAN K  (CIK 0001086072)",
+        "TYLER TECHNOLOGIES INC  (CIK 0000860731)"
+      ],
+      "trade": {
+        "owner": "MILLER BRIAN K",
+        "ticker": "TYL",
+        "code": "S",
+        "shares": 2669.165,
+        "price": 421.505,
         "acquired": false,
         "form": "4"
       }
@@ -162,6 +213,40 @@
       }
     },
     {
+      "id": "0002082642-26-000012:form4-11302026_091134.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Imberman Alan  (CIK 0002082642)",
+        "WEALTHFRONT CORP  (CIK 0001524566)"
+      ],
+      "trade": {
+        "owner": "Imberman Alan",
+        "ticker": "WLTH",
+        "code": "A",
+        "shares": 328000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002078580-26-000019:form4-11302026_091100.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Wetterwald Julien  (CIK 0002078580)",
+        "WEALTHFRONT CORP  (CIK 0001524566)"
+      ],
+      "trade": {
+        "owner": "Wetterwald Julien",
+        "ticker": "WLTH",
+        "code": "A",
+        "shares": 350000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002068995-26-000007:wk-form4_1796072660.xml",
       "filed": "2026-11-25",
       "names": [
@@ -230,6 +315,23 @@
       }
     },
     {
+      "id": "0002042584-26-000004:wk-form4_1796075009.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Schnidman Ava  (CIK 0002042584)",
+        "Bowhead Specialty Holdings Inc.  (CIK 0002002473)"
+      ],
+      "trade": {
+        "owner": "Schnidman Ava",
+        "ticker": "BOW",
+        "code": "D",
+        "shares": 5380,
+        "price": 34,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002041944-26-000007:wk-form4_1796046550.xml",
       "filed": "2026-11-16",
       "names": [
@@ -242,6 +344,57 @@
         "code": "J",
         "shares": 53,
         "price": 19.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002029692-26-000033:wk-form4_1796073969.xml",
+      "filed": "2026-11-28",
+      "names": [
+        "Agarwal Devesh  (CIK 0002029692)",
+        "Bandwidth Inc.  (CIK 0001514416)"
+      ],
+      "trade": {
+        "owner": "Agarwal Devesh",
+        "ticker": "BAND",
+        "code": "M",
+        "shares": 3927,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002029122-26-000004:form4-11302026_091110.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "KALE JUSTIN CHRISTOPHER  (CIK 0002029122)",
+        "O REILLY AUTOMOTIVE INC  (CIK 0000898173)"
+      ],
+      "trade": {
+        "owner": "KALE JUSTIN CHRISTOPHER",
+        "ticker": "ORLY",
+        "code": "M",
+        "shares": 7995,
+        "price": 16.71,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002029118-26-000138:wk-form4_1796074087.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "GRAY STEVEN D  (CIK 0001086699)",
+        "INFINITY NATURAL RESOURCES, INC.  (CIK 0002029118)"
+      ],
+      "trade": {
+        "owner": "GRAY STEVEN D",
+        "ticker": "INR",
+        "code": "P",
+        "shares": 18091,
+        "price": 11.064,
         "acquired": true,
         "form": "4"
       }
@@ -264,171 +417,18 @@
       }
     },
     {
-      "id": "0001996458-26-000010:wk-form4_1796072652.xml",
-      "filed": "2026-11-25",
+      "id": "0002020205-26-000010:wk-form4_1796074781.xml",
+      "filed": "2026-11-30",
       "names": [
-        "Fulcher Linne  (CIK 0001996458)",
-        "VALVOLINE INC  (CIK 0001674910)"
+        "Yap Shirley Shek Li  (CIK 0002020205)",
+        "Bowhead Specialty Holdings Inc.  (CIK 0002002473)"
       ],
       "trade": {
-        "owner": "Fulcher Linne",
-        "ticker": "VVV",
-        "code": "M",
-        "shares": 1383,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001977206-26-000013:wk-form4_1796053804.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Ladwa Akshay  (CIK 0001977206)",
-        "Energy Vault Holdings, Inc.  (CIK 0001828536)"
-      ],
-      "trade": {
-        "owner": "Ladwa Akshay",
-        "ticker": "NRGV",
-        "code": "P",
-        "shares": 7000,
-        "price": 2.955,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-000987:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Aharon Yaron  (CIK 0002081587)",
-        "Nayax Ltd.  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Aharon Yaron",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 2000,
-        "price": 50,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-000986:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Omer Gal  (CIK 0002083020)",
-        "Nayax Ltd.  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Omer Gal",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 6687,
-        "price": 49.3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-000985:primary_doc.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Shirazi Oren  (CIK 0002125349)",
-        "TOWER SEMICONDUCTOR LTD  (CIK 0000928876)"
-      ],
-      "trade": {
-        "owner": "Shirazi Oren",
-        "ticker": "TSEM",
-        "code": "A",
-        "shares": 586,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-000984:primary_doc.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Racanelli Marco  (CIK 0002127100)",
-        "TOWER SEMICONDUCTOR LTD  (CIK 0000928876)"
-      ],
-      "trade": {
-        "owner": "Racanelli Marco",
-        "ticker": "TSEM",
-        "code": "A",
-        "shares": 3004,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-000983:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Elimelech Arik  (CIK 0002110975)",
-        "ZIM Integrated Shipping Services Ltd.  (CIK 0001654126)"
-      ],
-      "trade": {
-        "owner": "Elimelech Arik",
-        "ticker": "ZIM",
-        "code": "S",
-        "shares": 416,
-        "price": 31,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-000982:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Offer Or  (CIK 0001910424)",
-        "SIMILARWEB LTD.  (CIK 0001842731)"
-      ],
-      "trade": {
-        "owner": "Offer Or",
-        "ticker": "SMWB",
-        "code": "M",
-        "shares": 20000,
-        "price": 2.71,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976329-26-000005:primarydocument.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Sems Richard M  (CIK 0001976329)",
-        "EQUITY BANCSHARES INC  (CIK 0001227500)"
-      ],
-      "trade": {
-        "owner": "Sems Richard M",
-        "ticker": "EQBK",
-        "code": "P",
-        "shares": 110,
-        "price": 47.08,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001973495-26-000008:form4-11302026_091128.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Whiteside Janey  (CIK 0001973495)",
-        "Lyft, Inc.  (CIK 0001759509)"
-      ],
-      "trade": {
-        "owner": "Whiteside Janey",
-        "ticker": "LYFT",
-        "code": "S",
-        "shares": 5388,
-        "price": 17,
+        "owner": "Yap Shirley Shek Li",
+        "ticker": "BOW",
+        "code": "D",
+        "shares": 78467,
+        "price": 34,
         "acquired": false,
         "form": "4"
       }
