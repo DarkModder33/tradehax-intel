@@ -2,7 +2,11 @@
 // the JSON that tradehaxai.tech publishes. Rate-limited per IP, hard daily cap, CORS locked to
 // the site, and a rules-based fallback answer whenever the model is unavailable or capped.
 
+// The first answers each UTC day use the 70B model (about 90 neurons each), the rest the 8B model
+// (about 15). 60 × 90 + 240 × 15 ≈ 9,000 of the 10,000 free daily neurons, so the Worker stays at $0.
 const MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast";
+const MODEL_LARGE = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+const LARGE_CAP = 60;
 const ORIGINS = new Set(["https://tradehaxai.tech", "https://www.tradehaxai.tech"]);
 const CONTEXT_URL = "https://tradehaxai.tech/data/ai-context.json";
 // ~25 neurons per answer, so 300 a day stays well inside the 10,000 free neurons on any plan.
@@ -99,13 +103,14 @@ export function fallbackAnswer(ctx, symbols) {
   return `Market Pulse ${ctx.pulse?.score ?? "n/a"}/100 (${ctx.pulse?.label ?? "n/a"}). ${(ctx.pulse?.components ?? []).filter((c) => c.score != null).map((c) => `${c.label} ${c.score}`).join(", ")}.${flow ? ` Largest recent prints: ${flow}.` : ""}`;
 }
 
-async function underDailyCap(env) {
-  if (!env.USAGE) return true;
+/** Counts today's answers. Returns the number already used, or null when the daily cap is reached. */
+async function claimDailyAnswer(env) {
+  if (!env.USAGE) return 0;
   const key = `day:${new Date().toISOString().slice(0, 10)}`;
   const used = Number((await env.USAGE.get(key)) ?? 0);
-  if (used >= DAILY_CAP) return false;
+  if (used >= DAILY_CAP) return null;
   await env.USAGE.put(key, String(used + 1), { expirationTtl: 172800 });
-  return true;
+  return used;
 }
 
 async function underIpLimit(env, ip) {
@@ -125,7 +130,7 @@ const worker = {
     const url = new URL(request.url);
     const origin = request.headers.get("Origin") ?? "";
     if (request.method === "OPTIONS") return new Response(null, { status: ORIGINS.has(origin) ? 204 : 403, headers: cors(origin) });
-    if (url.pathname === "/health") return json({ ok: true, model: MODEL, ai: Boolean(env.AI), limiter: Boolean(env.LIMITER), dailyCap: DAILY_CAP, usageStore: Boolean(env.USAGE) }, 200, origin);
+    if (url.pathname === "/health") return json({ ok: true, model: MODEL_LARGE, fallbackModel: MODEL, largeCap: LARGE_CAP, ai: Boolean(env.AI), limiter: Boolean(env.LIMITER), dailyCap: DAILY_CAP, usageStore: Boolean(env.USAGE) }, 200, origin);
     if (url.pathname !== "/v1/chat" || request.method !== "POST") return json({ error: "Not found" }, 404, origin);
     if (!ORIGINS.has(origin)) return json({ error: "This endpoint only answers tradehaxai.tech." }, 403, origin);
 
@@ -153,17 +158,19 @@ const worker = {
 
     const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
     if (!(await underIpLimit(env, ip))) return json({ ...base, fallback: true, reason: "rate", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
-    if (!env.AI || !(await underDailyCap(env))) return json({ ...base, fallback: true, reason: "quota", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+    const used = env.AI ? await claimDailyAnswer(env) : null;
+    if (used == null) return json({ ...base, fallback: true, reason: "quota", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+    const model = used < LARGE_CAP ? MODEL_LARGE : MODEL;
 
     try {
-      const result = await env.AI.run(MODEL, {
+      const result = await env.AI.run(model, {
         messages: [{ role: "system", content: `${SYSTEM}\n\nDATA\n${buildPrompt(ctx, symbols)}` }, ...history, { role: "user", content: question }],
         max_tokens: 380,
         temperature: 0.2,
       });
       const answer = String(result?.response ?? "").trim().replace(/^DATA[:\s]*/i, "");
       if (!answer) throw new Error("empty");
-      return json({ ...base, model: MODEL, answer }, 200, origin);
+      return json({ ...base, model, answer }, 200, origin);
     } catch (error) {
       return json({ ...base, fallback: true, reason: "model", detail: String(error).slice(0, 200), answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     }

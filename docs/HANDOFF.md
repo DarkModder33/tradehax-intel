@@ -208,7 +208,7 @@ The `/news/` index keeps its single default slot; the affiliate block and newsle
 ### 8.4 AI Analyst Worker `tradehax-ai`
 
 - URL `https://tradehax-ai.mike-flaherty.workers.dev` (`/health`, `POST /v1/chat {question, history?, ticker?}`). Code in `worker-ai/index.js`, tests `node worker-ai/test.mjs`. Deployed through the Cloudflare API on Nov 30; `npx wrangler deploy` from `worker-ai/` works too.
-- Model `@cf/meta/llama-3.1-8b-instruct-fp8-fast` (about 25 neurons per answer). Bindings: `AI`, `LIMITER` (rate limit 6 per minute per IP) and `USAGE` (KV `tradehax-ai-usage`, a daily counter capped at **300 answers per UTC day**, so usage stays inside the 10,000 free neurons on any plan: **$0**).
+- Models: the first **60** answers each UTC day use `@cf/meta/llama-3.3-70b-instruct-fp8-fast` (about 90 neurons each), the rest `@cf/meta/llama-3.1-8b-instruct-fp8-fast` (about 15). Bindings: `AI`, `LIMITER` (rate limit 6 per minute per IP) and `USAGE` (KV `tradehax-ai-usage`, a daily counter capped at **300 answers per UTC day**). 60 × 90 + 240 × 15 ≈ 9,000 of the 10,000 free daily neurons: **$0**. Mike's Cloudflare plan could not be read (the connector lacked billing read), so if the account is on Workers Paid, check Workers AI usage in the dashboard after the first busy day.
 - CORS and Origin are locked to `https://tradehaxai.tech` and `www`. Context is `https://tradehaxai.tech/data/ai-context.json`, cached 5 minutes. Over a limit, on a model error, or when the Worker is unreachable, the terminal returns a rules-based answer from the same digest and says so.
 
 ### 8.5 Testing tools on the box
