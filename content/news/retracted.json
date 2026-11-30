@@ -3,6 +3,18 @@
   "retracted": {
     "DGS2|macro|2026-11-23": "Prior FRED print was blank and was read as 0.00, so the story claimed a +4.76 point move. Fixed in the engine.",
     "DGS10|macro|2026-11-23": "Same blank-prior bug (claimed +5.04 points).",
-    "DGS30|macro|2026-11-23": "Same blank-prior bug (claimed +5.40 points)."
+    "DGS30|macro|2026-11-23": "Same blank-prior bug (claimed +5.40 points).",
+    "AVGO|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "GOOGL|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "TSLA|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "NVDA|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "AMZN|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "META|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "AMD|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "SMH|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "AAPL|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "TLT|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "GLD|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain.",
+    "MSFT|flow|2026-11-30": "Volume-spike ratio compared a full Cboe chain with partial fallback captures from Nov 23-27 (a few thousand contracts), so a normal session read as 50-600x. Prior sessions now must be full-chain."
   }
 }

@@ -827,8 +827,10 @@ export function flowStories(file, fallbackDay) {
       const puts = finite(row?.putVolume);
       return calls != null && puts != null && calls + puts > 0 ? calls + puts : null;
     };
-    const volume = total(today);
-    const prior = rows.slice(0, -1).slice(-20).map(total).filter((value) => value != null && value > 0);
+    // Only full-chain sessions (net gamma computed) are comparable; fallback captures are partial.
+    const full = (row) => finite(row?.netGex) != null;
+    const volume = full(today) ? total(today) : null;
+    const prior = rows.slice(0, -1).filter(full).slice(-20).map(total).filter((value) => value != null && value > 0);
     if (volume == null || prior.length < THRESHOLDS.flowSpikeMinSessions) continue;
     const base = median(prior);
     if (!(base > 0) || volume < THRESHOLDS.flowSpikeMinContracts) continue;

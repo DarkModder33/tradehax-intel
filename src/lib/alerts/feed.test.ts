@@ -67,3 +67,14 @@ describe("alert feed", () => {
     expect(later[0].detail).toBe("close 651.10");
   });
 });
+
+describe("flow spikes ignore partial-chain sessions", () => {
+  it("does not compare a full chain with fallback captures that have no gamma", async () => {
+    const { optionsAlerts } = await import("./feed");
+    const partial = ["2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27"].map((date) => ({ date, spot: 150, callVolume: 2000, putVolume: 2000, netGex: null }));
+    const today = { date: "2026-11-30", spot: 151, callVolume: 2_700_000, putVolume: 1_600_000, netGex: 1e8, flip: 148 };
+    expect(optionsAlerts({ NVDA: [...partial, today] as never }).filter((alert) => alert.type === "flow-spike")).toEqual([]);
+    const full = partial.map((row) => ({ ...row, callVolume: 300_000, putVolume: 300_000, netGex: 5e7 }));
+    expect(optionsAlerts({ NVDA: [...full, today] as never }).filter((alert) => alert.type === "flow-spike")).toHaveLength(1);
+  });
+});

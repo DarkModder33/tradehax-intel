@@ -189,8 +189,11 @@ export function optionsAlerts(series: Record<string, OptionsDay[]>): Alert[] {
       const puts = num(row.putVolume);
       return calls != null && puts != null && calls + puts > 0 ? calls + puts : null;
     };
-    const volume = total(today);
-    const prior = rows.slice(0, -1).slice(-20).map(total).filter((value): value is number => value != null && value > 0);
+    // Only full-chain sessions (net gamma computed) are comparable. Fallback captures hold a
+    // few thousand contracts and made normal days read as 100x spikes (Nov 30 retraction).
+    const full = (row: OptionsDay) => num(row.netGex) != null;
+    const volume = full(today) ? total(today) : null;
+    const prior = rows.slice(0, -1).filter(full).slice(-20).map(total).filter((value): value is number => value != null && value > 0);
     if (volume != null && prior.length >= ALERT_RULES.flowSpikeMinSessions && volume >= ALERT_RULES.flowSpikeMinContracts) {
       const ratio = volume / median(prior);
       if (ratio >= ALERT_RULES.flowSpikeRatio) {

@@ -388,7 +388,10 @@ function optionsStory(sym, rows, input) {
   const nextGex = fin(today.netGex);
   const flipped = prevGex != null && nextGex != null && Math.sign(prevGex) !== Math.sign(nextGex) && Math.abs(prevGex) >= DESK_RULES.gammaMinAbs && Math.abs(nextGex) >= DESK_RULES.gammaMinAbs;
   const total = (row) => (fin(row.callVolume) ?? 0) + (fin(row.putVolume) ?? 0);
-  const prior = rows.slice(0, -1).slice(-20).map(total).filter((value) => value > 0).sort((a, b) => a - b);
+  // Only full-chain sessions (net gamma computed) are comparable. Fallback captures hold a few
+  // contracts and made normal days read as 100x spikes (Nov 30 retraction).
+  const full = (row) => fin(row.netGex) != null;
+  const prior = full(today) ? rows.slice(0, -1).filter(full).slice(-20).map(total).filter((value) => value > 0).sort((a, b) => a - b) : [];
   const median = prior.length >= 5 ? prior[Math.floor(prior.length / 2)] : null;
   const ratio = median ? total(today) / median : null;
   const spike = ratio != null && ratio >= DESK_RULES.flowSpikeRatio && total(today) >= DESK_RULES.flowSpikeMinContracts;

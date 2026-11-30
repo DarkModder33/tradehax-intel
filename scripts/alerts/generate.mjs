@@ -112,7 +112,13 @@ export async function generate({ dataDir, base, now = new Date(), log = console.
   }
   const refused = fresh.filter((alert) => validateAlert(alert, now).length > 0);
   for (const alert of refused.slice(0, 10)) log(`alerts gate: refused ${alert.id}: ${validateAlert(alert, now).join("; ")}`);
-  const alerts = mergeAlerts(previous?.alerts ?? [], fresh, now);
+  // Daily options alerts are recomputed from the whole history on every run. One that this run
+  // no longer produces for the same session was wrong (Nov 30: partial-chain priors), so drop it.
+  const freshIds = new Set(fresh.map((alert) => alert.id));
+  const recomputed = new Set(["flow-spike", "gamma-flip"]);
+  const kept = (previous?.alerts ?? []).filter((alert) => !(recomputed.has(alert.type) && !freshIds.has(alert.id) && String(alert.id).endsWith(`|${today}`)));
+  if (kept.length !== (previous?.alerts ?? []).length) log(`alerts: dropped ${(previous?.alerts ?? []).length - kept.length} same-day options alert(s) this run no longer produces`);
+  const alerts = mergeAlerts(kept, fresh, now);
   const payload = {
     meta: { asOf: now.toISOString(), source: "TradeHax alert rules over EDGAR, FINRA, House Clerk, Nasdaq, Cboe and Alpaca data", rows: alerts.length, delay: "about 15 min for the tape, daily for filings", stale: false, unavailable: false },
     sources,
