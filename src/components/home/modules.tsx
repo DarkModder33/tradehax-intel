@@ -6,7 +6,7 @@ import { money } from "@/lib/alerts/feed";
 import { formatDigits } from "@/lib/format";
 import { workerConnected, workerUrl } from "@/lib/live/worker";
 import { datasetUrl } from "@/lib/sources/manifest";
-import { tickerPath } from "@/lib/ticker/route";
+import { bestTickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
 
 function ModuleHead({ title, href, link }: { title: string; href: string; link: string }) {
@@ -66,7 +66,7 @@ export function NetPremiumModule() {
           <ul className="grid gap-1.5">
             {rows.map((row) => (
               <li key={row.symbol} className="grid grid-cols-[3.5rem_minmax(0,1fr)_4.5rem] items-center gap-2 font-mono text-xs tabular-nums">
-                <Link href={tickerPath(row.symbol)} className="font-semibold hover:text-gold">{row.symbol}</Link>
+                <Link href={bestTickerPath(row.symbol)} className="font-semibold hover:text-gold">{row.symbol}</Link>
                 <span className="relative h-1.5 rounded-full bg-white/[0.04]">
                   <span className={cn("absolute inset-y-0 left-0 rounded-full", row.net >= 0 ? "bg-bullish/70" : "bg-bearish/70")} style={{ width: `${Math.max(4, (Math.abs(row.net) / max) * 100)}%` }} />
                 </span>

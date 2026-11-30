@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
+import { FloatingAi } from "@/components/floating-ai";
 import { RegisterSw } from "@/components/register-sw";
 import "./globals.css";
 
@@ -24,22 +25,22 @@ const newsreader = Newsreader({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://tradehaxai.tech"),
-  title: { default: "TradeHax Intel: free options flow, dark pool prints and market news", template: "%s · TradeHax Intel" },
+  title: { default: "TradeHax AI: free options flow, dark pool, gamma and insider intelligence", template: "%s · TradeHax AI" },
   description:
-    "Free options flow, dealer gamma, off-exchange prints, insider and Congress filings, and auto-written market news. Delayed public data, clearly labeled. Not investment advice.",
+    "Institutional market intelligence for retail traders: unusual options flow, dark-pool prints, dealer gamma levels, insider and Congress trades, and AI market analysis. Free. Delayed public data, clearly labeled. Not investment advice.",
   // "./" resolves to each route, so every page gets its own canonical URL.
   alternates: { canonical: "./" },
   manifest: "/manifest.webmanifest",
   openGraph: {
-    title: "TradeHax Intel",
-    description: "Delayed quotes, options flow, and a research desk. Not a recommendation.",
-    siteName: "TradeHax Intel",
+    title: "TradeHax AI",
+    description: "Institutional market intelligence for retail traders. Free options flow, gamma, dark pool and insider data.",
+    siteName: "TradeHax AI",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "TradeHax Intel",
-    description: "Delayed quotes, options flow, and a research desk. Not a recommendation.",
+    title: "TradeHax AI",
+    description: "Institutional market intelligence for retail traders. Free options flow, gamma, dark pool and insider data.",
   },
   ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim()
     ? { verification: { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION.trim() } }
@@ -50,17 +51,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} dark h-full antialiased`}
     >
       <body className="min-h-full pb-16 md:pb-0">
+        {/* Returning visitors (a saved watchlist) land on their desk instead of the marketing hero. Runs before paint, so no layout shift. */}
+        <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('tradehax.watchlist'))document.documentElement.dataset.returning='1'}catch(e){}" }} />
         <RegisterSw />
+        <FloatingAi />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebApplication",
-              name: "TradeHax Intel",
+              name: "TradeHax AI",
               applicationCategory: "FinanceApplication",
               operatingSystem: "Web",
               offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -68,13 +73,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             }),
           }}
         />
-        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() ? (
-          <script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT.trim()}`}
-            crossOrigin="anonymous"
-          />
-        ) : null}
         {children}
       </body>
     </html>

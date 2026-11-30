@@ -19,7 +19,7 @@ describe("page titles", () => {
       const match = source.match(/title:\s*"([^"]+)"/);
       if (match) return match[1];
       if (source.includes("generateMetadata")) return `generated:${path.relative(path.resolve("src/app"), file)}`;
-      return file.endsWith(`${path.sep}app${path.sep}page.tsx`) ? "TradeHax Intel" : "";
+      return file.endsWith(`${path.sep}app${path.sep}page.tsx`) ? "TradeHax AI" : "";
     });
     expect(titles.every(Boolean)).toBe(true);
     expect(new Set(titles).size).toBe(titles.length);

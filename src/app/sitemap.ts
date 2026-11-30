@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { NAV_HREFS } from "@/lib/nav/model";
 import { loadNews, storyHref } from "@/lib/news/load";
+import { TICKER_PAGES } from "@/lib/ticker/profile";
 
 export const dynamic = "force-static";
 
@@ -20,8 +21,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     hubs.add(`/news/type/${story.type}/`);
     for (const ticker of story.tickers) hubs.add(`/news/t/${ticker}/`);
   }
+  const tickers = TICKER_PAGES.map((symbol) => ({
+    url: `https://tradehaxai.tech/ticker/${symbol}/`,
+    lastModified: new Date(news.generatedAt),
+    changeFrequency: "daily" as const,
+  }));
   return [
     ...pages,
+    ...tickers,
     ...stories,
     ...[...hubs].map((href) => ({ url: `https://tradehaxai.tech${href}`, lastModified: new Date(news.generatedAt) })),
   ];

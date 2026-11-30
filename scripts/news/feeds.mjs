@@ -28,7 +28,7 @@ function rss(stories) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>TradeHax Intel news</title>
+    <title>TradeHax AI news</title>
     <link>${SITE}/news/</link>
     <description>Auto-generated market notes from stored files. Not investment advice.</description>
 ${items}
@@ -47,7 +47,7 @@ function atom(stories) {
   </entry>`).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>TradeHax Intel news</title>
+  <title>TradeHax AI news</title>
   <link href="${SITE}/news/"/>
   <updated>${new Date().toISOString()}</updated>
   <id>${SITE}/news/atom.xml</id>
@@ -61,7 +61,7 @@ function newsSitemap(stories, now) {
     <loc>${SITE}${storyPath(story)}</loc>
     <news:news>
       <news:publication>
-        <news:name>TradeHax Intel</news:name>
+        <news:name>TradeHax AI</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>${new Date(story.publishedAt).toISOString()}</news:publication_date>

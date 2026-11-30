@@ -2,7 +2,7 @@
 // Run with: node --experimental-strip-types scripts/alerts/generate.mjs
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { congressAlerts, earningsAlerts, flowAlerts, insiderAlerts, mergeAlerts, moverAlerts, optionsAlerts, shortAlerts, validateAlert } from "../../src/lib/alerts/feed.ts";
+import { congressAlerts, earningsAlerts, flowAlerts, offexAlerts, insiderAlerts, mergeAlerts, moverAlerts, optionsAlerts, shortAlerts, validateAlert } from "../../src/lib/alerts/feed.ts";
 import { DEFAULT_UNIVERSE } from "../../src/lib/live/universe.ts";
 
 async function readJson(file) {
@@ -105,6 +105,12 @@ export async function generate({ dataDir, base, now = new Date(), log = console.
       add("tape", flowAlerts(tape.prints ?? [], now));
     } catch (error) {
       log(`alerts: worker tape failed: ${error instanceof Error ? error.message : error}`);
+    }
+    try {
+      const offex = await getJson(`${base}/v1/offex?limit=2000`);
+      add("offex", offexAlerts(offex.prints ?? []));
+    } catch (error) {
+      log(`alerts: worker off-exchange prints failed: ${error instanceof Error ? error.message : error}`);
     }
     const cache = process.env.BARS_CACHE ? await readJson(process.env.BARS_CACHE) : null;
     const cached = cache ? closesFromCache(cache, [...DEFAULT_UNIVERSE], now) : [];

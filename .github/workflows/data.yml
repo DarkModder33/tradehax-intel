@@ -86,6 +86,11 @@ jobs:
           BARS_CACHE: /tmp/tradehax-bars.json
           WORKER_URL: ${{ vars.WORKER_URL || 'https://tradehax-intel-worker-bf2f623ce81a.herokuapp.com' }}
 
+      - name: Log Market Pulse and ratings
+        run: node --experimental-strip-types scripts/intel/log.mjs || echo "intel log failed"
+        env:
+          DATA_DIR: /tmp/tradehax-data/data
+
       - name: Post stories
         run: node scripts/social/seed-ledger.mjs && node scripts/social/post.mjs || echo "social post failed"
         env:

@@ -10,7 +10,7 @@ import { matchQuery, parseQuery } from "@/lib/datasets/query";
 import { datasetUrl } from "@/lib/sources/manifest";
 import { PRESET_SCREENS, SCREENER_FIELDS, suggestFields } from "@/lib/screener/fields";
 import { joinRows, toCsv, type ScreenerRow } from "@/lib/screener/join";
-import { tickerPath } from "@/lib/ticker/route";
+import { bestTickerPath } from "@/lib/ticker/route";
 
 const DEFAULT_COLUMNS = ["symbol", "name", "sector", "mcap", "price", "change", "rsi14", "ivr"];
 
@@ -154,7 +154,7 @@ export function ScreenerView() {
           <div className="flex h-10 items-center gap-3 px-2 text-xs">
             {columns.map((column) => (
               <span key={column} className="w-28 truncate">
-                {column === "symbol" && row.symbol ? <Link href={tickerPath(String(row.symbol))} className="font-mono underline-offset-2 hover:underline">{row.symbol}</Link> : formatCell(row[column])}
+                {column === "symbol" && row.symbol ? <Link href={bestTickerPath(String(row.symbol))} className="font-mono underline-offset-2 hover:underline">{row.symbol}</Link> : formatCell(row[column])}
               </span>
             ))}
           </div>

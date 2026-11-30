@@ -1,6 +1,6 @@
-# TradeHax Intel: Handoff Guide
+# TradeHax AI (formerly TradeHax Intel): Handoff Guide
 
-_Last updated Monday, November 23, 2026, 3:30 PM ET. Written for whoever picks this repo up next, whether another Grok Bot, a coding agent, or a human developer. Every statement here was checked against the code, `gh`, the Heroku API, or the live site on that date._
+_Last updated Monday, November 30, 2026, ET (launch build, see §8). Sections 1–7 were last fully re-checked on November 23, 2026, 3:30 PM ET. Written for whoever picks this repo up next, whether another Grok Bot, a coding agent, or a human developer. Every statement here was checked against the code, `gh`, the Heroku API, or the live site on that date._
 
 **Owner:** Mike (Michael O'Flaherty). GitHub `DarkModder33` (deploy repo) and `irishmikeflaherty` (Origin repo).
 **Goal:** a free competitor to Unusual Whales at https://tradehaxai.tech that publishes market stories automatically, ranks in search, and drives traffic through social. **Hard constraint: everything stays on free tiers.** Mike has the GitHub Student Developer Pack.
@@ -82,7 +82,9 @@ _Last updated Monday, November 23, 2026, 3:30 PM ET. Written for whoever picks t
 | `WORKER_URL` | `https://tradehax-intel-worker-bf2f623ce81a.herokuapp.com` |
 | `PAGES_BASE_PATH` | `''` (root domain) |
 | `SOCIAL_AUTOPOST` / `SOCIAL_DRYRUN` / `SOCIAL_CAP` | `1` / `0` / `8` |
-| `NEXT_PUBLIC_ADSENSE_CLIENT`, `NEXT_PUBLIC_ADSENSE_SLOT` | ❌ unset, so ad slots and `ads.txt` render nothing |
+| `NEXT_PUBLIC_ADSENSE_CLIENT`, `NEXT_PUBLIC_ADSENSE_SLOT` | ❌ unset, so ad slots, the AdSense script and `ads.txt` render nothing. How to enable: §8.3 |
+| `NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE`, `_MID`, `_END` | ❌ unset (optional per-placement slot ids; each falls back to `NEXT_PUBLIC_ADSENSE_SLOT`) |
+| `AI_URL` | `https://tradehax-ai.mike-flaherty.workers.dev` (the AI Analyst Worker, §8.4) |
 | `NEXT_PUBLIC_NEWSLETTER_URL` | ❌ unset, so there is no newsletter form |
 | `NEXT_PUBLIC_GSC_VERIFICATION` | ❌ unset, so there is no Search Console meta tag |
 
@@ -100,7 +102,7 @@ _Last updated Monday, November 23, 2026, 3:30 PM ET. Written for whoever picks t
 
 ### Box-only (the Grok Bot box, not the repo)
 
-- `HEROKU_API_KEY` is in the box shell environment and is used by `worker/deploy-heroku.sh`. Never echo it.
+- `HEROKU_API_KEY` was in the box shell environment on Nov 23 and is used by `worker/deploy-heroku.sh`. Never echo it. **On Nov 30 the box was replaced mid-session and the variable was no longer set**, so the worker redeploy in §8 is pending until Mike puts it back.
 - `/workspace/.tg/token` holds a copy of the Telegram bot token (mode 600). It was already pushed to GitHub secrets.
 - `gh` CLI (`/usr/local/bin/gh`) is logged in as DarkModder33 with `repo` and `workflow` scopes, through the device flow.
 - GitHub MCP (`user-GitHub-xai`) can dispatch workflows and read runs and logs, but it **cannot write secrets**. Use `gh secret set NAME -R DarkModder33/tradehax-intel < file`.
@@ -166,6 +168,55 @@ The ledger (`data/social-posted.json`) records the networks posted per story id.
 
 ---
 
+## 8. Launch build (Nov 30, 2026)
+
+Branch `feat/launch`, merged into `main` with a normal merge. Commits are GitHub-only and **need an Origin backport** (BUILD_LOG lists them in order).
+
+### 8.1 What is where
+
+| Feature | Code | Notes |
+|---|---|---|
+| Brand | `public/brand/*.svg`, `src/components/brand.tsx`, `scripts/news/og.mjs` | Guide: `docs/BRAND.md`. Share images are 1200×630 with the logo, generated in CI for every story (`public/news/og/*.png` is git-ignored except the seed images). |
+| Smart Money Score | `src/lib/alerts/smart-money.ts` | 6 rules, 100 points, checklist on each card. Off-exchange prints are listed, not scored. |
+| Alert filters | `src/components/alerts/feed.tsx` | All client-side, mirrored in the URL: `t, type, side, sector, cap, expiry, premium, score, sort`. |
+| Off-exchange alerts | `offexAlerts` in `src/lib/alerts/feed.ts`, fed by `/v1/offex` in `scripts/alerts/generate.mjs` | $100M+ for SPY/QQQ/IWM/DIA, $10M+ otherwise. Not posted to social. |
+| Market Pulse, ratings | `src/lib/intel/{pulse,rating,snapshot-core}.ts` | Computed at build time from the data branch (`TRADEHAX_DATA_DIR=data-branch/data` in deploy.yml). Formulas on `/about/methodology/`. |
+| Logged history | `scripts/intel/log.mjs` (data.yml step "Log Market Pulse and ratings") | Writes `data/intel-history.json` (one row per NY session, 400 days) and `data/ai-context.json` (the AI digest). Accuracy appears only after 30 directional calls resolve (`src/lib/intel/track.ts`). |
+| Ticker pages | `src/app/ticker/[symbol]/`, `src/lib/ticker/profile.ts` | Static for the 51 covered names, in the sitemap. Uncovered symbols still use `/t/?s=`. `bestTickerPath()` picks. |
+| Gamma | `src/components/options/gex-board.tsx`, `src/lib/options/hedge-sim.ts` | The simulator uses `profile` from `/v1/chain-summary` once the worker is redeployed; until then it offers to reprice the full chain in the browser. |
+| Search | `src/lib/search/route.ts` (tested) | Plain English → alert filters or pages, else the AI terminal. |
+| Retention | `/watchlist/`, `/journal/`, `/outlook/`, home My Desk | localStorage only (`tradehax.watchlist`, `tradehax.trade-journal`). Returning visitors skip the hero intro (`data-returning`, set before paint). |
+| AI Analyst | `/terminal/`, `src/lib/ai/client.ts`, `worker-ai/` | See 8.4. |
+
+### 8.2 Data honesty rules (keep these)
+
+- Flow-spike stories and alerts compare only full-chain sessions (`netGex != null`). The Nov 30 false spikes came from partial fallback captures (hotfix 1adebe7).
+- No accuracy or performance number is shown until it is computed from `intel-history.json`. Until then the site says "tracking since <date>".
+- Analyst rating changes are not shown: there is no free licensable source.
+- VIX is not redistributed; SPY 30-day IV stands in and is labeled.
+
+### 8.3 Turning on AdSense (news articles only)
+
+1. In AdSense, add the site `tradehaxai.tech` and create display units: one for in-article (fluid "In-article" format works best), one for mid-article and one for end-of-article, or a single responsive unit for all three.
+2. In GitHub → Settings → Secrets and variables → Actions → **Variables**, set `NEXT_PUBLIC_ADSENSE_CLIENT` to the `ca-pub-…` id and `NEXT_PUBLIC_ADSENSE_SLOT` to a slot id. Optionally set `NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE`, `NEXT_PUBLIC_ADSENSE_SLOT_MID`, `NEXT_PUBLIC_ADSENSE_SLOT_END`.
+3. Re-run Pages (`gh workflow run deploy.yml -R DarkModder33/tradehax-intel`). The build writes `/ads.txt` from the client id (`scripts/build/ads-txt.mjs`), and every article (old and new) gets three labeled "Advertisement" slots: after AI Takeaways, after the first section, and at the end. Never in alert or data tables.
+4. Consent: in AdSense → Privacy & messaging, publish the Google-certified consent message (GDPR/US states). The script itself only loads when a slot scrolls within 600 px of view (`src/components/monetization/lazy-ad.tsx`), and slot height is reserved only when ads are on.
+5. Unset the variable to turn everything off: no script, no boxes, no `ads.txt`.
+
+The `/news/` index keeps its single default slot; the affiliate block and newsletter stay env-driven as before.
+
+### 8.4 AI Analyst Worker `tradehax-ai`
+
+- URL `https://tradehax-ai.mike-flaherty.workers.dev` (`/health`, `POST /v1/chat {question, history?, ticker?}`). Code in `worker-ai/index.js`, tests `node worker-ai/test.mjs`. Deployed through the Cloudflare API on Nov 30; `npx wrangler deploy` from `worker-ai/` works too.
+- Model `@cf/meta/llama-3.1-8b-instruct-fp8-fast` (about 25 neurons per answer). Bindings: `AI`, `LIMITER` (rate limit 6 per minute per IP) and `USAGE` (KV `tradehax-ai-usage`, a daily counter capped at **300 answers per UTC day**, so usage stays inside the 10,000 free neurons on any plan: **$0**).
+- CORS and Origin are locked to `https://tradehaxai.tech` and `www`. Context is `https://tradehaxai.tech/data/ai-context.json`, cached 5 minutes. Over a limit, on a model error, or when the Worker is unreachable, the terminal returns a rules-based answer from the same digest and says so.
+
+### 8.5 Testing tools on the box
+
+`/workspace/tradehax-tools/`: `shots.mjs` (1280 + 390 screenshots, console errors, overflow; `CORS=1` emulates the production origin against a local server), `interact.mjs` (menus, simulator, terminal, search, journal, watchlist), `links.mjs` (internal link checker over `out/`), `localbuild.sh` (mirrors deploy.yml with data from `/tmp/d/data`).
+
+---
+
 ## 7. Pending and next tasks
 
 | # | Task | Blocked on |
@@ -183,5 +234,10 @@ The ledger (`data/social-posted.json`) records the networks posted per story id.
 | 10 | Backport the premium push (647d0dc, aca34c1, 1af13cd, 55364ee, 0b01476, f40a82c, 9a924bb, c3e47f9, and the docs commit) to Origin | Origin agent |
 | 11 | Senate trades: eFD needs the agreement cookie flow. Push alerts and 13F are deferred. | — |
 | 8 | Optional: `SEC_USER_AGENT` with a real contact, and rename the Telegram link to `tradehaxintel` | — |
+| 14 | Backport the launch commits (BUILD_LOG, Nov 30) to Origin | Origin agent |
+| 15 | Redeploy the Heroku worker so `/v1/chain-summary` carries `profile` (runbook §4) | `HEROKU_API_KEY` back on the box |
+| 16 | Delete the false Nov 30 flow-spike posts (12 stories, 10 alerts) on Telegram and Discord by message id | Mike's approval |
+| 17 | AdSense ids (§8.3) | Mike's AdSense account |
+| 18 | Discord invite link for `/community/` (only Telegram is listed) | Mike |
 
 Ideas past these: regime weights, meta-labeling, a nightly model fit, Senate filings, and Polymarket and crypto whale extras (spec P6).

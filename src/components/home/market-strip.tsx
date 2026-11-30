@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { workerConnected, workerUrl } from "@/lib/live/worker";
-import { tickerPath } from "@/lib/ticker/route";
+import { bestTickerPath } from "@/lib/ticker/route";
 import { formatChange, formatDigits } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
@@ -81,7 +81,7 @@ export function MarketStrip() {
   }, []);
 
   return (
-    <section aria-label="Market strip" className="-mx-4 overflow-x-auto px-4 md:mx-0 md:px-0">
+    <section aria-label="Market strip" className="-mx-4 min-w-0 overflow-x-auto px-4 md:mx-0 md:px-0">
       <div className="surface grid min-w-[720px] grid-cols-6 divide-x divide-white/[0.05] md:min-w-0">
         {STRIP_SYMBOLS.map(({ symbol, label }) => {
           const row = rows[symbol];
@@ -90,7 +90,7 @@ export function MarketStrip() {
           return (
             <Link
               key={symbol}
-              href={tickerPath(symbol)}
+              href={bestTickerPath(symbol)}
               className="flex items-center justify-between gap-2 px-3 py-2.5 transition-colors first:rounded-l-lg last:rounded-r-lg hover:bg-white/[0.02]"
             >
               <span className="min-w-0">

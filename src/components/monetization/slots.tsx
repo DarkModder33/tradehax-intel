@@ -1,18 +1,15 @@
-import { adsenseConfig, loadAffiliates, newsletterUrl, type AffiliateLink } from "@/lib/monetization/slots";
+import { loadAffiliates } from "@/lib/monetization/affiliates-server";
+import { newsletterUrl, type AffiliateLink } from "@/lib/monetization/slots";
+import { LazyAd } from "./lazy-ad";
 
-export function AdSlot() {
-  const ads = adsenseConfig();
-  if (!ads) return null;
-  return (
-    <ins
-      className="adsbygoogle"
-      style={{ display: "block" }}
-      data-ad-client={ads.client}
-      data-ad-slot={ads.slot}
-      data-ad-format="auto"
-      data-full-width-responsive="true"
-    />
-  );
+export { type AdPlacement } from "@/lib/monetization/slots";
+
+/**
+ * AdSense slot. Renders nothing (no box, no script) unless NEXT_PUBLIC_ADSENSE_CLIENT is a valid
+ * ca-pub id and a slot id is set. Never place it inside an alert feed or a data table.
+ */
+export function AdSlot({ placement = "default" }: { placement?: import("@/lib/monetization/slots").AdPlacement }) {
+  return <LazyAd placement={placement} />;
 }
 
 export function Newsletter() {

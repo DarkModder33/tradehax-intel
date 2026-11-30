@@ -1,6 +1,21 @@
+import { DEFAULT_UNIVERSE } from "@/lib/live/universe";
+
+const COVERED = new Set<string>(DEFAULT_UNIVERSE);
+
 /** Static export cannot have a real /t/NVDA/ path for every symbol. The shell reads ?s= or #NVDA. */
 export function tickerPath(symbol: string): string {
   return `/t/?s=${encodeURIComponent(symbol.toUpperCase())}`;
+}
+
+/** Static, indexable page for a covered ticker: /ticker/NVDA/. */
+export function staticTickerPath(symbol: string): string {
+  return `/ticker/${encodeURIComponent(symbol.toUpperCase())}/`;
+}
+
+/** The static page when the symbol is covered, otherwise the live /t/ shell. */
+export function bestTickerPath(symbol: string): string {
+  const upper = symbol.toUpperCase();
+  return COVERED.has(upper) ? staticTickerPath(upper) : tickerPath(upper);
 }
 
 export function chartPath(symbol: string, timeframe = "1d"): string {
