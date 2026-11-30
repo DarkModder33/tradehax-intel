@@ -46,3 +46,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Story share images are generated in CI from the live stories; only the seed images are tracked.
+public/news/og/*.png
