@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T22:00:47.357Z",
+    "asOf": "2026-11-30T22:48:07.709Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -60,6 +60,23 @@
       }
     },
     {
+      "id": "0002130214-26-000004:wk-form4_1796077626.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Gagne James  (CIK 0002130214)",
+        "Bark, Inc.  (CIK 0001819574)"
+      ],
+      "trade": {
+        "owner": "Gagne James",
+        "ticker": "BARK",
+        "code": "A",
+        "shares": 11709,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002130035-26-000013:primary_doc.xml",
       "filed": "2026-11-25",
       "names": [
@@ -72,6 +89,23 @@
         "code": "S",
         "shares": 2669.165,
         "price": 421.505,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002124256-26-000008:primary_doc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "BERHO CORONA LORENZO MANUEL  (CIK 0002124256)",
+        "Vesta Real Estate Corporation, S.A.B. de C.V.  (CIK 0001969373)"
+      ],
+      "trade": {
+        "owner": "BERHO CORONA LORENZO MANUEL",
+        "ticker": "VTMX",
+        "code": "S",
+        "shares": 5109,
+        "price": 3.53,
         "acquired": false,
         "form": "4"
       }
@@ -396,40 +430,6 @@
         "shares": 18091,
         "price": 11.064,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002024911-26-000009:wk-form4_1796071380.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "ENGELHARDT EVA ANETTE  (CIK 0002024911)",
-        "BIO-RAD LABORATORIES, INC.  (CIK 0000012208)"
-      ],
-      "trade": {
-        "owner": "ENGELHARDT EVA ANETTE",
-        "ticker": "BIO BIO.B",
-        "code": "S",
-        "shares": 667,
-        "price": 362.1501,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002020205-26-000010:wk-form4_1796074781.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Yap Shirley Shek Li  (CIK 0002020205)",
-        "Bowhead Specialty Holdings Inc.  (CIK 0002002473)"
-      ],
-      "trade": {
-        "owner": "Yap Shirley Shek Li",
-        "ticker": "BOW",
-        "code": "D",
-        "shares": 78467,
-        "price": 34,
-        "acquired": false,
         "form": "4"
       }
     }
