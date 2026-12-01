@@ -1088,5 +1088,271 @@
     "2026-11-25": 30,
     "2026-11-27": 4,
     "2026-11-30": 30
+  },
+  "retracted": {
+    "AAPL|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:19.991Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "103",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576936014805471263",
+        "outcome": "deleted"
+      }
+    },
+    "MSFT|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:21.016Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "104",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576936027032125441",
+        "outcome": "deleted"
+      }
+    },
+    "GLD|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:21.648Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "105",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576936029565358204",
+        "outcome": "deleted"
+      }
+    },
+    "GOOGL|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:22.230Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "106",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576936032115363951",
+        "outcome": "deleted"
+      }
+    },
+    "AMZN|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:22.775Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "107",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576936035303297075",
+        "outcome": "deleted"
+      }
+    },
+    "NVDA|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:23.335Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "108",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576936037471625247",
+        "outcome": "deleted"
+      }
+    },
+    "TLT|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:23.911Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "109",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576943315243372706",
+        "outcome": "deleted"
+      }
+    },
+    "META|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:24.516Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "110",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576958299813978223",
+        "outcome": "deleted"
+      }
+    },
+    "TSLA|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:25.094Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "111",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576958306705219587",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|NVDA|2026-11-30": {
+      "at": "2026-12-01T00:29:25.666Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "115",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576980903387725885",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|TSLA|2026-11-30": {
+      "at": "2026-12-01T00:29:26.268Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "116",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576980907691081762",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|AAPL|2026-11-30": {
+      "at": "2026-12-01T00:29:26.828Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "120",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576988610224464004",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|GOOGL|2026-11-30": {
+      "at": "2026-12-01T00:29:27.473Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "121",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576988612472344577",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|AMZN|2026-11-30": {
+      "at": "2026-12-01T00:29:28.073Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "124",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1576996175079280891",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|META|2026-11-30": {
+      "at": "2026-12-01T00:29:28.641Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "130",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577011285042659453",
+        "outcome": "deleted"
+      }
+    },
+    "SMH|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:29.202Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "133",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577018711410221188",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|SMH|2026-11-30": {
+      "at": "2026-12-01T00:29:29.802Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "134",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577018715629944926",
+        "outcome": "deleted"
+      }
+    },
+    "AMD|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:30.350Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "137",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577034069005304071",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|AMD|2026-11-30": {
+      "at": "2026-12-01T00:29:30.924Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "138",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577034073246011534",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|NFLX|2026-11-30": {
+      "at": "2026-12-01T00:29:31.566Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "139",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577034075099766849",
+        "outcome": "deleted"
+      }
+    },
+    "alert:flow-spike|TLT|2026-11-30": {
+      "at": "2026-12-01T00:29:32.104Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "143",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577041520081510614",
+        "outcome": "deleted"
+      }
+    },
+    "AVGO|flow|2026-11-30": {
+      "at": "2026-12-01T00:29:32.695Z",
+      "reason": "False Nov 30 flow spike (partial-chain comparison, fixed in 1adebe7)",
+      "telegram": {
+        "id": "146",
+        "outcome": "deleted"
+      },
+      "discord": {
+        "id": "1577049009476870296",
+        "outcome": "deleted"
+      }
+    }
   }
 }
