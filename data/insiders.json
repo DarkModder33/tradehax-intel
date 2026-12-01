@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T20:48:21.886Z",
+    "asOf": "2026-12-01T21:17:50.049Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -20,6 +20,23 @@
         "ticker": "KEQU",
         "code": "A",
         "shares": 5929,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002160756-26-000005:ownership.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Aguilar Carlos Francisco  (CIK 0002160756)",
+        "X-Energy, Inc.  (CIK 0002088896)"
+      ],
+      "trade": {
+        "owner": "Aguilar Carlos Francisco",
+        "ticker": "XE",
+        "code": "A",
+        "shares": 9074,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -77,6 +94,40 @@
       }
     },
     {
+      "id": "0002120044-26-000007:primary_doc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Metz Mauricio  (CIK 0002120044)",
+        "GERDAU S.A.  (CIK 0001073404)"
+      ],
+      "trade": {
+        "owner": "Metz Mauricio",
+        "ticker": "GGB",
+        "code": "S",
+        "shares": 1000,
+        "price": 4.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115341-26-000014:form4-12012026_041206.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "McCallion Kevin J.  (CIK 0002115341)",
+        "908 Devices Inc.  (CIK 0001555279)"
+      ],
+      "trade": {
+        "owner": "McCallion Kevin J.",
+        "ticker": "MASS",
+        "code": "M",
+        "shares": 7500,
+        "price": 1.98,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002109337-26-000022:primary_doc.xml",
       "filed": "2026-11-27",
       "names": [
@@ -89,6 +140,23 @@
         "code": "P",
         "shares": 551,
         "price": 2.2362,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002093121-26-000012:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Denier Anthony Michael  (CIK 0002093121)",
+        "Webull Corp  (CIK 0001866364)"
+      ],
+      "trade": {
+        "owner": "Denier Anthony Michael",
+        "ticker": "BULL",
+        "code": "P",
+        "shares": 820,
+        "price": 4.0944,
         "acquired": true,
         "form": "4"
       }
@@ -128,6 +196,57 @@
       }
     },
     {
+      "id": "0002043411-26-000022:form4-12012026_041203.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Cioffi Christiana Marie  (CIK 0002043411)",
+        "FENNEC PHARMACEUTICALS INC.  (CIK 0001211583)"
+      ],
+      "trade": {
+        "owner": "Cioffi Christiana Marie",
+        "ticker": "FENC",
+        "code": "A",
+        "shares": 156,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002043395-26-000020:form4-12012026_041209.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Sayad Pierre Sargis  (CIK 0002043395)",
+        "FENNEC PHARMACEUTICALS INC.  (CIK 0001211583)"
+      ],
+      "trade": {
+        "owner": "Sayad Pierre Sargis",
+        "ticker": "FENC",
+        "code": "A",
+        "shares": 168,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002043317-26-000020:form4-12012026_041206.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Evans Terry L  (CIK 0002043317)",
+        "FENNEC PHARMACEUTICALS INC.  (CIK 0001211583)"
+      ],
+      "trade": {
+        "owner": "Evans Terry L",
+        "ticker": "FENC",
+        "code": "A",
+        "shares": 168,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002000358-26-000029:wk-form4_1796129246.xml",
       "filed": "2026-11-30",
       "names": [
@@ -141,6 +260,23 @@
         "shares": 1378,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001977249-26-000152:form4.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "CONGDON JOHN R JR  (CIK 0001067869)",
+        "OLD DOMINION FREIGHT LINE, INC.  (CIK 0000878927)"
+      ],
+      "trade": {
+        "owner": "CONGDON JOHN R JR",
+        "ticker": "ODFL",
+        "code": "G",
+        "shares": 11350,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -247,189 +383,53 @@
       }
     },
     {
-      "id": "0001909068-26-000028:wk-form4_1796129443.xml",
-      "filed": "2026-11-30",
+      "id": "0001930489-26-000008:wk-form4_1796159164.xml",
+      "filed": "2026-11-28",
       "names": [
-        "McClintock William  (CIK 0001909068)",
-        "T Stamp Inc  (CIK 0001718939)"
+        "Saak Aaron W  (CIK 0001930489)",
+        "Crane NXT, Co.  (CIK 0000025445)"
       ],
       "trade": {
-        "owner": "McClintock William",
-        "ticker": "IDAI",
-        "code": "A",
-        "shares": 52,
+        "owner": "Saak Aaron W",
+        "ticker": "CXT",
+        "code": "M",
+        "shares": 13919,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001829126-26-012977:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Ito Kiyotaka  (CIK 0002107081)",
-        "LEIFRAS Co., Ltd.  (CIK 0002030277)"
-      ],
-      "trade": {
-        "owner": "Ito Kiyotaka",
-        "ticker": "LFS",
-        "code": "S",
-        "shares": 4723000,
-        "price": 2.18,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001773399-26-000009:primary_doc.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Cassabaum Michelle R  (CIK 0001773399)",
-        "AMES NATIONAL CORP  (CIK 0001132651)"
-      ],
-      "trade": {
-        "owner": "Cassabaum Michelle R",
-        "ticker": "ATLO",
-        "code": "P",
-        "shares": 195,
-        "price": 32.255,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001739774-26-000004:primary_doc.xml",
+      "id": "0001926254-26-000022:form4-12012026_041211.xml",
       "filed": "2026-11-30",
       "names": [
-        "Jezewski Michael L  (CIK 0001739774)",
-        "FIRST KEYSTONE CORP  (CIK 0000737875)"
+        "Hackman Jeffrey S.  (CIK 0001926254)",
+        "FENNEC PHARMACEUTICALS INC.  (CIK 0001211583)"
       ],
       "trade": {
-        "owner": "Jezewski Michael L",
-        "ticker": "FKYS",
-        "code": "P",
-        "shares": 909,
-        "price": 19,
+        "owner": "Hackman Jeffrey S.",
+        "ticker": "FENC",
+        "code": "A",
+        "shares": 1159,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001729897-26-000061:wk-form4_1796155935.xml",
+      "id": "0001910388-26-000018:wk-form4_1796159003.xml",
       "filed": "2026-11-27",
       "names": [
-        "Kemly Thomas J.  (CIK 0001729897)",
-        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+        "LESLIE ERICKA T  (CIK 0001910388)",
+        "GOLDMAN SACHS GROUP INC  (CIK 0000886982)"
       ],
       "trade": {
-        "owner": "Kemly Thomas J.",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 169.4972,
-        "price": 10.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001729859-26-000064:wk-form4_1796155952.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Klimowich John  (CIK 0001729859)",
-        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
-      ],
-      "trade": {
-        "owner": "Klimowich John",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 62.4653,
-        "price": 10.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001683168-26-009197:ownership.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Enlow-Novitsky Heather  (CIK 0002012837)",
-        "LendingTree, Inc.  (CIK 0001434621)"
-      ],
-      "trade": {
-        "owner": "Enlow-Novitsky Heather",
-        "ticker": "TREE",
+        "owner": "LESLIE ERICKA T",
+        "ticker": "GS",
         "code": "S",
-        "shares": 1028,
-        "price": 37.56,
+        "shares": 279,
+        "price": 812.28,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001673358-26-000171:form4.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "DIMITRIEF ALEXANDER  (CIK 0001614732)",
-        "Yum China Holdings, Inc.  (CIK 0001673358)"
-      ],
-      "trade": {
-        "owner": "DIMITRIEF ALEXANDER",
-        "ticker": "YUMC",
-        "code": "P",
-        "shares": 2500,
-        "price": 53.065,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076420:wk-form4_1796153401.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Velez Cadavid Jose Alberto  (CIK 0002115819)",
-        "Arcos Dorados Holdings Inc.  (CIK 0001508478)"
-      ],
-      "trade": {
-        "owner": "Velez Cadavid Jose Alberto",
-        "ticker": "ARCO",
-        "code": "S",
-        "shares": 4677,
-        "price": 7.09,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076366:wk-form4_1796141466.xml",
-      "filed": "2026-11-29",
-      "names": [
-        "Bottarini Joan  (CIK 0001755832)",
-        "GENERAL MILLS INC  (CIK 0000040704)"
-      ],
-      "trade": {
-        "owner": "Bottarini Joan",
-        "ticker": "GIS",
-        "code": "A",
-        "shares": 737,
-        "price": 35.59,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076365:wk-form4_1796141461.xml",
-      "filed": "2026-11-29",
-      "names": [
-        "Uribe Jorge A.  (CIK 0001646912)",
-        "GENERAL MILLS INC  (CIK 0000040704)"
-      ],
-      "trade": {
-        "owner": "Uribe Jorge A.",
-        "ticker": "GIS",
-        "code": "A",
-        "shares": 842,
-        "price": 35.59,
-        "acquired": true,
         "form": "4"
       }
     }
