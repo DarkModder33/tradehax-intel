@@ -199,9 +199,19 @@ async function quoteFor(symbol, ctx) {
       errors.push(String(error?.message ?? error));
     }
   }
-  if (!quote) return { symbol, error: errors.join("; ") };
+  const lastGood = new Request(`https://quote.cache/last/${symbol}`);
+  if (!quote) {
+    // Both sources failed: serve the last good quote (up to 15 min old), flagged stale.
+    const old = await cache.match(lastGood);
+    if (old) return { ...(await old.json()), stale: true, error: undefined };
+    return { symbol, error: errors.join("; ") };
+  }
   const out = { symbol, ...quote, fetchedAt: new Date().toISOString() };
-  ctx.waitUntil(cache.put(key, new Response(JSON.stringify(out), { headers: { "Cache-Control": `public, max-age=${TTL}` } })));
+  const body = JSON.stringify(out);
+  ctx.waitUntil(Promise.all([
+    cache.put(key, new Response(body, { headers: { "Cache-Control": `public, max-age=${TTL}` } })),
+    cache.put(lastGood, new Response(body, { headers: { "Cache-Control": "public, max-age=900" } })),
+  ]));
   return out;
 }
 
@@ -211,7 +221,22 @@ export default {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(origin) });
     if (request.method !== "GET") return json({ error: "method" }, 405, origin, 0);
-    if (url.pathname === "/health" || url.pathname === "/") return json({ ok: true, session: sessionAt(new Date()), asOf: new Date().toISOString() }, 200, origin, 0);
+    if (url.pathname === "/health" || url.pathname === "/") {
+      const body = { ok: true, session: sessionAt(new Date()), asOf: new Date().toISOString() };
+      // ?probe=1 checks both upstream sources live (uncached).
+      if (url.searchParams.get("probe")) {
+        body.sources = {};
+        for (const [name, source] of [["nasdaq", fromNasdaq], ["yahoo", fromYahoo]]) {
+          try {
+            const q = await source("AAPL");
+            body.sources[name] = { ok: true, price: q.ext?.price ?? q.regularClose };
+          } catch (error) {
+            body.sources[name] = { ok: false, error: String(error?.message ?? error) };
+          }
+        }
+      }
+      return json(body, 200, origin, 0);
+    }
     if (url.pathname !== "/v1/quote") return json({ error: "not found" }, 404, origin, 60);
     const wanted = [...new Set((url.searchParams.get("symbols") ?? "").toUpperCase().split(",").map((s) => s.trim().replace("BRK.B", "BRKB")).filter((s) => UNIVERSE.includes(s)))].slice(0, MAX_SYMBOLS);
     if (!wanted.length) return json({ error: "symbols must be covered tickers" }, 400, origin, 60);

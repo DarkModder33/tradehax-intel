@@ -21,6 +21,8 @@ export interface LiveQuote {
   /** Latest pre-market or after-hours trade, with its change vs the regular close. */
   ext: { price: number; time: string | null; change: number | null; changePct: number | null } | null;
   fetchedAt: string;
+  /** Both sources failed and this is the last good quote (up to 15 min old). */
+  stale?: boolean;
   error?: string;
 }
 

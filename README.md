@@ -135,6 +135,7 @@ flowchart LR
 | Flow worker | `worker/` (Heroku, Basic dyno) | Polls Cboe and Alpaca, keeps live state in memory, serves CORS-locked JSON |
 | `tradehax-cron` | `worker-cron/` | Cloudflare cron at :17/:47 that dispatches `data.yml` when GitHub's schedule misses |
 | `tradehax-ai` | `worker-ai/` | AI Analyst on Workers AI (Llama 3.3 70B for the first 60 answers a day, then 3.1 8B; 300 answers/day; 6/min per IP) |
+| `tradehax-quote` | `worker-quote/` | Live quotes with pre-market (4:00–9:30 ET) and after-hours (16:00–20:00 ET) prices for ticker headlines, `/tickers/` and watch cards. Keyless Nasdaq real-time with a Yahoo fallback, 20 s edge cache, CORS to the site, covered tickers only |
 | `tradehax-api` | `worker-api/` | Accounts, Pro entitlements, Stripe Checkout, webhooks and portal; D1 `tradehax-accounts` |
 
 ### Code map
@@ -154,6 +155,7 @@ worker/                   Heroku flow worker
 worker-ai/                tradehax-ai Worker (+ test.mjs)
 worker-api/               tradehax-api Worker, schema.sql, tests, Stripe setup and deploy scripts
 worker-cron/              tradehax-cron Worker
+worker-quote/             tradehax-quote Worker (live quotes, extended hours)
 content/                  seed news, affiliates.json
 public/                   CNAME, brand/, seed data, icons, manifest, sw.js
 docs/                     HANDOFF.md, BUILD_LOG.md, BRAND.md
@@ -256,6 +258,7 @@ node scripts/build/budget.mjs                               # first-load JS budg
 | Retract posts | `gh workflow run retract-posts.yml -R DarkModder33/tradehax-intel -f keys=<ledger keys>` (dry run by default) |
 | Heroku worker | `(cd worker && npm i esbuild --no-save) && HEROKU_API_KEY=… bash worker/deploy-heroku.sh tradehax-intel-worker` |
 | `tradehax-api` + `tradehax-ai` | `node worker-api/scripts/deploy-payload.mjs /workspace/tradehax-deploy/deploy.js`, then run it through the Cloudflare API (`execute`); or `npx wrangler deploy` in `worker-api/` and `worker-ai/`. Secrets are preserved |
+| `tradehax-quote` | `node worker-quote/deploy-payload.mjs /workspace/tradehax-deploy/deploy-quote.js`, then run it through `execute`; or `npx wrangler deploy` in `worker-quote/`. No secrets |
 | D1 schema | `npx wrangler d1 execute tradehax-accounts --remote --file worker-api/src/schema.sql` (idempotent) |
 | `tradehax-cron` | `npx wrangler deploy` in `worker-cron/` |
 

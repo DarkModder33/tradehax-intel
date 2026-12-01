@@ -74,7 +74,7 @@ export function LiveQuoteHeadline({ symbol, fallback }: { symbol: string; fallba
             {view.extNote.time ? ` (${etTime(view.extNote.time)})` : ""}
           </span>
         ) : null}
-        {failed ? <span className="text-gold">· Refresh failed, showing the last live quote</span> : null}
+        {failed || quote?.stale ? <span className="text-gold">· Delayed: live source unavailable, showing the last good quote (fetched {etTime(quote?.fetchedAt)})</span> : null}
       </p>
       {fallback.price != null && Math.abs(fallback.price - view.price) >= 0.01 ? (
         <p className="text-[11px] text-muted-foreground">Rating and commentary below use ${formatDigits(fallback.price, 2)} from the {fallback.asOf} data run.</p>

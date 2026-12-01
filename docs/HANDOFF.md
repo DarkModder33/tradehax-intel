@@ -112,6 +112,7 @@ Two are set (the AdSense ids); every other workflow default applies:
 | | bindings `DB` (D1 `tradehax-accounts`), `LIMITER` | ✅ |
 | `tradehax-ai` | `SESSION_SECRET`; bindings `AI`, `LIMITER`, `USAGE` (KV), `DB` | ✅ |
 | `tradehax-cron` | `GH_TOKEN` | ✅ |
+| `tradehax-quote` | none (keyless Nasdaq + Yahoo, 20 s edge cache, CORS to the site, covered tickers only) | ✅ live quotes incl. pre-market/after-hours for ticker headlines, `/tickers/`, watch cards. Deploy: `node worker-quote/deploy-payload.mjs /workspace/tradehax-deploy/deploy-quote.js` → Cloudflare MCP `execute` with `code: "$file:…"`. Health: `/health?probe=1`. Tests: `node worker-quote/test.mjs`. Site override: `NEXT_PUBLIC_QUOTE_URL` (`off` = static prices only) |
 
 ### Box-only (the Grok Bot box, not the repo)
 
