@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T20:18:43.064Z",
+    "asOf": "2026-12-01T20:48:21.886Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,40 @@
         "code": "P",
         "shares": 551,
         "price": 2.2362,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002058080-26-000014:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Tarvin Landon C  (CIK 0002058080)",
+        "UFP INDUSTRIES INC  (CIK 0000912767)"
+      ],
+      "trade": {
+        "owner": "Tarvin Landon C",
+        "ticker": "UFPI",
+        "code": "A",
+        "shares": 14,
+        "price": 83.88,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002058079-26-000014:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Guerre Robert Paul  (CIK 0002058079)",
+        "UFP INDUSTRIES INC  (CIK 0000912767)"
+      ],
+      "trade": {
+        "owner": "Guerre Robert Paul",
+        "ticker": "UFPI",
+        "code": "A",
+        "shares": 17,
+        "price": 83.88,
         "acquired": true,
         "form": "4"
       }
@@ -264,6 +298,23 @@
       }
     },
     {
+      "id": "0001739774-26-000004:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Jezewski Michael L  (CIK 0001739774)",
+        "FIRST KEYSTONE CORP  (CIK 0000737875)"
+      ],
+      "trade": {
+        "owner": "Jezewski Michael L",
+        "ticker": "FKYS",
+        "code": "P",
+        "shares": 909,
+        "price": 19,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001729897-26-000061:wk-form4_1796155935.xml",
       "filed": "2026-11-27",
       "names": [
@@ -378,57 +429,6 @@
         "code": "A",
         "shares": 842,
         "price": 35.59,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076364:wk-form4_1796141454.xml",
-      "filed": "2026-11-29",
-      "names": [
-        "HENRY MARIA  (CIK 0001241808)",
-        "GENERAL MILLS INC  (CIK 0000040704)"
-      ],
-      "trade": {
-        "owner": "HENRY MARIA",
-        "ticker": "GIS",
-        "code": "A",
-        "shares": 948,
-        "price": 35.59,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076356:wk-form4_1796135589.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Cook Cody  (CIK 0002049872)",
-        "ERIE INDEMNITY CO  (CIK 0000922621)"
-      ],
-      "trade": {
-        "owner": "Cook Cody",
-        "ticker": "ERIE",
-        "code": "J",
-        "shares": 3.649,
-        "price": 277.37,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076349:wk-form4_1796131560.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Tomkiel Melissa M.  (CIK 0001859484)",
-        "Strata Critical Medical, Inc.  (CIK 0001779128)"
-      ],
-      "trade": {
-        "owner": "Tomkiel Melissa M.",
-        "ticker": "SRTA",
-        "code": "P",
-        "shares": 5250,
-        "price": 4.705,
         "acquired": true,
         "form": "4"
       }
