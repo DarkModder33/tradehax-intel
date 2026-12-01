@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-01T16:50:20.845Z",
+    "asOf": "2026-12-01T17:19:41.973Z",
     "source": "Nasdaq calendars",
-    "rows": 66,
+    "rows": 67,
     "delay": "daily",
     "unavailable": false
   },
@@ -344,6 +344,19 @@
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "3"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-01",
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.10",
+      "time": "time-not-supplied",
+      "symbol": "PSHG",
+      "name": "Performance Shipping Inc.",
+      "marketCap": "$22,625,254",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
     },
     {
       "kind": "economic",
@@ -788,15 +801,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-01T16:50:20.845Z",
+      "asOf": "2026-12-01T17:19:41.973Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 26,
+      "rows": 27,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-01T16:50:20.875Z",
+      "asOf": "2026-12-01T17:19:42.036Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
