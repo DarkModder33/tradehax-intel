@@ -1,0 +1,6 @@
+# tradehax-quote: live quotes with pre-market/after-hours. Deployed through the Cloudflare API
+# (node worker-quote/deploy-payload.mjs, then the Cloudflare MCP execute tool); `wrangler deploy` works too.
+name = "tradehax-quote"
+main = "index.js"
+compatibility_date = "2026-11-30"
+workers_dev = true

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Plus, X } from "lucide-react";
 import { AlertsStrip } from "@/components/alerts/feed";
+import { useLiveQuotes } from "@/components/live/use-live-quotes";
+import { quoteView } from "@/lib/live/quote";
 import { useWatchlist } from "@/components/use-watchlist";
 import { bestTickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
@@ -26,6 +28,10 @@ function tone(label: string) {
 }
 
 export function WatchCard({ row, onRemove }: { row: BoardRow; onRemove?: () => void }) {
+  const { session, quotes } = useLiveQuotes([row.symbol]);
+  const live = quotes[row.symbol] && session ? quoteView(quotes[row.symbol], session) : null;
+  const price = live?.price ?? row.price;
+  const change = live ? live.changePct : row.change;
   return (
     <div className="surface relative p-4">
       {onRemove ? (
@@ -39,8 +45,9 @@ export function WatchCard({ row, onRemove }: { row: BoardRow; onRemove?: () => v
           <span className="truncate text-[11px] text-muted-foreground">{row.name}</span>
         </div>
         <div className="mt-1 flex items-baseline gap-2 font-mono tabular-nums">
-          <span className="text-lg">{row.price != null ? formatDigits(row.price, 2) : "—"}</span>
-          {row.change != null ? <span className={cn("text-xs", row.change >= 0 ? "text-bullish" : "text-bearish")}>{row.change >= 0 ? "+" : ""}{formatDigits(row.change, 2)}%</span> : null}
+          <span className="text-lg">{price != null ? formatDigits(price, 2) : "—"}</span>
+          {change != null ? <span className={cn("text-xs", change >= 0 ? "text-bullish" : "text-bearish")}>{change >= 0 ? "+" : ""}{formatDigits(change, 2)}%</span> : null}
+          <span className="text-[10px] text-muted-foreground">{live ? (live.session === "pre" || live.session === "post") && live.close ? live.label : live.session === "regular" ? "Live" : live.label : "Delayed"}</span>
         </div>
         <div className={cn("mt-2 text-[12px] font-semibold", tone(row.label))}>
           {row.rating != null ? `${formatDigits(row.rating, 1)}/10 ${row.label}` : "Not rated"}

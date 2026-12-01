@@ -7,6 +7,7 @@ import { etStamp } from "@/components/intel/trust-strip";
 import { ModuleFrame } from "@/components/module-frame";
 import { NewsList } from "@/components/news/list";
 import { GexBoard } from "@/components/options/gex-board";
+import { LiveChange, LiveQuoteHeadline } from "@/components/ticker/live-quote";
 import { PriceChart } from "@/components/ticker/price-chart";
 import { WatchToggle } from "@/components/ticker/watch-toggle";
 import { TICKER_PAGES, tickerDescription, tickerProfile } from "@/lib/ticker/profile";
@@ -69,8 +70,10 @@ export default async function Page({ params }: { params: Promise<{ symbol: strin
   const p = tickerProfile(symbol);
   const t = p.technicals;
   const lastFull = [...p.options].reverse().find((day) => day.netGex != null) ?? null;
-  const change = p.info?.change ?? null;
-  const price = change != null ? p.info?.quotePrice ?? p.info?.price : p.info?.price;
+  // The data-run price: the same spot the rating, commentary and technicals use. The headline
+  // replaces it with a live quote (pre-market, regular, after-hours) once the browser loads it.
+  const price = p.info?.price ?? p.info?.quotePrice ?? null;
+  const runStamp = etStamp(p.asOf);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -84,11 +87,7 @@ export default async function Page({ params }: { params: Promise<{ symbol: strin
     <ModuleFrame title={`${symbol} · ${p.info?.name ?? symbol}`} lede={`${p.info?.sector ?? "Covered ticker"}${p.info?.industry ? ` · ${p.info.industry}` : ""}${p.info?.mcap ? ` · ${usd(p.info.mcap)} market cap` : ""}. Data as of ${etStamp(p.asOf)}.`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-        {price != null ? (
-          <p className="font-mono text-[28px] font-bold tabular-nums md:text-[32px]">
-            ${price.toFixed(2)} <span className={cn("text-[16px]", (change ?? 0) >= 0 ? "text-bullish" : "text-bearish")}>{pct(change, 2)}</span>
-          </p>
-        ) : null}
+        <LiveQuoteHeadline symbol={symbol} fallback={{ price, lastSessionPct: p.info?.change ?? null, asOf: runStamp }} />
         {p.rating ? <RatingBadge rating={p.rating} size="lg" /> : <span className="pill">Not rated: fewer than 3 factors have data</span>}
         <WatchToggle symbol={symbol} />
         <Link href={`/terminal/?q=${encodeURIComponent(`What is going on with ${symbol}?`)}`} className="btn-ghost h-9 px-3 text-[13px]">Ask AI about {symbol}</Link>
@@ -102,7 +101,7 @@ export default async function Page({ params }: { params: Promise<{ symbol: strin
       <div className="grid gap-4 lg:grid-cols-[1.6fr_1fr]">
         <PriceChart symbol={symbol} />
         <div id="rating" className="scroll-mt-20">
-          {p.rating ? <Takeaways rating={p.rating} title={`AI Takeaways: ${symbol}`} context="Six-factor rating from the latest data run. Rules-based, not a forecast." /> : (
+          {p.rating ? <Takeaways rating={p.rating} title={`AI Takeaways: ${symbol}`} context={`Six-factor rating from the ${runStamp} data run; prices in the reasons are from that run. Rules-based, not a forecast.`} /> : (
             <div className="surface p-4 text-[13px] text-muted-foreground">Not enough factors had data to rate {symbol} this run. <Link className="underline" href="/about/methodology/#rating">How ratings work</Link></div>
           )}
         </div>
@@ -243,7 +242,7 @@ export default async function Page({ params }: { params: Promise<{ symbol: strin
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
             {p.similar.map((row) => (
               <Link key={row.symbol} href={`/ticker/${row.symbol}/`} className="rounded-lg bg-white/[0.03] px-3 py-2 hover:bg-white/[0.06]">
-                <p className="flex items-baseline justify-between gap-2 font-mono text-[13px] font-semibold">{row.symbol}<span className={cn("text-[11px]", (row.change ?? 0) >= 0 ? "text-bullish" : "text-bearish")}>{pct(row.change)}</span></p>
+                <p className="flex items-baseline justify-between gap-2 font-mono text-[13px] font-semibold">{row.symbol}<LiveChange symbol={row.symbol} fallback={row.change} className="text-[11px]" /></p>
                 <p className="truncate text-[11px] text-muted-foreground">{row.name}</p>
                 <p className="mt-1 text-[11px]">{row.rating != null ? `${row.rating.toFixed(1)}/10 · ${row.label}` : "Not rated"}</p>
               </Link>

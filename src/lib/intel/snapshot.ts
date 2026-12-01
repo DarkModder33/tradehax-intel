@@ -40,7 +40,7 @@ export function boardRows(): Record<string, BoardRowData> {
     const prev = days.at(-2);
     const change = row?.change ?? (last?.spot && prev?.spot ? ((last.spot - prev.spot) / prev.spot) * 100 : null);
     const top = [...rating.bullish, ...rating.bearish].sort((a, b) => Math.abs(b.value * b.weight) - Math.abs(a.value * a.weight))[0];
-    out[symbol] = { symbol, name: row?.name ?? symbol, price: row?.change != null ? row.quotePrice : row?.price ?? null, change: change != null ? Math.round(change * 100) / 100 : null, rating: rating.rating, label: rating.label, reason: top?.reason ?? null };
+    out[symbol] = { symbol, name: row?.name ?? symbol, price: row?.price ?? row?.quotePrice ?? null, change: change != null ? Math.round(change * 100) / 100 : null, rating: rating.rating, label: rating.label, reason: top?.reason ?? null };
   }
   return out;
 }
