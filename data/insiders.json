@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T12:17:51.859Z",
+    "asOf": "2026-12-01T12:47:46.945Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -123,6 +123,23 @@
         "code": "M",
         "shares": 38000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-482920:ownership.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Victorio-Aquino Marilyn Azaula  (CIK 0002118721)",
+        "PLDT Inc.  (CIK 0000078150)"
+      ],
+      "trade": {
+        "owner": "Victorio-Aquino Marilyn Azaula",
+        "ticker": "PHI",
+        "code": "S",
+        "shares": 200,
+        "price": 14.77,
         "acquired": true,
         "form": "4"
       }
@@ -413,23 +430,6 @@
         "shares": 500000,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002124256-26-000008:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "BERHO CORONA LORENZO MANUEL  (CIK 0002124256)",
-        "Vesta Real Estate Corporation, S.A.B. de C.V.  (CIK 0001969373)"
-      ],
-      "trade": {
-        "owner": "BERHO CORONA LORENZO MANUEL",
-        "ticker": "VTMX",
-        "code": "S",
-        "shares": 5109,
-        "price": 3.53,
-        "acquired": false,
         "form": "4"
       }
     }
