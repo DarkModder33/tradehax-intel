@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T13:18:25.172Z",
+    "asOf": "2026-12-01T13:48:15.920Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,57 @@
         "code": "P",
         "shares": 2500,
         "price": 53.065,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076349:wk-form4_1796131560.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Tomkiel Melissa M.  (CIK 0001859484)",
+        "Strata Critical Medical, Inc.  (CIK 0001779128)"
+      ],
+      "trade": {
+        "owner": "Tomkiel Melissa M.",
+        "ticker": "SRTA",
+        "code": "P",
+        "shares": 5250,
+        "price": 4.705,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076348:wk-form4_1796131543.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Heyburn William A.  (CIK 0001859732)",
+        "Strata Critical Medical, Inc.  (CIK 0001779128)"
+      ],
+      "trade": {
+        "owner": "Heyburn William A.",
+        "ticker": "SRTA",
+        "code": "P",
+        "shares": 20879,
+        "price": 4.7893,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076347:wk-form4_1796131531.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "LAUCK ANDREW  (CIK 0001970526)",
+        "Strata Critical Medical, Inc.  (CIK 0001779128)"
+      ],
+      "trade": {
+        "owner": "LAUCK ANDREW",
+        "ticker": "SRTA",
+        "code": "P",
+        "shares": 5000,
+        "price": 4.77,
         "acquired": true,
         "form": "4"
       }
@@ -196,6 +247,23 @@
       }
     },
     {
+      "id": "0001213900-26-125211:marketforms-74460.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "AMIT RAM  (CIK 0001980382)",
+        "RADCOM LTD  (CIK 0001016838)"
+      ],
+      "trade": {
+        "owner": "AMIT RAM",
+        "ticker": "RDCM",
+        "code": "S",
+        "shares": 6000,
+        "price": 11.3,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-482920:ownership.xml",
       "filed": "2026-11-27",
       "names": [
@@ -243,6 +311,40 @@
         "shares": 20,
         "price": 0.3075,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133110:tm2630989-1_4seq1.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Crespo Jose Luis  (CIK 0001893770)",
+        "PLUG POWER INC  (CIK 0001093691)"
+      ],
+      "trade": {
+        "owner": "Crespo Jose Luis",
+        "ticker": "PLUG",
+        "code": "P",
+        "shares": 100000,
+        "price": 1.085,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133106:tm2628499-15_4seq1.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
+        "AFLAC INC  (CIK 0000004977)"
+      ],
+      "trade": {
+        "owner": "Japan Post Holdings Co., Ltd.",
+        "ticker": "AFL",
+        "code": "S",
+        "shares": 10415,
+        "price": 127.47,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -328,108 +430,6 @@
         "shares": 5000000,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-132998:tm2630979-1_4seq1.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Wu Junhua  (CIK 0001964084)",
-        "Baozun Inc.  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Wu Junhua",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 28000,
-        "price": 2.76,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002163108-26-000004:wk-form4_1796073816.xml",
-      "filed": "2026-11-28",
-      "names": [
-        "Schroeder Charles R.  (CIK 0002163108)",
-        "Bandwidth Inc.  (CIK 0001514416)"
-      ],
-      "trade": {
-        "owner": "Schroeder Charles R.",
-        "ticker": "BAND",
-        "code": "A",
-        "shares": 4648,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002154269-26-000005:wk-form4_1796074210.xml",
-      "filed": "2026-11-28",
-      "names": [
-        "Harlan Emily C.  (CIK 0002154269)",
-        "Bandwidth Inc.  (CIK 0001514416)"
-      ],
-      "trade": {
-        "owner": "Harlan Emily C.",
-        "ticker": "BAND",
-        "code": "M",
-        "shares": 930,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150555-26-000008:wk-form4_1796072906.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Shauli Avi  (CIK 0002150555)",
-        "RISKIFIED LTD.  (CIK 0001851112)"
-      ],
-      "trade": {
-        "owner": "Shauli Avi",
-        "ticker": "RSKD",
-        "code": "S",
-        "shares": 15000,
-        "price": 10.3832,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002130214-26-000004:wk-form4_1796077626.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Gagne James  (CIK 0002130214)",
-        "Bark, Inc.  (CIK 0001819574)"
-      ],
-      "trade": {
-        "owner": "Gagne James",
-        "ticker": "BARK",
-        "code": "A",
-        "shares": 11709,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002130205-26-000003:primary_doc.xml",
-      "filed": "2026-11-26",
-      "names": [
-        "Stamler David Allen  (CIK 0002130205)",
-        "ALTERITY THERAPEUTICS LTD  (CIK 0001131343)"
-      ],
-      "trade": {
-        "owner": "Stamler David Allen",
-        "ticker": "ATHE",
-        "code": "A",
-        "shares": 3700008,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }

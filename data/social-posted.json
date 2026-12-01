@@ -578,9 +578,13 @@
     "AVGO|flow|2026-11-30": [
       "telegram",
       "discord"
+    ],
+    "alert:insider|SRTA|2026-11-30": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-11-30T19:49:44.243Z",
+  "updatedAt": "2026-12-01T13:50:02.129Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -1080,14 +1084,18 @@
     "AVGO|flow|2026-11-30": {
       "telegram": "146",
       "discord": "1577049009476870296"
+    },
+    "alert:insider|SRTA|2026-11-30": {
+      "telegram": "147",
+      "discord": "1577320881494032591"
     }
   },
   "alertDays": {
-    "2026-11-23": 2,
     "2026-11-24": 30,
     "2026-11-25": 30,
     "2026-11-27": 4,
-    "2026-11-30": 30
+    "2026-11-30": 30,
+    "2026-12-01": 1
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
