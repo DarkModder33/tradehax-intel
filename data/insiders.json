@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30T22:48:07.709Z",
+    "asOf": "2026-12-01T01:52:47.473Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -145,6 +145,23 @@
       }
     },
     {
+      "id": "0002115436-26-000054:form4.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Williams Jack P Jr  (CIK 0001495010)",
+        "ExxonMobil Holdings Corp  (CIK 0002115436)"
+      ],
+      "trade": {
+        "owner": "Williams Jack P Jr",
+        "ticker": "XOM",
+        "code": "G",
+        "shares": 5000,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002115436-26-000052:form4.xml",
       "filed": "2026-11-26",
       "names": [
@@ -213,6 +230,23 @@
       }
     },
     {
+      "id": "0002111476-26-000008:wk-form4_1796079710.xml",
+      "filed": "2026-11-10",
+      "names": [
+        "Bingham Trent Dean  (CIK 0002111476)",
+        "PACS Group, Inc.  (CIK 0002001184)"
+      ],
+      "trade": {
+        "owner": "Bingham Trent Dean",
+        "ticker": "PACS",
+        "code": "F",
+        "shares": 2400,
+        "price": 48.77,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002110450-26-000018:wk-form4_1796072667.xml",
       "filed": "2026-11-25",
       "names": [
@@ -243,6 +277,23 @@
         "shares": 44272,
         "price": 2.028,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002093167-26-000011:wk-form4_1796081967.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Boyden Rebecca Berenice  (CIK 0002093167)",
+        "Unity Software Inc.  (CIK 0001810806)"
+      ],
+      "trade": {
+        "owner": "Boyden Rebecca Berenice",
+        "ticker": "U",
+        "code": "S",
+        "shares": 4300,
+        "price": 45.54,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -349,6 +400,23 @@
       }
     },
     {
+      "id": "0002049395-26-000013:wk-form4_1796079285.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Passarello Mathew D  (CIK 0002049395)",
+        "Clearwater Paper Corp  (CIK 0001441236)"
+      ],
+      "trade": {
+        "owner": "Passarello Mathew D",
+        "ticker": "CLW",
+        "code": "P",
+        "shares": 1784,
+        "price": 16.81,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002042584-26-000004:wk-form4_1796075009.xml",
       "filed": "2026-11-30",
       "names": [
@@ -362,74 +430,6 @@
         "shares": 5380,
         "price": 34,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002041944-26-000007:wk-form4_1796046550.xml",
-      "filed": "2026-11-16",
-      "names": [
-        "BAWEL DAVID BENJAMIN  (CIK 0002041944)",
-        "DONEGAL GROUP INC  (CIK 0000800457)"
-      ],
-      "trade": {
-        "owner": "BAWEL DAVID BENJAMIN",
-        "ticker": "DGICA",
-        "code": "J",
-        "shares": 53,
-        "price": 19.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029692-26-000033:wk-form4_1796073969.xml",
-      "filed": "2026-11-28",
-      "names": [
-        "Agarwal Devesh  (CIK 0002029692)",
-        "Bandwidth Inc.  (CIK 0001514416)"
-      ],
-      "trade": {
-        "owner": "Agarwal Devesh",
-        "ticker": "BAND",
-        "code": "M",
-        "shares": 3927,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029122-26-000004:form4-11302026_091110.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "KALE JUSTIN CHRISTOPHER  (CIK 0002029122)",
-        "O REILLY AUTOMOTIVE INC  (CIK 0000898173)"
-      ],
-      "trade": {
-        "owner": "KALE JUSTIN CHRISTOPHER",
-        "ticker": "ORLY",
-        "code": "M",
-        "shares": 7995,
-        "price": 16.71,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029118-26-000138:wk-form4_1796074087.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "GRAY STEVEN D  (CIK 0001086699)",
-        "INFINITY NATURAL RESOURCES, INC.  (CIK 0002029118)"
-      ],
-      "trade": {
-        "owner": "GRAY STEVEN D",
-        "ticker": "INR",
-        "code": "P",
-        "shares": 18091,
-        "price": 11.064,
-        "acquired": true,
         "form": "4"
       }
     }
