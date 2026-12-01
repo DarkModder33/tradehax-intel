@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T19:17:49.599Z",
+    "asOf": "2026-12-01T19:47:48.704Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -281,6 +281,23 @@
       }
     },
     {
+      "id": "0001628280-26-076420:wk-form4_1796153401.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Velez Cadavid Jose Alberto  (CIK 0002115819)",
+        "Arcos Dorados Holdings Inc.  (CIK 0001508478)"
+      ],
+      "trade": {
+        "owner": "Velez Cadavid Jose Alberto",
+        "ticker": "ARCO",
+        "code": "S",
+        "shares": 4677,
+        "price": 7.09,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-076366:wk-form4_1796141466.xml",
       "filed": "2026-11-29",
       "names": [
@@ -412,23 +429,6 @@
         "code": "S",
         "shares": 8654,
         "price": 275,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001611303-26-000005:form4-12012026_041241.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Welch John R.  (CIK 0001611303)",
-        "CLEAN HARBORS INC  (CIK 0000822818)"
-      ],
-      "trade": {
-        "owner": "Welch John R.",
-        "ticker": "CLH",
-        "code": "S",
-        "shares": 450,
-        "price": 296.24,
         "acquired": false,
         "form": "4"
       }
