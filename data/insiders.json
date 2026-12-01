@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T17:47:46.851Z",
+    "asOf": "2026-12-01T18:17:48.468Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -179,6 +179,23 @@
       }
     },
     {
+      "id": "0001948289-26-000001:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Johnson Dan E  (CIK 0001948289)",
+        "AMES NATIONAL CORP  (CIK 0001132651)"
+      ],
+      "trade": {
+        "owner": "Johnson Dan E",
+        "ticker": "ATLO",
+        "code": "P",
+        "shares": 200,
+        "price": 33.15,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001909068-26-000028:wk-form4_1796129443.xml",
       "filed": "2026-11-30",
       "names": [
@@ -209,6 +226,23 @@
         "shares": 4723000,
         "price": 2.18,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001773399-26-000009:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Cassabaum Michelle R  (CIK 0001773399)",
+        "AMES NATIONAL CORP  (CIK 0001132651)"
+      ],
+      "trade": {
+        "owner": "Cassabaum Michelle R",
+        "ticker": "ATLO",
+        "code": "P",
+        "shares": 195,
+        "price": 32.255,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -396,40 +430,6 @@
         "shares": 450,
         "price": 296.24,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001553855-26-000005:wk-form4_1796139064.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "MacDougall Bennett  (CIK 0001553855)",
-        "PROVIDENT FINANCIAL SERVICES INC  (CIK 0001178970)"
-      ],
-      "trade": {
-        "owner": "MacDougall Bennett",
-        "ticker": "PFS",
-        "code": "S",
-        "shares": 4810,
-        "price": 21.78,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054803:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Cummins Wes  (CIK 0001391935)",
-        "ChronoScale Holdings Corp  (CIK 0001549084)"
-      ],
-      "trade": {
-        "owner": "Cummins Wes",
-        "ticker": "CHRN",
-        "code": "P",
-        "shares": 40000,
-        "price": 10.11,
-        "acquired": true,
         "form": "4"
       }
     }
