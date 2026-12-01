@@ -199,3 +199,16 @@ Live checks (`curl --resolve tradehaxai.tech:443:185.199.108.153`): every route 
 **Retracting the false posts (Nov 30, 7:29 PM ET, approved by Mike)**
 
 The new `retract-posts.yml` workflow and `scripts/social/retract.mjs` take ledger keys and delete those posts through the repo secrets. A dry run went first (run 46545525944), then the real run (46545581379). It deleted the 12 false flow stories and 10 flow-spike alerts from Nov 30: **22 of 22 on Telegram and 22 of 22 on Discord, with no failures.** No correction was posted. The ledger (data commit 71e0812) keeps the keys in `posted`, so nothing reposts, and adds a `retracted` entry with the time and reason. The matching site stories were already removed in 1adebe7.
+
+**Monetization: Free + Pro (Nov 30, night), branch `feat/monetization`, approved by Mike**
+
+| Time (ET) | SHA | Change |
+|---|---|---|
+| 9:40 PM | cb9e109 | **Billing API** `worker-api/`: Cloudflare Worker `tradehax-api` with D1 `tradehax-accounts` (users, subscriptions, processed Stripe events, one-time login tokens, AI usage). Stripe Checkout (subscription, 7-day trial, card always collected, terms and first charge in the submit text), signature-verified webhooks (idempotent, out-of-order safe), Customer Portal sessions, sign-in from the completed Checkout, one-time device links, optional Resend email links and trial-ending email, sign out everywhere. Idempotent `scripts/stripe-setup.mjs` and `scripts/deploy-payload.mjs`. 33 tests with Stripe fixtures on a real SQLite D1 shim. |
+| 9:40 PM | 1b8079f | **AI analyst:** free visitors get 5 answers per UTC day (D1 counter keyed by a hashed IP), Pro members unlimited with a 200/day fair-use ceiling; the last 60 of the 300 daily model answers are reserved for Pro. |
+| 9:40 PM | fb6d462 | **Site:** `/plans/` (monthly/annual toggle, Free / Pro / Elite coming soon, honest comparison table, trial disclosure with the exact charge date, FAQ + FAQPage JSON-LD), `/account/` (status, trial end and first charge, Manage billing, device link, sign out), Pro gates (live tape, score filter/sort, gamma simulator + heatmap, alert-rule notifications, AI cap), Go Pro / Pro button in the nav, Pro is ad-free (slots not rendered, `data-plan="pro"` CSS before paint). |
+| 9:40 PM | c73fbda | **Legal:** Terms of Service, Privacy Policy, Refund & cancellation policy, Not investment advice; footer links on every page and links beside the checkout button. |
+
+Cloudflare (through the connector, Nov 30 ~9:20–9:35 PM ET): created D1 `tradehax-accounts`, applied `worker-api/src/schema.sql`, deployed `tradehax-api` (workers.dev enabled) and redeployed `tradehax-ai` with the D1 binding, and generated one shared `SESSION_SECRET` inside Cloudflare for both (never printed). Stripe is not connected yet: `/health` reports `billing:false`, `/v1/checkout` answers 503, and `/plans/` shows "Checkout opens soon".
+
+Checks: lint clean, `tsc` clean, vitest 81 files / 289 tests, `worker-ai/test.mjs`, build (home first-load JS 550 KB of 600 KB), internal links 183 pages / 0 broken, headless `gating.mjs` 31 runs (free, billing-on and mocked-Pro, 1280 and 390): no page errors, no sideways scroll, free shows the locks and 3 ad slots per article, Pro shows no locks and 0 ad slots, and the mocked Checkout round trip lands on `/account/` signed in as Pro.
