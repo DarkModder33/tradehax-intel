@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T15:17:46.427Z",
+    "asOf": "2026-12-01T15:47:55.113Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -213,6 +213,23 @@
       }
     },
     {
+      "id": "0001553855-26-000005:wk-form4_1796139064.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "MacDougall Bennett  (CIK 0001553855)",
+        "PROVIDENT FINANCIAL SERVICES INC  (CIK 0001178970)"
+      ],
+      "trade": {
+        "owner": "MacDougall Bennett",
+        "ticker": "PFS",
+        "code": "S",
+        "shares": 4810,
+        "price": 21.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-054767:ownership.xml",
       "filed": "2026-11-30",
       "names": [
@@ -413,23 +430,6 @@
         "code": "P",
         "shares": 260000,
         "price": 0.0983,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-482788:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
-        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (CIK 0001713334)"
-      ],
-      "trade": {
-        "owner": "HO LAWRENCE YAU LUNG",
-        "ticker": "MSC",
-        "code": "P",
-        "shares": 20,
-        "price": 0.3075,
         "acquired": true,
         "form": "4"
       }

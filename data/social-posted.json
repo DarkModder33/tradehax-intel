@@ -614,9 +614,25 @@
     "alert:sweep|NVDA270115C00145000|2026-12-01T14:57:51.603242922Z": [
       "telegram",
       "discord"
+    ],
+    "PLTR|mover|2026-12-01": [
+      "telegram",
+      "discord"
+    ],
+    "alert:mover|PLTR|2026-12-01": [
+      "telegram",
+      "discord"
+    ],
+    "alert:block|SPX271217P07700000|2026-12-01T14:42:18.010174641Z": [
+      "telegram",
+      "discord"
+    ],
+    "alert:mover|AMD|2026-12-01": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-01T15:19:51.007Z",
+  "updatedAt": "2026-12-01T15:49:42.936Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -1152,6 +1168,22 @@
     "alert:sweep|NVDA270115C00145000|2026-12-01T14:57:51.603242922Z": {
       "telegram": "155",
       "discord": "1577343504781287425"
+    },
+    "PLTR|mover|2026-12-01": {
+      "telegram": "156",
+      "discord": "1577350992863830032"
+    },
+    "alert:mover|PLTR|2026-12-01": {
+      "telegram": "157",
+      "discord": "1577350997905383486"
+    },
+    "alert:block|SPX271217P07700000|2026-12-01T14:42:18.010174641Z": {
+      "telegram": "158",
+      "discord": "1577351000329818174"
+    },
+    "alert:mover|AMD|2026-12-01": {
+      "telegram": "159",
+      "discord": "1577351002607325265"
     }
   },
   "alertDays": {
@@ -1159,7 +1191,7 @@
     "2026-11-25": 30,
     "2026-11-27": 4,
     "2026-11-30": 30,
-    "2026-12-01": 7
+    "2026-12-01": 10
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
