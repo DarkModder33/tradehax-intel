@@ -1,6 +1,6 @@
 # TradeHax AI (formerly TradeHax Intel): Handoff Guide
 
-_Last updated Monday, November 30, 2026, about 10 PM ET (monetization, see §9; launch build, see §8). Sections 1–7 were last fully re-checked on November 23, 2026, 3:30 PM ET. Written for whoever picks this repo up next, whether another Grok Bot, a coding agent, or a human developer. Every statement here was checked against the code, `gh`, the Heroku API, or the live site on that date._
+_Last updated Monday, November 30, 2026, about 11 PM ET (README rewrite; §3 secrets/variables and §7 tasks re-checked with `gh`, the live site and the Workers' `/health`). Monetization: §9; launch build: §8. Sections 1, 2, 4–6 were last fully re-checked on November 23, 2026, 3:30 PM ET. Written for whoever picks this repo up next, whether another Grok Bot, a coding agent, or a human developer. Every statement here was checked against the code, `gh`, the Heroku API, or the live site on that date._
 
 **Owner:** Mike (Michael O'Flaherty). GitHub `DarkModder33` (deploy repo) and `irishmikeflaherty` (Origin repo).
 **Goal:** a competitor to Unusual Whales at https://tradehaxai.tech that publishes market stories automatically, ranks in search, and drives traffic through social. Since Nov 30 it is **freemium**: a free tier with ads and **Pro at $29/mo or $249/yr with a 7-day card-required trial** (§9). **Hard constraint: infrastructure stays on free tiers** (the only cost is Stripe's per-payment fee). Mike has the GitHub Student Developer Pack.
@@ -57,7 +57,7 @@ _Last updated Monday, November 30, 2026, about 10 PM ET (monetization, see §9; 
 
 ## 3. Secrets and environment
 
-**Names only. Never commit or paste values.** Checked with `gh secret list`, `gh variable list`, and the Heroku config-vars API (names only) on 2026-11-23.
+**Names only. Never commit or paste values.** GitHub secrets and variables re-checked with `gh secret list` / `gh variable list` on 2026-11-30, 11 PM ET; Heroku config-var names on 2026-11-23. The AdSense client and slot ids below are public (they appear in `ads.txt` and the page HTML).
 
 ### GitHub Actions secrets (`DarkModder33/tradehax-intel`)
 
@@ -75,14 +75,15 @@ _Last updated Monday, November 30, 2026, about 10 PM ET (monetization, see §9; 
 
 ### GitHub Actions variables
 
-**None are set.** `gh variable list` is empty. Every workflow default applies:
+Two are set (the AdSense ids); every other workflow default applies:
 
-| Name | Default when unset |
+| Name | Status / default when unset |
 |---|---|
 | `WORKER_URL` | `https://tradehax-intel-worker-bf2f623ce81a.herokuapp.com` |
 | `PAGES_BASE_PATH` | `''` (root domain) |
 | `SOCIAL_AUTOPOST` / `SOCIAL_DRYRUN` / `SOCIAL_CAP` | `1` / `0` / `8` |
-| `NEXT_PUBLIC_ADSENSE_CLIENT`, `NEXT_PUBLIC_ADSENSE_SLOT` | ❌ unset, so ad slots, the AdSense script and `ads.txt` render nothing. How to enable: §8.3 |
+| `NEXT_PUBLIC_ADSENSE_CLIENT` | ✅ set 2026-11-30 7:47 PM ET: `ca-pub-4900992244010733`. Live: `/ads.txt` and the loader are served (§8.3) |
+| `NEXT_PUBLIC_ADSENSE_SLOT` | ✅ set 2026-11-30 8:03 PM ET: `3945421659` (used for all three article slots) |
 | `NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE`, `_MID`, `_END` | ❌ unset (optional per-placement slot ids; each falls back to `NEXT_PUBLIC_ADSENSE_SLOT`) |
 | `AI_URL` | `https://tradehax-ai.mike-flaherty.workers.dev` (the AI Analyst Worker, §8.4) |
 | `NEXT_PUBLIC_NEWSLETTER_URL` | ❌ unset, so there is no newsletter form |
@@ -99,6 +100,18 @@ _Last updated Monday, November 30, 2026, about 10 PM ET (monetization, see §9; 
 | Tuning (`UNIVERSE`, `CHAIN_POLL_SEC`, …) | unset, so defaults apply (51-symbol universe) |
 
 `ALLOWED_ORIGIN` should stay `https://tradehaxai.tech,https://www.tradehaxai.tech,https://darkmodder33.github.io`.
+
+### Cloudflare Workers (account subdomain `mike-flaherty.workers.dev`)
+
+| Worker | Secrets / bindings | Status |
+|---|---|---|
+| `tradehax-api` | `SESSION_SECRET` | ✅ set (generated inside Cloudflare, shared with `tradehax-ai`) |
+| | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | ❌ unset, so billing is off (`/health` reports `billing:false`). Task 19 |
+| | `RESEND_API_KEY`, `EMAIL_FROM` | ❌ unset (optional, task 21) |
+| | `STRIPE_PRICE_MONTHLY`, `STRIPE_PRICE_ANNUAL`, `STRIPE_PORTAL_CONFIG`, `STRIPE_PORTAL_LOGIN_URL`, `SITE_URL`, `DEV_ORIGINS` | optional overrides; defaults apply |
+| | bindings `DB` (D1 `tradehax-accounts`), `LIMITER` | ✅ |
+| `tradehax-ai` | `SESSION_SECRET`; bindings `AI`, `LIMITER`, `USAGE` (KV), `DB` | ✅ |
+| `tradehax-cron` | `GH_TOKEN` | ✅ |
 
 ### Box-only (the Grok Bot box, not the repo)
 
@@ -266,7 +279,7 @@ webhook endpoint `https://tradehax-api.mike-flaherty.workers.dev/v1/stripe/webho
 | 1 | Backport GitHub-only b10984d and 778595c (social.yml, seed-ledger, ledger persistence, actions v7) to Origin | Origin agent `bc-60393dc8` |
 | 2 | X posting: add `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` | Mike creates the X developer app |
 | 3 | Web push: VAPID keypair plus a Cloudflare KV namespace and an API token, set as Heroku config vars | Keys |
-| 4 | Monetization: `NEXT_PUBLIC_ADSENSE_CLIENT` and `_SLOT`, `NEXT_PUBLIC_NEWSLETTER_URL`, and affiliate rows in `content/affiliates.json` | Mike's account IDs |
+| 4 | Monetization: ~~`NEXT_PUBLIC_ADSENSE_CLIENT` and `_SLOT`~~ (done Nov 30); still open: `NEXT_PUBLIC_NEWSLETTER_URL` and affiliate rows in `content/affiliates.json` | Mike's account IDs |
 | 5 | Google Search Console: set `NEXT_PUBLIC_GSC_VERIFICATION`, then submit `/sitemap.xml` and `/news-sitemap.xml` | Mike's GSC property |
 | 6 | ~~Make the data and news schedule reliable~~ done Nov 23 (gotcha 9). Backport the Nov 23 evening GitHub-only commits listed in BUILD_LOG to Origin. | Origin agent |
 | 7 | **MIT LICENSE**: deferred by Mike. Do not add it until he says so. | Mike |
@@ -279,7 +292,7 @@ webhook endpoint `https://tradehax-api.mike-flaherty.workers.dev/v1/stripe/webho
 | 14 | Backport the launch commits (BUILD_LOG, Nov 30) to Origin | Origin agent |
 | 15 | Redeploy the Heroku worker so `/v1/chain-summary` carries `profile` (runbook §4) | `HEROKU_API_KEY` back on the box |
 | 16 | ~~Delete the false Nov 30 flow-spike posts~~ Done Nov 30, 7:29 PM ET, with Mike's approval: 22 Telegram and 22 Discord posts deleted (run 46545581379), recorded under `retracted` in the ledger. To retract posts later, run `retract-posts.yml` with the ledger keys (it defaults to a dry run). | — |
-| 17 | AdSense ids (§8.3) | Mike's AdSense account |
+| 17 | ~~AdSense ids (§8.3)~~ done Nov 30 (client 7:47 PM, slot 8:03 PM ET); `/ads.txt` live. Remaining: site approval in AdSense and the consent message (§8.3 step 4) | Google review |
 | 18 | ~~Discord invite link for `/community/`~~ done Nov 30 | — |
 | 19 | **Turn billing on:** Stripe account, `STRIPE_SECRET_KEY` + `STRIPE_WEBHOOK_SECRET` on `tradehax-api`, webhook endpoint (§9.2, `worker-api/README.md`) | Mike |
 | 20 | `support@tradehaxai.tech` forwarding (Cloudflare Email Routing → Mike's inbox); it is the contact on the legal pages | Mike |

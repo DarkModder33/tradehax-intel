@@ -1,67 +1,107 @@
-# TradeHax Intel
+# TradeHax AI
 
-**A free, open alternative to Unusual Whales.** Options flow, dealer gamma, volatility, dark-pool-style off-exchange prints, filings (insiders, Congress, 13F), shorts, screeners, backtests, and an auto-generated market newswire. All of it runs on free tiers.
+**Institutional market intelligence for retail traders.** Smart-money options flow with a 0–100 score, dealer gamma maps and a hedging simulator, dark-pool prints, insider and Congress trades, an AI analyst grounded in the site's own data, and an auto-generated newswire. Free to use, with an optional Pro plan.
 
-- **Live site:** https://tradehaxai.tech/ (GitHub Pages, with DNS on Cloudflare)
-- **Live worker:** Heroku app `tradehax-intel-worker` (`/health` is public)
-- **Newswire:** https://tradehaxai.tech/news/ ([RSS](https://tradehaxai.tech/news/feed.xml) · [Atom](https://tradehaxai.tech/news/atom.xml))
-- **Social:** stories post on their own to Discord and to the Telegram channel **Intel** (`t.me/tradehsxintel`). X is wired up and waits for API keys.
+| | |
+|---|---|
+| **Live site** | https://tradehaxai.tech/ (GitHub Pages, DNS on Cloudflare) |
+| **Pricing** | https://tradehaxai.tech/plans/ · Free, or Pro $29/mo or $249/yr with a 7-day free trial |
+| **Newswire** | https://tradehaxai.tech/news/ ([RSS](https://tradehaxai.tech/news/feed.xml) · [Atom](https://tradehaxai.tech/news/atom.xml)) |
+| **AI Analyst** | https://tradehaxai.tech/terminal/ (Worker `tradehax-ai`) |
+| **Billing API** | https://tradehax-api.mike-flaherty.workers.dev/health (Worker `tradehax-api`) |
+| **Flow worker** | Heroku app `tradehax-intel-worker` (`/health` is public) |
+| **Community** | Telegram channel **Intel** (`t.me/tradehsxintel`) and Discord (invite on `/community/`) |
 
-> **Taking over this repo?** Read [`docs/HANDOFF.md`](docs/HANDOFF.md) first. It covers the two-repo setup, where secrets and state live, the gotchas, and the open tasks. [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md) is the dated history of every batch and fix.
+> **Taking over this repo?** Read [`docs/HANDOFF.md`](docs/HANDOFF.md) first (two-repo setup, where secrets and state live, gotchas, open tasks). [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md) is the dated history of every change, [`docs/BRAND.md`](docs/BRAND.md) is the brand guide, and [`worker-api/README.md`](worker-api/README.md) is the billing runbook.
 
-TradeHax is research software. It is not a broker or investment advice, and a high score does not promise profit. Every number on screen comes from a named public source. Nothing is invented. Delayed or inferred data is labeled.
+TradeHax is research software, not a broker and not investment advice. Every number on screen comes from a named public source; nothing is invented. Delayed or inferred data is labeled, and no accuracy figure is shown until it has been measured.
+
+_Status as of November 30, 2026 (ET)._
 
 ---
 
+## Status at a glance
+
+| Area | State |
+|---|---|
+| Site, data runs, news, ticker pages | ✅ Live. Pages deploys on every push to `main` and after each successful data run |
+| Launch build (brand, Smart Money Score, AI Takeaways, gamma tools, Market Pulse, ticker pages, search, retention pages) | ✅ Live since Nov 30 |
+| AI Analyst (`tradehax-ai`) | ✅ Live. Free: 5 answers/day; Pro: unlimited (fair use) |
+| AdSense | ✅ Live on articles (client `ca-pub-4900992244010733`, slot `3945421659` via repo variables); site under Google review |
+| Free + Pro plans, accounts, legal pages | ✅ Live. **Billing is off** until Stripe keys are set (the Pro button reads "Checkout opens soon") |
+| Social: Telegram, Discord | ✅ Auto-posting |
+| Social: X | ⏸ Skipped (needs paid X API credit and four keys) |
+| Social: Facebook Page | ⏳ Pending, not configured |
+| Heroku worker redeploy (chain profile for the simulator) | ⏳ Waiting on a Heroku API key |
+| Origin backport of the GitHub-only commits | ⏳ Open |
+
 ## Features and routes
 
-The site is a static export, so every route is a pre-rendered page that fetches data in the browser. Parameters go in the query string (`/chart/?s=NVDA`), not in `[param]` segments. The only dynamic segments are the news pages, which are generated at build time from `stories.json`.
+The site is a static export: every route is pre-rendered and fetches data in the browser. Parameters usually go in the query string (`/chart/?s=NVDA`). Dynamic segments are generated at build time: news stories and hubs, and the 51 ticker pages.
 
-| Group | Route | What it does |
+### Launch build (Nov 30, 2026)
+
+- **Brand:** TradeHax AI mark and wordmark (`public/brand/`), favicon and app icons, a desk byline and logo on every article, and 1200×630 share images with the logo for every story.
+- **Smart money alerts** (`/alerts/`): every sweep, block and off-exchange print gets a **Smart Money Score** (6 rules, 100 points) with a reason checklist and a one-line summary. Filters for ticker, type, side, sector, market cap, expiry, premium and score, mirrored in the URL.
+- **News with AI Takeaways:** each article opens with a takeaways box and its own chart graphic; three labeled ad slots per article for free visitors.
+- **Gamma tools** (`/gex/`): gamma by strike, gamma flip and call/put walls, the flip map, a dealer hedging simulator and a strike-by-expiry heatmap.
+- **Market Pulse:** a 0–100 composite, computed at build time and logged daily; formulas on `/about/methodology/`. Accuracy reads "tracking since Nov 30" until 30 calls resolve.
+- **Ticker pages:** static `/ticker/SYM/` for the 51 covered names (chart, six-factor rating, technicals, flow, options, gamma, dark pool, insiders, Congress, earnings, news), indexed in the sitemap; `/tickers/` lists them.
+- **Search** (`/search/`, ⌘K): plain English routes to alert filters, pages or the AI terminal.
+- **Retention:** `/watchlist/`, `/journal/` (trade journal), `/outlook/` (daily outlook) and My Desk on the home page, all saved in the browser.
+- **AI Terminal** (`/terminal/` and the floating Ask AI button): answers only from the site's published digest. Free visitors get **5 answers a day**, Pro members unlimited (fair use 200/day); a rules-based answer covers caps and outages.
+
+### All routes
+
+| Group | Routes | What they do |
 |---|---|---|
-| Desk | `/` | Watchlist plus a ranked signal feed (EMA, MACD, RSI, VWAP, and volume votes) across 1m to 1D, with measured hit rates |
-| | `/news/`, `/news/YYYY/MM/slug/`, `/news/t/TICKER/`, `/news/type/TYPE/` | Auto-generated newswire, plus per-ticker and per-type hubs |
-| | `/t/?s=` | Ticker hub with tabs (Overview, Chart, Options, Flow, Filings, Shorts, Earnings) and a watchlist star |
-| | `/alerts/` | Browser alert rules. Web push stays off until VAPID keys exist. |
-| | `/screener/` | Screener over the Nasdaq universe, with a query language, presets, a column picker, and CSV export |
-| Charts | `/chart/` | Candles from lightweight-charts, studies, and gamma and flow overlays |
-| | `/backtest/` | Backtest lab that fills at the next open, with costs, a parameter sweep, and DSR and Wilson statistics |
-| | `/rotation/`, `/map/` | Sector and factor rotation, a relative-strength map, and a correlation matrix |
-| | `/macro/` | Rates and macro data from public FRED CSV |
-| | `/lab/` | In-browser Python (Pyodide from a CDN, loaded only on request) |
-| | `/seasonality/`, `/markets/` | Monthly seasonality and the cross-asset board |
-| Options | `/chain/`, `/gex/`, `/vol/`, `/strategy/`, `/oi/`, `/flow/hot/`, `/spx/`, `/c/?occ=` | Delayed chain, gamma, DEX, max pain, IV rank and term structure, a strategy builder, OI change, hot contracts, SPX positioning, and the contract detail page with an unusual score |
-| Flow (worker) | `/flow/`, `/flow/alerts/`, `/flow/interval/`, `/flow/history/`, `/tide/`, `/offex/` | Live tape (15-minute-delayed Alpaca OPRA prints, with sweep, block, and multi-leg flags), tide, NOPE, and off-exchange TRF prints |
-| Structure / Filings / Calendar | `/shorts/`, `/insiders/`, `/congress/`, `/institutions/`, `/earnings/`, `/calendar/`, `/etf/` | Datasets precomputed by the `data` workflow |
-| Other | `/portfolio/`, `/workspace/`, `/popout/`, `/status/`, `/about/`, `/about/methodology/`, `/offline/` | Browser-only paper book, a saved grid of panels, the PiP tape, dataset and worker health, and methodology |
+| Home | `/` | Hero, Market Pulse, top-scored prints, My Desk for returning visitors |
+| Flow | `/alerts/`, `/alerts/rules/`, `/flow/`, `/flow/alerts/`, `/flow/interval/`, `/flow/history/`, `/flow/hot/`, `/offex/`, `/tide/` | Smart money alerts, alert rules, live tape (Alpaca OPRA, ~15 min delayed), interval and history views, hot contracts, off-exchange prints, tide and NOPE |
+| Options and gamma | `/gex/`, `/chain/`, `/vol/`, `/strategy/`, `/oi/`, `/spx/`, `/c/?occ=` | Gamma tools, delayed chain, IV rank and term structure, strategy builder, OI change, SPX positioning, contract detail |
+| Intelligence | `/terminal/`, `/news/`, `/news/YYYY/MM/slug/`, `/news/t/TICKER/`, `/news/type/TYPE/`, `/earnings/`, `/insiders/`, `/congress/`, `/institutions/` | AI Analyst, newswire and hubs, filings and calendars |
+| Markets | `/markets/`, `/screener/`, `/map/`, `/rotation/`, `/macro/`, `/seasonality/`, `/calendar/`, `/etf/`, `/shorts/` | Cross-asset board, screener (query language, CSV), heatmap, rotation, FRED macro, seasonality, ETF flows, short data |
+| Tickers | `/ticker/SYM/`, `/tickers/`, `/t/?s=` | Static ticker pages; `/t/` hub for uncovered symbols |
+| Research | `/chart/`, `/backtest/`, `/lab/`, `/desk/` | Charts with gamma and flow overlays, backtest lab, in-browser Python, multi-timeframe signal desk |
+| You | `/watchlist/`, `/journal/`, `/outlook/`, `/portfolio/`, `/workspace/`, `/popout/` | Browser-only watchlist, journal, outlook, paper book, panel grid, PiP tape |
+| Plans and account | `/plans/`, `/account/` | Pricing, trial terms, FAQ; plan status, manage billing or cancel, sign-in links (noindex) |
+| Company and legal | `/about/`, `/about/methodology/`, `/community/`, `/learn/`, `/status/`, `/legal/terms/`, `/legal/privacy/`, `/legal/refunds/`, `/legal/disclaimer/` | About, methodology, Telegram and Discord, education, dataset and worker health, legal pages |
 
-SEO outputs: `/sitemap.xml` (`src/app/sitemap.ts`), `/robots.txt`, `/news-sitemap.xml` (the Google News sitemap for the last 48 hours), RSS and Atom feeds, OG card images under `/news/og/`, per-page metadata, and an IndexNow key file at `/a7c3e91b4d2f48e0a1b6c5d4e3f2a190.txt`. The site also ships a PWA manifest and a service worker (`public/sw.js`).
+SEO outputs: `/sitemap.xml`, `/robots.txt`, `/news-sitemap.xml` (last 48 hours), RSS and Atom, share cards under `/news/og/`, per-page metadata and JSON-LD (WebApplication offers, FAQPage on `/plans/`), IndexNow key at `/a7c3e91b4d2f48e0a1b6c5d4e3f2a190.txt`, `ads.txt`, PWA manifest and service worker.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  subgraph Sources["Free public sources"]
+  subgraph Sources["Public data sources"]
     CBOE["Cboe delayed chains"]
-    ALP["Alpaca free (SIP bars, OPRA 15-min delayed)"]
-    YH["Yahoo / CNBC / CoinGecko"]
+    ALP["Alpaca free (OPRA ~15 min, SIP)"]
     SEC["SEC EDGAR, House PTR, FINRA, FRED, Nasdaq, SPDR"]
   end
 
-  subgraph Heroku["Heroku: tradehax-intel-worker (Basic dyno)"]
-    W["worker/src/server.ts<br/>/v1/flow, /v1/tide, /v1/offex,<br/>/v1/bars, /v1/chain-summary, ..."]
-  end
-
   subgraph GHA["GitHub Actions (DarkModder33/tradehax-intel)"]
-    D["data.yml<br/>datasets → news → IndexNow → social"]
-    P["deploy.yml<br/>lint, test, feeds, OG, next build --webpack"]
-    S["social.yml<br/>manual dispatch"]
+    D["data.yml: datasets, alerts, news,<br/>Pulse log, AI digest, IndexNow, social"]
+    P["deploy.yml: lint, test, feeds, OG,<br/>next build --webpack, Pages"]
+    S["social.yml: manual posting"]
+    R["retract-posts.yml: delete posts by ledger key"]
   end
 
-  DB[("data branch<br/>data/*.json<br/>news/stories.json<br/>social-posted.json")]
-  PAGES["GitHub Pages<br/>tradehaxai.tech (Cloudflare DNS)"]
+  DB[("data branch<br/>data/*.json, news/stories.json,<br/>intel-history.json, ai-context.json,<br/>social-posted.json")]
+
+  subgraph HK["Heroku"]
+    W["tradehax-intel-worker<br/>/v1/flow, /v1/offex, /v1/chain-summary, ..."]
+  end
+
+  subgraph CF["Cloudflare Workers (free)"]
+    CRON["tradehax-cron<br/>backup dispatch of data.yml"]
+    AI["tradehax-ai<br/>Workers AI, KV, rate limit"]
+    API["tradehax-api<br/>accounts, entitlements, Stripe"]
+    D1[("D1 tradehax-accounts")]
+  end
+
+  PAGES["GitHub Pages<br/>tradehaxai.tech"]
   BROWSER["Browser<br/>static Next.js app"]
-  SOC["Discord · Telegram · X"]
+  SOC["Telegram · Discord"]
+  STRIPE["Stripe Checkout,<br/>Customer Portal, webhooks"]
 
   CBOE --> W
   ALP --> W
@@ -69,114 +109,155 @@ flowchart LR
   CBOE --> D
   ALP --> D
   W -- "/v1/history" --> D
+  CRON -- "workflow_dispatch" --> D
   D -- "push" --> DB
-  D -- "workflow_run (success)" --> P
+  D -- "workflow_run" --> P
   DB --> P
   P --> PAGES --> BROWSER
-  BROWSER -- "live JSON (CORS)" --> W
-  YH --> BROWSER
   D --> SOC
   S --> SOC
-  S -- "ledger" --> DB
+  R --> SOC
+  BROWSER -- "live JSON" --> W
+  BROWSER -- "/v1/chat (Bearer token optional)" --> AI
+  AI -- "ai-context.json" --> PAGES
+  BROWSER -- "/v1/me, /v1/checkout, /v1/portal" --> API
+  API --> D1
+  AI --> D1
+  API <--> STRIPE
+  STRIPE -- "webhook" --> API
 ```
 
-There are three parts, and none of them is a paid service:
-
-1. **Static site** (`src/`). Next.js 16 App Router with `output: "export"` and `trailingSlash: true`. No server and no API routes. Browser code fetches the public sources directly, through the `proxy.cors.dev` GET proxy, or from the worker.
-2. **Flow worker** (`worker/`). An always-on Node process on Heroku. It polls Cboe chains and Alpaca OPRA and SIP trades, keeps state in memory, and serves JSON with CORS limited to `ALLOWED_ORIGIN`. It is the only place the Alpaca keys live at runtime. It is bundled with esbuild because it imports `../src/lib`.
-3. **GitHub Actions**. `data.yml` precomputes datasets onto the orphan `data` branch, generates news, pings IndexNow, and posts to social. `deploy.yml` builds `main`, overlays the `data` branch, and publishes to Pages. `social.yml` is a manual dispatch for posting.
+| Part | Where | Role |
+|---|---|---|
+| Static site | `src/` | Next.js 16 App Router, `output: "export"`, `trailingSlash: true`. No server routes |
+| Data jobs | `.github/workflows/data.yml`, `scripts/` | Precompute datasets, alerts, news, Market Pulse history and the AI digest onto the orphan `data` branch |
+| Pages deploy | `.github/workflows/deploy.yml` | Builds `main` with the `data` branch overlaid and publishes to Pages |
+| Flow worker | `worker/` (Heroku, Basic dyno) | Polls Cboe and Alpaca, keeps live state in memory, serves CORS-locked JSON |
+| `tradehax-cron` | `worker-cron/` | Cloudflare cron at :17/:47 that dispatches `data.yml` when GitHub's schedule misses |
+| `tradehax-ai` | `worker-ai/` | AI Analyst on Workers AI (Llama 3.3 70B for the first 60 answers a day, then 3.1 8B; 300 answers/day; 6/min per IP) |
+| `tradehax-api` | `worker-api/` | Accounts, Pro entitlements, Stripe Checkout, webhooks and portal; D1 `tradehax-accounts` |
 
 ### Code map
 
 ```
-src/app/                 routes (see table above), sitemap.ts, robots.ts, layout.tsx
-src/components/          UI by area (chart, flow, options, datasets, workspace, ui/ = shadcn)
-src/lib/indicators       RSI, MACD, EMA, VWAP, volume, confidence, agreement
-src/lib/market           provider interface, Yahoo/CNBC/Alpaca bars, session clock, demo feed
-src/lib/sources          Cboe parse, chain feeds (Cboe → Alpaca → Yahoo), cache, chain web worker
-src/lib/options|flow     gamma, IV rank, max pain, flow classification, NOPE, unusual score
-src/lib/datasets         Form 4, 13F, Congress, FTD, FRED, SPDR NAV, seasonality, OI diff, screener DSL
-src/lib/stats|engine     Wilson, shrinkage, BH, deflated Sharpe, walk-forward logistic, backtest + costs
-src/lib/news|social|monetization   story loading, social tests, ad/affiliate/newsletter slots
-scripts/data/            run.mjs + jobs.mjs (dataset jobs), option-chain.mjs, build-technicals.mts
-scripts/news/            engine.mjs (deterministic stories), generate.mjs, feeds.mjs, og.mjs, indexnow.mjs
-scripts/social/          post.mjs (X / Telegram / Discord adapters), seed-ledger.mjs
-scripts/build/           ads-txt.mjs, sw-manifest.mjs, budget.mjs
-worker/                  Heroku flow worker (src/server.ts, poller.ts, alpaca.ts, market.ts, store.ts, guard.ts)
-content/                 news/stories.json (fallback seed), affiliates.json (ships empty)
-public/                  CNAME, data/ (seed datasets), icons, manifest, sw.js, IndexNow key
-.github/workflows/       deploy.yml, data.yml, social.yml
+src/app/                  routes, sitemap.ts, robots.ts, layout.tsx
+src/components/           UI by area (alerts, options, account, legal, news, home, terminal, ui/ = shadcn)
+src/lib/alerts            alert feed, Smart Money Score
+src/lib/intel             Market Pulse, ticker rating, track record
+src/lib/account           plans, prices and the browser account store
+src/lib/ai                AI client with rules-based fallback
+src/lib/indicators|stats|engine   signal votes, Wilson/BH/deflated Sharpe, backtests
+src/lib/options|flow|sources      gamma, hedge simulator, chain feeds, flow classification
+src/lib/datasets|news|social|monetization
+scripts/data|alerts|intel|news|social|build    data jobs, alerts, Pulse log, newswire, posting, build helpers
+worker/                   Heroku flow worker
+worker-ai/                tradehax-ai Worker (+ test.mjs)
+worker-api/               tradehax-api Worker, schema.sql, tests, Stripe setup and deploy scripts
+worker-cron/              tradehax-cron Worker
+content/                  seed news, affiliates.json
+public/                   CNAME, brand/, seed data, icons, manifest, sw.js
+docs/                     HANDOFF.md, BUILD_LOG.md, BRAND.md
 ```
 
-## Tech stack
+## Monetization
 
-- Next.js 16.4.6 (App Router, static export), React 19.3, TypeScript 5, Tailwind CSS 4.3, shadcn/Base UI, lucide icons
-- `lightweight-charts` 5 (Apache-2.0, credited in `NOTICE`)
-- Vitest 5 (60 test files), ESLint 9 with `eslint-config-next`
-- `satori` and `@resvg/resvg-js` for OG card PNGs at build time
-- Node 22 in Actions and on Heroku. The worker is bundled with esbuild.
-- Hosting: GitHub Pages (Actions source), Heroku Basic dyno, a Cloudflare DNS zone, and the domain from Namecheap (GitHub Student Pack `.TECH`)
+### Advertising (live)
+
+- Google AdSense client **`ca-pub-4900992244010733`**, display slot **`3945421659`**, set as GitHub repo **variables** `NEXT_PUBLIC_ADSENSE_CLIENT` and `NEXT_PUBLIC_ADSENSE_SLOT`.
+- The build adds the AdSense loader and `google-adsense-account` meta site-wide, writes `/ads.txt`, and renders three labeled slots per article (after AI Takeaways, mid-article, end). Slots load lazily and never appear inside alert feeds or data tables.
+- Pro members see no ads: slots aren't rendered and `<html data-plan="pro">` hides anything else.
+
+### Plans
+
+| | Free | Pro |
+|---|---|---|
+| Price | $0, no account | **$29/month or $249/year** (28% off), **7-day free trial, card required**, renews until canceled |
+| Alerts | Feed from each data run, with scores | Live tape refreshed every 30 s, score filters and sort |
+| Gamma | Levels, flip, walls, strike chart | Plus hedging simulator and strike-by-expiry heatmap |
+| AI Analyst | 5 answers a day | Unlimited (fair use 200/day) |
+| Alert rules | Rules and in-tab history | Plus browser notifications and sound |
+| Ads | Labeled ads on articles | None |
+| Data delay | ~15 min | ~15 min (Pro is faster because it streams, not because the source is real-time) |
+
+Elite (API, webhooks, SMS) is shown as "coming soon" only. Cancellation is one click online (Account → Manage billing → Stripe portal); canceling during the trial costs nothing. Terms, privacy, refund and disclaimer pages are linked in every footer and beside the checkout button.
+
+### Billing status: off until Stripe keys are set
+
+The `tradehax-api` Worker is deployed with its D1 database and a session secret. Checkout turns on when two **Cloudflare secrets on `tradehax-api`** are set:
+
+- `STRIPE_SECRET_KEY`
+- `STRIPE_WEBHOOK_SECRET`
+
+Webhook endpoint to register in Stripe: **`https://tradehax-api.mike-flaherty.workers.dev/v1/stripe/webhook`** with `checkout.session.completed`, `customer.subscription.created|updated|deleted|trial_will_end|paused|resumed`, `invoice.payment_failed` and `invoice.paid`.
+
+Product, prices (lookup keys `tradehax_pro_monthly`, `tradehax_pro_annual`) and the portal configuration are created on first use, or with `STRIPE_SECRET_KEY=… node worker-api/scripts/stripe-setup.mjs`. Full steps, test card and go-live: [`worker-api/README.md`](worker-api/README.md).
+
+## Social posting
+
+| Channel | Status | Notes |
+|---|---|---|
+| Telegram | ✅ Live | Channel **Intel** via bot @hackavellibot (numeric chat id) |
+| Discord | ✅ Live | Webhook; posted with `?wait=true` so message ids are logged |
+| X | ⏸ Skipped | Adapter built (API v2, OAuth 1.0a); needs paid X API credit and the four `X_*` secrets |
+| Facebook Page | ⏳ Pending | Not configured |
+| Bluesky, Mastodon | Stubbed | |
+
+`data.yml` posts new stories (cap 8 per run) and high-score flow alerts (`SOCIAL_ALERTS`, `SOCIAL_ALERT_CAP` 5, `SOCIAL_ALERT_DAY_CAP` 30). The ledger `data/social-posted.json` on the `data` branch records which networks got each story and their message ids, so nothing posts twice. `social.yml` posts by hand (`dry_run`, `cap`, `platforms`). `retract-posts.yml` deletes posts by ledger key on Telegram and Discord (dry run by default) and records them under `retracted`; it was used on Nov 30 to remove 22 false flow-spike posts per channel.
+
+## Configuration (names only)
+
+Values live in GitHub secrets/variables, Heroku config vars, Cloudflare Worker secrets, or `.env.local`. They are never committed. [`docs/HANDOFF.md` §3](docs/HANDOFF.md#3-secrets-and-environment) shows what is set.
+
+| Where | Names |
+|---|---|
+| GitHub **secrets** (data + social) | `ALPACA_KEY_ID`, `ALPACA_SECRET`, `DISCORD_WEBHOOK_URL`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (all set); `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`, `SEC_USER_AGENT`, `FINNHUB_KEY`, `FRED_KEY`, `WORKER_PUBLISH_TOKEN` (unset, optional) |
+| GitHub **variables** | `NEXT_PUBLIC_ADSENSE_CLIENT`, `NEXT_PUBLIC_ADSENSE_SLOT` (set); optional `NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE`, `_MID`, `_END`, `NEXT_PUBLIC_NEWSLETTER_URL`, `NEXT_PUBLIC_GSC_VERIFICATION`, `WORKER_URL`, `AI_URL`, `PAGES_BASE_PATH`, `SOCIAL_AUTOPOST`, `SOCIAL_DRYRUN`, `SOCIAL_CAP`, `SOCIAL_ALERTS`, `SOCIAL_ALERT_CAP`, `SOCIAL_ALERT_DAY_CAP` |
+| Heroku `tradehax-intel-worker` | `ALPACA_KEY_ID`, `ALPACA_SECRET`, `ALLOWED_ORIGIN`, `NODE_ENV`, `WORKER_PUBLISH_TOKEN` (set); push: `VAPID_PUBLIC`, `VAPID_PRIVATE`, `VAPID_SUBJECT`, `CF_ACCOUNT_ID`, `CF_KV_NAMESPACE_ID`, `CF_API_TOKEN` (unset); tuning vars |
+| Cloudflare `tradehax-api` | `SESSION_SECRET` (set); `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` (unset, turn billing on); optional `RESEND_API_KEY`, `STRIPE_PORTAL_LOGIN_URL`, `STRIPE_PRICE_MONTHLY`, `STRIPE_PRICE_ANNUAL`, `STRIPE_PORTAL_CONFIG`, `EMAIL_FROM`, `SITE_URL`, `DEV_ORIGINS`; bindings `DB`, `LIMITER` |
+| Cloudflare `tradehax-ai` | `SESSION_SECRET` (set, shared); bindings `AI`, `LIMITER`, `USAGE` (KV), `DB` |
+| Cloudflare `tradehax-cron` | `GH_TOKEN` (set) |
+| Build-only | `BUDGET_STRICT`, `INDEXNOW` (inline in `data.yml`), `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_AI_URL`, `NEXT_PUBLIC_WORKER_URL` (defaults point at production) |
 
 ## Local development
 
 ```bash
 npm install
-npm test          # vitest run
-npm run lint      # eslint
-npm run dev       # http://localhost:3000/ (allowedDevOrigins includes 127.0.0.1)
+npm run dev            # http://localhost:3000/
+npm run lint           # eslint (runs in CI before tests)
+npm test               # vitest: 81 files / 289 tests, includes worker-api
+node worker-ai/test.mjs   # AI Worker tests (needs an ai-context.json, CTX=path)
+npx tsc --noEmit
 ```
 
-- No keys are needed. The browser uses keyless sources and the public worker URL.
-- `.env.local` is optional. See `.env.example`. `NEXT_PUBLIC_MARKET_DATA_PROVIDER=mock` forces the labeled demo feed. `NEXT_PUBLIC_WORKER_URL=off` hides the live panels.
-- Datasets: `DATA_DIR=/tmp/data node --experimental-strip-types scripts/data/run.mjs` builds every dataset. SEC wants a contact user agent, so set `SEC_USER_AGENT`. Alpaca keys are optional.
-- News: `node scripts/news/generate.mjs` reads `public/data` (or `DATA_DIR`) and writes `content/news/stories.json`. `node scripts/news/feeds.mjs && node scripts/news/og.mjs` writes the feeds and the card images.
-- Social dry run: `SOCIAL_DRYRUN=1 SOCIAL_AUTOPOST=1 node scripts/social/post.mjs`. Without secrets, no adapter is configured and nothing is sent.
-- Worker: `cd worker && npm i --no-save esbuild && node build.mjs && node dist/server.mjs` (default `PORT`). Alpaca keys are optional. Without them, the worker infers prints from Cboe volume changes.
+- No keys are needed: the browser uses keyless sources and the public workers. `NEXT_PUBLIC_MARKET_DATA_PROVIDER=mock` forces the labeled demo feed; `NEXT_PUBLIC_WORKER_URL=off` hides live panels.
+- The APIs only answer `https://tradehaxai.tech`, so locally the account and AI calls fall back gracefully (free state, rules-based answers).
+- Datasets: `DATA_DIR=/tmp/data node --experimental-strip-types scripts/data/run.mjs`. News: `node scripts/news/generate.mjs`, then `node scripts/news/feeds.mjs && node scripts/news/og.mjs`.
+- Social dry run: `SOCIAL_DRYRUN=1 SOCIAL_AUTOPOST=1 node scripts/social/post.mjs` (nothing is sent without secrets).
+- Flow worker: `cd worker && npm i --no-save esbuild && node build.mjs && node dist/server.mjs`.
 
 ## Build
 
 ```bash
-node --experimental-strip-types scripts/build/ads-txt.mjs   # writes ads.txt only for a ca-pub- AdSense client
-npm run build                                               # = next build --webpack → out/
+node --experimental-strip-types scripts/build/ads-txt.mjs   # ads.txt from the AdSense client
+npm run build                                               # next build --webpack → out/
 node scripts/build/sw-manifest.mjs out                      # service-worker precache list
-node scripts/build/budget.mjs                               # first-load JS budget
+node scripts/build/budget.mjs                               # first-load JS budget (600 KB, warns)
 ```
 
-- **Webpack, not Turbopack.** `npm run build` runs `next build --webpack`, because Turbopack stalled while building the production export (325770b).
-- **Static export.** `next.config.mjs` sets `output: "export"`, `trailingSlash: true`, `images.unoptimized`, and `basePath`/`assetPrefix` from `NEXT_PUBLIC_BASE_PATH`. Leave that unset for the root domain. The config must stay **`.mjs`**, because `actions/configure-pages` cannot parse `next.config.ts`. It rewrites the file and drops `trailingSlash`, which makes `/popout/` return 404 (a91d47f).
-- **Bundle budget.** `scripts/build/budget.mjs` measures first-load JS for `/` against **600 KB**. Going over only warns, unless `BUDGET_STRICT=1`, in which case it fails the build (93a7bbb).
+- **Webpack, not Turbopack** (Turbopack stalls on the export). **`next.config.mjs` must stay `.mjs`** (`configure-pages` breaks a `.ts` config). Set `TRADEHAX_DATA_DIR` to a data-branch checkout to compute Pulse and ratings at build time.
 
-## Deploy flows
+## Deploy
 
-| Flow | Trigger | What happens |
-|---|---|---|
-| **Pages** (`deploy.yml`) | push to `main`, manual dispatch, or a successful `data` run (`workflow_run`) | `npm ci` → lint → test → check out the `data` branch → copy `data/news/stories.json` into `content/news/` → `feeds.mjs` and `og.mjs` → `ads-txt.mjs` → `npm run build` → `sw-manifest.mjs` → `budget.mjs` → copy `data-branch/data/*` into `out/data/` → upload and deploy to Pages. Always builds `main`. |
-| **Data** (`data.yml`) | weekday crons (UTC): `15 12`, `30 13`, `*/30 14-21`, `30 17`, `30 21`, `30 22`; Saturday `0 13`; plus manual dispatch | Build every dataset into a `data` branch worktree (diffing against `prev/`) → `news/generate.mjs` and `indexnow.mjs` (with `INDEXNOW=1`) → `social/seed-ledger.mjs` and `post.mjs` (cap 8) → commit `data: <timestamp>` and push to `data`. On success it triggers Pages. The news and social steps never fail the job. |
-| **Social** (`social.yml`) | manual `workflow_dispatch` only | Inputs: `dry_run` (`"1"` logs without sending, default `"0"`), `cap` (default `"1"`), `platforms` (comma list, default `"discord,telegram"`, may include `x`). Reads `stories.json` from the `data` branch (or falls back to `content/news/`), seeds the ledger, posts, then commits `data/social-posted.json` back to `data`, with up to 3 rebase retries. |
-| **Worker** (Heroku) | manual | `HEROKU_API_KEY=… bash worker/deploy-heroku.sh tradehax-intel-worker` bundles with esbuild and pushes a source tarball through the Heroku Platform API. esbuild must be installed first: `(cd worker && npm i esbuild --no-save)`. |
-
-Dispatch examples (gh CLI):
-
-```bash
-gh workflow run data.yml -R DarkModder33/tradehax-intel
-gh workflow run social.yml -R DarkModder33/tradehax-intel -f dry_run=1 -f cap=1 -f platforms=discord,telegram
-gh run list -R DarkModder33/tradehax-intel -L 10
-```
-
-Times: in Eastern Standard Time (UTC−5), the weekday crons land at 7:15 am, 8:30 am, every 30 minutes from 9:00 am to 4:30 pm, and at 5:30 pm, plus Saturday at 8:00 am. GitHub delays and drops scheduled runs under load, so in practice only a few fire each day. See the gotchas in HANDOFF.
-
-## Configuration
-
-Names only. Values live in GitHub secrets and variables, Heroku config vars, or `.env.local`, and are never committed. [`docs/HANDOFF.md`](docs/HANDOFF.md#secrets-and-environment) has the full table with what is currently set.
-
-| Where | Name | Purpose |
-|---|---|---|
-| Build (Pages, GitHub **variables**) | `WORKER_URL`, `PAGES_BASE_PATH`, `NEXT_PUBLIC_ADSENSE_CLIENT`, `NEXT_PUBLIC_ADSENSE_SLOT`, `NEXT_PUBLIC_NEWSLETTER_URL`, `NEXT_PUBLIC_GSC_VERIFICATION` | Worker origin (defaults to the Heroku app), base path, and monetization and Search Console slots that render nothing while empty |
-| Data job (GitHub **secrets**) | `ALPACA_KEY_ID`, `ALPACA_SECRET`, `SEC_USER_AGENT`, `FINNHUB_KEY`, `FRED_KEY`, `WORKER_PUBLISH_TOKEN` | Optional source keys. Jobs degrade to "unavailable" without them. |
-| Social (GitHub **secrets**) | `DISCORD_WEBHOOK_URL`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` | An adapter runs only when all of its secrets are set |
-| Social (GitHub **variables**, optional) | `SOCIAL_AUTOPOST` (default 1), `SOCIAL_DRYRUN` (default 0), `SOCIAL_CAP` (default 8) | Controls the data-job post step |
-| Worker (Heroku config vars) | `ALPACA_KEY_ID`, `ALPACA_SECRET`, `ALLOWED_ORIGIN`, `NODE_ENV`, `WORKER_PUBLISH_TOKEN`; optional `VAPID_PUBLIC`, `VAPID_PRIVATE`, `VAPID_SUBJECT`, `CF_ACCOUNT_ID`, `CF_KV_NAMESPACE_ID`, `CF_API_TOKEN`, and tuning (`UNIVERSE`, `CHAIN_POLL_SEC`, `CHAIN_BATCH`, `STOCK_BATCH`, `ALPACA_POLL_SEC`, `WATCH_CONTRACTS`, `OFFEX_MIN_NOTIONAL`, `BACKFILL_MIN`, `MIN_OPTION_PREMIUM`, `MAX_PRINTS`, `MAX_OFFEX`) | Live feed, CORS, and web push (push storage in Cloudflare KV) |
-| Build-only | `BUDGET_STRICT`, `INDEXNOW` (set to `"1"` inline in `data.yml`) | Budget enforcement, IndexNow ping |
+| Target | How |
+|---|---|
+| Site (Pages) | Push to `main`. `deploy.yml` also runs after each successful `data.yml` and on manual dispatch. Watch with `gh run list -R DarkModder33/tradehax-intel` |
+| Data refresh | `gh workflow run data.yml -R DarkModder33/tradehax-intel` (`tradehax-cron` backs up the schedule) |
+| Social | `gh workflow run social.yml -R DarkModder33/tradehax-intel -f dry_run=1 -f cap=1 -f platforms=discord,telegram` |
+| Retract posts | `gh workflow run retract-posts.yml -R DarkModder33/tradehax-intel -f keys=<ledger keys>` (dry run by default) |
+| Heroku worker | `(cd worker && npm i esbuild --no-save) && HEROKU_API_KEY=… bash worker/deploy-heroku.sh tradehax-intel-worker` |
+| `tradehax-api` + `tradehax-ai` | `node worker-api/scripts/deploy-payload.mjs /workspace/tradehax-deploy/deploy.js`, then run it through the Cloudflare API (`execute`); or `npx wrangler deploy` in `worker-api/` and `worker-ai/`. Secrets are preserved |
+| D1 schema | `npx wrangler d1 execute tradehax-accounts --remote --file worker-api/src/schema.sql` (idempotent) |
+| `tradehax-cron` | `npx wrangler deploy` in `worker-cron/` |
 
 ## Data sources
 
@@ -210,23 +291,43 @@ A **Pop out** button on the desk and on each card opens a compact live tape. Chr
 
 The desk also loads a second price source, CNBC's public charts, to fill a symbol Yahoo missed and to flag last prices that differ by more than 1.5%. VIX, SPY, and QQQ daily charts from CNBC set a risk-on or risk-off note. Sector ETFs are ranked against SPY over 20 days. Bitcoin and Ethereum come from CoinGecko. Headlines come from Yahoo's public search endpoint through the same keyless proxy. Earnings dates are labeled unavailable: no keyless browser calendar responded. Stooq did not send CORS headers, so it is not used.
 
-
 ## News engine
 
 `scripts/news/engine.mjs` writes stories **deterministically from stored datasets**. It uses no LLM, and every number in a story comes from the input files. A story is kept only when a figure clears a fixed threshold (`THRESHOLDS`: movers ±8% over 5 sessions, sector spread 4%, FTD notional $20M, an insider cluster of 2 or more owners, OI change of 500 contracts or more and 25% or more, IV rank at or above 0.9 or at or below 0.1, and others). Story types: `mover`, `rotation`, `short`, `ftd`, `insider`, `unusual`, `earnings`, `macro`, and `iv`. There are at most 10 fresh stories per run (`NEWS_CAP`), merged with earlier stories by id (`TICKER|type|date`). Every story carries the disclaimer "Auto-generated from market data — not investment advice."
 
-## Social posting
+## Known gaps and roadmap
 
-`scripts/social/post.mjs` posts each new story to every configured adapter. X uses API v2 with OAuth 1.0a user context, signed in-repo with no SDK, and backs off on 429. Telegram uses `sendMessage` to `TELEGRAM_CHAT_ID`. Discord gets a rich embed with the OG card. Bluesky and Mastodon are stubbed. The ledger `data/social-posted.json` on the `data` branch maps a story id to the networks it has already gone to, so a story is never sent twice to the same network. Logs name adapters and HTTP status only, never secrets.
+| # | Item | Owner / blocker |
+|---|---|---|
+| 1 | **Turn billing on:** Stripe account, then `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` on `tradehax-api`, webhook endpoint registered, test with 4242 card, then live keys | Mike |
+| 2 | **`support@tradehaxai.tech`** forwarding through Cloudflare Email Routing. It is the contact on every legal page | Mike |
+| 3 | **Legal entity and state** in Terms §12, and a review of the legal pages | Mike |
+| 4 | Optional **Resend** API key for email sign-in links and our own trial-ending email (Cloudflare can't email arbitrary addresses on the free plan) | Mike |
+| 5 | **Server-side gating:** Pro features are gated in the UI over public data; only the AI cap is enforced server-side. Next: proxy the live tape through `tradehax-api` for Pro tokens | After first paying members |
+| 6 | **Heroku redeploy** so `/v1/chain-summary` carries the gamma profile (simulator then skips the in-browser repricing) | New `HEROKU_API_KEY` |
+| 7 | **Origin backport** of the GitHub-only commits (launch, monetization, social workflows) into `irishmikeflaherty/tradehax-intel` | Origin agent |
+| 8 | X posting (paid API credit + keys) and a Facebook Page adapter | Mike |
+| 9 | Web push (VAPID keys + KV), Search Console verification, newsletter, affiliates | Keys and accounts |
+| 10 | Elite tier (API, webhooks, SMS), Senate filings, regime weighting | Later |
+
+The full, numbered task list lives in [`docs/HANDOFF.md` §7](docs/HANDOFF.md#7-pending-and-next-tasks).
 
 ## Tests
 
-`npm test` runs Vitest over 60 test files. They cover indicator math, the confidence formula and agreement, the stats library, chain parsing and the feed fallbacks, datasets (Form 4, 13F, FRED, OI diff, NAV), flow classification, the news engine, the social adapters (OAuth signing, adapter selection), SEO metadata, formatters, and site paths. The suite makes no network calls.
+`npm test` runs Vitest over 81 files / 289 tests with no network calls: indicator math and stats, chain parsing and feed fallbacks, datasets, flow classification, the Smart Money Score, Pulse and ratings, the news engine, social adapters, search routing, SEO metadata, plans and account helpers, and the billing Worker (entitlements, session tokens, Stripe signature checks, the webhook lifecycle on a real SQLite D1 shim, and the API flow against a fake Stripe). `node worker-ai/test.mjs` covers the AI Worker, including the free cap and Pro tokens.
+
+## Docs
+
+- [`docs/HANDOFF.md`](docs/HANDOFF.md): operating guide, secrets by name, runbooks, gotchas, open tasks
+- [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md): dated change history with commit SHAs and run ids
+- [`docs/BRAND.md`](docs/BRAND.md): logo, colors, type and share-image rules
+- [`worker-api/README.md`](worker-api/README.md): accounts, entitlements and Stripe billing runbook
+- [`worker-cron/README.md`](worker-cron/README.md): backup scheduler
 
 ## License
 
-There is **no LICENSE file yet**. The MIT license is planned but deferred by the owner. Until one is added, all rights are reserved. `NOTICE` credits third-party code (lightweight-charts, Apache-2.0).
+There is **no LICENSE file yet**; MIT is planned but deferred by the owner. Until then, all rights are reserved. `NOTICE` credits third-party code (lightweight-charts, Apache-2.0).
 
 ## Disclaimer
 
-TradeHax is research software. It is not a broker, not investment advice, and not a promise that a high score will make money.
+TradeHax AI is information and education, not investment advice, and not a promise that a high score will make money. See https://tradehaxai.tech/legal/disclaimer/.
