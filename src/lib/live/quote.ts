@@ -5,6 +5,8 @@
  */
 export const QUOTE_URL = (process.env.NEXT_PUBLIC_QUOTE_URL ?? "https://tradehax-quote.mike-flaherty.workers.dev").replace(/\/+$/, "");
 export const QUOTE_POLL_MS = 30_000;
+/** Symbols per Worker request (the Worker caps it to stay under the Cloudflare subrequest limit). */
+export const QUOTE_BATCH = 8;
 
 export type Session = "pre" | "regular" | "post" | "closed";
 

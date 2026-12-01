@@ -2,7 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import { DEFAULT_UNIVERSE } from "@/lib/live/universe";
-import { fetchQuotes, quoteEnabled, QUOTE_POLL_MS, type LiveQuote, type Session } from "@/lib/live/quote";
+import { fetchQuotes, quoteEnabled, QUOTE_BATCH, QUOTE_POLL_MS, type LiveQuote, type Session } from "@/lib/live/quote";
 
 /**
  * One shared poller for every live price on the page: components register symbols, and a single
@@ -40,8 +40,13 @@ async function poll() {
     try {
       const all: Record<string, LiveQuote> = { ...snap.quotes };
       let session: Session | null = snap.session;
-      for (let i = 0; i < symbols.length; i += 60) {
-        const data = await fetchQuotes(symbols.slice(i, i + 60));
+      // The Worker takes up to 8 symbols per request (Cloudflare subrequest limit); fetch the chunks in parallel.
+      const chunks: string[][] = [];
+      for (let i = 0; i < symbols.length; i += QUOTE_BATCH) chunks.push(symbols.slice(i, i + QUOTE_BATCH));
+      const results = await Promise.allSettled(chunks.map((chunk) => fetchQuotes(chunk)));
+      const ok = results.flatMap((r) => (r.status === "fulfilled" ? [r.value] : []));
+      if (!ok.length) throw new Error("all quote requests failed");
+      for (const data of ok) {
         Object.assign(all, data.quotes);
         session = data.session;
       }

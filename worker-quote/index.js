@@ -15,7 +15,8 @@ export const UNIVERSE = [
 const ETFS = new Set(UNIVERSE.slice(0, 18));
 const ORIGINS = new Set(["https://tradehaxai.tech", "https://www.tradehaxai.tech"]);
 const TTL = 20;
-const MAX_SYMBOLS = 60;
+// Free-plan Workers allow 50 subrequests per request; each symbol uses up to 5 (cache, Nasdaq, Yahoo, cache writes).
+const MAX_SYMBOLS = 8;
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
 function cors(origin) {
@@ -241,7 +242,7 @@ export default {
     const wanted = [...new Set((url.searchParams.get("symbols") ?? "").toUpperCase().split(",").map((s) => s.trim().replace("BRK.B", "BRKB")).filter((s) => UNIVERSE.includes(s)))].slice(0, MAX_SYMBOLS);
     if (!wanted.length) return json({ error: "symbols must be covered tickers" }, 400, origin, 60);
     const now = new Date();
-    const results = await Promise.all(wanted.map((symbol) => quoteFor(symbol, ctx)));
+    const results = await Promise.all(wanted.map((symbol) => quoteFor(symbol, ctx).catch((error) => ({ symbol, error: String(error?.message ?? error) }))));
     const quotes = {};
     for (const quote of results) quotes[quote.symbol] = quote;
     return json({ asOf: now.toISOString(), session: marketSession(now, results), quotes }, 200, origin);
