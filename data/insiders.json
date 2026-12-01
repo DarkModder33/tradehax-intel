@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T16:17:49.598Z",
+    "asOf": "2026-12-01T16:47:53.605Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "P",
         "shares": 6000,
         "price": 3.21,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002129338-26-000009:wk-form4a_1796143580.xml",
+      "filed": "2026-06-01",
+      "names": [
+        "Boschee Ryan J.  (CIK 0002129338)",
+        "FIRST INTERSTATE BANCSYSTEM INC  (CIK 0000860413)"
+      ],
+      "trade": {
+        "owner": "Boschee Ryan J.",
+        "ticker": "FIBK",
+        "code": "A",
+        "shares": 2247,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -315,6 +332,23 @@
       }
     },
     {
+      "id": "0001611303-26-000005:form4-12012026_041241.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Welch John R.  (CIK 0001611303)",
+        "CLEAN HARBORS INC  (CIK 0000822818)"
+      ],
+      "trade": {
+        "owner": "Welch John R.",
+        "ticker": "CLH",
+        "code": "S",
+        "shares": 450,
+        "price": 296.24,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001553855-26-000005:wk-form4_1796139064.xml",
       "filed": "2026-11-25",
       "names": [
@@ -395,40 +429,6 @@
         "code": "M",
         "shares": 2500,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054729:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Lim Hai Heng  (CIK 0002098492)",
-        "TechCreate Group Ltd.  (CIK 0002047190)"
-      ],
-      "trade": {
-        "owner": "Lim Hai Heng",
-        "ticker": "TCGLF",
-        "code": "M",
-        "shares": 38000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001214659-26-014915:marketforms-74463.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Maples Mark A  (CIK 0001868939)",
-        "GREAT SOUTHERN BANCORP, INC.  (CIK 0000854560)"
-      ],
-      "trade": {
-        "owner": "Maples Mark A",
-        "ticker": "GSBC",
-        "code": "M",
-        "shares": 1200,
-        "price": 53.22,
         "acquired": true,
         "form": "4"
       }

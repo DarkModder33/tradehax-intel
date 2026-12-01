@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-01T16:19:04.609Z",
+    "asOf": "2026-12-01T16:50:20.845Z",
     "source": "Nasdaq calendars",
-    "rows": 67,
+    "rows": 66,
     "delay": "daily",
     "unavailable": false
   },
@@ -341,19 +341,6 @@
       "symbol": "YRD",
       "name": "Yiren Digital Ltd.",
       "marketCap": "$26,176,548",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "3"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-01",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.10",
-      "time": "time-not-supplied",
-      "symbol": "PSHG",
-      "name": "Performance Shipping Inc.",
-      "marketCap": "$22,625,254",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "3"
@@ -801,15 +788,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-01T16:19:04.609Z",
+      "asOf": "2026-12-01T16:50:20.845Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 27,
+      "rows": 26,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-01T16:19:04.664Z",
+      "asOf": "2026-12-01T16:50:20.875Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
