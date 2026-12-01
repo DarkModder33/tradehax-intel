@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T04:37:54.393Z",
+    "asOf": "2026-12-01T11:13:50.201Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,125 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001673358-26-000171:form4.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "DIMITRIEF ALEXANDER  (CIK 0001614732)",
+        "Yum China Holdings, Inc.  (CIK 0001673358)"
+      ],
+      "trade": {
+        "owner": "DIMITRIEF ALEXANDER",
+        "ticker": "YUMC",
+        "code": "P",
+        "shares": 2500,
+        "price": 53.065,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-054735:ownership.xml",
+      "filed": "2026-11-23",
+      "names": [
+        "Ng Ling Soon  (CIK 0002125798)",
+        "TechCreate Group Ltd.  (CIK 0002047190)"
+      ],
+      "trade": {
+        "owner": "Ng Ling Soon",
+        "ticker": "TCGLF",
+        "code": "D",
+        "shares": 4000,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-054732:ownership.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Tagai Masayuki  (CIK 0002125806)",
+        "TechCreate Group Ltd.  (CIK 0002047190)"
+      ],
+      "trade": {
+        "owner": "Tagai Masayuki",
+        "ticker": "TCGLF",
+        "code": "M",
+        "shares": 2500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-054729:ownership.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Lim Hai Heng  (CIK 0002098492)",
+        "TechCreate Group Ltd.  (CIK 0002047190)"
+      ],
+      "trade": {
+        "owner": "Lim Hai Heng",
+        "ticker": "TCGLF",
+        "code": "M",
+        "shares": 38000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-482797:ownership.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 260000,
+        "price": 0.0983,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-482788:ownership.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
+        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (CIK 0001713334)"
+      ],
+      "trade": {
+        "owner": "HO LAWRENCE YAU LUNG",
+        "ticker": "MSC",
+        "code": "P",
+        "shares": 20,
+        "price": 0.3075,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-132998:tm2630979-1_4seq1.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Wu Junhua  (CIK 0001964084)",
+        "Baozun Inc.  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Wu Junhua",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 28000,
+        "price": 2.76,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002163108-26-000004:wk-form4_1796073816.xml",
       "filed": "2026-11-28",
@@ -311,125 +430,6 @@
         "shares": 2400,
         "price": 48.77,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002110450-26-000018:wk-form4_1796072667.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Worsham Adam C.  (CIK 0002110450)",
-        "VALVOLINE INC  (CIK 0001674910)"
-      ],
-      "trade": {
-        "owner": "Worsham Adam C.",
-        "ticker": "VVV",
-        "code": "M",
-        "shares": 793,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002099292-26-000004:wk-form4_1796090276.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Savoie Paul Timothy  (CIK 0002099292)",
-        "Workhorse Group Inc.  (CIK 0001425287)"
-      ],
-      "trade": {
-        "owner": "Savoie Paul Timothy",
-        "ticker": "WKHS",
-        "code": "P",
-        "shares": 2500,
-        "price": 2,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002097345-26-000020:form4-11302026_041112.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Sachetta Eric  (CIK 0002097345)",
-        "Sensus Healthcare, Inc.  (CIK 0001494891)"
-      ],
-      "trade": {
-        "owner": "Sachetta Eric",
-        "ticker": "SRTS",
-        "code": "P",
-        "shares": 44272,
-        "price": 2.028,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002093167-26-000011:wk-form4_1796081967.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Boyden Rebecca Berenice  (CIK 0002093167)",
-        "Unity Software Inc.  (CIK 0001810806)"
-      ],
-      "trade": {
-        "owner": "Boyden Rebecca Berenice",
-        "ticker": "U",
-        "code": "S",
-        "shares": 4300,
-        "price": 45.54,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002082642-26-000012:form4-11302026_091134.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Imberman Alan  (CIK 0002082642)",
-        "WEALTHFRONT CORP  (CIK 0001524566)"
-      ],
-      "trade": {
-        "owner": "Imberman Alan",
-        "ticker": "WLTH",
-        "code": "A",
-        "shares": 328000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002078580-26-000019:form4-11302026_091100.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Wetterwald Julien  (CIK 0002078580)",
-        "WEALTHFRONT CORP  (CIK 0001524566)"
-      ],
-      "trade": {
-        "owner": "Wetterwald Julien",
-        "ticker": "WLTH",
-        "code": "A",
-        "shares": 350000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002068995-26-000007:wk-form4_1796072660.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Patel Hitesh C. C.  (CIK 0002068995)",
-        "VALVOLINE INC  (CIK 0001674910)"
-      ],
-      "trade": {
-        "owner": "Patel Hitesh C. C.",
-        "ticker": "VVV",
-        "code": "M",
-        "shares": 3166,
-        "price": null,
-        "acquired": true,
         "form": "4"
       }
     }
