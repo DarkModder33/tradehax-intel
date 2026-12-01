@@ -533,3 +533,11 @@ input[type="radio"] {
 html[data-returning] .hero-intro {
   display: none;
 }
+
+/* Pro members are ad-free. data-plan="pro" is set before paint from the cached plan and kept in
+   sync by the account store, so this also hides anything Auto ads might insert. */
+html[data-plan="pro"] ins.adsbygoogle,
+html[data-plan="pro"] aside[aria-label="Advertisement"],
+html[data-plan="pro"] .google-auto-placed {
+  display: none !important;
+}

@@ -1,12 +1,16 @@
 /** Browser client for the tradehax-ai Worker, with a rules-based fallback from the published digest. */
 import { datasetUrl } from "@/lib/sources/manifest";
+import { authHeaders } from "@/lib/account/store";
 
 export const AI_URL = (process.env.NEXT_PUBLIC_AI_URL ?? "https://tradehax-ai.mike-flaherty.workers.dev").replace(/\/+$/, "");
 
 export interface AiAnswer {
   answer: string;
   fallback: boolean;
-  reason?: "rate" | "quota" | "model" | "offline";
+  reason?: "rate" | "quota" | "model" | "offline" | "free-cap" | "fair-use";
+  plan?: "free" | "pro";
+  limit?: number;
+  remaining?: number;
   model: string | null;
   asOf: string | null;
   tickers: string[];
@@ -41,7 +45,7 @@ export function localAnswer(digest: Digest, question: string, hint?: string): Ai
 
 export async function ask(question: string, history: Turn[], ticker?: string): Promise<AiAnswer> {
   try {
-    const response = await fetch(`${AI_URL}/v1/chat`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question, history, ticker }) });
+    const response = await fetch(`${AI_URL}/v1/chat`, { method: "POST", headers: { "Content-Type": "application/json", ...authHeaders() }, body: JSON.stringify({ question, history, ticker }) });
     if (response.ok) {
       const body = (await response.json()) as AiAnswer;
       return { ...body, answer: body.answer.replace(/^DATA[:\s]*/i, "") };

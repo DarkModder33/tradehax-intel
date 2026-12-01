@@ -87,7 +87,7 @@ export const NAV_GROUPS: (NavGroup & { items: NavItemHint[] })[] = [
       { href: "/learn/", label: "Education", hint: "Flow, gamma and dark pools in plain English" },
     ],
   },
-  { label: "Plans", items: [{ href: "/plans/", label: "Plans", hint: "Free during beta" }] },
+  { label: "Pricing", items: [{ href: "/plans/", label: "Plans and pricing", hint: "Free, or Pro with a 7-day free trial" }, { href: "/account/", label: "Your account", hint: "Plan, billing, cancel" }] },
 ];
 
 export const NAV_RIGHT: NavItem[] = [
@@ -100,7 +100,7 @@ export const NAV_RIGHT: NavItem[] = [
 export const NAV_HREFS = [...new Set([...NAV_GROUPS.flatMap((group) => group.items.map((item) => item.href)), ...NAV_RIGHT.map((item) => item.href)].map((href) => href.split("?")[0]))];
 
 /** Routes that are tools, not sections. A new page must be added to the nav or this list. */
-export const UNLISTED_ROUTES = ["/popout/", "/offline/", "/ticker/[symbol]/", "/news/[year]/[month]/[slug]/", "/news/t/[ticker]/", "/news/type/[type]/"];
+export const UNLISTED_ROUTES = ["/popout/", "/offline/", "/ticker/[symbol]/", "/news/[year]/[month]/[slug]/", "/news/t/[ticker]/", "/news/type/[type]/", "/legal/terms/", "/legal/privacy/", "/legal/refunds/", "/legal/disclaimer/"];
 
 export function routeFromPage(file: string): string {
   const cleaned = file.replace(/^src\/app/, "").replace(/\/page\.tsx$/, "") || "/";

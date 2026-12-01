@@ -13,6 +13,7 @@ import { GexHeatmap } from "@/components/options/gex-heatmap";
 import { simulate } from "@/lib/options/hedge-sim";
 import type { ChainSummary } from "@/lib/options/summary";
 import { cn } from "@/lib/utils";
+import { ProGate } from "@/components/account/pro-gate";
 
 function money(value: number): string {
   const abs = Math.abs(value);
@@ -68,14 +69,18 @@ export function GexBoard({ initial, compact = false }: { initial?: string; compa
           </div>
           <GammaLadder summary={summary} />
           <StrikeBars summary={summary} />
-          <HedgeSimulator summary={summary} />
-          {compact ? null : (
-            <section className="surface p-3 md:p-4">
-              <h2 className="section-title mb-1">Gamma heatmap: strike by expiry</h2>
-              <p className="mb-2 text-xs text-muted-foreground">Where dealer gamma sits across the next expiries, within 5% of spot. The outlined row is spot.</p>
-              <GexHeatmap cells={summary.heatmap ?? []} spot={summary.spot} flip={summary.levels.flip} callWall={summary.levels.callWall} putWall={summary.levels.putWall} />
-            </section>
-          )}
+          <ProGate feature="gamma-simulator">
+            <div className="grid gap-4">
+              <HedgeSimulator summary={summary} />
+              {compact ? null : (
+                <section className="surface p-3 md:p-4">
+                  <h2 className="section-title mb-1">Gamma heatmap: strike by expiry</h2>
+                  <p className="mb-2 text-xs text-muted-foreground">Where dealer gamma sits across the next expiries, within 5% of spot. The outlined row is spot.</p>
+                  <GexHeatmap cells={summary.heatmap ?? []} spot={summary.spot} flip={summary.levels.flip} callWall={summary.levels.callWall} putWall={summary.levels.putWall} />
+                </section>
+              )}
+            </div>
+          </ProGate>
           <p className="text-[11px] leading-relaxed text-muted-foreground">
             Convention: dealers are assumed long the calls and short the puts customers trade (the usual open-interest convention). Real positioning is not public, so treat these as estimates. <a className="underline hover:text-foreground" href="/about/methodology/#gamma">Methodology</a>
           </p>

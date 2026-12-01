@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const news = loadNews();
-  const pages = NAV_HREFS.map((href) => ({
+  const pages = [...NAV_HREFS.filter((href) => href !== "/account/"), "/legal/terms/", "/legal/privacy/", "/legal/refunds/", "/legal/disclaimer/"].map((href) => ({
     url: `https://tradehaxai.tech${href}`,
     lastModified: new Date("2026-11-16"),
   }));
