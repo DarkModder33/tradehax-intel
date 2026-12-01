@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ModuleFrame } from "@/components/module-frame";
 
-export const metadata: Metadata = { title: "Community and alert channels", description: "Get TradeHax AI alerts and desk stories in the free Telegram channel." };
+export const metadata: Metadata = { title: "Community and alert channels", description: "Get TradeHax AI alerts and desk stories in the free Telegram channel and Discord server." };
 
 export default function Page() {
   return (
@@ -13,6 +13,12 @@ export default function Page() {
           <h2 className="mt-3 text-[20px] font-bold">Telegram: TradeHax Intel</h2>
           <p className="mt-1 text-[14px] text-muted-foreground">Desk stories and the largest sweeps and blocks, as they post. Free, read-only channel.</p>
           <p className="mt-4 text-[14px] font-semibold text-gold">Join on Telegram →</p>
+        </a>
+        <a href="https://discord.gg/YUyvH23Jc" target="_blank" rel="noopener noreferrer" className="surface accent-top block p-5 hover:-translate-y-0.5">
+          <p className="pill pill-gold">Live</p>
+          <h2 className="mt-3 text-[20px] font-bold">Discord: TradeHax Intel</h2>
+          <p className="mt-1 text-[14px] text-muted-foreground">The same desk stories and big-flow alerts, plus a place to talk setups with other traders. Free.</p>
+          <p className="mt-4 text-[14px] font-semibold text-gold">Join on Discord →</p>
         </a>
         <div className="surface p-5">
           <h2 className="text-[20px] font-bold">Prefer the site?</h2>
