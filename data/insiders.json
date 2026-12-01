@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T19:47:48.704Z",
+    "asOf": "2026-12-01T20:18:43.064Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "P",
         "shares": 6000,
         "price": 3.21,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002144594-26-000007:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Ellerbrook Michael M  (CIK 0002144594)",
+        "UFP INDUSTRIES INC  (CIK 0000912767)"
+      ],
+      "trade": {
+        "owner": "Ellerbrook Michael M",
+        "ticker": "UFPI",
+        "code": "A",
+        "shares": 14,
+        "price": 83.88,
         "acquired": true,
         "form": "4"
       }
@@ -247,6 +264,40 @@
       }
     },
     {
+      "id": "0001729897-26-000061:wk-form4_1796155935.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Kemly Thomas J.  (CIK 0001729897)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Kemly Thomas J.",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 169.4972,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001729859-26-000064:wk-form4_1796155952.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Klimowich John  (CIK 0001729859)",
+        "Columbia Financial, Inc./MD/  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Klimowich John",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 62.4653,
+        "price": 10.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001683168-26-009197:ownership.xml",
       "filed": "2026-11-25",
       "names": [
@@ -379,57 +430,6 @@
         "shares": 5250,
         "price": 4.705,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076348:wk-form4_1796131543.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Heyburn William A.  (CIK 0001859732)",
-        "Strata Critical Medical, Inc.  (CIK 0001779128)"
-      ],
-      "trade": {
-        "owner": "Heyburn William A.",
-        "ticker": "SRTA",
-        "code": "P",
-        "shares": 20879,
-        "price": 4.7893,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076347:wk-form4_1796131531.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "LAUCK ANDREW  (CIK 0001970526)",
-        "Strata Critical Medical, Inc.  (CIK 0001779128)"
-      ],
-      "trade": {
-        "owner": "LAUCK ANDREW",
-        "ticker": "SRTA",
-        "code": "P",
-        "shares": 5000,
-        "price": 4.77,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001621346-26-000016:wk-form4_1796124256.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Estrada Ingrid A  (CIK 0001621346)",
-        "Keysight Technologies, Inc.  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "Estrada Ingrid A",
-        "ticker": "KEYS",
-        "code": "S",
-        "shares": 8654,
-        "price": 275,
-        "acquired": false,
         "form": "4"
       }
     }
