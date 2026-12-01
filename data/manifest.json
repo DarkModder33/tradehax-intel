@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T18:49:41.409Z",
+  "generatedAt": "2026-12-01T19:19:19.694Z",
   "datasets": {
     "insiders": {
-      "asOf": "2026-12-01T18:47:49.709Z",
+      "asOf": "2026-12-01T19:17:49.599Z",
       "source": "SEC EDGAR Form 4",
       "rows": 25,
       "delay": "hours",
@@ -10,7 +10,7 @@
       "unavailable": false
     },
     "congress": {
-      "asOf": "2026-12-01T18:47:50.064Z",
+      "asOf": "2026-12-01T19:17:49.784Z",
       "source": "House Clerk periodic transaction reports",
       "rows": 1193,
       "delay": "daily",
@@ -18,7 +18,7 @@
       "unavailable": false
     },
     "institutions": {
-      "asOf": "2026-12-01T18:47:51.157Z",
+      "asOf": "2026-12-01T19:17:50.928Z",
       "source": "SEC 13F-HR index",
       "rows": 20,
       "delay": "quarterly",
@@ -26,7 +26,7 @@
       "unavailable": false
     },
     "oi-change": {
-      "asOf": "2026-12-01T18:48:19.194Z",
+      "asOf": "2026-12-01T19:18:05.507Z",
       "source": "Cboe delayed, Alpaca indicative open interest",
       "rows": 0,
       "delay": "daily",
@@ -35,16 +35,16 @@
       "coverage": 1
     },
     "iv": {
-      "asOf": "2026-12-01T18:48:57.033Z",
+      "asOf": "2026-12-01T19:18:32.264Z",
       "source": "Cboe iv30",
-      "rows": 49,
+      "rows": 50,
       "delay": "about 15 min",
       "stale": false,
       "unavailable": false,
-      "coverage": 0.9607843137254902
+      "coverage": 0.9803921568627451
     },
     "shorts": {
-      "asOf": "2026-12-01T18:49:12.277Z",
+      "asOf": "2026-12-01T19:18:51.958Z",
       "source": "FINRA consolidated short interest",
       "rows": 51,
       "delay": "twice monthly",
@@ -53,7 +53,7 @@
       "coverage": 1
     },
     "ftd": {
-      "asOf": "2026-12-01T18:49:12.816Z",
+      "asOf": "2026-12-01T19:18:52.574Z",
       "source": "SEC fails-to-deliver",
       "rows": 344,
       "delay": "about 3 weeks",
@@ -62,7 +62,7 @@
       "coverage": 1
     },
     "ats": {
-      "asOf": "2026-12-01T18:49:35.608Z",
+      "asOf": "2026-12-01T19:19:16.054Z",
       "source": "FINRA ATS weekly",
       "rows": 100,
       "delay": "2 to 4 weeks",
@@ -71,7 +71,7 @@
       "coverage": 0.9803921568627451
     },
     "calendar": {
-      "asOf": "2026-12-01T18:49:35.779Z",
+      "asOf": "2026-12-01T19:19:16.087Z",
       "source": "Nasdaq calendars",
       "rows": 67,
       "delay": "daily",
@@ -86,7 +86,7 @@
       "unavailable": false
     },
     "macro": {
-      "asOf": "2026-12-01T18:49:38.537Z",
+      "asOf": "2026-12-01T19:19:18.094Z",
       "source": "FRED public CSV",
       "rows": 13,
       "delay": "daily",
@@ -95,7 +95,7 @@
       "coverage": 1
     },
     "etf-flows": {
-      "asOf": "2026-12-01T18:49:39.105Z",
+      "asOf": "2026-12-01T19:19:18.303Z",
       "source": "SPDR NAV history",
       "rows": 20,
       "delay": "daily",
@@ -104,7 +104,7 @@
       "coverage": 0.08333333333333333
     },
     "screener": {
-      "asOf": "2026-12-01T18:49:39.292Z",
+      "asOf": "2026-12-01T19:19:18.558Z",
       "source": "Yahoo most actives",
       "rows": 25,
       "delay": "delayed",
@@ -112,7 +112,7 @@
       "unavailable": false
     },
     "universe": {
-      "asOf": "2026-12-01T18:49:39.692Z",
+      "asOf": "2026-12-01T19:19:18.641Z",
       "source": "Nasdaq screener",
       "rows": 3577,
       "delay": "daily",
@@ -121,7 +121,7 @@
       "coverage": 1
     },
     "seasonality": {
-      "asOf": "2026-12-01T18:49:40.351Z",
+      "asOf": "2026-12-01T19:19:19.597Z",
       "source": "Yahoo monthly closes",
       "rows": 144,
       "delay": "daily",
@@ -130,7 +130,7 @@
       "coverage": 1
     },
     "flow-history": {
-      "asOf": "2026-12-01T18:49:41.114Z",
+      "asOf": "2026-12-01T19:19:19.682Z",
       "source": "worker /v1/history",
       "rows": 2000,
       "delay": "about 15 min",
@@ -138,7 +138,7 @@
       "unavailable": false
     },
     "technicals": {
-      "asOf": "2026-12-01T18:49:41.409Z",
+      "asOf": "2026-12-01T19:19:19.693Z",
       "source": "Alpaca SIP daily bars via worker",
       "rows": 51,
       "delay": "daily",
