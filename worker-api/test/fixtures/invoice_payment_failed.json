@@ -1,0 +1,16 @@
+{
+ "id": "evt_test_6",
+ "object": "event",
+ "api_version": "2025-03-31.basil",
+ "type": "invoice.payment_failed",
+ "created": 1767744000,
+ "livemode": false,
+ "data": {
+  "object": {
+   "id": "in_test_1",
+   "object": "invoice",
+   "customer": "cus_test_1",
+   "subscription": "sub_test_1"
+  }
+ }
+}
