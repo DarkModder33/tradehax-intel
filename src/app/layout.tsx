@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://tradehaxai.tech"),
   title: { default: "TradeHax AI: free options flow, dark pool, gamma and insider intelligence", template: "%s · TradeHax AI" },
   description:
-    "Institutional market intelligence for retail traders: unusual options flow, dark-pool prints, dealer gamma levels, insider and Congress trades, and AI market analysis. Free. Delayed public data, clearly labeled. Not investment advice.",
+    "Institutional market intelligence for retail traders: unusual options flow, dark-pool prints, dealer gamma levels, insider and Congress trades, and AI market analysis. Free to use, Pro optional. Delayed public data, clearly labeled. Not investment advice.",
   // "./" resolves to each route, so every page gets its own canonical URL.
   alternates: { canonical: "./" },
   manifest: "/manifest.webmanifest",
@@ -67,6 +67,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full pb-16 md:pb-0">
         {/* Returning visitors (a saved watchlist) land on their desk instead of the marketing hero. Runs before paint, so no layout shift. */}
         <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('tradehax.watchlist'))document.documentElement.dataset.returning='1'}catch(e){}" }} />
+        {/* Pro members: hide ad slots before paint from the cached plan (24 h); the API re-checks after load. */}
+        <script dangerouslySetInnerHTML={{ __html: "try{var p=JSON.parse(localStorage.getItem('tradehax.plan')||'null');if(p&&p.plan==='pro'&&p.until>Date.now())document.documentElement.dataset.plan='pro'}catch(e){}" }} />
         <RegisterSw />
         <FloatingAi />
         <script
@@ -78,7 +80,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               name: "TradeHax AI",
               applicationCategory: "FinanceApplication",
               operatingSystem: "Web",
-              offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+              offers: [
+                { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD" },
+                { "@type": "Offer", name: "Pro monthly", price: "29", priceCurrency: "USD", url: "https://tradehaxai.tech/plans/" },
+                { "@type": "Offer", name: "Pro annual", price: "249", priceCurrency: "USD", url: "https://tradehaxai.tech/plans/" },
+              ],
               url: "https://tradehaxai.tech",
             }),
           }}

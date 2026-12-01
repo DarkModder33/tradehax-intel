@@ -2,12 +2,13 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { BrandLink } from "@/components/brand";
 import { SiteNav } from "@/components/site-nav";
+import { LEGAL_LINKS } from "@/components/legal/legal-page";
 
 const FOOTER_COLUMNS = [
   { title: "Markets", links: [["/markets/", "Overview"], ["/screener/", "Movers"], ["/map/", "Heatmap"], ["/watchlist/", "Watchlists"], ["/outlook/", "Daily outlook"]] },
   { title: "Flow", links: [["/alerts/", "Smart money alerts"], ["/flow/", "Options flow"], ["/offex/", "Dark pool"], ["/gex/", "Gamma"]] },
   { title: "Intelligence", links: [["/terminal/", "AI Terminal"], ["/news/", "Market news"], ["/tickers/", "Ticker pages"], ["/earnings/", "Earnings"], ["/congress/", "Congress trades"]] },
-  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Plans"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"]] },
+  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Pricing"], ["/account/", "Account"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"]] },
 ] as const;
 
 export function SiteFooter() {
@@ -16,7 +17,7 @@ export function SiteFooter() {
       <div className="grid gap-8 md:grid-cols-[16rem_minmax(0,1fr)]">
         <div>
           <BrandLink size="lg" />
-          <p className="mt-3 text-[12px] leading-relaxed text-muted-foreground">Institutional market intelligence for retail traders. Free during beta.</p>
+          <p className="mt-3 text-[12px] leading-relaxed text-muted-foreground">Institutional market intelligence for retail traders. Free to use, with an optional Pro plan.</p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-6 sm:grid-cols-4">
           {FOOTER_COLUMNS.map((column) => (
@@ -31,8 +32,11 @@ export function SiteFooter() {
           ))}
         </nav>
       </div>
-      <p className="mt-8 max-w-4xl text-[11px] leading-relaxed text-muted-foreground">
-        Not investment advice. Quotes and the options tape are delayed about 15 minutes; filings are delayed by their sources. Dealer gamma uses the naive open-interest sign (calls dealer-long, puts dealer-short) and is an estimate. Scores and ratings are rule-based descriptions of current data, not forecasts.
+      <nav aria-label="Legal links" className="mt-8 flex flex-wrap gap-x-4 gap-y-1 text-[12px]">
+        {LEGAL_LINKS.map(([href, label]) => <Link key={href} href={href} className="text-muted-foreground hover:text-foreground">{label}</Link>)}
+      </nav>
+      <p className="mt-3 max-w-4xl text-[11px] leading-relaxed text-muted-foreground">
+        <Link href="/legal/disclaimer/" className="underline underline-offset-2">Not investment advice.</Link> Quotes and the options tape are delayed about 15 minutes; filings are delayed by their sources. Dealer gamma uses the naive open-interest sign (calls dealer-long, puts dealer-short) and is an estimate. Scores and ratings are rule-based descriptions of current data, not forecasts.
       </p>
     </footer>
   );
