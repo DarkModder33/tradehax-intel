@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T15:47:55.113Z",
+    "asOf": "2026-12-01T16:17:49.598Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002165180-26-000004:wk-form4_1796141479.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "O'Leary Jonathan Edward  (CIK 0002165180)",
+        "KEWAUNEE SCIENTIFIC CORP /DE/  (CIK 0000055529)"
+      ],
+      "trade": {
+        "owner": "O'Leary Jonathan Edward",
+        "ticker": "KEQU",
+        "code": "A",
+        "shares": 5929,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002148111-26-000005:wk-form4_1796137876.xml",
       "filed": "2026-11-30",
@@ -56,6 +73,40 @@
         "shares": 1378,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000991:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 38276,
+        "price": 2.71,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-000990:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Moshe Meir  (CIK 0002031729)",
+        "RADWARE LTD  (CIK 0001094366)"
+      ],
+      "trade": {
+        "owner": "Moshe Meir",
+        "ticker": "RDWR",
+        "code": "S",
+        "shares": 26612,
+        "price": 37.8476,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -123,6 +174,57 @@
         "code": "P",
         "shares": 2500,
         "price": 53.065,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076366:wk-form4_1796141466.xml",
+      "filed": "2026-11-29",
+      "names": [
+        "Bottarini Joan  (CIK 0001755832)",
+        "GENERAL MILLS INC  (CIK 0000040704)"
+      ],
+      "trade": {
+        "owner": "Bottarini Joan",
+        "ticker": "GIS",
+        "code": "A",
+        "shares": 737,
+        "price": 35.59,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076365:wk-form4_1796141461.xml",
+      "filed": "2026-11-29",
+      "names": [
+        "Uribe Jorge A.  (CIK 0001646912)",
+        "GENERAL MILLS INC  (CIK 0000040704)"
+      ],
+      "trade": {
+        "owner": "Uribe Jorge A.",
+        "ticker": "GIS",
+        "code": "A",
+        "shares": 842,
+        "price": 35.59,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076364:wk-form4_1796141454.xml",
+      "filed": "2026-11-29",
+      "names": [
+        "HENRY MARIA  (CIK 0001241808)",
+        "GENERAL MILLS INC  (CIK 0000040704)"
+      ],
+      "trade": {
+        "owner": "HENRY MARIA",
+        "ticker": "GIS",
+        "code": "A",
+        "shares": 948,
+        "price": 35.59,
         "acquired": true,
         "form": "4"
       }
@@ -315,121 +417,18 @@
       }
     },
     {
-      "id": "0001213900-26-125260:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Blackbeard Security Holdings, LLC  (CIK 0002152060)",
-        "Greybeard Energy, LLC  (CIK 0002152099)",
-        "PBT Land & Minerals, Inc.  (CIK 0002142855)"
-      ],
-      "trade": {
-        "owner": "Blackbeard Security Holdings, LLC",
-        "ticker": "PBT",
-        "code": "A",
-        "shares": 1632478,
-        "price": 28.08,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-125211:marketforms-74460.xml",
+      "id": "0001214659-26-014915:marketforms-74463.xml",
       "filed": "2026-11-30",
       "names": [
-        "AMIT RAM  (CIK 0001980382)",
-        "RADCOM LTD  (CIK 0001016838)"
+        "Maples Mark A  (CIK 0001868939)",
+        "GREAT SOUTHERN BANCORP, INC.  (CIK 0000854560)"
       ],
       "trade": {
-        "owner": "AMIT RAM",
-        "ticker": "RDCM",
-        "code": "S",
-        "shares": 6000,
-        "price": 11.3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-483121:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Sodre Ricardo  (CIK 0002124759)",
-        "VTEX  (CIK 0001793663)"
-      ],
-      "trade": {
-        "owner": "Sodre Ricardo",
-        "ticker": "NYSE: VTEX",
-        "code": "C",
-        "shares": 6875,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-483112:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Gomes Andre Spolidoro Ferreira  (CIK 0001968955)",
-        "VTEX  (CIK 0001793663)"
-      ],
-      "trade": {
-        "owner": "Gomes Andre Spolidoro Ferreira",
-        "ticker": "NYSE: VTEX",
-        "code": "C",
-        "shares": 6875,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-483046:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Glassman Robert  (CIK 0001897890)",
-        "Pharvaris N.V.  (CIK 0001830487)"
-      ],
-      "trade": {
-        "owner": "Glassman Robert",
-        "ticker": "PHVS",
+        "owner": "Maples Mark A",
+        "ticker": "GSBC",
         "code": "M",
-        "shares": 15000,
-        "price": 16.05,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-482920:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Victorio-Aquino Marilyn Azaula  (CIK 0002118721)",
-        "PLDT Inc.  (CIK 0000078150)"
-      ],
-      "trade": {
-        "owner": "Victorio-Aquino Marilyn Azaula",
-        "ticker": "PHI",
-        "code": "S",
-        "shares": 200,
-        "price": 14.77,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-482797:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 260000,
-        "price": 0.0983,
+        "shares": 1200,
+        "price": 53.22,
         "acquired": true,
         "form": "4"
       }
