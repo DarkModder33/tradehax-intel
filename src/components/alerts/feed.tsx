@@ -9,6 +9,8 @@ import { workerConnected, workerUrl } from "@/lib/live/worker";
 import { datasetUrl } from "@/lib/sources/manifest";
 import { bestTickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
+import { usePlan } from "@/components/account/use-plan";
+import { ProLock } from "@/components/account/pro-gate";
 
 const REFRESH_MS = 30_000;
 
@@ -24,6 +26,9 @@ export function useAlerts(ticker?: string) {
   const [asOf, setAsOf] = useState<string | null>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [liveAt, setLiveAt] = useState<number | null>(null);
+  // The live tape (30 s polling of the worker) is a Pro feature; free visitors get the stored feed
+  // rebuilt on every data run.
+  const pro = usePlan() === "pro";
 
   useEffect(() => {
     let stop = false;
@@ -42,7 +47,7 @@ export function useAlerts(ticker?: string) {
   }, []);
 
   useEffect(() => {
-    if (!workerConnected()) return;
+    if (!workerConnected() || !pro) return;
     let stop = false;
     const load = async () => {
       try {
@@ -66,7 +71,7 @@ export function useAlerts(ticker?: string) {
       stop = true;
       window.clearInterval(timer);
     };
-  }, [ticker]);
+  }, [ticker, pro]);
 
   const alerts = useMemo(() => {
     const byId = new Map<string, Alert>();
@@ -251,6 +256,7 @@ export function AlertsFeed({ meta = {} }: { meta?: Record<string, TickerMeta> })
     return () => window.clearTimeout(timer);
   }, []);
 
+  const pro = usePlan() === "pro";
   const clean = filters.ticker.trim().toUpperCase();
   const { alerts, asOf, status, liveAt } = useAlerts(/^[A-Z][A-Z0-9.]{0,9}$/.test(clean) ? clean : undefined);
   const context = useMemo(() => feedContext(alerts), [alerts]);
@@ -285,12 +291,12 @@ export function AlertsFeed({ meta = {} }: { meta?: Record<string, TickerMeta> })
         if (filters.expiry === "long" && dte <= 30) return false;
       }
       if (minPremium > 0 && !((alert.amount ?? 0) >= minPremium)) return false;
-      if (filters.minScore > 0 && !(score && score.score >= filters.minScore)) return false;
+      if (pro && filters.minScore > 0 && !(score && score.score >= filters.minScore)) return false;
       return true;
     });
-    if (filters.sort === "score") rows.sort((a, b) => (b.scored?.score ?? -1) - (a.scored?.score ?? -1) || (a.alert.at < b.alert.at ? 1 : -1));
+    if (pro && filters.sort === "score") rows.sort((a, b) => (b.scored?.score ?? -1) - (a.scored?.score ?? -1) || (a.alert.at < b.alert.at ? 1 : -1));
     return rows.slice(0, 200);
-  }, [scored, filters, meta]);
+  }, [scored, filters, meta, pro]);
 
   const toggle = (type: AlertType) => set({ types: filters.types.includes(type) ? filters.types.filter((item) => item !== type) : [...filters.types, type] });
   const active = JSON.stringify({ ...filters, ticker: "" }) !== JSON.stringify({ ...DEFAULT_FILTERS, ticker: "" }) || Boolean(filters.ticker);
@@ -312,10 +318,12 @@ export function AlertsFeed({ meta = {} }: { meta?: Record<string, TickerMeta> })
               {value === "all" ? "Bullish + bearish" : value}
             </button>
           ))}
-          <select aria-label="Sort" className={select} value={filters.sort} onChange={(event) => set({ sort: event.target.value as AlertFilters["sort"] })}>
-            <option value="time">Newest first</option>
-            <option value="score">Highest score first</option>
-          </select>
+          {pro ? (
+            <select aria-label="Sort" className={select} value={filters.sort} onChange={(event) => set({ sort: event.target.value as AlertFilters["sort"] })}>
+              <option value="time">Newest first</option>
+              <option value="score">Highest score first</option>
+            </select>
+          ) : null}
           {active ? (
             <button type="button" className="chip h-9" onClick={() => setFilters(DEFAULT_FILTERS)}>Reset</button>
           ) : null}
@@ -343,17 +351,21 @@ export function AlertsFeed({ meta = {} }: { meta?: Record<string, TickerMeta> })
           <select aria-label="Premium" className={select} value={filters.premium} onChange={(event) => set({ premium: event.target.value as AlertFilters["premium"] })}>
             {PREMIUMS.map((item) => <option key={item.key} value={item.key}>{item.label}</option>)}
           </select>
-          <label className="col-span-2 flex items-center gap-2 text-[12px] text-muted-foreground md:col-span-1">
-            Min score
-            <input type="range" min={0} max={90} step={10} value={filters.minScore} onChange={(event) => set({ minScore: Number(event.target.value) })} aria-label="Minimum Smart Money Score" className="w-28 accent-[var(--gold)]" />
-            <span className="w-8 font-mono text-foreground">{filters.minScore}</span>
-          </label>
+          {pro ? (
+            <label className="col-span-2 flex items-center gap-2 text-[12px] text-muted-foreground md:col-span-1">
+              Min score
+              <input type="range" min={0} max={90} step={10} value={filters.minScore} onChange={(event) => set({ minScore: Number(event.target.value) })} aria-label="Minimum Smart Money Score" className="w-28 accent-[var(--gold)]" />
+              <span className="w-8 font-mono text-foreground">{filters.minScore}</span>
+            </label>
+          ) : (
+            <span className="col-span-2 md:col-span-1"><ProLock feature="score-filters" label="Filter and sort by score" /></span>
+          )}
         </div>
       </div>
       <p className="text-[12px] text-muted-foreground">
         {shown.length} shown of {alerts.length}. Filings and daily signals as of{" "}
         {asOf ? new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }).format(new Date(asOf)) + " ET" : "n/a"}
-        {liveAt ? ". Tape refreshes every 30 s, about 15 min delayed." : ". Tape is offline; showing the stored feed."}{" "}
+        {liveAt ? ". Live tape refreshes every 30 s, about 15 min delayed." : pro ? ". Tape is offline; showing the stored feed." : <>. Free plan: the feed updates with each data run. <Link href="/plans/?f=live-tape" className="text-gold underline-offset-2 hover:underline">Live tape is Pro</Link>.</>}{" "}
         Scores are a rule checklist, not a forecast. <Link href="/about/methodology/#smart-money" className="underline underline-offset-2 hover:text-foreground">How it is scored</Link>
       </p>
       {status === "loading" && !shown.length ? (

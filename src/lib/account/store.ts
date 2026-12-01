@@ -1,0 +1,212 @@
+/**
+ * Browser account state. The session token lives in localStorage (`tradehax.session`) and goes to
+ * tradehax-api / tradehax-ai as a Bearer header. The last known plan is cached
+ * (`tradehax.plan`, 24 h) so Pro members don't see ads or locks flash on page load; the server
+ * re-checks on every page view and on every AI question, so a stale cache can't unlock anything
+ * server-side.
+ */
+import type { Plan } from "./plans";
+
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "https://tradehax-api.mike-flaherty.workers.dev").replace(/\/+$/, "");
+const TOKEN_KEY = "tradehax.session";
+const PLAN_KEY = "tradehax.plan";
+const PLAN_TTL = 24 * 3600 * 1000;
+
+export interface Account {
+  signedIn: boolean;
+  plan: Plan;
+  email?: string | null;
+  status?: string | null;
+  interval?: "month" | "year" | null;
+  trialEnd?: number | null;
+  periodEnd?: number | null;
+  cancelAtPeriodEnd?: boolean;
+  paymentFailed?: boolean;
+  hasBilling?: boolean;
+  trialUsed?: boolean;
+  token?: string;
+}
+
+export interface BillingConfig {
+  billing: boolean;
+  emailLogin: boolean;
+  trialDays: number;
+  prices: { month: number; year: number };
+  portalLoginUrl: string | null;
+}
+
+export interface State {
+  plan: Plan;
+  account: Account | null;
+  loading: boolean;
+}
+
+export function readCachedPlan(raw: string | null, now = Date.now()): Plan {
+  try {
+    const parsed = raw ? (JSON.parse(raw) as { plan?: string; until?: number }) : null;
+    return parsed?.plan === "pro" && typeof parsed.until === "number" && parsed.until > now ? "pro" : "free";
+  } catch {
+    return "free";
+  }
+}
+
+export function planFromAccount(account: Pick<Account, "signedIn" | "plan"> | null): Plan {
+  return account?.signedIn && account.plan === "pro" ? "pro" : "free";
+}
+
+const SERVER: State = { plan: "free", account: null, loading: false };
+let state: State = SERVER;
+let started = false;
+const listeners = new Set<() => void>();
+
+function emit(next: Partial<State>) {
+  state = { ...state, ...next };
+  if (typeof document !== "undefined") document.documentElement.dataset.plan = state.plan;
+  for (const listener of listeners) listener();
+}
+
+function storage(): Storage | null {
+  try {
+    return typeof window === "undefined" ? null : window.localStorage;
+  } catch {
+    return null;
+  }
+}
+
+export function getToken(): string | null {
+  return storage()?.getItem(TOKEN_KEY) ?? null;
+}
+
+function saveAccount(account: Account) {
+  const store = storage();
+  if (account.token) store?.setItem(TOKEN_KEY, account.token);
+  const plan = planFromAccount(account);
+  if (plan === "pro") store?.setItem(PLAN_KEY, JSON.stringify({ plan, until: Date.now() + PLAN_TTL }));
+  else store?.removeItem(PLAN_KEY);
+  const { token, ...rest } = account;
+  void token;
+  emit({ account: rest, plan, loading: false });
+}
+
+export function signOutLocal() {
+  storage()?.removeItem(TOKEN_KEY);
+  storage()?.removeItem(PLAN_KEY);
+  emit({ account: { signedIn: false, plan: "free" }, plan: "free", loading: false });
+}
+
+export function authHeaders(): Record<string, string> {
+  const token = getToken();
+  return token ? { Authorization: `Bearer ${token}` } : {};
+}
+
+async function api<T>(path: string, init: RequestInit = {}): Promise<{ ok: boolean; status: number; body: T }> {
+  const response = await fetch(`${API_URL}${path}`, { ...init, headers: { ...(init.body ? { "Content-Type": "application/json" } : {}), ...authHeaders(), ...(init.headers ?? {}) }, cache: "no-store" });
+  const body = (await response.json().catch(() => ({}))) as T;
+  return { ok: response.ok, status: response.status, body };
+}
+
+/** Re-check the session with the server. Visitors without a token never call the API. */
+export async function refresh(): Promise<void> {
+  if (!getToken()) {
+    emit({ account: { signedIn: false, plan: "free" }, plan: "free", loading: false });
+    return;
+  }
+  emit({ loading: true });
+  try {
+    const { ok, body } = await api<Account>("/v1/me");
+    if (!ok) throw new Error("me failed");
+    if (!body.signedIn) signOutLocal();
+    else saveAccount(body);
+  } catch {
+    // Network trouble: keep the cached plan for now.
+    emit({ loading: false });
+  }
+}
+
+function start() {
+  if (started || typeof window === "undefined") return;
+  started = true;
+  state = { plan: readCachedPlan(storage()?.getItem(PLAN_KEY) ?? null), account: null, loading: Boolean(getToken()) };
+  void refresh();
+  window.addEventListener("storage", (event) => {
+    if (event.key === TOKEN_KEY || event.key === PLAN_KEY) void refresh();
+  });
+}
+
+export function subscribe(listener: () => void) {
+  start();
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
+export function getState(): State {
+  return state;
+}
+
+export function getServerState(): State {
+  return SERVER;
+}
+
+export async function getConfig(): Promise<BillingConfig | null> {
+  try {
+    const { ok, body } = await api<BillingConfig>("/v1/config");
+    return ok ? body : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function startCheckout(interval: "month" | "year", email?: string): Promise<{ url?: string; error?: string; status: number }> {
+  try {
+    const { body, status } = await api<{ url?: string; message?: string; error?: string }>("/v1/checkout", { method: "POST", body: JSON.stringify({ interval, email }) });
+    return { url: body.url, error: body.message ?? body.error, status };
+  } catch {
+    return { error: "Checkout could not be reached. Check your connection and try again.", status: 0 };
+  }
+}
+
+export async function openPortal(): Promise<{ url?: string; error?: string }> {
+  try {
+    const { body } = await api<{ url?: string; message?: string; error?: string }>("/v1/portal", { method: "POST" });
+    return { url: body.url, error: body.message ?? body.error };
+  } catch {
+    return { error: "Billing could not be reached. Try again in a minute." };
+  }
+}
+
+async function signInWith(path: string, payload: object): Promise<{ error?: string }> {
+  try {
+    const { ok, body } = await api<Account & { error?: string }>(path, { method: "POST", body: JSON.stringify(payload) });
+    if (!ok || !body.token) return { error: body.error ?? "Sign-in failed." };
+    saveAccount(body);
+    return {};
+  } catch {
+    return { error: "Sign-in could not be reached. Try again in a minute." };
+  }
+}
+
+export const claimCheckout = (sessionId: string) => signInWith("/v1/auth/checkout", { session_id: sessionId });
+export const redeemLink = (token: string) => signInWith("/v1/auth/redeem", { token });
+
+export async function requestEmailLink(email: string): Promise<{ ok: boolean; error?: string }> {
+  try {
+    const { ok, body } = await api<{ error?: string }>("/v1/auth/email", { method: "POST", body: JSON.stringify({ email }) });
+    return { ok, error: body.error };
+  } catch {
+    return { ok: false, error: "Could not reach sign-in. Try again in a minute." };
+  }
+}
+
+export async function deviceLink(): Promise<{ url?: string; error?: string }> {
+  try {
+    const { body } = await api<{ url?: string; error?: string }>("/v1/auth/link", { method: "POST" });
+    return body;
+  } catch {
+    return { error: "Could not create a link. Try again." };
+  }
+}
+
+export async function signOutEverywhere(): Promise<void> {
+  await api("/v1/auth/logout-all", { method: "POST" }).catch(() => null);
+  signOutLocal();
+}

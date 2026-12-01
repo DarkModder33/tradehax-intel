@@ -1,0 +1,15 @@
+{
+ "id": "evt_test_9",
+ "object": "event",
+ "api_version": "2025-03-31.basil",
+ "type": "invoice.paid",
+ "created": 1767830400,
+ "livemode": false,
+ "data": {
+  "object": {
+   "id": "in_test_2",
+   "object": "invoice",
+   "customer": "cus_test_1"
+  }
+ }
+}

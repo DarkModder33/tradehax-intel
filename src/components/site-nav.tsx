@@ -10,6 +10,7 @@ import { NAV_GROUPS, NAV_RIGHT, fuzzyScore, matchShortcut, type KeyEvent } from 
 import { DEFAULT_UNIVERSE } from "@/lib/live/universe";
 import { chartPath, staticTickerPath, tickerPath } from "@/lib/ticker/route";
 import { cn } from "@/lib/utils";
+import { PlanButton } from "@/components/account/pro-gate";
 
 const TICKER = /^[A-Z][A-Z0-9.]{0,9}$/;
 const PALETTE = "palette";
@@ -235,6 +236,7 @@ export function SiteNav() {
               <Sparkles className="size-3.5" />
               Ask AI
             </Link>
+            <PlanButton onNavigate={select} />
             <button
               type="button"
               onClick={() => dispatch({ type: "toggle", id: PALETTE })}

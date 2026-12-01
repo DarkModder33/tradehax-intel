@@ -4,6 +4,10 @@
 
 // The first answers each UTC day use the 70B model (about 90 neurons each), the rest the 8B model
 // (about 15). 60 × 90 + 240 × 15 ≈ 9,000 of the 10,000 free daily neurons, so the Worker stays at $0.
+import { authenticate } from "../worker-api/src/auth.js";
+import { FREE_AI_DAILY, PRO_AI_DAILY, utcDay } from "../worker-api/src/entitlements.js";
+import { sha256Hex } from "../worker-api/src/session.js";
+
 const MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast";
 const MODEL_LARGE = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const LARGE_CAP = 60;
@@ -16,7 +20,7 @@ const memoryHits = new Map();
 
 function cors(origin) {
   return ORIGINS.has(origin)
-    ? { "Access-Control-Allow-Origin": origin, "Access-Control-Allow-Methods": "POST, GET, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400", Vary: "Origin" }
+    ? { "Access-Control-Allow-Origin": origin, "Access-Control-Allow-Methods": "POST, GET, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Authorization", "Access-Control-Max-Age": "86400", Vary: "Origin" }
     : { Vary: "Origin" };
 }
 
@@ -104,13 +108,41 @@ export function fallbackAnswer(ctx, symbols) {
 }
 
 /** Counts today's answers. Returns the number already used, or null when the daily cap is reached. */
-async function claimDailyAnswer(env) {
+// The last PRO_RESERVE answers of the daily budget are kept for Pro members.
+const PRO_RESERVE = 60;
+
+async function claimDailyAnswer(env, pro = false) {
   if (!env.USAGE) return 0;
   const key = `day:${new Date().toISOString().slice(0, 10)}`;
   const used = Number((await env.USAGE.get(key)) ?? 0);
-  if (used >= DAILY_CAP) return null;
+  if (used >= (pro ? DAILY_CAP : DAILY_CAP - PRO_RESERVE)) return null;
   await env.USAGE.put(key, String(used + 1), { expirationTtl: 172800 });
   return used;
+}
+
+/**
+ * Per-person daily allowance: 5 for free visitors (by hashed IP), a fair-use 200 for Pro members.
+ * Counted in D1 when bound (strongly consistent, 100k free writes a day); KV is the fallback.
+ */
+export async function allowance(env, ip, auth) {
+  const pro = auth?.plan === "pro";
+  const limit = pro ? PRO_AI_DAILY : FREE_AI_DAILY;
+  const day = utcDay();
+  const who = pro ? `pro:${auth.user.id}` : `free:${(await sha256Hex(`tradehax:${ip}`)).slice(0, 24)}`;
+  const key = `${who}:${day}`;
+  let used = 0;
+  if (env.DB) used = Number((await env.DB.prepare("SELECT n FROM ai_usage WHERE key = ?").bind(key).first().catch(() => null))?.n ?? 0);
+  else if (env.USAGE) used = Number((await env.USAGE.get(key)) ?? 0);
+  else return { pro, limit, used: 0, key: null, day };
+  return { pro, limit, used, key, day };
+}
+
+async function spendAllowance(env, quota) {
+  if (!quota.key) return;
+  if (env.DB) {
+    await env.DB.prepare("INSERT INTO ai_usage (key, day, n) VALUES (?, ?, 1) ON CONFLICT(key) DO UPDATE SET n = n + 1").bind(quota.key, quota.day).run().catch(() => null);
+    if (Math.random() < 0.02) await env.DB.prepare("DELETE FROM ai_usage WHERE day < ?").bind(utcDay(Date.now() - 2 * 86400000)).run().catch(() => null);
+  } else if (env.USAGE) await env.USAGE.put(quota.key, String(quota.used + 1), { expirationTtl: 172800 });
 }
 
 async function underIpLimit(env, ip) {
@@ -130,7 +162,7 @@ const worker = {
     const url = new URL(request.url);
     const origin = request.headers.get("Origin") ?? "";
     if (request.method === "OPTIONS") return new Response(null, { status: ORIGINS.has(origin) ? 204 : 403, headers: cors(origin) });
-    if (url.pathname === "/health") return json({ ok: true, model: MODEL_LARGE, fallbackModel: MODEL, largeCap: LARGE_CAP, ai: Boolean(env.AI), limiter: Boolean(env.LIMITER), dailyCap: DAILY_CAP, usageStore: Boolean(env.USAGE) }, 200, origin);
+    if (url.pathname === "/health") return json({ ok: true, model: MODEL_LARGE, fallbackModel: MODEL, largeCap: LARGE_CAP, ai: Boolean(env.AI), limiter: Boolean(env.LIMITER), dailyCap: DAILY_CAP, freePerDay: FREE_AI_DAILY, accounts: Boolean(env.DB && env.SESSION_SECRET), usageStore: Boolean(env.USAGE) }, 200, origin);
     if (url.pathname !== "/v1/chat" || request.method !== "POST") return json({ error: "Not found" }, 404, origin);
     if (!ORIGINS.has(origin)) return json({ error: "This endpoint only answers tradehaxai.tech." }, 403, origin);
 
@@ -158,8 +190,12 @@ const worker = {
 
     const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
     if (!(await underIpLimit(env, ip))) return json({ ...base, fallback: true, reason: "rate", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
-    const used = env.AI ? await claimDailyAnswer(env) : null;
-    if (used == null) return json({ ...base, fallback: true, reason: "quota", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+    const auth = await authenticate(request, env).catch(() => null);
+    const quota = await allowance(env, ip, auth);
+    const plan = quota.pro ? "pro" : "free";
+    if (quota.used >= quota.limit) return json({ ...base, plan, limit: quota.limit, remaining: 0, fallback: true, reason: quota.pro ? "fair-use" : "free-cap", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+    const used = env.AI ? await claimDailyAnswer(env, quota.pro) : null;
+    if (used == null) return json({ ...base, plan, fallback: true, reason: "quota", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     const model = used < LARGE_CAP ? MODEL_LARGE : MODEL;
 
     try {
@@ -170,7 +206,8 @@ const worker = {
       });
       const answer = String(result?.response ?? "").trim().replace(/^DATA[:\s]*/i, "");
       if (!answer) throw new Error("empty");
-      return json({ ...base, model, answer }, 200, origin);
+      await spendAllowance(env, quota);
+      return json({ ...base, model, answer, plan, limit: quota.limit, remaining: Math.max(0, quota.limit - quota.used - 1) }, 200, origin);
     } catch (error) {
       return json({ ...base, fallback: true, reason: "model", detail: String(error).slice(0, 200), answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     }

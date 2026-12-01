@@ -6,6 +6,8 @@ import { useWorkerFeed } from "@/components/live/use-worker-feed";
 import { newHits, type AlertRule } from "@/lib/alerts/rules";
 import { getLists, getLog, getRules, getServerLists, getServerLog, getServerRules, setLists, setLog, setRules, subscribeAlerts } from "@/lib/alerts/store";
 import { playFlipSound, primeFlipSound } from "@/lib/popout/sound";
+import { usePlan } from "@/components/account/use-plan";
+import { ProGate } from "@/components/account/pro-gate";
 
 export function AlertDesk() {
   const feed = useWorkerFeed();
@@ -15,6 +17,8 @@ export function AlertDesk() {
   const [sound, setSound] = useState(false);
   const [ticker, setTicker] = useState("NVDA");
   const [minPremium, setMinPremium] = useState(10000);
+  // Browser notifications and sound are Pro; free rules still log matches in the History list.
+  const pro = usePlan() === "pro";
 
   useEffect(() => {
     const seen = new Set(log.map((hit) => hit.id));
@@ -22,13 +26,13 @@ export function AlertDesk() {
     if (hits.length === 0) return;
     const timer = window.setTimeout(() => {
       setLog([...hits, ...getLog()].slice(0, 100));
-      if (sound) playFlipSound();
-      if (typeof Notification !== "undefined" && Notification.permission === "granted") {
+      if (pro && sound) playFlipSound();
+      if (pro && typeof Notification !== "undefined" && Notification.permission === "granted") {
         for (const hit of hits.slice(0, 3)) new Notification("TradeHax alert", { body: hit.summary });
       }
     }, 0);
     return () => window.clearTimeout(timer);
-  }, [feed.prints, rules, log, sound]);
+  }, [feed.prints, rules, log, sound, pro]);
 
   return (
     <div className="flex flex-col gap-4">
@@ -71,13 +75,15 @@ export function AlertDesk() {
           {rules.map((rule) => <li key={rule.id}>{rule.ticker || "Any"} · ${rule.minPremium} · DTE ≤ {rule.maxDte ?? "any"}</li>)}
         </ul>
       </section>
-      <section>
-        <h2 className="text-sm font-medium">Notifications</h2>
-        <div className="mt-2 flex gap-2">
-          <Button type="button" size="sm" variant="outline" onClick={() => void Notification.requestPermission()}>Allow browser notifications</Button>
-          <Button type="button" size="sm" variant={sound ? "default" : "outline"} onClick={() => { if (!sound) primeFlipSound(); setSound(!sound); }}>Sound {sound ? "on" : "off"}</Button>
-        </div>
-      </section>
+      <ProGate feature="watch-notify">
+        <section className="p-1">
+          <h2 className="text-sm font-medium">Notifications</h2>
+          <div className="mt-2 flex gap-2">
+            <Button type="button" size="sm" variant="outline" onClick={() => void Notification.requestPermission()}>Allow browser notifications</Button>
+            <Button type="button" size="sm" variant={sound ? "default" : "outline"} onClick={() => { if (!sound) primeFlipSound(); setSound(!sound); }}>Sound {sound ? "on" : "off"}</Button>
+          </div>
+        </section>
+      </ProGate>
       <section>
         <h2 className="text-sm font-medium">History</h2>
         <ul className="mt-1 text-sm">

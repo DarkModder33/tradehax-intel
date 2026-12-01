@@ -1,0 +1,19 @@
+# tradehax-api: accounts + Stripe billing. Deployed through the Cloudflare API (free plan);
+# `npx wrangler deploy` from this folder works too.
+# Secrets (never committed): SESSION_SECRET (set), STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET,
+# optional RESEND_API_KEY. Optional vars: STRIPE_PRICE_MONTHLY, STRIPE_PRICE_ANNUAL,
+# STRIPE_PORTAL_CONFIG (otherwise looked up by lookup key), STRIPE_PORTAL_LOGIN_URL, EMAIL_FROM.
+name = "tradehax-api"
+main = "src/index.js"
+compatibility_date = "2026-11-30"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tradehax-accounts"
+database_id = "01518679-f1e2-4160-bfcb-d324b9d7d7a8"
+
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "3302"
+simple = { limit = 20, period = 60 }

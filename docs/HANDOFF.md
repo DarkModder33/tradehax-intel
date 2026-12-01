@@ -1,9 +1,9 @@
 # TradeHax AI (formerly TradeHax Intel): Handoff Guide
 
-_Last updated Monday, November 30, 2026, ET (launch build, see §8). Sections 1–7 were last fully re-checked on November 23, 2026, 3:30 PM ET. Written for whoever picks this repo up next, whether another Grok Bot, a coding agent, or a human developer. Every statement here was checked against the code, `gh`, the Heroku API, or the live site on that date._
+_Last updated Monday, November 30, 2026, about 10 PM ET (monetization, see §9; launch build, see §8). Sections 1–7 were last fully re-checked on November 23, 2026, 3:30 PM ET. Written for whoever picks this repo up next, whether another Grok Bot, a coding agent, or a human developer. Every statement here was checked against the code, `gh`, the Heroku API, or the live site on that date._
 
 **Owner:** Mike (Michael O'Flaherty). GitHub `DarkModder33` (deploy repo) and `irishmikeflaherty` (Origin repo).
-**Goal:** a free competitor to Unusual Whales at https://tradehaxai.tech that publishes market stories automatically, ranks in search, and drives traffic through social. **Hard constraint: everything stays on free tiers.** Mike has the GitHub Student Developer Pack.
+**Goal:** a competitor to Unusual Whales at https://tradehaxai.tech that publishes market stories automatically, ranks in search, and drives traffic through social. Since Nov 30 it is **freemium**: a free tier with ads and **Pro at $29/mo or $249/yr with a 7-day card-required trial** (§9). **Hard constraint: infrastructure stays on free tiers** (the only cost is Stripe's per-payment fee). Mike has the GitHub Student Developer Pack.
 
 ---
 
@@ -217,6 +217,48 @@ The `/news/` index keeps its single default slot; the affiliate block and newsle
 
 ---
 
+## 9. Monetization: Free + Pro (Nov 30, 2026)
+
+Mike approved paid tiers on Nov 30 and asked the bot to make the executive calls. Decisions:
+
+| Decision | Choice | Why |
+|---|---|---|
+| Model | Free tier (ads) + **Pro $29/mo or $249/yr** (28% off) + Elite shown as "coming soon" only | Free keeps SEO and AdSense; one paid plan converts best at launch |
+| Trial | **7 days, card required**, converts automatically; one trial per customer (a returning customer is billed immediately and told so) | Card-up-front trials convert far better; disclosed plainly |
+| Cancellation | One click online (Account → Manage billing → Stripe portal), cancels at period end; trial cancel = no charge | FTC/California auto-renewal rules and chargeback risk; Mike's "people forget" idea is not used as a dark pattern |
+| Reminder | Stripe's built-in trial reminder (for a 7-day trial Stripe sends it at trial start); our own email 3 days before the end (`trial_will_end`) once `RESEND_API_KEY` is set; `/account/` always shows the charge date | Free-tier Cloudflare can't email arbitrary addresses |
+| Refunds | Trial cancel = $0; "forgot to cancel" refund within 7 days of any charge (once per 12 months); annual refundable within 14 days | Cheaper than chargebacks; written in `/legal/refunds/` |
+| Sign-in | No accounts for free users. Pro is signed in from the completed Checkout; other devices use a one-time 15-minute link; email magic links when Resend is configured | Free, robust, no password storage |
+| Gated (Pro) | Live alert tape (30 s polling of the worker), Smart Money Score filter and sort, dealer hedging simulator + gamma heatmap, browser notifications/sound for alert rules, unlimited AI Analyst (fair use 200/day), no ads | Free keeps: news, ticker pages, Pulse, outlook, alerts from each data run with scores, gamma levels/flip/strike chart, watchlist, journal, 5 AI answers/day |
+| Honesty | Pricing never says "real-time": data is ~15 min delayed on both plans; Pro is faster only because it streams the tape | Data honesty rule (§6.14) |
+
+### 9.1 What is where
+
+| Piece | Code | Notes |
+|---|---|---|
+| Billing API Worker `tradehax-api` | `worker-api/` (README has the full runbook) | `https://tradehax-api.mike-flaherty.workers.dev`, D1 `tradehax-accounts` (`01518679-f1e2-4160-bfcb-d324b9d7d7a8`), rate limit 3302. Health shows `billing:false` until Stripe secrets are set |
+| AI cap | `worker-ai/index.js` (`allowance`, `spendAllowance`) | D1 `ai_usage` table, hashed IP for free, user id for Pro. Response carries `plan`, `limit`, `remaining`, reason `free-cap` |
+| Account store | `src/lib/account/store.ts`, `plans.ts` (tested) | Token `tradehax.session`, cached plan `tradehax.plan` (24 h); `<html data-plan="pro">` set before paint hides every ad (CSS in `globals.css`) |
+| Gates | `src/components/account/pro-gate.tsx` (`ProGate`, `ProLock`, `PlanButton`) | Used in `alerts/feed.tsx`, `options/gex-board.tsx`, `alerts/desk.tsx`, `terminal/terminal.tsx`, `monetization/lazy-ad.tsx`. Static HTML renders the free state, so SEO pages are unchanged |
+| Pages | `/plans/` (pricing, toggle, comparison, FAQ + FAQPage JSON-LD), `/account/` (noindex), `/legal/{terms,privacy,refunds,disclaimer}/` | Legal links in every footer and on the checkout button |
+| Tests | `worker-api/test/*.test.mjs` (in `npm test`), `worker-ai/test.mjs`, `src/lib/account/plans.test.ts`; headless `/workspace/tradehax-tools/gating.mjs` (free, billing-on and mocked-Pro at 1280 and 390) | |
+| Deploy Workers | `node worker-api/scripts/deploy-payload.mjs /workspace/tradehax-deploy/deploy.js` → Cloudflare MCP `execute` with `code: "$file:/workspace/tradehax-deploy/deploy.js"` | Keeps secrets; generates `SESSION_SECRET` only if missing |
+
+**Known limit:** gating is enforced in the UI for data that is already public static JSON
+(`/data/*.json`) and the public Heroku worker. The AI cap is enforced server-side. Moving the
+live tape behind `tradehax-api` (token check, then proxy the worker) is the next hardening step
+once there are paying members.
+
+### 9.2 What Mike must do to take money
+
+See `worker-api/README.md` → "Turning billing on". In short: Stripe account (test mode) →
+`STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` as secrets on the `tradehax-api` Worker →
+webhook endpoint `https://tradehax-api.mike-flaherty.workers.dev/v1/stripe/webhook` → test with
+4242 4242 4242 4242 → repeat with live keys. Also: Cloudflare Email Routing for
+`support@tradehaxai.tech` (it is the contact on every legal page), and optionally a Resend API key.
+
+---
+
 ## 7. Pending and next tasks
 
 | # | Task | Blocked on |
@@ -238,6 +280,12 @@ The `/news/` index keeps its single default slot; the affiliate block and newsle
 | 15 | Redeploy the Heroku worker so `/v1/chain-summary` carries `profile` (runbook §4) | `HEROKU_API_KEY` back on the box |
 | 16 | ~~Delete the false Nov 30 flow-spike posts~~ Done Nov 30, 7:29 PM ET, with Mike's approval: 22 Telegram and 22 Discord posts deleted (run 46545581379), recorded under `retracted` in the ledger. To retract posts later, run `retract-posts.yml` with the ledger keys (it defaults to a dry run). | — |
 | 17 | AdSense ids (§8.3) | Mike's AdSense account |
-| 18 | Discord invite link for `/community/` (only Telegram is listed) | Mike |
+| 18 | ~~Discord invite link for `/community/`~~ done Nov 30 | — |
+| 19 | **Turn billing on:** Stripe account, `STRIPE_SECRET_KEY` + `STRIPE_WEBHOOK_SECRET` on `tradehax-api`, webhook endpoint (§9.2, `worker-api/README.md`) | Mike |
+| 20 | `support@tradehaxai.tech` forwarding (Cloudflare Email Routing → Mike's inbox); it is the contact on the legal pages | Mike |
+| 21 | Optional: `RESEND_API_KEY` (+ DNS records for tradehaxai.tech) for email sign-in links and our own trial-ending email | Mike |
+| 22 | Have the legal pages reviewed; add the legal entity name and state to Terms §12 once known | Mike |
+| 23 | Server-side gating of the live tape (proxy the worker through `tradehax-api` for Pro tokens) | after first paying members |
+| 24 | Backport the monetization commits (BUILD_LOG, Nov 30 night) to Origin | Origin agent |
 
 Ideas past these: regime weights, meta-labeling, a nightly model fit, Senate filings, and Polymarket and crypto whale extras (spec P6).

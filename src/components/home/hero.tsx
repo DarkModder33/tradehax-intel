@@ -39,7 +39,7 @@ export function HomeHero({ stories, pulse, board, track, generatedAt, datasets, 
       <section className="hero-glow hero-intro border-b border-white/[0.05]">
         <div className="mx-auto grid w-full max-w-[1440px] gap-8 px-4 pt-10 pb-10 md:px-6 md:pt-14 lg:grid-cols-[minmax(0,1fr)_25rem] lg:items-center">
           <div>
-            <p className="pill pill-gold">Free during beta · Last data run {etStamp(generatedAt)}</p>
+            <p className="pill pill-gold">Free to use · Last data run {etStamp(generatedAt)}</p>
             <h1 className="display mt-4">
               TradeHax <span className="text-gradient-gold">AI</span>
               <span className="mt-2 block text-[0.52em] leading-tight font-semibold tracking-[-0.02em] text-foreground/90">Institutional Market Intelligence For Retail Traders</span>
@@ -49,9 +49,9 @@ export function HomeHero({ stories, pulse, board, track, generatedAt, datasets, 
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="#my-desk" className="btn-primary">Start Free <ArrowRight className="size-4" /></Link>
-              <Link href="/alerts/" className="btn-ghost">View Live Flow</Link>
+              <Link href="/alerts/" className="btn-ghost">View Smart Money Flow</Link>
             </div>
-            <p className="mt-3 text-[12px] text-muted-foreground">No account, no card. Delayed public data, clearly labeled. Not investment advice.</p>
+            <p className="mt-3 text-[12px] text-muted-foreground">Free needs no account or card. <Link href="/plans/" className="text-gold hover:underline">Pro: live tape, full gamma tools, unlimited AI, no ads. 7-day free trial.</Link> Delayed public data, clearly labeled. Not investment advice.</p>
           </div>
           <PulseCard pulse={pulse} />
         </div>

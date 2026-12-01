@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { adsenseConfig, type AdPlacement } from "@/lib/monetization/slots";
+import { usePlan } from "@/components/account/use-plan";
 
 // NEXT_PUBLIC_ values are inlined at build time, so an unset client means this whole component is inert.
 const ENV = {
@@ -31,7 +32,9 @@ function loadScript(client: string) {
  * AdSense under Privacy & messaging and rides on the same script.
  */
 export function LazyAd({ placement }: { placement: AdPlacement }) {
-  const config = useMemo(() => adsenseConfig(ENV, placement), [placement]);
+  const plan = usePlan();
+  // Pro members are ad-free: no slot, no script.
+  const config = useMemo(() => (plan === "pro" ? null : adsenseConfig(ENV, placement)), [placement, plan]);
   const ref = useRef<HTMLModElement>(null);
   useEffect(() => {
     if (!config || !ref.current) return;

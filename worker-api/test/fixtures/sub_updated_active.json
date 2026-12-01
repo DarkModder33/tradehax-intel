@@ -1,0 +1,39 @@
+{
+ "id": "evt_test_4",
+ "object": "event",
+ "api_version": "2025-03-31.basil",
+ "type": "customer.subscription.updated",
+ "created": 1765152000,
+ "livemode": false,
+ "data": {
+  "object": {
+   "id": "sub_test_1",
+   "object": "subscription",
+   "customer": "cus_test_1",
+   "status": "active",
+   "cancel_at_period_end": false,
+   "cancel_at": null,
+   "canceled_at": null,
+   "ended_at": null,
+   "trial_end": 1765152000,
+   "metadata": {
+    "app": "tradehax"
+   },
+   "items": {
+    "object": "list",
+    "data": [
+     {
+      "id": "si_1",
+      "current_period_end": 1767744000,
+      "price": {
+       "id": "price_month",
+       "recurring": {
+        "interval": "month"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}
