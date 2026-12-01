@@ -236,7 +236,7 @@ The `/news/` index keeps its single default slot; the affiliate block and newsle
 | 8 | Optional: `SEC_USER_AGENT` with a real contact, and rename the Telegram link to `tradehaxintel` | — |
 | 14 | Backport the launch commits (BUILD_LOG, Nov 30) to Origin | Origin agent |
 | 15 | Redeploy the Heroku worker so `/v1/chain-summary` carries `profile` (runbook §4) | `HEROKU_API_KEY` back on the box |
-| 16 | ~~Delete the false Nov 30 flow-spike posts~~ Done Nov 30, about 7:35 PM ET, with Mike's approval: 22 Telegram and 22 Discord posts deleted (run 46545581379), recorded under `retracted` in the ledger. To retract posts later, run `retract-posts.yml` with the ledger keys (it defaults to a dry run). | — |
+| 16 | ~~Delete the false Nov 30 flow-spike posts~~ Done Nov 30, 7:29 PM ET, with Mike's approval: 22 Telegram and 22 Discord posts deleted (run 46545581379), recorded under `retracted` in the ledger. To retract posts later, run `retract-posts.yml` with the ledger keys (it defaults to a dry run). | — |
 | 17 | AdSense ids (§8.3) | Mike's AdSense account |
 | 18 | Discord invite link for `/community/` (only Telegram is listed) | Mike |
 

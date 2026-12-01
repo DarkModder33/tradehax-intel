@@ -196,6 +196,6 @@ Checks before the merge: lint and `tsc` clean, vitest 76 files / 250 tests, `wor
 
 Live checks (`curl --resolve tradehaxai.tech:443:185.199.108.153`): every route returns 200, the sitemap has 51 `/ticker/` URLs, `/data/ai-context.json` is served, `/ads.txt` returns 404 while AdSense is unset, and the AI Worker answers the site origin and returns 403 to any other origin.
 
-**Retracting the false posts (Nov 30, about 7:35 PM ET, approved by Mike)**
+**Retracting the false posts (Nov 30, 7:29 PM ET, approved by Mike)**
 
 The new `retract-posts.yml` workflow and `scripts/social/retract.mjs` take ledger keys and delete those posts through the repo secrets. A dry run went first (run 46545525944), then the real run (46545581379). It deleted the 12 false flow stories and 10 flow-spike alerts from Nov 30: **22 of 22 on Telegram and 22 of 22 on Discord, with no failures.** No correction was posted. The ledger (data commit 71e0812) keeps the keys in `posted`, so nothing reposts, and adds a `retracted` entry with the time and reason. The matching site stories were already removed in 1adebe7.
