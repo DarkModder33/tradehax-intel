@@ -1,0 +1,64 @@
+name: retract-posts
+
+# Deletes posts that were already sent, by social ledger key, on Telegram and Discord, and records
+# the retraction in data/social-posted.json. Manual only.
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: "Comma-separated ledger keys (data/social-posted.json → messages)"
+        required: true
+        type: string
+      reason:
+        description: "Why (stored in the ledger)"
+        required: true
+        type: string
+      dry_run:
+        description: "1 lists what would be deleted and sends nothing"
+        required: false
+        default: "1"
+        type: string
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  retract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Checkout data branch
+        uses: actions/checkout@v7
+        with:
+          ref: data
+          path: data-branch
+      - name: Delete posts
+        run: node scripts/social/retract.mjs
+        env:
+          RETRACT_KEYS: ${{ inputs.keys }}
+          RETRACT_REASON: ${{ inputs.reason }}
+          SOCIAL_DRYRUN: ${{ inputs.dry_run }}
+          SOCIAL_LEDGER: data-branch/data/social-posted.json
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      - name: Persist ledger
+        if: inputs.dry_run != '1'
+        run: |
+          git -C data-branch config user.name "tradehax-data-bot"
+          git -C data-branch config user.email "actions@users.noreply.github.com"
+          git -C data-branch add -f data/social-posted.json
+          git -C data-branch diff --cached --quiet && exit 0
+          git -C data-branch commit -m "social: record retracted posts"
+          for attempt in 1 2 3; do
+            git -C data-branch push origin HEAD:data && exit 0
+            git -C data-branch pull --rebase origin data
+          done
+          exit 1
