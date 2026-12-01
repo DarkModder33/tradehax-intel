@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import { FloatingAi } from "@/components/floating-ai";
 import { RegisterSw } from "@/components/register-sw";
+import { adsenseClient } from "@/lib/monetization/slots";
 import "./globals.css";
+
+const ADSENSE_CLIENT = adsenseClient(process.env.NEXT_PUBLIC_ADSENSE_CLIENT);
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -54,6 +57,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} dark h-full antialiased`}
     >
+      {ADSENSE_CLIENT ? (
+        <head>
+          <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+          {/* Site-wide AdSense loader: required in <head> for ownership verification and Auto ads. */}
+          <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossOrigin="anonymous" />
+        </head>
+      ) : null}
       <body className="min-h-full pb-16 md:pb-0">
         {/* Returning visitors (a saved watchlist) land on their desk instead of the marketing hero. Runs before paint, so no layout shift. */}
         <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('tradehax.watchlist'))document.documentElement.dataset.returning='1'}catch(e){}" }} />

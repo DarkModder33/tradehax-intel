@@ -17,6 +17,7 @@ let scriptRequested = false;
 function loadScript(client: string) {
   if (scriptRequested) return;
   scriptRequested = true;
+  if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
   const script = document.createElement("script");
   script.async = true;
   script.crossOrigin = "anonymous";
