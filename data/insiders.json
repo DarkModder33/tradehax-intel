@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-01T01:52:47.473Z",
+    "asOf": "2026-12-01T04:06:09.679Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0002130205-26-000003:primary_doc.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Stamler David Allen  (CIK 0002130205)",
+        "ALTERITY THERAPEUTICS LTD  (CIK 0001131343)"
+      ],
+      "trade": {
+        "owner": "Stamler David Allen",
+        "ticker": "ATHE",
+        "code": "A",
+        "shares": 3700008,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002130035-26-000013:primary_doc.xml",
       "filed": "2026-11-25",
       "names": [
@@ -90,6 +107,57 @@
         "shares": 2669.165,
         "price": 421.505,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127888-26-000005:primary_doc.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Marks Peter Ashley  (CIK 0002127888)",
+        "ALTERITY THERAPEUTICS LTD  (CIK 0001131343)"
+      ],
+      "trade": {
+        "owner": "Marks Peter Ashley",
+        "ticker": "ATHE",
+        "code": "A",
+        "shares": 500000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127744-26-000003:primary_doc.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Babarczy Julian Michael  (CIK 0002127744)",
+        "ALTERITY THERAPEUTICS LTD  (CIK 0001131343)"
+      ],
+      "trade": {
+        "owner": "Babarczy Julian Michael",
+        "ticker": "ATHE",
+        "code": "A",
+        "shares": 500000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127737-26-000005:primary_doc.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Gozlan Lawrence Bernard  (CIK 0002127737)",
+        "ALTERITY THERAPEUTICS LTD  (CIK 0001131343)"
+      ],
+      "trade": {
+        "owner": "Gozlan Lawrence Bernard",
+        "ticker": "ATHE",
+        "code": "A",
+        "shares": 500000,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -264,6 +332,23 @@
       }
     },
     {
+      "id": "0002099292-26-000004:wk-form4_1796090276.xml",
+      "filed": "2026-11-25",
+      "names": [
+        "Savoie Paul Timothy  (CIK 0002099292)",
+        "Workhorse Group Inc.  (CIK 0001425287)"
+      ],
+      "trade": {
+        "owner": "Savoie Paul Timothy",
+        "ticker": "WKHS",
+        "code": "P",
+        "shares": 2500,
+        "price": 2,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002097345-26-000020:form4-11302026_041112.xml",
       "filed": "2026-11-25",
       "names": [
@@ -345,91 +430,6 @@
         "shares": 3166,
         "price": null,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002065340-26-000029:wk-form4_1796073297.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Kirol Charles Peter  (CIK 0002065340)",
-        "PELOTON INTERACTIVE, INC.  (CIK 0001639825)"
-      ],
-      "trade": {
-        "owner": "Kirol Charles Peter",
-        "ticker": "PTON",
-        "code": "S",
-        "shares": 145000,
-        "price": 5.4837,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002057526-26-000004:form4-11302026_061101.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Young Michael T.  (CIK 0002057526)",
-        "Palladyne AI Corp.  (CIK 0001826681)"
-      ],
-      "trade": {
-        "owner": "Young Michael T.",
-        "ticker": "PDYN",
-        "code": "P",
-        "shares": 12000,
-        "price": 2.2861,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002051619-26-000024:wk-form4_1796060059.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "CARROLL PATRICK S  (CIK 0002051619)",
-        "TEREX CORP  (CIK 0000097216)"
-      ],
-      "trade": {
-        "owner": "CARROLL PATRICK S",
-        "ticker": "TEX",
-        "code": "S",
-        "shares": 30000,
-        "price": 57.62,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002049395-26-000013:wk-form4_1796079285.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "Passarello Mathew D  (CIK 0002049395)",
-        "Clearwater Paper Corp  (CIK 0001441236)"
-      ],
-      "trade": {
-        "owner": "Passarello Mathew D",
-        "ticker": "CLW",
-        "code": "P",
-        "shares": 1784,
-        "price": 16.81,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002042584-26-000004:wk-form4_1796075009.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Schnidman Ava  (CIK 0002042584)",
-        "Bowhead Specialty Holdings Inc.  (CIK 0002002473)"
-      ],
-      "trade": {
-        "owner": "Schnidman Ava",
-        "ticker": "BOW",
-        "code": "D",
-        "shares": 5380,
-        "price": 34,
-        "acquired": false,
         "form": "4"
       }
     }
