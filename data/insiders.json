@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T14:17:51.887Z",
+    "asOf": "2026-12-02T14:47:58.942Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -111,23 +111,6 @@
       }
     },
     {
-      "id": "0001861996-26-000008:wk-form4_1796220733.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Dahlquist Karl S.  (CIK 0001861996)",
-        "AtriCure, Inc.  (CIK 0001323885)"
-      ],
-      "trade": {
-        "owner": "Dahlquist Karl S.",
-        "ticker": "ATRC",
-        "code": "S",
-        "shares": 5964,
-        "price": 55.32,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
       "id": "0001767492-26-000006:wk-form4_1796218404.xml",
       "filed": "2026-12-01",
       "names": [
@@ -213,23 +196,6 @@
       }
     },
     {
-      "id": "0001493152-26-054913:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 2200,
-        "price": 0.7425,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
       "id": "0001493152-26-054896:ownership.xml",
       "filed": "2026-11-30",
       "names": [
@@ -294,40 +260,6 @@
         "shares": 10000,
         "price": 0.2119,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-125730:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Elrifi Ivor  (CIK 0002136241)",
-        "Tiziana Life Sciences Ltd  (CIK 0001723069)"
-      ],
-      "trade": {
-        "owner": "Elrifi Ivor",
-        "ticker": "TLSA",
-        "code": "M",
-        "shares": 120000,
-        "price": 0.9638,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-125728:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Knoll Scott W.  (CIK 0002129435)",
-        "Elmet Group Co.  (CIK 0002101698)"
-      ],
-      "trade": {
-        "owner": "Knoll Scott W.",
-        "ticker": "ELMT",
-        "code": "S",
-        "shares": 26059,
-        "price": 19.13,
-        "acquired": false,
         "form": "4"
       }
     },
@@ -429,6 +361,74 @@
         "code": "P",
         "shares": 1452,
         "price": 5.4807,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133617:tm2630929-1_4seq1.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
+        "AFLAC INC  (CIK 0000004977)"
+      ],
+      "trade": {
+        "owner": "Japan Post Holdings Co., Ltd.",
+        "ticker": "AFL",
+        "code": "S",
+        "shares": 14220,
+        "price": 126.44,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133568:tm2631089-1_4seq1.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Qiu Wenbin  (CIK 0001975717)",
+        "Baozun Inc.  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Qiu Wenbin",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 6800,
+        "price": 2.93,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133536:tm2630977-1_4seq1.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Cheng Shaoyong  (CIK 0001978462)",
+        "X Financial  (CIK 0001725033)"
+      ],
+      "trade": {
+        "owner": "Cheng Shaoyong",
+        "ticker": "NYSE:XYF",
+        "code": "C",
+        "shares": 60000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133535:tm2630919-1_4seq1.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "PAGLIARINI ELIZABETH A.  (CIK 0001618431)",
+        "Summit Healthcare REIT, Inc  (CIK 0001310383)"
+      ],
+      "trade": {
+        "owner": "PAGLIARINI ELIZABETH A.",
+        "ticker": "NONE",
+        "code": "M",
+        "shares": 73118,
+        "price": 2.02,
         "acquired": true,
         "form": "4"
       }
