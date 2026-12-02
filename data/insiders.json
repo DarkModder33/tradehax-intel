@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T19:47:53.587Z",
+    "asOf": "2026-12-02T20:18:00.455Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -158,6 +158,23 @@
         "shares": 7.757,
         "price": 13.02,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002001460-26-000007:form4-12022026_081226.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Ledet Don P  (CIK 0002001460)",
+        "Catalyst Bancorp, Inc.  (CIK 0001849867)"
+      ],
+      "trade": {
+        "owner": "Ledet Don P",
+        "ticker": "CLST",
+        "code": "F",
+        "shares": 510,
+        "price": 17.15,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -366,6 +383,23 @@
       }
     },
     {
+      "id": "0001880990-26-000006:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Vincent Brad A  (CIK 0001880990)",
+        "BOK FINANCIAL CORP  (CIK 0000875357)"
+      ],
+      "trade": {
+        "owner": "Vincent Brad A",
+        "ticker": "BOKF",
+        "code": "D",
+        "shares": 6018,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001872398-26-000006:form4-12022026_011203.xml",
       "filed": "2026-12-01",
       "names": [
@@ -395,40 +429,6 @@
         "code": "S",
         "shares": 5964,
         "price": 55.32,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001855536-26-000004:form4-12022026_071218.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Tucker Christopher L  (CIK 0001855536)",
-        "ESCO TECHNOLOGIES INC  (CIK 0000866706)"
-      ],
-      "trade": {
-        "owner": "Tucker Christopher L",
-        "ticker": "ESE",
-        "code": "F",
-        "shares": 1337,
-        "price": 222.23,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001855141-26-000004:form4-12022026_071248.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Schatz David M  (CIK 0001855141)",
-        "ESCO TECHNOLOGIES INC  (CIK 0000866706)"
-      ],
-      "trade": {
-        "owner": "Schatz David M",
-        "ticker": "ESE",
-        "code": "F",
-        "shares": 710,
-        "price": 222.23,
         "acquired": false,
         "form": "4"
       }
