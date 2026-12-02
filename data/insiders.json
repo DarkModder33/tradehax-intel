@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T12:24:43.047Z",
+    "asOf": "2026-12-02T13:17:51.858Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002075265-26-000005:wk-form4_1796217360.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Arrowsmith Julie A.  (CIK 0002075265)",
+        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
+      ],
+      "trade": {
+        "owner": "Arrowsmith Julie A.",
+        "ticker": "NONE",
+        "code": "A",
+        "shares": 2633.889,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001991395-26-000008:wk-form4_1796217217.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Nixon Joseph Ray  (CIK 0001991395)",
+        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
+      ],
+      "trade": {
+        "owner": "Nixon Joseph Ray",
+        "ticker": "NONE",
+        "code": "A",
+        "shares": 2633.889,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001891656-26-000008:wk-form4_1796209396.xml",
       "filed": "2026-11-30",
@@ -22,6 +56,40 @@
         "shares": 7056,
         "price": 285,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009220:ownership.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "BALBIRNIE BRIAN R  (CIK 0001282217)",
+        "ACCESS Newswire Inc.  (CIK 0000843006)"
+      ],
+      "trade": {
+        "owner": "BALBIRNIE BRIAN R",
+        "ticker": "ACCS",
+        "code": "P",
+        "shares": 12500,
+        "price": 3.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001632674-26-000009:wk-form4_1796216727.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "KELLY RALPH DAVID  (CIK 0001632674)",
+        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
+      ],
+      "trade": {
+        "owner": "KELLY RALPH DAVID",
+        "ticker": "NONE",
+        "code": "A",
+        "shares": 2633.889,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -145,6 +213,23 @@
       }
     },
     {
+      "id": "0001184169-26-000011:wk-form4_1796217066.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "ROWSEY PAUL E III  (CIK 0001184169)",
+        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
+      ],
+      "trade": {
+        "owner": "ROWSEY PAUL E III",
+        "ticker": "NONE",
+        "code": "A",
+        "shares": 2633.889,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001178913-26-005452:ownership.xml",
       "filed": "2026-11-30",
       "names": [
@@ -158,6 +243,23 @@
         "shares": 1452,
         "price": 5.4807,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-133617:tm2630929-1_4seq1.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
+        "AFLAC INC  (CIK 0000004977)"
+      ],
+      "trade": {
+        "owner": "Japan Post Holdings Co., Ltd.",
+        "ticker": "AFL",
+        "code": "S",
+        "shares": 14220,
+        "price": 126.44,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -209,6 +311,24 @@
         "shares": 73118,
         "price": 2.02,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000020430-26-000059:wk-form4_1796216348.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Invesco Advisers, Inc.  (CIK 0000020430)",
+        "Invesco Ltd.  (CIK 0000914208)",
+        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
+      ],
+      "trade": {
+        "owner": "Invesco Advisers, Inc.",
+        "ticker": "NONE",
+        "code": "D",
+        "shares": 8969.068,
+        "price": 28.475,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -310,125 +430,6 @@
         "code": "M",
         "shares": 830000,
         "price": 1.299,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002152623-26-000023:form4.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "STANDISH TROY  (CIK 0002042058)",
-        "Navient Holdings, Inc.  (CIK 0002152623)"
-      ],
-      "trade": {
-        "owner": "STANDISH TROY",
-        "ticker": "NAVI",
-        "code": "F",
-        "shares": 2184,
-        "price": 6.26,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002152623-26-000022:form4.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "HAUBER STEPHEN M  (CIK 0001710338)",
-        "Navient Holdings, Inc.  (CIK 0002152623)"
-      ],
-      "trade": {
-        "owner": "HAUBER STEPHEN M",
-        "ticker": "NAVI",
-        "code": "F",
-        "shares": 4435,
-        "price": 6.26,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002148111-26-000005:wk-form4_1796137876.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Dahiya Nitin  (CIK 0002148111)",
-        "Energy Vault Holdings, Inc.  (CIK 0001828536)"
-      ],
-      "trade": {
-        "owner": "Dahiya Nitin",
-        "ticker": "NRGV",
-        "code": "P",
-        "shares": 6000,
-        "price": 3.21,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002147680-26-000022:wk-form4_1796160461.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Renner Alexandra  (CIK 0002147680)",
-        "Oklo Inc.  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Renner Alexandra",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 4174,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002146828-26-000016:wk-form4_1796160612.xml",
-      "filed": "2026-11-29",
-      "names": [
-        "Hanson John  (CIK 0002146828)",
-        "Oklo Inc.  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Hanson John",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 688,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002144594-26-000007:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Ellerbrook Michael M  (CIK 0002144594)",
-        "UFP INDUSTRIES INC  (CIK 0000912767)"
-      ],
-      "trade": {
-        "owner": "Ellerbrook Michael M",
-        "ticker": "UFPI",
-        "code": "A",
-        "shares": 14,
-        "price": 83.88,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002129338-26-000009:wk-form4a_1796143580.xml",
-      "filed": "2026-06-01",
-      "names": [
-        "Boschee Ryan J.  (CIK 0002129338)",
-        "FIRST INTERSTATE BANCSYSTEM INC  (CIK 0000860413)"
-      ],
-      "trade": {
-        "owner": "Boschee Ryan J.",
-        "ticker": "FIBK",
-        "code": "A",
-        "shares": 2247,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
