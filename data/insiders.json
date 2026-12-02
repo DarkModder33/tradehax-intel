@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T21:47:52.329Z",
+    "asOf": "2026-12-02T22:17:50.702Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -140,6 +140,23 @@
         "code": "C",
         "shares": 6000,
         "price": 67.0917,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002113424-26-000021:wk-form4_1796248688.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Atkinson Michelle Marie  (CIK 0002113424)",
+        "Post Holdings, Inc.  (CIK 0001530950)"
+      ],
+      "trade": {
+        "owner": "Atkinson Michelle Marie",
+        "ticker": "POST",
+        "code": "A",
+        "shares": 132.698,
+        "price": 83.73,
         "acquired": true,
         "form": "4"
       }
@@ -349,6 +366,40 @@
       }
     },
     {
+      "id": "0002050327-26-000015:wk-form4_1796248885.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Shapella Anthony  (CIK 0002050327)",
+        "SiriusPoint Ltd  (CIK 0001576018)"
+      ],
+      "trade": {
+        "owner": "Shapella Anthony",
+        "ticker": "SPNT",
+        "code": "F",
+        "shares": 2375,
+        "price": 26.99,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002050167-26-000034:form4-12022026_101223.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Dandekar Atul  (CIK 0002050167)",
+        "Maze Therapeutics, Inc.  (CIK 0001842295)"
+      ],
+      "trade": {
+        "owner": "Dandekar Atul",
+        "ticker": "MAZE",
+        "code": "M",
+        "shares": 7500,
+        "price": 10.42,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002040340-26-000008:form4-12022026_091234.xml",
       "filed": "2026-12-01",
       "names": [
@@ -378,57 +429,6 @@
         "code": "A",
         "shares": 53.7057,
         "price": 9.31,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029684-26-000004:wk-form4_1796245515.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Conser Jonathan P.  (CIK 0002029684)",
-        "Concentra Group Holdings Parent, Inc.  (CIK 0002014596)"
-      ],
-      "trade": {
-        "owner": "Conser Jonathan P.",
-        "ticker": "CON",
-        "code": "S",
-        "shares": 9097,
-        "price": 43.04,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002027972-26-000007:form4-12022026_041213.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Elaiwat Lenah  (CIK 0002027972)",
-        "Seaport Entertainment Group Inc.  (CIK 0002009684)"
-      ],
-      "trade": {
-        "owner": "Elaiwat Lenah",
-        "ticker": "SEG",
-        "code": "F",
-        "shares": 1114,
-        "price": 19.72,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002026030-26-000004:wk-form4_1796245296.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Davis Sally Pope  (CIK 0002026030)",
-        "UNITED COMMUNITY BANKS INC  (CIK 0000857855)"
-      ],
-      "trade": {
-        "owner": "Davis Sally Pope",
-        "ticker": "UCB",
-        "code": "P",
-        "shares": 1500,
-        "price": 35.5156,
         "acquired": true,
         "form": "4"
       }
