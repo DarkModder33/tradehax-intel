@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T13:17:51.858Z",
+    "asOf": "2026-12-02T13:47:48.038Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,40 @@
         "code": "A",
         "shares": 2633.889,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002053112-26-000010:wk-form4_1796218850.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Wilson Lance Robert  (CIK 0002053112)",
+        "T Stamp Inc  (CIK 0001718939)"
+      ],
+      "trade": {
+        "owner": "Wilson Lance Robert",
+        "ticker": "IDAI",
+        "code": "P",
+        "shares": 2688,
+        "price": 1.81,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002050904-26-000002:wk-form4_1796218594.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "HECKER RICK JOSEPH  (CIK 0002050904)",
+        "DONEGAL GROUP INC  (CIK 0000800457)"
+      ],
+      "trade": {
+        "owner": "HECKER RICK JOSEPH",
+        "ticker": "DGICA",
+        "code": "M",
+        "shares": 900,
+        "price": 14.39,
         "acquired": true,
         "form": "4"
       }
@@ -60,6 +94,40 @@
       }
     },
     {
+      "id": "0001872398-26-000006:form4-12022026_011203.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Chung Jane  (CIK 0001872398)",
+        "SUTRO BIOPHARMA, INC.  (CIK 0001382101)"
+      ],
+      "trade": {
+        "owner": "Chung Jane",
+        "ticker": "STRO",
+        "code": "M",
+        "shares": 2500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001767492-26-000006:wk-form4_1796218404.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Colucci Marlene M  (CIK 0001767492)",
+        "GXO Logistics, Inc.  (CIK 0001852244)"
+      ],
+      "trade": {
+        "owner": "Colucci Marlene M",
+        "ticker": "GXO",
+        "code": "S",
+        "shares": 3108,
+        "price": 57.17,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001683168-26-009220:ownership.xml",
       "filed": "2026-11-30",
       "names": [
@@ -77,6 +145,23 @@
       }
     },
     {
+      "id": "0001654954-26-010291:section16.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "ABERNETHY JAMES S  (CIK 0001244172)",
+        "PEOPLES BANCORP OF NORTH CAROLINA INC  (CIK 0001093672)"
+      ],
+      "trade": {
+        "owner": "ABERNETHY JAMES S",
+        "ticker": "PEBK",
+        "code": "S",
+        "shares": 600,
+        "price": 40.56,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001632674-26-000009:wk-form4_1796216727.xml",
       "filed": "2026-12-01",
       "names": [
@@ -88,6 +173,23 @@
         "ticker": "NONE",
         "code": "A",
         "shares": 2633.889,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001599812-26-000010:form4-12022026_011229.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "KILMER HENRY W  (CIK 0001599812)",
+        "COGENT COMMUNICATIONS HOLDINGS, INC.  (CIK 0001158324)"
+      ],
+      "trade": {
+        "owner": "KILMER HENRY W",
+        "ticker": "CCOI",
+        "code": "A",
+        "shares": 2400,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -158,6 +260,23 @@
         "shares": 10000,
         "price": 0.2119,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-125721:marketforms-74475.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "AMIT RAM  (CIK 0001980382)",
+        "RADCOM LTD  (CIK 0001016838)"
+      ],
+      "trade": {
+        "owner": "AMIT RAM",
+        "ticker": "RDCM",
+        "code": "S",
+        "shares": 2654,
+        "price": 11.75,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -310,126 +429,6 @@
         "code": "M",
         "shares": 73118,
         "price": 2.02,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000020430-26-000059:wk-form4_1796216348.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Invesco Advisers, Inc.  (CIK 0000020430)",
-        "Invesco Ltd.  (CIK 0000914208)",
-        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
-      ],
-      "trade": {
-        "owner": "Invesco Advisers, Inc.",
-        "ticker": "NONE",
-        "code": "D",
-        "shares": 8969.068,
-        "price": 28.475,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002165180-26-000004:wk-form4_1796141479.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "O'Leary Jonathan Edward  (CIK 0002165180)",
-        "KEWAUNEE SCIENTIFIC CORP /DE/  (CIK 0000055529)"
-      ],
-      "trade": {
-        "owner": "O'Leary Jonathan Edward",
-        "ticker": "KEQU",
-        "code": "A",
-        "shares": 5929,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002164059-26-000004:wk-form4_1796160667.xml",
-      "filed": "2026-11-29",
-      "names": [
-        "Petit de Mange Edward  (CIK 0002164059)",
-        "Oklo Inc.  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Petit de Mange Edward",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 578,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002163354-26-000006:wk-form4_1796160499.xml",
-      "filed": "2026-11-29",
-      "names": [
-        "Webster Ryan  (CIK 0002163354)",
-        "Oklo Inc.  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Webster Ryan",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 367,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002161520-26-000004:form4-12012026_091237.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Saunders Frederick R.  (CIK 0002161520)",
-        "COLONY BANKCORP INC  (CIK 0000711669)"
-      ],
-      "trade": {
-        "owner": "Saunders Frederick R.",
-        "ticker": "CBAN",
-        "code": "A",
-        "shares": 0,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002160756-26-000005:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Aguilar Carlos Francisco  (CIK 0002160756)",
-        "X-Energy, Inc.  (CIK 0002088896)"
-      ],
-      "trade": {
-        "owner": "Aguilar Carlos Francisco",
-        "ticker": "XE",
-        "code": "A",
-        "shares": 9074,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002158002-26-000003:form4-12012026_091245.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Rao Krishna  (CIK 0002158002)",
-        "Anthropic, PBC  (CIK 0002130357)"
-      ],
-      "trade": {
-        "owner": "Rao Krishna",
-        "ticker": "ANT",
-        "code": "M",
-        "shares": 830000,
-        "price": 1.299,
         "acquired": true,
         "form": "4"
       }
