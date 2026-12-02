@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T19:18:23.964Z",
+    "asOf": "2026-12-02T19:47:53.587Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002150446-26-000001:primary_doc.xml",
+      "filed": "2026-09-29",
+      "names": [
+        "Bills Brett R.  (CIK 0002150446)",
+        "Nilsine Partners NP1X Fund  (CIK 0002103519)"
+      ],
+      "trade": {
+        "owner": "Bills Brett R.",
+        "ticker": "NONE",
+        "code": "P",
+        "shares": 7000,
+        "price": 10,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002117905-26-000055:primary_doc.xml",
       "filed": "2026-12-01",
@@ -22,6 +39,23 @@
         "shares": 6000,
         "price": 67.0917,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002075704-26-000047:wk-form4_1796239096.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Schubach Sarah Elizabeth  (CIK 0002075704)",
+        "DROPBOX, INC.  (CIK 0001467623)"
+      ],
+      "trade": {
+        "owner": "Schubach Sarah Elizabeth",
+        "ticker": "DBX",
+        "code": "S",
+        "shares": 1276,
+        "price": 36.84,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -175,6 +209,23 @@
         "shares": 60,
         "price": 0,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001002:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 40000,
+        "price": 2.71,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -379,57 +430,6 @@
         "shares": 710,
         "price": 222.23,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001838203-26-000005:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Carroll Charles Benner Jr  (CIK 0001838203)",
-        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (CIK 0000723646)"
-      ],
-      "trade": {
-        "owner": "Carroll Charles Benner Jr",
-        "ticker": "FRAF",
-        "code": "A",
-        "shares": 102,
-        "price": 51.32,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001837478-26-000020:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Manulife (Singapore) Pte. Ltd.  (CIK 0001837478)",
-        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
-      ],
-      "trade": {
-        "owner": "Manulife (Singapore) Pte. Ltd.",
-        "ticker": "N/A",
-        "code": "P",
-        "shares": 111389.0391,
-        "price": 17.955,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001833683-26-000023:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Manufacturers Life Insurance Co (Bermuda Branch)  (CIK 0001833683)",
-        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
-      ],
-      "trade": {
-        "owner": "Manufacturers Life Insurance Co (Bermuda Branch)",
-        "ticker": "N/A",
-        "code": "P",
-        "shares": 55694.5196,
-        "price": 17.955,
-        "acquired": true,
         "form": "4"
       }
     }
