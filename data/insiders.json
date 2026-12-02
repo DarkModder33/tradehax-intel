@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T15:47:52.644Z",
+    "asOf": "2026-12-02T16:18:07.408Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -111,6 +111,23 @@
       }
     },
     {
+      "id": "0001917259-26-000003:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Long David M  (CIK 0001917259)",
+        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (CIK 0000723646)"
+      ],
+      "trade": {
+        "owner": "Long David M",
+        "ticker": "FRAF",
+        "code": "A",
+        "shares": 15,
+        "price": 51.32,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001905620-26-000003:primary_doc.xml",
       "filed": "2026-11-30",
       "names": [
@@ -196,6 +213,40 @@
       }
     },
     {
+      "id": "0001837478-26-000020:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Manulife (Singapore) Pte. Ltd.  (CIK 0001837478)",
+        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
+      ],
+      "trade": {
+        "owner": "Manulife (Singapore) Pte. Ltd.",
+        "ticker": "N/A",
+        "code": "P",
+        "shares": 111389.0391,
+        "price": 17.955,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001833683-26-000023:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Manufacturers Life Insurance Co (Bermuda Branch)  (CIK 0001833683)",
+        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
+      ],
+      "trade": {
+        "owner": "Manufacturers Life Insurance Co (Bermuda Branch)",
+        "ticker": "N/A",
+        "code": "P",
+        "shares": 55694.5196,
+        "price": 17.955,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001833683-26-000022:primary_doc.xml",
       "filed": "2026-11-30",
       "names": [
@@ -226,6 +277,40 @@
         "shares": 3108,
         "price": 57.17,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001765518-26-000008:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Manulife (International) Ltd  (CIK 0001765518)",
+        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
+      ],
+      "trade": {
+        "owner": "Manulife (International) Ltd",
+        "ticker": "N/A",
+        "code": "P",
+        "shares": 556945.1957,
+        "price": 17.955,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001765496-26-000023:primary_doc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Manufacturers Life Reinsurance Ltd  (CIK 0001765496)",
+        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
+      ],
+      "trade": {
+        "owner": "Manufacturers Life Reinsurance Ltd",
+        "ticker": "N/A",
+        "code": "P",
+        "shares": 111389.0391,
+        "price": 17.955,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -344,91 +429,6 @@
         "code": "M",
         "shares": 5589,
         "price": 58.34,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001599812-26-000010:form4-12022026_011229.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "KILMER HENRY W  (CIK 0001599812)",
-        "COGENT COMMUNICATIONS HOLDINGS, INC.  (CIK 0001158324)"
-      ],
-      "trade": {
-        "owner": "KILMER HENRY W",
-        "ticker": "CCOI",
-        "code": "A",
-        "shares": 2400,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001494695-26-000022:form4-12022026_021209.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Manning Paul B  (CIK 0001494695)",
-        "Candel Therapeutics, Inc.  (CIK 0001841387)"
-      ],
-      "trade": {
-        "owner": "Manning Paul B",
-        "ticker": "CADL",
-        "code": "P",
-        "shares": 125000,
-        "price": 2.4,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054913:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 2200,
-        "price": 0.7425,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-054896:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "SHAMIR NACHUM  (CIK 0001622164)",
-        "Stereotaxis, Inc.  (CIK 0001289340)"
-      ],
-      "trade": {
-        "owner": "SHAMIR NACHUM",
-        "ticker": "STXS",
-        "code": "P",
-        "shares": 47750,
-        "price": 0.0959,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001492950-26-000004:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Carmack Karen K  (CIK 0001492950)",
-        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (CIK 0000723646)"
-      ],
-      "trade": {
-        "owner": "Carmack Karen K",
-        "ticker": "FRAF",
-        "code": "A",
-        "shares": 6,
-        "price": 51.32,
         "acquired": true,
         "form": "4"
       }
