@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T18:47:50.371Z",
+    "asOf": "2026-12-02T19:18:23.964Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -145,6 +145,23 @@
       }
     },
     {
+      "id": "0001984784-26-000034:wk-form4_1796237809.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Gupta Vikram  (CIK 0001984784)",
+        "SYNAPTICS Inc  (CIK 0000817720)"
+      ],
+      "trade": {
+        "owner": "Gupta Vikram",
+        "ticker": "SYNA",
+        "code": "S",
+        "shares": 2551,
+        "price": 116.89,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001982520-26-000008:wk-form4_1796233623.xml",
       "filed": "2026-12-01",
       "names": [
@@ -208,6 +225,23 @@
         "code": "F",
         "shares": 256,
         "price": 31.39,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001957432-26-000004:form4-12022026_071220.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Sayler Bryan H  (CIK 0001957432)",
+        "ESCO TECHNOLOGIES INC  (CIK 0000866706)"
+      ],
+      "trade": {
+        "owner": "Sayler Bryan H",
+        "ticker": "ESE",
+        "code": "F",
+        "shares": 3837,
+        "price": 222.23,
         "acquired": false,
         "form": "4"
       }
@@ -315,6 +349,40 @@
       }
     },
     {
+      "id": "0001855536-26-000004:form4-12022026_071218.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Tucker Christopher L  (CIK 0001855536)",
+        "ESCO TECHNOLOGIES INC  (CIK 0000866706)"
+      ],
+      "trade": {
+        "owner": "Tucker Christopher L",
+        "ticker": "ESE",
+        "code": "F",
+        "shares": 1337,
+        "price": 222.23,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001855141-26-000004:form4-12022026_071248.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Schatz David M  (CIK 0001855141)",
+        "ESCO TECHNOLOGIES INC  (CIK 0000866706)"
+      ],
+      "trade": {
+        "owner": "Schatz David M",
+        "ticker": "ESE",
+        "code": "F",
+        "shares": 710,
+        "price": 222.23,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001838203-26-000005:primary_doc.xml",
       "filed": "2026-11-30",
       "names": [
@@ -360,74 +428,6 @@
         "ticker": "N/A",
         "code": "P",
         "shares": 55694.5196,
-        "price": 17.955,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001833683-26-000022:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Manufacturers Life Insurance Co (Bermuda Branch)  (CIK 0001833683)",
-        "John Hancock GA Senior Loan Trust  (CIK 0001742951)"
-      ],
-      "trade": {
-        "owner": "Manufacturers Life Insurance Co (Bermuda Branch)",
-        "ticker": "N/A",
-        "code": "P",
-        "shares": 1356822.4796,
-        "price": 16.214,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001830165-26-000050:wk-form4_1796230330.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Scheiwer Mark J  (CIK 0001830165)",
-        "SCOTTS MIRACLE-GRO CO  (CIK 0000825542)"
-      ],
-      "trade": {
-        "owner": "Scheiwer Mark J",
-        "ticker": "SMG",
-        "code": "J",
-        "shares": 2.868,
-        "price": 52.3,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001767492-26-000006:wk-form4_1796218404.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Colucci Marlene M  (CIK 0001767492)",
-        "GXO Logistics, Inc.  (CIK 0001852244)"
-      ],
-      "trade": {
-        "owner": "Colucci Marlene M",
-        "ticker": "GXO",
-        "code": "S",
-        "shares": 3108,
-        "price": 57.17,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001765518-26-000008:primary_doc.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Manulife (International) Ltd  (CIK 0001765518)",
-        "John Hancock GA Mortgage Trust  (CIK 0001742952)"
-      ],
-      "trade": {
-        "owner": "Manulife (International) Ltd",
-        "ticker": "N/A",
-        "code": "P",
-        "shares": 556945.1957,
         "price": 17.955,
         "acquired": true,
         "form": "4"
