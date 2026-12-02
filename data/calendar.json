@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T11:59:19.317Z",
+    "asOf": "2026-12-02T12:25:53.551Z",
     "source": "Nasdaq calendars",
     "rows": 80,
     "delay": "daily",
@@ -239,7 +239,7 @@
       "marketCap": "$822,082,050",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "1"
     },
     {
       "kind": "earnings",
@@ -265,7 +265,7 @@
       "marketCap": "$529,922,304",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "1"
     },
     {
       "kind": "earnings",
@@ -291,7 +291,7 @@
       "marketCap": "$362,894,976",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -304,7 +304,7 @@
       "marketCap": "$287,814,752",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -343,20 +343,7 @@
       "marketCap": "$190,574,128",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-02",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($1.06)",
-      "time": "time-not-supplied",
-      "symbol": "LEE",
-      "name": "Lee Enterprises, Incorporated",
-      "marketCap": "$152,923,424",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -408,7 +395,7 @@
       "marketCap": "$52,867,240",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "1"
     },
     {
       "kind": "earnings",
@@ -460,20 +447,7 @@
       "marketCap": "$13,056,140",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-02",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
-      "time": "time-not-supplied",
-      "symbol": "PTIV",
-      "name": "Pineapple Financial Inc.",
-      "marketCap": "$12,908,527",
-      "fiscalQuarterEnding": "Aug/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -525,6 +499,32 @@
       "marketCap": "$2,125,626",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
+      "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-02",
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($18.04)",
+      "time": "time-not-supplied",
+      "symbol": "EDVA",
+      "name": "Endovia Health Sciences, Inc.",
+      "marketCap": "$1,815,496",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-02",
+      "lastYearRptDt": "11/12/2025",
+      "lastYearEPS": "($7.60)",
+      "time": "time-not-supplied",
+      "symbol": "BRTX",
+      "name": "BioRestorative Therapies, Inc.",
+      "marketCap": "$1,574,486",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($2.60)",
       "noOfEsts": "1"
     },
     {
@@ -970,7 +970,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-02T11:59:19.317Z",
+      "asOf": "2026-12-02T12:25:53.551Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 40,
       "delay": "daily",
@@ -978,7 +978,7 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-02T11:59:19.397Z",
+      "asOf": "2026-12-02T12:25:53.584Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",

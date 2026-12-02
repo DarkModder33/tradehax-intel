@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T11:57:27.512Z",
+    "asOf": "2026-12-02T12:24:43.047Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,57 @@
       }
     },
     {
+      "id": "0001437749-26-038614:rdgdoc.xml",
+      "filed": "2026-11-27",
+      "names": [
+        "Trotter Mitchell  (CIK 0002003099)",
+        "EON Resources Inc.  (CIK 0001842556)"
+      ],
+      "trade": {
+        "owner": "Trotter Mitchell",
+        "ticker": "EONR",
+        "code": "P",
+        "shares": 1000,
+        "price": 0.22,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-038613:rdgdoc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Bulpitt Kyle  (CIK 0002110802)",
+        "EON Resources Inc.  (CIK 0001842556)"
+      ],
+      "trade": {
+        "owner": "Bulpitt Kyle",
+        "ticker": "EONR",
+        "code": "P",
+        "shares": 22680,
+        "price": 0.2205,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-038612:rdgdoc.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Williams Mark  (CIK 0002010721)",
+        "EON Resources Inc.  (CIK 0001842556)"
+      ],
+      "trade": {
+        "owner": "Williams Mark",
+        "ticker": "EONR",
+        "code": "P",
+        "shares": 10000,
+        "price": 0.2119,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-125675:ownership.xml",
       "filed": "2026-11-30",
       "names": [
@@ -72,6 +123,23 @@
         "code": "J",
         "shares": 200000,
         "price": 0.0043,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-484343:ownership.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "He Eric  (CIK 0002115403)",
+        "Agora, Inc.  (CIK 0001802883)"
+      ],
+      "trade": {
+        "owner": "He Eric",
+        "ticker": "API",
+        "code": "M",
+        "shares": 1591,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -360,74 +428,6 @@
         "ticker": "FIBK",
         "code": "A",
         "shares": 2247,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002120044-26-000007:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Metz Mauricio  (CIK 0002120044)",
-        "GERDAU S.A.  (CIK 0001073404)"
-      ],
-      "trade": {
-        "owner": "Metz Mauricio",
-        "ticker": "GGB",
-        "code": "S",
-        "shares": 1000,
-        "price": 4.78,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115341-26-000014:form4-12012026_041206.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "McCallion Kevin J.  (CIK 0002115341)",
-        "908 Devices Inc.  (CIK 0001555279)"
-      ],
-      "trade": {
-        "owner": "McCallion Kevin J.",
-        "ticker": "MASS",
-        "code": "M",
-        "shares": 7500,
-        "price": 1.98,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109337-26-000022:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "WANG CHUN KAI  (CIK 0002109337)",
-        "OBOOK HOLDINGS INC.  (CIK 0002025416)"
-      ],
-      "trade": {
-        "owner": "WANG CHUN KAI",
-        "ticker": "OWLS",
-        "code": "P",
-        "shares": 551,
-        "price": 2.2362,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002104848-26-000014:wk-form4_1796177057.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Smith Darrin  (CIK 0002104848)",
-        "Sabra Health Care REIT, Inc.  (CIK 0001492298)"
-      ],
-      "trade": {
-        "owner": "Smith Darrin",
-        "ticker": "SBRA",
-        "code": "A",
-        "shares": 487,
         "price": 0,
         "acquired": true,
         "form": "4"
