@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T17:17:49.070Z",
+    "asOf": "2026-12-02T17:47:50.645Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0002031312-26-000004:wk-form4_1796233464.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Rhymes Michael Anthony  (CIK 0002031312)",
+        "SHENANDOAH TELECOMMUNICATIONS CO/VA/  (CIK 0000354963)"
+      ],
+      "trade": {
+        "owner": "Rhymes Michael Anthony",
+        "ticker": "SHEN",
+        "code": "A",
+        "shares": 53.7057,
+        "price": 9.31,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002004397-26-000011:primary_doc.xml",
       "filed": "2026-12-01",
       "names": [
@@ -123,6 +140,23 @@
         "code": "A",
         "shares": 15,
         "price": 51.32,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001914490-26-000005:wk-form4_1796232806.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "BARNES VICTOR CHRISTOPHER  (CIK 0001914490)",
+        "SHENANDOAH TELECOMMUNICATIONS CO/VA/  (CIK 0000354963)"
+      ],
+      "trade": {
+        "owner": "BARNES VICTOR CHRISTOPHER",
+        "ticker": "SHEN",
+        "code": "A",
+        "shares": 87.7197,
+        "price": 9.31,
         "acquired": true,
         "form": "4"
       }
@@ -349,6 +383,15 @@
       }
     },
     {
+      "id": "0001697225-26-000006:wk-form4_1796233322.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "QUAGLIO KENNETH L  (CIK 0001697225)",
+        "SHENANDOAH TELECOMMUNICATIONS CO/VA/  (CIK 0000354963)"
+      ],
+      "trade": null
+    },
+    {
       "id": "0001683168-26-009233:ownership.xml",
       "filed": "2026-12-02",
       "names": [
@@ -378,57 +421,6 @@
         "code": "J",
         "shares": 3846154,
         "price": 0.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001683168-26-009220:ownership.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "BALBIRNIE BRIAN R  (CIK 0001282217)",
-        "ACCESS Newswire Inc.  (CIK 0000843006)"
-      ],
-      "trade": {
-        "owner": "BALBIRNIE BRIAN R",
-        "ticker": "ACCS",
-        "code": "P",
-        "shares": 12500,
-        "price": 3.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001654954-26-010291:section16.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "ABERNETHY JAMES S  (CIK 0001244172)",
-        "PEOPLES BANCORP OF NORTH CAROLINA INC  (CIK 0001093672)"
-      ],
-      "trade": {
-        "owner": "ABERNETHY JAMES S",
-        "ticker": "PEBK",
-        "code": "S",
-        "shares": 600,
-        "price": 40.56,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001632674-26-000009:wk-form4_1796216727.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "KELLY RALPH DAVID  (CIK 0001632674)",
-        "Invesco Real Estate Income Trust Inc.  (CIK 0001756761)"
-      ],
-      "trade": {
-        "owner": "KELLY RALPH DAVID",
-        "ticker": "NONE",
-        "code": "A",
-        "shares": 2633.889,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
