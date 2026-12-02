@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02T22:17:50.702Z",
+    "asOf": "2026-12-02T22:47:46.050Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 1892,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002165362-26-000002:form4-12022026_101211.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Casari Steve  (CIK 0002165362)",
+        "Shutterstock, Inc.  (CIK 0001549346)"
+      ],
+      "trade": {
+        "owner": "Casari Steve",
+        "ticker": "SSTK",
+        "code": "A",
+        "shares": 29850,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -107,6 +124,40 @@
         "shares": 304,
         "price": 19.5,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141345-26-000006:form4-12022026_101243.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Sasser Craig  (CIK 0002141345)",
+        "COMFORT SYSTEMS USA INC  (CIK 0001035983)"
+      ],
+      "trade": {
+        "owner": "Sasser Craig",
+        "ticker": "FIX",
+        "code": "S",
+        "shares": 190,
+        "price": 1166.2771,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002140691-26-000008:wk-form4_1796251184.xml",
+      "filed": "2026-11-18",
+      "names": [
+        "REID JEROME ALAN JR.  (CIK 0002140691)",
+        "CaliberCos Inc.  (CIK 0001627282)"
+      ],
+      "trade": {
+        "owner": "REID JEROME ALAN JR.",
+        "ticker": "CWD",
+        "code": "P",
+        "shares": 8000,
+        "price": 0.36,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -298,6 +349,23 @@
       }
     },
     {
+      "id": "0002060774-26-000019:wk-form4_1796251022.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "Kazmaier Gerrit S  (CIK 0002060774)",
+        "Workday, Inc.  (CIK 0001327811)"
+      ],
+      "trade": {
+        "owner": "Kazmaier Gerrit S",
+        "ticker": "WDAY",
+        "code": "S",
+        "shares": 500,
+        "price": 173.126,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002056554-26-000012:wk-form4_1796245266.xml",
       "filed": "2026-11-30",
       "names": [
@@ -361,74 +429,6 @@
         "code": "M",
         "shares": 900,
         "price": 14.39,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002050327-26-000015:wk-form4_1796248885.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Shapella Anthony  (CIK 0002050327)",
-        "SiriusPoint Ltd  (CIK 0001576018)"
-      ],
-      "trade": {
-        "owner": "Shapella Anthony",
-        "ticker": "SPNT",
-        "code": "F",
-        "shares": 2375,
-        "price": 26.99,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002050167-26-000034:form4-12022026_101223.xml",
-      "filed": "2026-11-30",
-      "names": [
-        "Dandekar Atul  (CIK 0002050167)",
-        "Maze Therapeutics, Inc.  (CIK 0001842295)"
-      ],
-      "trade": {
-        "owner": "Dandekar Atul",
-        "ticker": "MAZE",
-        "code": "M",
-        "shares": 7500,
-        "price": 10.42,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002040340-26-000008:form4-12022026_091234.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Chandrasekhar Rao Jadcherla  (CIK 0002040340)",
-        "EGAIN Corp  (CIK 0001066194)"
-      ],
-      "trade": {
-        "owner": "Chandrasekhar Rao Jadcherla",
-        "ticker": "EGAN",
-        "code": "M",
-        "shares": 6000,
-        "price": 2.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002031312-26-000004:wk-form4_1796233464.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Rhymes Michael Anthony  (CIK 0002031312)",
-        "SHENANDOAH TELECOMMUNICATIONS CO/VA/  (CIK 0000354963)"
-      ],
-      "trade": {
-        "owner": "Rhymes Michael Anthony",
-        "ticker": "SHEN",
-        "code": "A",
-        "shares": 53.7057,
-        "price": 9.31,
         "acquired": true,
         "form": "4"
       }
