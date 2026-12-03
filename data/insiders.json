@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T16:29:23.706Z",
+    "asOf": "2026-12-03T17:18:00.062Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,40 @@
         "shares": 500,
         "price": 298.726,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002130974-26-000002:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Zelicovsky Avidan  (CIK 0002130974)",
+        "BOS BETTER ONLINE SOLUTIONS LTD  (CIK 0001005516)"
+      ],
+      "trade": {
+        "owner": "Zelicovsky Avidan",
+        "ticker": "BOSC",
+        "code": "M",
+        "shares": 6667,
+        "price": 2.9687,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002125773-26-000021:form4-12032026_051257.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.  (CIK 0002125773)",
+        "Calamos Aksia Hedged Strategies Fund  (CIK 0002063706)"
+      ],
+      "trade": {
+        "owner": "Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.",
+        "ticker": "N/A",
+        "code": "P",
+        "shares": 109581.943,
+        "price": 10.19,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -264,6 +298,57 @@
       }
     },
     {
+      "id": "0001628280-26-076964:wk-form4_1796317276.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Gernetzke James  (CIK 0001966811)",
+        "Exodus Movement, Inc.  (CIK 0001821534)"
+      ],
+      "trade": {
+        "owner": "Gernetzke James",
+        "ticker": "EXOD",
+        "code": "S",
+        "shares": 5543,
+        "price": 3.49,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076962:wk-form4_1796317167.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Di Giacomo Gerardo  (CIK 0002085767)",
+        "Exodus Movement, Inc.  (CIK 0001821534)"
+      ],
+      "trade": {
+        "owner": "Di Giacomo Gerardo",
+        "ticker": "EXOD",
+        "code": "S",
+        "shares": 420,
+        "price": 3.49,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076958:wk-form4_1796316323.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "MCCARTNEY JOHN  (CIK 0000923380)",
+        "Granite Ridge Resources, Inc.  (CIK 0001928446)"
+      ],
+      "trade": {
+        "owner": "MCCARTNEY JOHN",
+        "ticker": "GRNT",
+        "code": "P",
+        "shares": 2000,
+        "price": 5.87,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-076941:wk-form4_1796307875.xml",
       "filed": "2026-12-01",
       "names": [
@@ -344,91 +429,6 @@
         "code": "P",
         "shares": 1293,
         "price": 11.66,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076931:wk-form4_1796304762.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Osowski Chris  (CIK 0001906415)",
-        "Green Plains Inc.  (CIK 0001309402)"
-      ],
-      "trade": {
-        "owner": "Osowski Chris",
-        "ticker": "GPRE",
-        "code": "P",
-        "shares": 4287,
-        "price": 11.66,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076930:wk-form4_1796304710.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Anderson James D  (CIK 0001447751)",
-        "Green Plains Inc.  (CIK 0001309402)"
-      ],
-      "trade": {
-        "owner": "Anderson James D",
-        "ticker": "GPRE",
-        "code": "P",
-        "shares": 5000,
-        "price": 11.87,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076926:wk-form4_1796303645.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Duerheimer Wolfgang  (CIK 0001732994)",
-        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
-      ],
-      "trade": {
-        "owner": "Duerheimer Wolfgang",
-        "ticker": "PAG",
-        "code": "A",
-        "shares": 164,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076923:wk-form4_1796303607.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Pierce Sandra E.  (CIK 0001562298)",
-        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
-      ],
-      "trade": {
-        "owner": "Pierce Sandra E.",
-        "ticker": "PAG",
-        "code": "A",
-        "shares": 83,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076920:wk-form4_1796303566.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Hoogendoorn David  (CIK 0002066103)",
-        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
-      ],
-      "trade": {
-        "owner": "Hoogendoorn David",
-        "ticker": "PAG",
-        "code": "A",
-        "shares": 10,
-        "price": null,
         "acquired": true,
         "form": "4"
       }
