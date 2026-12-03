@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T21:17:56.828Z",
+    "asOf": "2026-12-03T21:47:49.280Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002164576-26-000007:wk-form4_1796332730.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Sandy Neal Joseph  (CIK 0002164576)",
+        "GE HealthCare Technologies Inc.  (CIK 0001932393)"
+      ],
+      "trade": {
+        "owner": "Sandy Neal Joseph",
+        "ticker": "GEHC",
+        "code": "F",
+        "shares": 26,
+        "price": 83.2,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002163509-26-000005:wk-form4_1796332442.xml",
       "filed": "2026-12-01",
@@ -111,6 +128,23 @@
       }
     },
     {
+      "id": "0002131383-26-000008:wk-form4_1796332773.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Estrampes Catherine  (CIK 0002131383)",
+        "GE HealthCare Technologies Inc.  (CIK 0001932393)"
+      ],
+      "trade": {
+        "owner": "Estrampes Catherine",
+        "ticker": "GEHC",
+        "code": "F",
+        "shares": 95,
+        "price": 83.2,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002130974-26-000002:primary_doc.xml",
       "filed": "2026-12-01",
       "names": [
@@ -158,6 +192,23 @@
         "shares": 580725,
         "price": 23.0086,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002114888-26-000021:form4-12032026_091222.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Enguent Jean-Pierre  (CIK 0002114888)",
+        "SEALSQ Corp  (CIK 0001951222)"
+      ],
+      "trade": {
+        "owner": "Enguent Jean-Pierre",
+        "ticker": "LAES",
+        "code": "M",
+        "shares": 30000,
+        "price": 0.01,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -247,6 +298,57 @@
       }
     },
     {
+      "id": "0002108589-26-000027:wk-form4_1796333845.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Verma Shiv  (CIK 0002108589)",
+        "Robinhood Markets, Inc.  (CIK 0001783879)"
+      ],
+      "trade": {
+        "owner": "Verma Shiv",
+        "ticker": "HOOD",
+        "code": "M",
+        "shares": 33323,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104636-26-000006:wk-form4_1796332743.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Crotty Dylan Bram  (CIK 0002104636)",
+        "STRYKER CORP  (CIK 0000310764)"
+      ],
+      "trade": {
+        "owner": "Crotty Dylan Bram",
+        "ticker": "SYK",
+        "code": "S",
+        "shares": 900,
+        "price": 315.7,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002102775-26-000008:form4-12032026_091233.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "McLaughlin Kirk  (CIK 0002102775)",
+        "National Bank Holdings Corp  (CIK 0001475841)"
+      ],
+      "trade": {
+        "owner": "McLaughlin Kirk",
+        "ticker": "NBHC",
+        "code": "G",
+        "shares": 6100,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002102673-26-000007:wk-form4_1796332259.xml",
       "filed": "2026-12-01",
       "names": [
@@ -298,6 +400,23 @@
       }
     },
     {
+      "id": "0002094859-26-000005:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Gahan Patrick Joseph  (CIK 0002094859)",
+        "QumulusAI, Inc.  (CIK 0002084026)"
+      ],
+      "trade": {
+        "owner": "Gahan Patrick Joseph",
+        "ticker": "QMLS",
+        "code": "S",
+        "shares": 904,
+        "price": 2.19,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002091022-26-000012:wk-form4_1796310585.xml",
       "filed": "2026-12-01",
       "names": [
@@ -310,125 +429,6 @@
         "code": "G",
         "shares": 1200,
         "price": 20.085,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002082930-26-000026:wk-form4_1796331732.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Rogers Chris  (CIK 0002082930)",
-        "Maplebear Inc.  (CIK 0001579091)"
-      ],
-      "trade": {
-        "owner": "Rogers Chris",
-        "ticker": "CART",
-        "code": "S",
-        "shares": 12748,
-        "price": 57.0896,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002075228-26-000036:wk-form4_1796332572.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Kerdman Alina  (CIK 0002075228)",
-        "COGNIZANT TECHNOLOGY SOLUTIONS CORP  (CIK 0001058290)"
-      ],
-      "trade": {
-        "owner": "Kerdman Alina",
-        "ticker": "CTSH",
-        "code": "M",
-        "shares": 198,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073801-26-000053:form4-12032026_041211.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Mulligan Brendan  (CIK 0002073801)",
-        "Figma, Inc.  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Mulligan Brendan",
-        "ticker": "FIG",
-        "code": "F",
-        "shares": 9435,
-        "price": 17.07,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073591-26-000041:form4-12032026_041206.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Voskanian Shaunt  (CIK 0002073591)",
-        "Figma, Inc.  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Voskanian Shaunt",
-        "ticker": "FIG",
-        "code": "F",
-        "shares": 8080,
-        "price": 17.07,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073590-26-000040:form4-12032026_041204.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Melwani Praveer  (CIK 0002073590)",
-        "Figma, Inc.  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Melwani Praveer",
-        "ticker": "FIG",
-        "code": "F",
-        "shares": 7038,
-        "price": 17.07,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073587-26-000046:form4-12032026_041208.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Herb Tyler  (CIK 0002073587)",
-        "Figma, Inc.  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Herb Tyler",
-        "ticker": "FIG",
-        "code": "F",
-        "shares": 1838,
-        "price": 17.07,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002069480-26-000014:wk-form4_1796295689.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "JUSKIE JO ANN  (CIK 0002069480)",
-        "Keysight Technologies, Inc.  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "JUSKIE JO ANN",
-        "ticker": "KEYS",
-        "code": "S",
-        "shares": 1686,
-        "price": 297.062,
         "acquired": false,
         "form": "4"
       }

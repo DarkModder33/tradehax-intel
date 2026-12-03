@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T21:19:35.941Z",
+    "asOf": "2026-12-03T21:49:31.180Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
@@ -15,7 +15,7 @@
     },
     {
       "id": "DGS2",
-      "value": 4.84
+      "value": 4.86
     },
     {
       "id": "DGS5",
@@ -23,11 +23,11 @@
     },
     {
       "id": "DGS10",
-      "value": 5.06
+      "value": 5.07
     },
     {
       "id": "DGS30",
-      "value": 5.41
+      "value": 5.42
     },
     {
       "id": "T10Y2Y",
@@ -59,16 +59,16 @@
     },
     {
       "id": "WALCL",
-      "value": 6732044
+      "value": 6737773
     }
   ],
   "note": "VIX futures CSV is unverified and is left unavailable until a file answers.",
   "latest": {
     "DGS3MO": 4.33,
-    "DGS2": 4.84,
+    "DGS2": 4.86,
     "DGS5": 4.91,
-    "DGS10": 5.06,
-    "DGS30": 5.41,
+    "DGS10": 5.07,
+    "DGS30": 5.42,
     "T10Y2Y": 0.21,
     "T10Y3M": 0.74,
     "BAMLH0A0HYM2": 3.48,
@@ -76,6 +76,6 @@
     "CPIAUCSL": 337.476,
     "UNRATE": 4.1,
     "ICSA": 181000,
-    "WALCL": 6732044
+    "WALCL": 6737773
   }
 }
