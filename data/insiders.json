@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T19:47:52.745Z",
+    "asOf": "2026-12-03T20:17:51.111Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -179,6 +179,23 @@
       }
     },
     {
+      "id": "0002015957-26-000001:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Trost Scot A.  (CIK 0002015957)",
+        "AMES NATIONAL CORP  (CIK 0001132651)"
+      ],
+      "trade": {
+        "owner": "Trost Scot A.",
+        "ticker": "ATLO",
+        "code": "P",
+        "shares": 200,
+        "price": 32.5711,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002012952-26-000026:wk-form4_1796298907.xml",
       "filed": "2026-12-01",
       "names": [
@@ -196,6 +213,23 @@
       }
     },
     {
+      "id": "0002009638-26-000006:primarydocument.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Hyman Ryan L  (CIK 0002009638)",
+        "SPIRE INC  (CIK 0001126956)"
+      ],
+      "trade": {
+        "owner": "Hyman Ryan L",
+        "ticker": "SR",
+        "code": "I",
+        "shares": 1569,
+        "price": 85.66,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001004:primary_doc.xml",
       "filed": "2026-12-02",
       "names": [
@@ -209,6 +243,40 @@
         "shares": 88000,
         "price": 2.71,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001965451-26-000010:wk-form4_1796327844.xml",
+      "filed": "2026-11-10",
+      "names": [
+        "Roetlin Anthony V  (CIK 0001965451)",
+        "HILLS BANCORPORATION  (CIK 0000732417)"
+      ],
+      "trade": {
+        "owner": "Roetlin Anthony V",
+        "ticker": "HBIA.PK",
+        "code": "A",
+        "shares": 800,
+        "price": 47,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001963953-26-000015:wk-form4_1796328085.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Haggarty Patrick J.  (CIK 0001963953)",
+        "OFG BANCORP  (CIK 0001030469)"
+      ],
+      "trade": {
+        "owner": "Haggarty Patrick J.",
+        "ticker": "OFG",
+        "code": "S",
+        "shares": 8000,
+        "price": 47.7499,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -259,6 +327,23 @@
         "code": "S",
         "shares": 13066,
         "price": 299.456,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001767799-26-000009:wk-form4_1796327399.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Santana Rafael  (CIK 0001767799)",
+        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (CIK 0000943452)"
+      ],
+      "trade": {
+        "owner": "Santana Rafael",
+        "ticker": "WAB",
+        "code": "S",
+        "shares": 36,
+        "price": 293.2333,
         "acquired": false,
         "form": "4"
       }
@@ -345,91 +430,6 @@
         "shares": 5000,
         "price": 53.7,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076997:wk-form4_1796323092.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "HILLMAN LEE S  (CIK 0001029739)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "HILLMAN LEE S",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 111862,
-        "price": 35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076995:wk-form4_1796323044.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Edelson I Steven  (CIK 0001331459)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "Edelson I Steven",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 103284,
-        "price": 35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076993:wk-form4_1796322985.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Rhodes Bianca  (CIK 0001847720)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "Rhodes Bianca",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 25336,
-        "price": 35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076991:wk-form4_1796322930.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Pufpaf Richard D  (CIK 0001855705)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "Pufpaf Richard D",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 32661,
-        "price": 35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076989:wk-form4_1796322879.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Lanuza Cesar  (CIK 0001922375)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "Lanuza Cesar",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 100498,
-        "price": 35,
-        "acquired": false,
         "form": "4"
       }
     }

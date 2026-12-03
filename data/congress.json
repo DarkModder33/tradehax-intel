@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-03T19:47:53.224Z",
+    "asOf": "2026-12-03T20:17:51.369Z",
     "source": "House Clerk periodic transaction reports",
-    "rows": 1176,
+    "rows": 1175,
     "delay": "daily",
     "stale": false,
     "unavailable": false
@@ -64,25 +64,6 @@
       "filed": "2026-11-29",
       "docId": "20037919",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
-    },
-    {
-      "ticker": "KO",
-      "asset": "Coca-Cola Company (KO)",
-      "assetType": "ST",
-      "type": "Sale",
-      "owner": "Self",
-      "transactionDate": "2026-11-23",
-      "notifiedDate": "2026-11-30",
-      "amount": "$15,001 - $50,000",
-      "amountLow": 15001,
-      "amountHigh": 50000,
-      "member": "Debbie Dingell",
-      "party": "Democrat",
-      "chamber": "House",
-      "district": "MI06",
-      "filed": "2026-12-02",
-      "docId": "20035601",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
     },
     {
       "ticker": "VZ",
@@ -22353,10 +22334,10 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf"
     }
   ],
-  "note": "1,176 trades parsed from 138 electronic House filings in the last 120 days. 20 scanned paper filings have no text and are linked, not parsed.",
+  "note": "1,175 trades parsed from 137 electronic House filings in the last 120 days. 20 scanned paper filings have no text and are linked, not parsed.",
   "counts": {
-    "filings": 158,
-    "parsed": 138,
+    "filings": 157,
+    "parsed": 137,
     "scanned": 20,
     "errors": 0
   },
@@ -22988,20 +22969,9 @@
     {
       "docId": "20035136",
       "status": "parsed"
-    },
-    {
-      "docId": "20035601",
-      "status": "parsed"
     }
   ],
   "filings": [
-    {
-      "name": "Hon. Debbie Dingell",
-      "state": "MI06",
-      "filed": "2026-12-02",
-      "docId": "20035601",
-      "year": 2026
-    },
     {
       "name": "Hon. William R. Keating",
       "state": "MA09",
