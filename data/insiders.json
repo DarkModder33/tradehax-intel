@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T22:17:53.824Z",
+    "asOf": "2026-12-03T22:47:49.662Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,23 @@
         "shares": 26,
         "price": 83.2,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002163568-26-000005:wk-form4_1796336625.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Slone Bryan E  (CIK 0002163568)",
+        "HARLEY-DAVIDSON, INC.  (CIK 0000793952)"
+      ],
+      "trade": {
+        "owner": "Slone Bryan E",
+        "ticker": "HOG",
+        "code": "A",
+        "shares": 1228,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -111,6 +128,23 @@
       }
     },
     {
+      "id": "0002145067-26-000006:form4-12032026_101211.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Ryder Steven David  (CIK 0002145067)",
+        "Clearway Energy, Inc.  (CIK 0001567683)"
+      ],
+      "trade": {
+        "owner": "Ryder Steven David",
+        "ticker": "CWEN",
+        "code": "A",
+        "shares": 235,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002140283-26-000008:wk-form4_1796295682.xml",
       "filed": "2026-12-01",
       "names": [
@@ -124,6 +158,23 @@
         "shares": 500,
         "price": 298.726,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002137919-26-000010:form4-12032026_101254.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Brown Michael August  (CIK 0002137919)",
+        "Clearway Energy, Inc.  (CIK 0001567683)"
+      ],
+      "trade": {
+        "owner": "Brown Michael August",
+        "ticker": "CWEN",
+        "code": "A",
+        "shares": 343,
+        "price": null,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -192,6 +243,23 @@
         "shares": 580725,
         "price": 23.0086,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115431-26-000013:form4-12032026_101239.xml",
+      "filed": "2026-11-26",
+      "names": [
+        "Buonanno Franck Jean  (CIK 0002115431)",
+        "SEALSQ Corp  (CIK 0001951222)"
+      ],
+      "trade": {
+        "owner": "Buonanno Franck Jean",
+        "ticker": "LAES",
+        "code": "M",
+        "shares": 7800,
+        "price": 0.01,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -349,86 +417,18 @@
       }
     },
     {
-      "id": "0002104636-26-000006:wk-form4_1796332743.xml",
+      "id": "0002107378-26-000009:wk-form4_1796337770.xml",
       "filed": "2026-12-01",
       "names": [
-        "Crotty Dylan Bram  (CIK 0002104636)",
-        "STRYKER CORP  (CIK 0000310764)"
+        "Hersey Christine Ann  (CIK 0002107378)",
+        "Trulieve Cannabis Corp.  (CIK 0001754195)"
       ],
       "trade": {
-        "owner": "Crotty Dylan Bram",
-        "ticker": "SYK",
-        "code": "S",
-        "shares": 900,
-        "price": 315.7,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002102775-26-000008:form4-12032026_091233.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "McLaughlin Kirk  (CIK 0002102775)",
-        "National Bank Holdings Corp  (CIK 0001475841)"
-      ],
-      "trade": {
-        "owner": "McLaughlin Kirk",
-        "ticker": "NBHC",
-        "code": "G",
-        "shares": 6100,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002102673-26-000007:wk-form4_1796332259.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Pitteroff Valerie Christine  (CIK 0002102673)",
-        "CARDINAL HEALTH INC  (CIK 0000721371)"
-      ],
-      "trade": {
-        "owner": "Pitteroff Valerie Christine",
-        "ticker": "CAH",
+        "owner": "Hersey Christine Ann",
+        "ticker": "TRLV",
         "code": "F",
-        "shares": 75,
-        "price": 280.81,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002098091-26-000007:wk-form4_1796331944.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Hoffman Richard A.  (CIK 0002098091)",
-        "INCYTE CORP  (CIK 0000879169)"
-      ],
-      "trade": {
-        "owner": "Hoffman Richard A.",
-        "ticker": "INCY",
-        "code": "F",
-        "shares": 1159,
-        "price": 117.62,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002095942-26-000004:form4-12032026_081201.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Trachtenberg Michael Lane  (CIK 0002095942)",
-        "Safehold Inc.  (CIK 0001095651)"
-      ],
-      "trade": {
-        "owner": "Trachtenberg Michael Lane",
-        "ticker": "SAFE",
-        "code": "F",
-        "shares": 9448,
-        "price": 0,
+        "shares": 11439,
+        "price": 9.1,
         "acquired": false,
         "form": "4"
       }
