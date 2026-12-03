@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T12:47:48.903Z",
+    "asOf": "2026-12-03T13:17:58.706Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -39,6 +39,23 @@
         "shares": 1925,
         "price": 2.3572,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002095942-26-000004:form4-12032026_081201.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Trachtenberg Michael Lane  (CIK 0002095942)",
+        "Safehold Inc.  (CIK 0001095651)"
+      ],
+      "trade": {
+        "owner": "Trachtenberg Michael Lane",
+        "ticker": "SAFE",
+        "code": "F",
+        "shares": 9448,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -94,6 +111,23 @@
       }
     },
     {
+      "id": "0001808471-26-000028:form4-12032026_011204.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Winn Charles Brent Jr.  (CIK 0001808471)",
+        "Medalist Diversified, Inc.  (CIK 0001654595)"
+      ],
+      "trade": {
+        "owner": "Winn Charles Brent Jr.",
+        "ticker": "MDRR",
+        "code": "P",
+        "shares": 43,
+        "price": 10.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001781319-26-000012:wk-form4_1796295671.xml",
       "filed": "2026-12-01",
       "names": [
@@ -107,6 +141,108 @@
         "shares": 13066,
         "price": 299.456,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076926:wk-form4_1796303645.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Duerheimer Wolfgang  (CIK 0001732994)",
+        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
+      ],
+      "trade": {
+        "owner": "Duerheimer Wolfgang",
+        "ticker": "PAG",
+        "code": "A",
+        "shares": 164,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076923:wk-form4_1796303607.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Pierce Sandra E.  (CIK 0001562298)",
+        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
+      ],
+      "trade": {
+        "owner": "Pierce Sandra E.",
+        "ticker": "PAG",
+        "code": "A",
+        "shares": 83,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076920:wk-form4_1796303566.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Hoogendoorn David  (CIK 0002066103)",
+        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
+      ],
+      "trade": {
+        "owner": "Hoogendoorn David",
+        "ticker": "PAG",
+        "code": "A",
+        "shares": 10,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076917:wk-form4_1796303527.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "SMITH GREG C  (CIK 0001190855)",
+        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
+      ],
+      "trade": {
+        "owner": "SMITH GREG C",
+        "ticker": "PAG",
+        "code": "A",
+        "shares": 150,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076914:wk-form4_1796303485.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Davis Lisa Ann  (CIK 0001706496)",
+        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
+      ],
+      "trade": {
+        "owner": "Davis Lisa Ann",
+        "ticker": "PAG",
+        "code": "A",
+        "shares": 176,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076912:wk-form4_1796303438.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "SCOTT RAYMOND E  (CIK 0001193791)",
+        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
+      ],
+      "trade": {
+        "owner": "SCOTT RAYMOND E",
+        "ticker": "PAG",
+        "code": "A",
+        "shares": 10,
+        "price": null,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -141,6 +277,40 @@
         "shares": 8306,
         "price": 100,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-126199:ownership.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Ghodadra Neilesh Shailesh  (CIK 0002089048)",
+        "Turn Therapeutics Inc.  (CIK 0002023016)"
+      ],
+      "trade": {
+        "owner": "Ghodadra Neilesh Shailesh",
+        "ticker": "TTRX",
+        "code": "M",
+        "shares": 1000000,
+        "price": 1.25,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199835-26-000426:ownership.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "BERNAU JAMES W  (CIK 0001299589)",
+        "WILLAMETTE VALLEY VINEYARDS INC  (CIK 0000838875)"
+      ],
+      "trade": {
+        "owner": "BERNAU JAMES W",
+        "ticker": "WVVI",
+        "code": "P",
+        "shares": 5606,
+        "price": 1.6,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -260,176 +430,6 @@
         "shares": 402,
         "price": 11.48,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485918:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Nagata Ryoko  (CIK 0002129528)",
-        "HONDA MOTOR CO LTD  (CIK 0000715153)"
-      ],
-      "trade": {
-        "owner": "Nagata Ryoko",
-        "ticker": "HMC",
-        "code": "A",
-        "shares": 64,
-        "price": 11.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485917:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Fujimura Eiji  (CIK 0002122561)",
-        "HONDA MOTOR CO LTD  (CIK 0000715153)"
-      ],
-      "trade": {
-        "owner": "Fujimura Eiji",
-        "ticker": "HMC",
-        "code": "A",
-        "shares": 697,
-        "price": 11.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485916:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Ogawa Yoichiro  (CIK 0002129552)",
-        "HONDA MOTOR CO LTD  (CIK 0000715153)"
-      ],
-      "trade": {
-        "owner": "Ogawa Yoichiro",
-        "ticker": "HMC",
-        "code": "A",
-        "shares": 64,
-        "price": 11.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485915:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Robinette Gary E  (CIK 0001576879)",
-        "Champion Homes, Inc.  (CIK 0000090896)"
-      ],
-      "trade": {
-        "owner": "Robinette Gary E",
-        "ticker": "SKY",
-        "code": "S",
-        "shares": 3000,
-        "price": 98.29,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485914:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Agatsuma Mika  (CIK 0002128785)",
-        "HONDA MOTOR CO LTD  (CIK 0000715153)"
-      ],
-      "trade": {
-        "owner": "Agatsuma Mika",
-        "ticker": "HMC",
-        "code": "A",
-        "shares": 64,
-        "price": 11.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485913:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Suzuki Asako  (CIK 0002121127)",
-        "HONDA MOTOR CO LTD  (CIK 0000715153)"
-      ],
-      "trade": {
-        "owner": "Suzuki Asako",
-        "ticker": "HMC",
-        "code": "A",
-        "shares": 348,
-        "price": 11.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485912:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Kokubu Fumiya  (CIK 0002126789)",
-        "HONDA MOTOR CO LTD  (CIK 0000715153)"
-      ],
-      "trade": {
-        "owner": "Kokubu Fumiya",
-        "ticker": "HMC",
-        "code": "A",
-        "shares": 64,
-        "price": 11.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485881:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Mateen Justin  (CIK 0001712500)",
-        "American Bitcoin Corp.  (CIK 0001755953)"
-      ],
-      "trade": {
-        "owner": "Mateen Justin",
-        "ticker": "ABTC",
-        "code": "P",
-        "shares": 675000,
-        "price": 5.9831,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485861:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 574000,
-        "price": 0.1248,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-485747:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Wang Yanjun  (CIK 0002113214)",
-        "Sea Ltd  (CIK 0001703399)"
-      ],
-      "trade": {
-        "owner": "Wang Yanjun",
-        "ticker": "SE",
-        "code": "S",
-        "shares": 576,
-        "price": 69.67,
-        "acquired": false,
         "form": "4"
       }
     }
