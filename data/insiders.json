@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T18:48:20.833Z",
+    "asOf": "2026-12-03T19:18:04.062Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002161226-26-000005:f4_a1eus00000adjexmav-live.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Sameer Shimna  (CIK 0002161226)",
+        "TRUIST FINANCIAL CORP  (CIK 0000092230)"
+      ],
+      "trade": {
+        "owner": "Sameer Shimna",
+        "ticker": "TFC",
+        "code": "A",
+        "shares": 140535,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002140283-26-000008:wk-form4_1796295682.xml",
       "filed": "2026-12-01",
@@ -315,6 +332,23 @@
       }
     },
     {
+      "id": "0001653242-26-000171:wk-form4_1796324448.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Lynch Mark T  (CIK 0001829065)",
+        "Bank of N.T. Butterfield & Son Ltd  (CIK 0001653242)"
+      ],
+      "trade": {
+        "owner": "Lynch Mark T",
+        "ticker": "NTB",
+        "code": "P",
+        "shares": 5000,
+        "price": 53.7,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-076997:wk-form4_1796323092.xml",
       "filed": "2026-12-01",
       "names": [
@@ -394,40 +428,6 @@
         "ticker": "DSGR",
         "code": "D",
         "shares": 100498,
-        "price": 35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076987:wk-form4_1796322815.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Litwin Barry  (CIK 0001713754)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "Litwin Barry",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 22502,
-        "price": 35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076985:wk-form4_1796322768.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "MOON MARK F  (CIK 0001508851)",
-        "Distribution Solutions Group, Inc.  (CIK 0000703604)"
-      ],
-      "trade": {
-        "owner": "MOON MARK F",
-        "ticker": "DSGR",
-        "code": "D",
-        "shares": 49890,
         "price": 35,
         "acquired": false,
         "form": "4"
