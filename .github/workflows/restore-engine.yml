@@ -1,0 +1,46 @@
+name: Restore news engine if truncated
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/news/engine.mjs"
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore full engine from last good commit if truncated
+        run: |
+          set -e
+          SIZE=$(wc -c < scripts/news/engine.mjs)
+          echo "engine.mjs size=$SIZE"
+          if [ "$SIZE" -lt 20000 ]; then
+            echo "Truncated engine detected; restoring from b1539af4d2a7ffcd99cb0d76dc4a37be1fd76f51"
+            git checkout b1539af4d2a7ffcd99cb0d76dc4a37be1fd76f51 -- scripts/news/engine.mjs
+            python3 - <<'PY'
+          from pathlib import Path
+          p = Path("scripts/news/engine.mjs")
+          t = p.read_text()
+          t = t.replace("keepDays = 45", "keepDays = 3650")
+          t = t.replace("slice(0, 180)", "slice(0, 5000)")
+          if "keepDays = 3650" not in t:
+              raise SystemExit("patch failed: keepDays")
+          if "slice(0, 5000)" not in t:
+              raise SystemExit("patch failed: slice")
+          p.write_text(t)
+          print("patched retention: 3650 days / 5000 stories")
+          PY
+            git config user.name "tradehax-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add scripts/news/engine.mjs
+            git commit -m "Restore full news engine with permanent archive retention (10y / 5000)"
+            git push
+          else
+            echo "engine.mjs looks complete; no restore needed"
+          fi
