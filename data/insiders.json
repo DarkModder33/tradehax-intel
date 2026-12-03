@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T21:50:54.033Z",
+    "asOf": "2026-12-03T22:17:53.824Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -230,6 +230,23 @@
       }
     },
     {
+      "id": "0002110643-26-000024:wk-form4_1796335061.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Milum Dwayne M  (CIK 0002110643)",
+        "Walmart Inc.  (CIK 0000104169)"
+      ],
+      "trade": {
+        "owner": "Milum Dwayne M",
+        "ticker": "WMT",
+        "code": "F",
+        "shares": 121.609,
+        "price": 130.03,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002110638-26-000023:wk-form4_1796332108.xml",
       "filed": "2026-12-01",
       "names": [
@@ -243,6 +260,23 @@
         "shares": 9468,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002110304-26-000026:wk-form4_1796335067.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Guggina David W  (CIK 0002110304)",
+        "Walmart Inc.  (CIK 0000104169)"
+      ],
+      "trade": {
+        "owner": "Guggina David W",
+        "ticker": "WMT",
+        "code": "F",
+        "shares": 117.725,
+        "price": 130.03,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -395,40 +429,6 @@
         "code": "F",
         "shares": 9448,
         "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002094859-26-000005:primary_doc.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Gahan Patrick Joseph  (CIK 0002094859)",
-        "QumulusAI, Inc.  (CIK 0002084026)"
-      ],
-      "trade": {
-        "owner": "Gahan Patrick Joseph",
-        "ticker": "QMLS",
-        "code": "S",
-        "shares": 904,
-        "price": 2.19,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002091022-26-000012:wk-form4_1796310585.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Lyon Lee E II  (CIK 0002091022)",
-        "FIRST COMMONWEALTH FINANCIAL CORP /PA/  (CIK 0000712537)"
-      ],
-      "trade": {
-        "owner": "Lyon Lee E II",
-        "ticker": "FCF",
-        "code": "G",
-        "shares": 1200,
-        "price": 20.085,
         "acquired": false,
         "form": "4"
       }
