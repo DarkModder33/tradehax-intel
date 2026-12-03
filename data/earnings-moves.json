@@ -1,13 +1,27 @@
 {
   "meta": {
-    "asOf": "2026-12-03T12:20:02.858Z",
+    "asOf": "2026-12-03T18:50:06.207Z",
     "source": "Nasdaq report dates, Alpaca SIP closes, Cboe/Alpaca straddles",
-    "rows": 128,
+    "rows": 129,
     "delay": "daily",
     "stale": false,
     "unavailable": false
   },
   "rows": [
+    {
+      "sym": "CRM",
+      "reportDate": "2026-12-02",
+      "fiscalQuarter": "Oct 2026",
+      "surprisePct": 27.8,
+      "beforeDate": "2026-12-01",
+      "afterDate": "2026-12-03",
+      "closeBefore": 194.49,
+      "closeAfter": 179.945,
+      "realized": -0.07478533600699278,
+      "implied": 0.10369472108983951,
+      "impliedSource": "Cboe straddle captured before the report",
+      "impliedExpiry": "2026-12-04"
+    },
     {
       "sym": "WMT",
       "reportDate": "2026-11-19",
@@ -1801,17 +1815,17 @@
       "impliedExpiry": "2025-12-05"
     }
   ],
-  "note": "128 reports across 32 names. 128 have a pre-report straddle (0 filled from Alpaca option bars this run); the rest show the actual move only. Actual move is the close before the report date to the first close after it.",
+  "note": "129 reports across 32 names. 129 have a pre-report straddle (0 filled from Alpaca option bars this run); the rest show the actual move only. Actual move is the close before the report date to the first close after it.",
   "upcoming": [
     {
       "sym": "AVGO",
       "reportDate": "2026-12-09",
-      "implied": 0.09985074626865673,
+      "implied": 0.09905784978427402,
       "impliedExpiry": "2026-12-11",
-      "spot": 335,
+      "spot": 340.71,
       "avgMove": 0.08818401143131988,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:49.916Z"
+      "capturedAt": "2026-12-03T18:49:57.303Z"
     },
     {
       "sym": "COST",
@@ -1821,17 +1835,17 @@
       "spot": 1095.9301,
       "avgMove": 0.021812712303123455,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:53.892Z"
+      "capturedAt": "2026-12-03T18:50:00.027Z"
     },
     {
       "sym": "ORCL",
       "reportDate": "2026-12-14",
-      "implied": 0.1592162830511699,
+      "implied": 0.1588069884294473,
       "impliedExpiry": "2026-12-18",
-      "spot": 105.14,
+      "spot": 108.465,
       "avgMove": 0.08859002192527357,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:58.519Z"
+      "capturedAt": "2026-12-03T18:50:03.030Z"
     },
     {
       "sym": "JPM",
@@ -1841,7 +1855,7 @@
       "spot": null,
       "avgMove": 0.028966046547422075,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:50.907Z"
+      "capturedAt": "2026-12-03T18:49:57.956Z"
     },
     {
       "sym": "BAC",
@@ -1851,7 +1865,7 @@
       "spot": null,
       "avgMove": 0.028940391193794185,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:55.954Z"
+      "capturedAt": "2026-12-03T18:50:01.491Z"
     },
     {
       "sym": "NFLX",
@@ -1861,7 +1875,7 @@
       "spot": null,
       "avgMove": 0.06490348455041686,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:56.811Z"
+      "capturedAt": "2026-12-03T18:50:02.113Z"
     },
     {
       "sym": "JNJ",
@@ -1871,7 +1885,7 @@
       "spot": null,
       "avgMove": 0.01419663255708406,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:55.372Z"
+      "capturedAt": "2026-12-03T18:50:01.171Z"
     },
     {
       "sym": "UNH",
@@ -1881,7 +1895,7 @@
       "spot": null,
       "avgMove": 0.07999733845996382,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:51.826Z"
+      "capturedAt": "2026-12-03T18:49:58.613Z"
     },
     {
       "sym": "BA",
@@ -1891,7 +1905,7 @@
       "spot": null,
       "avgMove": 0.05505476116365823,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:20:02.607Z"
+      "capturedAt": "2026-12-03T18:50:05.956Z"
     },
     {
       "sym": "MSFT",
@@ -1901,7 +1915,17 @@
       "spot": null,
       "avgMove": 0.07425947674144004,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:46.391Z"
+      "capturedAt": "2026-12-03T18:49:55.320Z"
+    },
+    {
+      "sym": "META",
+      "reportDate": "2027-01-27",
+      "implied": null,
+      "impliedExpiry": null,
+      "spot": null,
+      "avgMove": 0.08566264838305773,
+      "samples": 4,
+      "capturedAt": "2026-12-03T18:49:56.567Z"
     },
     {
       "sym": "TSLA",
@@ -1911,7 +1935,7 @@
       "spot": null,
       "avgMove": 0.056201982069791184,
       "samples": 4,
-      "capturedAt": "2026-12-03T12:19:48.728Z"
+      "capturedAt": "2026-12-03T18:49:56.887Z"
     }
   ],
   "captures": {
@@ -1922,22 +1946,22 @@
       "at": "2026-12-01T17:19:52.020Z"
     },
     "AVGO|2026-12-09": {
-      "implied": 0.09985074626865673,
+      "implied": 0.09905784978427402,
       "expiry": "2026-12-11",
-      "spot": 335,
-      "at": "2026-12-03T12:19:49.916Z"
+      "spot": 340.71,
+      "at": "2026-12-03T18:49:57.303Z"
     },
     "COST|2026-12-10": {
       "implied": 0.05374430358286537,
       "expiry": "2026-12-11",
       "spot": 1095.9301,
-      "at": "2026-12-03T12:19:53.892Z"
+      "at": "2026-12-03T18:50:00.027Z"
     },
     "ORCL|2026-12-14": {
-      "implied": 0.1592162830511699,
+      "implied": 0.1588069884294473,
       "expiry": "2026-12-18",
-      "spot": 105.14,
-      "at": "2026-12-03T12:19:58.519Z"
+      "spot": 108.465,
+      "at": "2026-12-03T18:50:03.030Z"
     }
   }
 }
