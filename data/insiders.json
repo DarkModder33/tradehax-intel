@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T20:47:52.931Z",
+    "asOf": "2026-12-03T21:17:56.828Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002163509-26-000005:wk-form4_1796332442.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Bushi David Michael  (CIK 0002163509)",
+        "USA Rare Earth, Inc.  (CIK 0001970622)"
+      ],
+      "trade": {
+        "owner": "Bushi David Michael",
+        "ticker": "USAR",
+        "code": "M",
+        "shares": 4931,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002161226-26-000005:f4_a1eus00000adjexmav-live.xml",
       "filed": "2026-12-01",
@@ -21,6 +38,57 @@
         "code": "A",
         "shares": 140535,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002157579-26-000005:wk-form4_1796332192.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Dorfman Jonathan  (CIK 0002157579)",
+        "Teladoc Health, Inc.  (CIK 0001477449)"
+      ],
+      "trade": {
+        "owner": "Dorfman Jonathan",
+        "ticker": "TDOC",
+        "code": "M",
+        "shares": 833,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002154593-26-000007:wk-form4_1796331808.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Muneka Dritan  (CIK 0002154593)",
+        "Galaxy Digital Inc.  (CIK 0001859392)"
+      ],
+      "trade": {
+        "owner": "Muneka Dritan",
+        "ticker": "GLXY",
+        "code": "F",
+        "shares": 176,
+        "price": 11.89,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002147380-26-000008:ownership.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Hastie Alex Reid  (CIK 0002147380)",
+        "Bionano Genomics, Inc.  (CIK 0001411690)"
+      ],
+      "trade": {
+        "owner": "Hastie Alex Reid",
+        "ticker": "BNGO",
+        "code": "P",
+        "shares": 17221,
+        "price": 0.871,
         "acquired": true,
         "form": "4"
       }
@@ -94,6 +162,40 @@
       }
     },
     {
+      "id": "0002114309-26-000012:form4-12032026_041222.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Xu Cong Claire  (CIK 0002114309)",
+        "NovaBridge Biosciences  (CIK 0001778016)"
+      ],
+      "trade": {
+        "owner": "Xu Cong Claire",
+        "ticker": "NBP",
+        "code": "S",
+        "shares": 3464,
+        "price": 0.45,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002110638-26-000023:wk-form4_1796332108.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Abrahamsen Danielle Nicole  (CIK 0002110638)",
+        "COMMVAULT SYSTEMS INC  (CIK 0001169561)"
+      ],
+      "trade": {
+        "owner": "Abrahamsen Danielle Nicole",
+        "ticker": "CVLT",
+        "code": "A",
+        "shares": 9468,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002109337-26-000023:primary_doc.xml",
       "filed": "2026-12-01",
       "names": [
@@ -111,6 +213,23 @@
       }
     },
     {
+      "id": "0002109093-26-000006:wk-form4_1796331280.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Sturchio Edward A Jr  (CIK 0002109093)",
+        "Serina Therapeutics, Inc.  (CIK 0001708599)"
+      ],
+      "trade": {
+        "owner": "Sturchio Edward A Jr",
+        "ticker": "SER",
+        "code": "A",
+        "shares": 137000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002108855-26-000008:wk-form4_1796310757.xml",
       "filed": "2026-12-01",
       "names": [
@@ -123,6 +242,40 @@
         "code": "F",
         "shares": 2678,
         "price": 124.05,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002102673-26-000007:wk-form4_1796332259.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Pitteroff Valerie Christine  (CIK 0002102673)",
+        "CARDINAL HEALTH INC  (CIK 0000721371)"
+      ],
+      "trade": {
+        "owner": "Pitteroff Valerie Christine",
+        "ticker": "CAH",
+        "code": "F",
+        "shares": 75,
+        "price": 280.81,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002098091-26-000007:wk-form4_1796331944.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Hoffman Richard A.  (CIK 0002098091)",
+        "INCYTE CORP  (CIK 0000879169)"
+      ],
+      "trade": {
+        "owner": "Hoffman Richard A.",
+        "ticker": "INCY",
+        "code": "F",
+        "shares": 1159,
+        "price": 117.62,
         "acquired": false,
         "form": "4"
       }
@@ -162,6 +315,108 @@
       }
     },
     {
+      "id": "0002082930-26-000026:wk-form4_1796331732.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Rogers Chris  (CIK 0002082930)",
+        "Maplebear Inc.  (CIK 0001579091)"
+      ],
+      "trade": {
+        "owner": "Rogers Chris",
+        "ticker": "CART",
+        "code": "S",
+        "shares": 12748,
+        "price": 57.0896,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002075228-26-000036:wk-form4_1796332572.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Kerdman Alina  (CIK 0002075228)",
+        "COGNIZANT TECHNOLOGY SOLUTIONS CORP  (CIK 0001058290)"
+      ],
+      "trade": {
+        "owner": "Kerdman Alina",
+        "ticker": "CTSH",
+        "code": "M",
+        "shares": 198,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073801-26-000053:form4-12032026_041211.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Mulligan Brendan  (CIK 0002073801)",
+        "Figma, Inc.  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Mulligan Brendan",
+        "ticker": "FIG",
+        "code": "F",
+        "shares": 9435,
+        "price": 17.07,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073591-26-000041:form4-12032026_041206.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Voskanian Shaunt  (CIK 0002073591)",
+        "Figma, Inc.  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Voskanian Shaunt",
+        "ticker": "FIG",
+        "code": "F",
+        "shares": 8080,
+        "price": 17.07,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073590-26-000040:form4-12032026_041204.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Melwani Praveer  (CIK 0002073590)",
+        "Figma, Inc.  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Melwani Praveer",
+        "ticker": "FIG",
+        "code": "F",
+        "shares": 7038,
+        "price": 17.07,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073587-26-000046:form4-12032026_041208.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Herb Tyler  (CIK 0002073587)",
+        "Figma, Inc.  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Herb Tyler",
+        "ticker": "FIG",
+        "code": "F",
+        "shares": 1838,
+        "price": 17.07,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002069480-26-000014:wk-form4_1796295689.xml",
       "filed": "2026-12-01",
       "names": [
@@ -175,261 +430,6 @@
         "shares": 1686,
         "price": 297.062,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002015957-26-000001:primary_doc.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Trost Scot A.  (CIK 0002015957)",
-        "AMES NATIONAL CORP  (CIK 0001132651)"
-      ],
-      "trade": {
-        "owner": "Trost Scot A.",
-        "ticker": "ATLO",
-        "code": "P",
-        "shares": 200,
-        "price": 32.5711,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002012952-26-000026:wk-form4_1796298907.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Taylor Daniel Mark  (CIK 0002012952)",
-        "Flutter Entertainment plc  (CIK 0001635327)"
-      ],
-      "trade": {
-        "owner": "Taylor Daniel Mark",
-        "ticker": "FLUT",
-        "code": "A",
-        "shares": 29401,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002009638-26-000006:primarydocument.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Hyman Ryan L  (CIK 0002009638)",
-        "SPIRE INC  (CIK 0001126956)"
-      ],
-      "trade": {
-        "owner": "Hyman Ryan L",
-        "ticker": "SR",
-        "code": "I",
-        "shares": 1569,
-        "price": 85.66,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001004:primary_doc.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Offer Or  (CIK 0001910424)",
-        "SIMILARWEB LTD.  (CIK 0001842731)"
-      ],
-      "trade": {
-        "owner": "Offer Or",
-        "ticker": "SMWB",
-        "code": "M",
-        "shares": 88000,
-        "price": 2.71,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001965451-26-000010:wk-form4_1796327844.xml",
-      "filed": "2026-11-10",
-      "names": [
-        "Roetlin Anthony V  (CIK 0001965451)",
-        "HILLS BANCORPORATION  (CIK 0000732417)"
-      ],
-      "trade": {
-        "owner": "Roetlin Anthony V",
-        "ticker": "HBIA.PK",
-        "code": "A",
-        "shares": 800,
-        "price": 47,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001963953-26-000015:wk-form4_1796328085.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Haggarty Patrick J.  (CIK 0001963953)",
-        "OFG BANCORP  (CIK 0001030469)"
-      ],
-      "trade": {
-        "owner": "Haggarty Patrick J.",
-        "ticker": "OFG",
-        "code": "S",
-        "shares": 8000,
-        "price": 47.7499,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001836958-26-000010:form4-12032026_121242.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Voigt Michel J.  (CIK 0001836958)",
-        "MERIT MEDICAL SYSTEMS INC  (CIK 0000856982)"
-      ],
-      "trade": {
-        "owner": "Voigt Michel J.",
-        "ticker": "MMSI",
-        "code": "S",
-        "shares": 7682,
-        "price": 84.8393,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001808471-26-000028:form4-12032026_011204.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Winn Charles Brent Jr.  (CIK 0001808471)",
-        "Medalist Diversified, Inc.  (CIK 0001654595)"
-      ],
-      "trade": {
-        "owner": "Winn Charles Brent Jr.",
-        "ticker": "MDRR",
-        "code": "P",
-        "shares": 43,
-        "price": 10.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001781319-26-000012:wk-form4_1796295671.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Li Jeffrey K  (CIK 0001781319)",
-        "Keysight Technologies, Inc.  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "Li Jeffrey K",
-        "ticker": "KEYS",
-        "code": "S",
-        "shares": 13066,
-        "price": 299.456,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001767799-26-000009:wk-form4_1796327399.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Santana Rafael  (CIK 0001767799)",
-        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (CIK 0000943452)"
-      ],
-      "trade": {
-        "owner": "Santana Rafael",
-        "ticker": "WAB",
-        "code": "S",
-        "shares": 36,
-        "price": 293.2333,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001755220-26-000004:wk-form4_1796310400.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Caulder Alice Lindsay  (CIK 0001755220)",
-        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
-      ],
-      "trade": {
-        "owner": "Caulder Alice Lindsay",
-        "ticker": "WRLD",
-        "code": "F",
-        "shares": 1605,
-        "price": 124.05,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001755172-26-000004:wk-form4_1796310720.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "McIntyre Scott  (CIK 0001755172)",
-        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
-      ],
-      "trade": {
-        "owner": "McIntyre Scott",
-        "ticker": "WRLD",
-        "code": "F",
-        "shares": 1605,
-        "price": 124.05,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001755171-26-000004:wk-form4_1796310482.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Childers Jason E.  (CIK 0001755171)",
-        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
-      ],
-      "trade": {
-        "owner": "Childers Jason E.",
-        "ticker": "WRLD",
-        "code": "F",
-        "shares": 1605,
-        "price": 124.05,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001751297-26-000004:wk-form4_1796310580.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Umstetter Luke J.  (CIK 0001751297)",
-        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
-      ],
-      "trade": {
-        "owner": "Umstetter Luke J.",
-        "ticker": "WRLD",
-        "code": "F",
-        "shares": 2674,
-        "price": 124.05,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001653242-26-000171:wk-form4_1796324448.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Lynch Mark T  (CIK 0001829065)",
-        "Bank of N.T. Butterfield & Son Ltd  (CIK 0001653242)"
-      ],
-      "trade": {
-        "owner": "Lynch Mark T",
-        "ticker": "NTB",
-        "code": "P",
-        "shares": 5000,
-        "price": 53.7,
-        "acquired": true,
         "form": "4"
       }
     }

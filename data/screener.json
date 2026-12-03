@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T20:49:48.380Z",
+    "asOf": "2026-12-03T21:19:36.724Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -9,39 +9,53 @@
   },
   "rows": [
     {
+      "symbol": "RKT",
+      "price": 14.9,
+      "change": -4.36457,
+      "volume": 266224549,
+      "name": "Rocket Companies, Inc."
+    },
+    {
       "symbol": "NVDA",
-      "price": 150.02,
-      "change": -1.120483,
-      "volume": 232252795,
+      "price": 150.57,
+      "change": -0.75797117,
+      "volume": 260536421,
       "name": "NVIDIA Corporation"
     },
     {
       "symbol": "ANT",
-      "price": 121.92,
-      "change": 9.07139,
-      "volume": 157797102,
+      "price": 121.04,
+      "change": 8.284131,
+      "volume": 175412938,
       "name": "Anthropic, PBC"
     },
     {
       "symbol": "SNDK",
-      "price": 100.18,
-      "change": 11.223981,
-      "volume": 131644060,
+      "price": 101.12,
+      "change": 12.268239,
+      "volume": 142909454,
       "name": "Sandisk Corporation"
     },
     {
       "symbol": "INTC",
-      "price": 62.35,
-      "change": 3.0578487,
-      "volume": 85412535,
+      "price": 63.06,
+      "change": 4.231407,
+      "volume": 99854748,
       "name": "Intel Corporation"
     },
     {
       "symbol": "MSTR",
-      "price": 70.415,
-      "change": -16.14267,
-      "volume": 84835312,
+      "price": 70.96,
+      "change": -15.493631,
+      "volume": 93405507,
       "name": "Strategy Inc"
+    },
+    {
+      "symbol": "IONQ",
+      "price": 34.64,
+      "change": 20.3195,
+      "volume": 81415088,
+      "name": "IonQ, Inc."
     },
     {
       "symbol": "AES",
@@ -51,136 +65,122 @@
       "name": "The AES Corporation"
     },
     {
-      "symbol": "IONQ",
-      "price": 34.725,
-      "change": 20.614788,
-      "volume": 73893672,
-      "name": "IonQ, Inc."
-    },
-    {
       "symbol": "IREN",
-      "price": 16.45,
-      "change": 1.1681558,
-      "volume": 71145378,
+      "price": 16.3,
+      "change": 0.24599636,
+      "volume": 76048275,
       "name": "IREN LIMITED"
     },
     {
       "symbol": "NU",
-      "price": 12.095,
-      "change": -3.2399979,
-      "volume": 63067281,
+      "price": 12.16,
+      "change": -2.72,
+      "volume": 72576461,
       "name": "Nu Holdings Ltd."
     },
     {
+      "symbol": "RIG",
+      "price": 4.89,
+      "change": -2.2,
+      "volume": 66236839,
+      "name": "Transocean Ltd (Switzerland)"
+    },
+    {
+      "symbol": "F",
+      "price": 11.32,
+      "change": -1.3077644,
+      "volume": 62885377,
+      "name": "Ford Motor Company"
+    },
+    {
       "symbol": "NOK",
-      "price": 8.21,
-      "change": 2.8822057,
-      "volume": 59418871,
+      "price": 8.24,
+      "change": 3.25814,
+      "volume": 64190040,
       "name": "Nokia Corporation Sponsored"
     },
     {
       "symbol": "SPCX",
-      "price": 139.74,
-      "change": -0.092946,
-      "volume": 57563541,
+      "price": 138.74,
+      "change": -0.80788565,
+      "volume": 67283166,
       "name": "Space Exploration Technologies "
     },
     {
-      "symbol": "NIO",
-      "price": 2.505,
-      "change": -0.5952328,
-      "volume": 56414267,
-      "name": "NIO Inc."
-    },
-    {
-      "symbol": "AAL",
-      "price": 12.58,
-      "change": 1.0441777,
-      "volume": 55175771,
-      "name": "American Airlines Group, Inc."
-    },
-    {
-      "symbol": "F",
-      "price": 11.295,
-      "change": -1.525721,
-      "volume": 54114993,
-      "name": "Ford Motor Company"
-    },
-    {
       "symbol": "RGTI",
-      "price": 11.975,
-      "change": 15.588811,
-      "volume": 52734897,
+      "price": 12.03,
+      "change": 16.119692,
+      "volume": 60487759,
       "name": "Rigetti Computing, Inc."
     },
     {
-      "symbol": "QBTS",
-      "price": 10.565,
-      "change": 12.633256,
-      "volume": 51787192,
-      "name": "D-Wave Quantum Inc."
-    },
-    {
       "symbol": "CIFR",
-      "price": 7.435,
-      "change": 5.6107955,
-      "volume": 50484629,
+      "price": 7.39,
+      "change": 4.9715896,
+      "volume": 60253589,
       "name": "Cipher Digital Inc."
     },
     {
+      "symbol": "AAL",
+      "price": 12.55,
+      "change": 0.8032159,
+      "volume": 59760855,
+      "name": "American Airlines Group, Inc."
+    },
+    {
+      "symbol": "NIO",
+      "price": 2.5,
+      "change": -0.79365003,
+      "volume": 59409503,
+      "name": "NIO Inc."
+    },
+    {
+      "symbol": "QBTS",
+      "price": 10.64,
+      "change": 13.432838,
+      "volume": 57408858,
+      "name": "D-Wave Quantum Inc."
+    },
+    {
       "symbol": "BMNR",
-      "price": 13.24,
-      "change": -5.6980066,
-      "volume": 50461346,
+      "price": 13.17,
+      "change": -6.19658,
+      "volume": 60129317,
       "name": "BitMine Immersion Technologies,"
     },
     {
       "symbol": "STLA",
-      "price": 3.505,
-      "change": -3.7138925,
-      "volume": 48960896,
+      "price": 3.5,
+      "change": -3.84616,
+      "volume": 53686411,
       "name": "Stellantis N.V."
     },
     {
-      "symbol": "RKT",
-      "price": 15,
-      "change": -3.7227209,
-      "volume": 49411339,
-      "name": "Rocket Companies, Inc."
-    },
-    {
-      "symbol": "GRAB",
-      "price": 2.825,
-      "change": -1.223771,
-      "volume": 46286597,
-      "name": "Grab Holdings Limited"
-    },
-    {
       "symbol": "HL",
-      "price": 12.9427,
-      "change": 2.9650016,
-      "volume": 46072498,
+      "price": 12.89,
+      "change": 2.54575,
+      "volume": 50354620,
       "name": "Hecla Mining Company"
     },
     {
+      "symbol": "GRAB",
+      "price": 2.83,
+      "change": -1.0489501,
+      "volume": 53836792,
+      "name": "Grab Holdings Limited"
+    },
+    {
       "symbol": "MARA",
-      "price": 5.84,
-      "change": -8.607194,
-      "volume": 45083859,
+      "price": 5.82,
+      "change": -8.920183,
+      "volume": 48949281,
       "name": "MARA Holdings, Inc."
     },
     {
-      "symbol": "RIG",
-      "price": 4.945,
-      "change": -1.0999966,
-      "volume": 43588430,
-      "name": "Transocean Ltd (Switzerland)"
-    },
-    {
       "symbol": "PATH",
-      "price": 11.535,
-      "change": -3.067225,
-      "volume": 42697059,
+      "price": 11.41,
+      "change": -4.11765,
+      "volume": 57714656,
       "name": "UiPath, Inc."
     }
   ],
