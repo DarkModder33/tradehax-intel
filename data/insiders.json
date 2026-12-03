@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T15:00:47.606Z",
+    "asOf": "2026-12-03T15:47:48.425Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,23 @@
       }
     },
     {
+      "id": "0002108855-26-000008:wk-form4_1796310757.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Turner James Tobin  (CIK 0002108855)",
+        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
+      ],
+      "trade": {
+        "owner": "Turner James Tobin",
+        "ticker": "WRLD",
+        "code": "F",
+        "shares": 2678,
+        "price": 124.05,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002095942-26-000004:form4-12032026_081201.xml",
       "filed": "2026-12-01",
       "names": [
@@ -55,6 +72,23 @@
         "code": "F",
         "shares": 9448,
         "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002091022-26-000012:wk-form4_1796310585.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Lyon Lee E II  (CIK 0002091022)",
+        "FIRST COMMONWEALTH FINANCIAL CORP /PA/  (CIK 0000712537)"
+      ],
+      "trade": {
+        "owner": "Lyon Lee E II",
+        "ticker": "FCF",
+        "code": "G",
+        "shares": 1200,
+        "price": 20.085,
         "acquired": false,
         "form": "4"
       }
@@ -89,6 +123,23 @@
         "code": "A",
         "shares": 29401,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001004:primary_doc.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 88000,
+        "price": 2.71,
         "acquired": true,
         "form": "4"
       }
@@ -140,6 +191,74 @@
         "code": "S",
         "shares": 13066,
         "price": 299.456,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001755220-26-000004:wk-form4_1796310400.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Caulder Alice Lindsay  (CIK 0001755220)",
+        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
+      ],
+      "trade": {
+        "owner": "Caulder Alice Lindsay",
+        "ticker": "WRLD",
+        "code": "F",
+        "shares": 1605,
+        "price": 124.05,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001755172-26-000004:wk-form4_1796310720.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "McIntyre Scott  (CIK 0001755172)",
+        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
+      ],
+      "trade": {
+        "owner": "McIntyre Scott",
+        "ticker": "WRLD",
+        "code": "F",
+        "shares": 1605,
+        "price": 124.05,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001755171-26-000004:wk-form4_1796310482.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Childers Jason E.  (CIK 0001755171)",
+        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
+      ],
+      "trade": {
+        "owner": "Childers Jason E.",
+        "ticker": "WRLD",
+        "code": "F",
+        "shares": 1605,
+        "price": 124.05,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001751297-26-000004:wk-form4_1796310580.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Umstetter Luke J.  (CIK 0001751297)",
+        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
+      ],
+      "trade": {
+        "owner": "Umstetter Luke J.",
+        "ticker": "WRLD",
+        "code": "F",
+        "shares": 2674,
+        "price": 124.05,
         "acquired": false,
         "form": "4"
       }
@@ -310,125 +429,6 @@
         "code": "A",
         "shares": 10,
         "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076917:wk-form4_1796303527.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "SMITH GREG C  (CIK 0001190855)",
-        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
-      ],
-      "trade": {
-        "owner": "SMITH GREG C",
-        "ticker": "PAG",
-        "code": "A",
-        "shares": 150,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076914:wk-form4_1796303485.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Davis Lisa Ann  (CIK 0001706496)",
-        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
-      ],
-      "trade": {
-        "owner": "Davis Lisa Ann",
-        "ticker": "PAG",
-        "code": "A",
-        "shares": 176,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076912:wk-form4_1796303438.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "SCOTT RAYMOND E  (CIK 0001193791)",
-        "PENSKE AUTOMOTIVE GROUP, INC.  (CIK 0001019849)"
-      ],
-      "trade": {
-        "owner": "SCOTT RAYMOND E",
-        "ticker": "PAG",
-        "code": "A",
-        "shares": 10,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001513845-26-000160:form4.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Alonso Sanchez Maria del Dado  (CIK 0002091046)",
-        "Nebius Group N.V.  (CIK 0001513845)"
-      ],
-      "trade": {
-        "owner": "Alonso Sanchez Maria del Dado",
-        "ticker": "NBIS",
-        "code": "S",
-        "shares": 404,
-        "price": 103.61,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001513845-26-000158:form4.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Boynton John Wilson IV  (CIK 0002096831)",
-        "Nebius Group N.V.  (CIK 0001513845)"
-      ],
-      "trade": {
-        "owner": "Boynton John Wilson IV",
-        "ticker": "NBIS",
-        "code": "S",
-        "shares": 8306,
-        "price": 100,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055181:ownership.xml",
-      "filed": "2024-08-23",
-      "names": [
-        "Atlas Fintech Holdings Corp.  (CIK 0001677188)",
-        "AtlasClear Holdings, Inc.  (CIK 0001963088)"
-      ],
-      "trade": {
-        "owner": "Atlas Fintech Holdings Corp.",
-        "ticker": "ATCH",
-        "code": "J",
-        "shares": 46471,
-        "price": 17.29,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055179:ownership.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Sklar Ross Jeffery  (CIK 0001652948)",
-        "Starco Brands, Inc.  (CIK 0001539850)"
-      ],
-      "trade": {
-        "owner": "Sklar Ross Jeffery",
-        "ticker": "STCB",
-        "code": "P",
-        "shares": 67978,
-        "price": 0.042,
         "acquired": true,
         "form": "4"
       }
