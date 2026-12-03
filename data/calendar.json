@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T19:19:50.463Z",
+    "asOf": "2026-12-03T19:49:14.686Z",
     "source": "Nasdaq calendars",
     "rows": 80,
     "delay": "daily",
@@ -361,6 +361,19 @@
     {
       "kind": "earnings",
       "date": "2026-12-03",
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$5.96",
+      "time": "time-pre-market",
+      "symbol": "HOV",
+      "name": "Hovnanian Enterprises Inc",
+      "marketCap": "$499,677,184",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-03",
       "lastYearRptDt": "11/13/2025",
       "lastYearEPS": "($0.58)",
       "time": "time-pre-market",
@@ -510,19 +523,6 @@
       "symbol": "LX",
       "name": "LexinFintech Holdings Ltd.",
       "marketCap": "$87,436,656",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "3"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-03",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.08",
-      "time": "time-after-hours",
-      "symbol": "TPCS",
-      "name": "TechPrecision Corporation",
-      "marketCap": "$51,274,300",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "3"
@@ -970,7 +970,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-03T19:19:50.463Z",
+      "asOf": "2026-12-03T19:49:14.686Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 40,
       "delay": "daily",
@@ -978,7 +978,7 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-03T19:19:50.588Z",
+      "asOf": "2026-12-03T19:49:14.702Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
