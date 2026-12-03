@@ -870,9 +870,13 @@
     "NVDA|gamma|2026-12-03": [
       "telegram",
       "discord"
+    ],
+    "alert:insider|GPRE|2026-12-02": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-03T13:19:22.201Z",
+  "updatedAt": "2026-12-03T13:49:40.828Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -1664,14 +1668,18 @@
     "NVDA|gamma|2026-12-03": {
       "telegram": "220",
       "discord": "1578037933494112389"
+    },
+    "alert:insider|GPRE|2026-12-02": {
+      "telegram": "221",
+      "discord": "1578045565982482434"
     }
   },
   "alertDays": {
-    "2026-11-25": 30,
     "2026-11-27": 4,
     "2026-11-30": 30,
     "2026-12-01": 30,
-    "2026-12-02": 30
+    "2026-12-02": 30,
+    "2026-12-03": 1
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
