@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T17:47:49.865Z",
+    "asOf": "2026-12-03T18:17:50.034Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -298,6 +298,23 @@
       }
     },
     {
+      "id": "0001628280-26-076973:wk-form4_1796321319.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Domingo Soriano Carlos Francisco  (CIK 0002117346)",
+        "Securitize Corp.  (CIK 0002094496)"
+      ],
+      "trade": {
+        "owner": "Domingo Soriano Carlos Francisco",
+        "ticker": "SECZ",
+        "code": "S",
+        "shares": 511183,
+        "price": 6.85,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-076964:wk-form4_1796317276.xml",
       "filed": "2026-12-02",
       "names": [
@@ -412,23 +429,6 @@
         "code": "P",
         "shares": 8983,
         "price": 11.74,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-076932:wk-form4_1796304812.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Reis Ann  (CIK 0001864428)",
-        "Green Plains Inc.  (CIK 0001309402)"
-      ],
-      "trade": {
-        "owner": "Reis Ann",
-        "ticker": "GPRE",
-        "code": "P",
-        "shares": 1293,
-        "price": 11.66,
         "acquired": true,
         "form": "4"
       }
