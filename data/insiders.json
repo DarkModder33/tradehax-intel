@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T14:17:53.956Z",
+    "asOf": "2026-12-03T14:47:50.264Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -140,6 +140,23 @@
         "code": "S",
         "shares": 13066,
         "price": 299.456,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-076941:wk-form4_1796307875.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "FOGARTY PATRICK W  (CIK 0001206682)",
+        "PARK OHIO HOLDINGS CORP  (CIK 0000076282)"
+      ],
+      "trade": {
+        "owner": "FOGARTY PATRICK W",
+        "ticker": "PKOH",
+        "code": "S",
+        "shares": 3,
+        "price": 45,
         "acquired": false,
         "form": "4"
       }
@@ -412,23 +429,6 @@
         "code": "P",
         "shares": 67978,
         "price": 0.042,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055170:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 5900,
-        "price": 0.8323,
         "acquired": true,
         "form": "4"
       }
