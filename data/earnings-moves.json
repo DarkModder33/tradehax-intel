@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-04T09:01:30.994Z",
+    "asOf": "2026-12-04T20:45:30.685Z",
     "source": "Nasdaq report dates, Alpaca SIP closes, Cboe/Alpaca straddles",
     "rows": 129,
     "delay": "daily",
@@ -1820,32 +1820,32 @@
     {
       "sym": "AVGO",
       "reportDate": "2026-12-09",
-      "implied": 0.09845688878556273,
+      "implied": 0.10865763703421086,
       "impliedExpiry": "2026-12-11",
-      "spot": 344.11,
+      "spot": 314.52,
       "avgMove": 0.08818401143131988,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:22.161Z"
+      "capturedAt": "2026-12-04T20:45:14.754Z"
     },
     {
       "sym": "COST",
       "reportDate": "2026-12-10",
-      "implied": 0.03980846654555083,
+      "implied": 0.05374430358286537,
       "impliedExpiry": "2026-12-11",
-      "spot": 1095.37,
+      "spot": 1095.9301,
       "avgMove": 0.021812712303123455,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:24.951Z"
+      "capturedAt": "2026-12-04T20:45:19.610Z"
     },
     {
       "sym": "ORCL",
       "reportDate": "2026-12-14",
-      "implied": 0.16122297485385545,
+      "implied": 0.1719508416812971,
       "impliedExpiry": "2026-12-18",
-      "spot": 107.77,
+      "spot": 96.83,
       "avgMove": 0.08859002192527357,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:27.811Z"
+      "capturedAt": "2026-12-04T20:45:24.706Z"
     },
     {
       "sym": "JPM",
@@ -1855,7 +1855,7 @@
       "spot": null,
       "avgMove": 0.028966046547422075,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:22.821Z"
+      "capturedAt": "2026-12-04T20:45:15.853Z"
     },
     {
       "sym": "BAC",
@@ -1865,7 +1865,7 @@
       "spot": null,
       "avgMove": 0.028940391193794185,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:26.311Z"
+      "capturedAt": "2026-12-04T20:45:22.221Z"
     },
     {
       "sym": "NFLX",
@@ -1875,7 +1875,7 @@
       "spot": null,
       "avgMove": 0.06490348455041686,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:26.979Z"
+      "capturedAt": "2026-12-04T20:45:23.165Z"
     },
     {
       "sym": "JNJ",
@@ -1885,7 +1885,7 @@
       "spot": null,
       "avgMove": 0.01419663255708406,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:25.872Z"
+      "capturedAt": "2026-12-04T20:45:21.431Z"
     },
     {
       "sym": "UNH",
@@ -1895,7 +1895,7 @@
       "spot": null,
       "avgMove": 0.07999733845996382,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:23.515Z"
+      "capturedAt": "2026-12-04T20:45:17.216Z"
     },
     {
       "sym": "BA",
@@ -1905,7 +1905,7 @@
       "spot": null,
       "avgMove": 0.05505476116365823,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:30.744Z"
+      "capturedAt": "2026-12-04T20:45:30.435Z"
     },
     {
       "sym": "MSFT",
@@ -1915,7 +1915,7 @@
       "spot": null,
       "avgMove": 0.07425947674144004,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:19.971Z"
+      "capturedAt": "2026-12-04T20:45:11.707Z"
     },
     {
       "sym": "META",
@@ -1925,7 +1925,7 @@
       "spot": null,
       "avgMove": 0.08566264838305773,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:21.302Z"
+      "capturedAt": "2026-12-04T20:45:13.664Z"
     },
     {
       "sym": "TSLA",
@@ -1935,7 +1935,17 @@
       "spot": null,
       "avgMove": 0.056201982069791184,
       "samples": 4,
-      "capturedAt": "2026-12-04T09:01:21.635Z"
+      "capturedAt": "2026-12-04T20:45:14.156Z"
+    },
+    {
+      "sym": "PG",
+      "reportDate": "2027-01-28",
+      "implied": null,
+      "impliedExpiry": null,
+      "spot": null,
+      "avgMove": 0.026540407920472603,
+      "samples": 4,
+      "capturedAt": "2026-12-04T20:45:20.896Z"
     }
   ],
   "captures": {
@@ -1946,22 +1956,22 @@
       "at": "2026-12-01T17:19:52.020Z"
     },
     "AVGO|2026-12-09": {
-      "implied": 0.09845688878556273,
+      "implied": 0.10865763703421086,
       "expiry": "2026-12-11",
-      "spot": 344.11,
-      "at": "2026-12-04T09:01:22.161Z"
+      "spot": 314.52,
+      "at": "2026-12-04T20:45:14.754Z"
     },
     "COST|2026-12-10": {
-      "implied": 0.03980846654555083,
+      "implied": 0.05374430358286537,
       "expiry": "2026-12-11",
-      "spot": 1095.37,
-      "at": "2026-12-04T09:01:24.951Z"
+      "spot": 1095.9301,
+      "at": "2026-12-04T20:45:19.610Z"
     },
     "ORCL|2026-12-14": {
-      "implied": 0.16122297485385545,
+      "implied": 0.1719508416812971,
       "expiry": "2026-12-18",
-      "spot": 107.77,
-      "at": "2026-12-04T09:01:27.811Z"
+      "spot": 96.83,
+      "at": "2026-12-04T20:45:24.706Z"
     }
   }
 }
