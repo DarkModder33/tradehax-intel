@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-04T21:35:13.296Z",
+    "asOf": "2026-12-04T21:57:18.214Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002164705-26-000003:primarydocument.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Baker Ray Merville Jr  (CIK 0002164705)",
+        "SI-BONE, Inc.  (CIK 0001459839)"
+      ],
+      "trade": {
+        "owner": "Baker Ray Merville Jr",
+        "ticker": "SIBN",
+        "code": "A",
+        "shares": 12842,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002152042-26-000002:primary_doc.xml",
       "filed": "2026-12-01",
@@ -39,6 +56,23 @@
         "shares": 9494,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002129321-26-000020:wk-form4_1796420411.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "AMES SOPHIE C  (CIK 0002129321)",
+        "D-Wave Quantum Inc.  (CIK 0001907982)"
+      ],
+      "trade": {
+        "owner": "AMES SOPHIE C",
+        "ticker": "QBTS",
+        "code": "S",
+        "shares": 17275,
+        "price": 10.1786,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -397,40 +431,6 @@
         "code": "S",
         "shares": 42458592,
         "price": 13.88,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001991703-26-000006:form4-12042026_081233.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Benke Robert  (CIK 0001991703)",
-        "RIVERVIEW BANCORP INC  (CIK 0001041368)"
-      ],
-      "trade": {
-        "owner": "Benke Robert",
-        "ticker": "RVSB",
-        "code": "A",
-        "shares": 3899,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001984784-26-000037:wk-form4_1796418683.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Gupta Vikram  (CIK 0001984784)",
-        "SYNAPTICS Inc  (CIK 0000817720)"
-      ],
-      "trade": {
-        "owner": "Gupta Vikram",
-        "ticker": "SYNA",
-        "code": "F",
-        "shares": 7762,
-        "price": 116,
         "acquired": false,
         "form": "4"
       }

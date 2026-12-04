@@ -1102,9 +1102,29 @@
     "alert:congress|20037952|CVS|2026-11-09|sell|15001": [
       "telegram",
       "discord"
+    ],
+    "alert:congress|20037952|PEP|2026-11-09|buy|15001": [
+      "telegram",
+      "discord"
+    ],
+    "alert:mover|AVGO|2026-12-04": [
+      "telegram",
+      "discord"
+    ],
+    "alert:mover|NVDA|2026-12-04": [
+      "telegram",
+      "discord"
+    ],
+    "alert:block|QQQ261211C00670000|2026-12-04T21:04:33.64635454Z": [
+      "telegram",
+      "discord"
+    ],
+    "alert:block|NVDA280121C00200000|2026-12-04T20:37:25.855521273Z": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-04T21:36:41.262Z",
+  "updatedAt": "2026-12-04T21:58:57.680Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -2128,6 +2148,26 @@
     "alert:congress|20037952|CVS|2026-11-09|sell|15001": {
       "telegram": "278",
       "discord": "1578525500975095941"
+    },
+    "alert:congress|20037952|PEP|2026-11-09|buy|15001": {
+      "telegram": "279",
+      "discord": "1578531085569237164"
+    },
+    "alert:mover|AVGO|2026-12-04": {
+      "telegram": "280",
+      "discord": "1578531088706568264"
+    },
+    "alert:mover|NVDA|2026-12-04": {
+      "telegram": "281",
+      "discord": "1578531091155910677"
+    },
+    "alert:block|QQQ261211C00670000|2026-12-04T21:04:33.64635454Z": {
+      "telegram": "282",
+      "discord": "1578531093110464514"
+    },
+    "alert:block|NVDA280121C00200000|2026-12-04T20:37:25.855521273Z": {
+      "telegram": "283",
+      "discord": "1578531095069065271"
     }
   },
   "alertDays": {
@@ -2136,7 +2176,7 @@
     "2026-12-01": 30,
     "2026-12-02": 30,
     "2026-12-03": 30,
-    "2026-12-04": 10
+    "2026-12-04": 15
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
