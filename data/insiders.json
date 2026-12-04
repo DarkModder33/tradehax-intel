@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-04T11:17:29.564Z",
+    "asOf": "2026-12-04T13:21:30.480Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,57 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001976408-26-001010:primary_doc.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Elimelech Arik  (CIK 0002110975)",
+        "ZIM Integrated Shipping Services Ltd.  (CIK 0001654126)"
+      ],
+      "trade": {
+        "owner": "Elimelech Arik",
+        "ticker": "ZIM",
+        "code": "S",
+        "shares": 10727,
+        "price": 30.8,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-077335:wk-form4_1796389608.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "CEPAK TIFFANY THOM  (CIK 0001468952)",
+        "PATTERSON UTI ENERGY INC  (CIK 0000889900)"
+      ],
+      "trade": {
+        "owner": "CEPAK TIFFANY THOM",
+        "ticker": "PTEN",
+        "code": "S",
+        "shares": 29027,
+        "price": 11.24,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-077330:wk-form4_1796383788.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Leogrande Hudson Blake  (CIK 0002140128)",
+        "Prenetics Global Ltd  (CIK 0001876431)"
+      ],
+      "trade": {
+        "owner": "Leogrande Hudson Blake",
+        "ticker": "PRE",
+        "code": "M",
+        "shares": 2000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001213900-26-126624:marketforms-74491.xml",
       "filed": "2026-12-03",
@@ -281,6 +332,40 @@
       }
     },
     {
+      "id": "0001104659-26-134601:tm2630929-3_4seq1.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
+        "AFLAC INC  (CIK 0000004977)"
+      ],
+      "trade": {
+        "owner": "Japan Post Holdings Co., Ltd.",
+        "ticker": "AFL",
+        "code": "S",
+        "shares": 14130,
+        "price": 125.12,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-134546:tm2631286-2_4seq1.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Qiu Wenbin  (CIK 0001975717)",
+        "Baozun Inc.  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Qiu Wenbin",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 6550,
+        "price": 2.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002167692-26-000003:form4-12032026_111244.xml",
       "filed": "2026-12-02",
       "names": [
@@ -344,91 +429,6 @@
         "code": "M",
         "shares": 4931,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002161226-26-000005:f4_a1eus00000adjexmav-live.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Sameer Shimna  (CIK 0002161226)",
-        "TRUIST FINANCIAL CORP  (CIK 0000092230)"
-      ],
-      "trade": {
-        "owner": "Sameer Shimna",
-        "ticker": "TFC",
-        "code": "A",
-        "shares": 140535,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002157579-26-000005:wk-form4_1796332192.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Dorfman Jonathan  (CIK 0002157579)",
-        "Teladoc Health, Inc.  (CIK 0001477449)"
-      ],
-      "trade": {
-        "owner": "Dorfman Jonathan",
-        "ticker": "TDOC",
-        "code": "M",
-        "shares": 833,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002154593-26-000007:wk-form4_1796331808.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Muneka Dritan  (CIK 0002154593)",
-        "Galaxy Digital Inc.  (CIK 0001859392)"
-      ],
-      "trade": {
-        "owner": "Muneka Dritan",
-        "ticker": "GLXY",
-        "code": "F",
-        "shares": 176,
-        "price": 11.89,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002147380-26-000008:ownership.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Hastie Alex Reid  (CIK 0002147380)",
-        "Bionano Genomics, Inc.  (CIK 0001411690)"
-      ],
-      "trade": {
-        "owner": "Hastie Alex Reid",
-        "ticker": "BNGO",
-        "code": "P",
-        "shares": 17221,
-        "price": 0.871,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002145067-26-000006:form4-12032026_101211.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Ryder Steven David  (CIK 0002145067)",
-        "Clearway Energy, Inc.  (CIK 0001567683)"
-      ],
-      "trade": {
-        "owner": "Ryder Steven David",
-        "ticker": "CWEN",
-        "code": "A",
-        "shares": 235,
-        "price": null,
         "acquired": true,
         "form": "4"
       }
