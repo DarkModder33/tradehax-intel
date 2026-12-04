@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-03T22:47:49.662Z",
+    "asOf": "2026-12-04T08:59:51.307Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002167692-26-000003:form4-12032026_111244.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Windle Anna Louise  (CIK 0002167692)",
+        "ACADIA PHARMACEUTICALS INC  (CIK 0001070494)"
+      ],
+      "trade": {
+        "owner": "Windle Anna Louise",
+        "ticker": "ACAD",
+        "code": "A",
+        "shares": 264202,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002164576-26-000007:wk-form4_1796332730.xml",
       "filed": "2026-12-01",
@@ -230,6 +247,23 @@
       }
     },
     {
+      "id": "0002124256-26-000009:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "BERHO CORONA LORENZO MANUEL  (CIK 0002124256)",
+        "Vesta Real Estate Corporation, S.A.B. de C.V.  (CIK 0001969373)"
+      ],
+      "trade": {
+        "owner": "BERHO CORONA LORENZO MANUEL",
+        "ticker": "VTMX",
+        "code": "S",
+        "shares": 200000,
+        "price": 3.68,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002117905-26-000057:primary_doc.xml",
       "filed": "2026-12-02",
       "names": [
@@ -298,6 +332,40 @@
       }
     },
     {
+      "id": "0002113503-26-000008:wk-form4_1796338863.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Priegnitz Kelly  (CIK 0002113503)",
+        "PACS Group, Inc.  (CIK 0002001184)"
+      ],
+      "trade": {
+        "owner": "Priegnitz Kelly",
+        "ticker": "PACS",
+        "code": "F",
+        "shares": 4359,
+        "price": 45.58,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002111354-26-000018:wk-form4_1796347650.xml",
+      "filed": "2026-11-02",
+      "names": [
+        "Advani Loveen  (CIK 0002111354)",
+        "Better Home & Finance Holding Co  (CIK 0001835856)"
+      ],
+      "trade": {
+        "owner": "Advani Loveen",
+        "ticker": "BETR",
+        "code": "M",
+        "shares": 1250,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002110643-26-000024:wk-form4_1796335061.xml",
       "filed": "2026-12-01",
       "names": [
@@ -362,74 +430,6 @@
         "shares": 1925,
         "price": 2.3572,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109093-26-000006:wk-form4_1796331280.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Sturchio Edward A Jr  (CIK 0002109093)",
-        "Serina Therapeutics, Inc.  (CIK 0001708599)"
-      ],
-      "trade": {
-        "owner": "Sturchio Edward A Jr",
-        "ticker": "SER",
-        "code": "A",
-        "shares": 137000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002108855-26-000008:wk-form4_1796310757.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Turner James Tobin  (CIK 0002108855)",
-        "WORLD ACCEPTANCE CORP  (CIK 0000108385)"
-      ],
-      "trade": {
-        "owner": "Turner James Tobin",
-        "ticker": "WRLD",
-        "code": "F",
-        "shares": 2678,
-        "price": 124.05,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002108589-26-000027:wk-form4_1796333845.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Verma Shiv  (CIK 0002108589)",
-        "Robinhood Markets, Inc.  (CIK 0001783879)"
-      ],
-      "trade": {
-        "owner": "Verma Shiv",
-        "ticker": "HOOD",
-        "code": "M",
-        "shares": 33323,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002107378-26-000009:wk-form4_1796337770.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Hersey Christine Ann  (CIK 0002107378)",
-        "Trulieve Cannabis Corp.  (CIK 0001754195)"
-      ],
-      "trade": {
-        "owner": "Hersey Christine Ann",
-        "ticker": "TRLV",
-        "code": "F",
-        "shares": 11439,
-        "price": 9.1,
-        "acquired": false,
         "form": "4"
       }
     }
