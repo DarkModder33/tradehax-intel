@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-04T20:45:33.391Z",
+    "asOf": "2026-12-04T21:36:35.371Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
@@ -11,7 +11,7 @@
   "rows": [
     {
       "id": "DGS3MO",
-      "value": 4.33
+      "value": 4.34
     },
     {
       "id": "DGS2",
@@ -19,11 +19,11 @@
     },
     {
       "id": "DGS5",
-      "value": 4.91
+      "value": 4.92
     },
     {
       "id": "DGS10",
-      "value": 5.07
+      "value": 5.08
     },
     {
       "id": "DGS30",
@@ -64,10 +64,10 @@
   ],
   "note": "VIX futures CSV is unverified and is left unavailable until a file answers.",
   "latest": {
-    "DGS3MO": 4.33,
+    "DGS3MO": 4.34,
     "DGS2": 4.86,
-    "DGS5": 4.91,
-    "DGS10": 5.07,
+    "DGS5": 4.92,
+    "DGS10": 5.08,
     "DGS30": 5.42,
     "T10Y2Y": 0.22,
     "T10Y3M": 0.74,

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-04T20:43:23.231Z",
+    "asOf": "2026-12-04T21:35:13.296Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "P",
         "shares": 206.782,
         "price": 24.18,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002134585-26-000001:ownership.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Sowers Richard L.  (CIK 0002134585)",
+        "Private Bancorp of America, Inc.  (CIK 0001705284)"
+      ],
+      "trade": {
+        "owner": "Sowers Richard L.",
+        "ticker": "PBAM",
+        "code": "A",
+        "shares": 9494,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +162,142 @@
       }
     },
     {
+      "id": "0002109966-26-000011:form4-12042026_041206.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Cao Sean Wuxiong  (CIK 0002109966)",
+        "NovaBridge Biosciences  (CIK 0001778016)"
+      ],
+      "trade": {
+        "owner": "Cao Sean Wuxiong",
+        "ticker": "NBP",
+        "code": "M",
+        "shares": 58784,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002093735-26-000012:wk-form4_1796419150.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Arora Ajay K  (CIK 0002093735)",
+        "AMEREN CORP  (CIK 0001002910)"
+      ],
+      "trade": {
+        "owner": "Arora Ajay K",
+        "ticker": "AEE",
+        "code": "S",
+        "shares": 2000,
+        "price": 114.96,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002071751-26-000003:wk-form4_1796419762.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Blue David Lawrence  (CIK 0002071751)",
+        "SHOULDER INNOVATIONS, INC.  (CIK 0001699350)"
+      ],
+      "trade": {
+        "owner": "Blue David Lawrence",
+        "ticker": "SI",
+        "code": "S",
+        "shares": 11966,
+        "price": 22.1191,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002070582-26-000007:wk-form4_1796419425.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Ahearn Matthew Fraser  (CIK 0002070582)",
+        "SHOULDER INNOVATIONS, INC.  (CIK 0001699350)"
+      ],
+      "trade": {
+        "owner": "Ahearn Matthew Fraser",
+        "ticker": "SI",
+        "code": "S",
+        "shares": 24300,
+        "price": 22.2929,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000359:form4.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Caezza Nicholas  (CIK 0002080056)",
+        "Butterfly Network, Inc.  (CIK 0001804176)"
+      ],
+      "trade": {
+        "owner": "Caezza Nicholas",
+        "ticker": "BFLY",
+        "code": "S",
+        "shares": 1694,
+        "price": 6.304,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002061485-26-000007:wk-form4_1796419921.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Wilson Simon  (CIK 0002061485)",
+        "MARKEL GROUP INC.  (CIK 0001096343)"
+      ],
+      "trade": {
+        "owner": "Wilson Simon",
+        "ticker": "MKL",
+        "code": "F",
+        "shares": 151.34,
+        "price": 1953.09,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002046735-26-000005:edgardoc.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Dolev Ido  (CIK 0002046735)",
+        "ONTO INNOVATION INC.  (CIK 0000704532)"
+      ],
+      "trade": {
+        "owner": "Dolev Ido",
+        "ticker": "ONTO",
+        "code": "F",
+        "shares": 3248,
+        "price": 194.71,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002045027-26-000007:form4-12042026_091214.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Davis Hugh M.  (CIK 0002045027)",
+        "Aclaris Therapeutics, Inc.  (CIK 0001557746)"
+      ],
+      "trade": {
+        "owner": "Davis Hugh M.",
+        "ticker": "ACRS",
+        "code": "M",
+        "shares": 26750,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002043192-26-000008:form4-12042026_021228.xml",
       "filed": "2026-12-02",
       "names": [
@@ -162,6 +315,23 @@
       }
     },
     {
+      "id": "0002029837-26-000004:wk-form4_1796418316.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Gilbert Greg M.  (CIK 0002029837)",
+        "Concentra Group Holdings Parent, Inc.  (CIK 0002014596)"
+      ],
+      "trade": {
+        "owner": "Gilbert Greg M.",
+        "ticker": "CON",
+        "code": "S",
+        "shares": 9097,
+        "price": 42.9551,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002009638-26-000008:primarydocument.xml",
       "filed": "2026-12-03",
       "names": [
@@ -174,6 +344,59 @@
         "code": "S",
         "shares": 2010,
         "price": 85.4,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002006737-26-000008:form4-12042026_041218.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Grabscheid Eduard  (CIK 0002006737)",
+        "JFrog Ltd  (CIK 0001800667)"
+      ],
+      "trade": {
+        "owner": "Grabscheid Eduard",
+        "ticker": "FROG",
+        "code": "S",
+        "shares": 8784,
+        "price": 113.11,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002004810-26-000004:wk-form4_1796419971.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Grandis Meade P.  (CIK 0002004810)",
+        "MARKEL GROUP INC.  (CIK 0001096343)"
+      ],
+      "trade": {
+        "owner": "Grandis Meade P.",
+        "ticker": "MKL",
+        "code": "F",
+        "shares": 11.137,
+        "price": 1953.09,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001999371-26-027056:tpg-form4_120426.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "COULTER JAMES G  (CIK 0001099776)",
+        "TPG GP A, LLC  (CIK 0001903793)",
+        "WINKELRIED JON  (CIK 0001366946)",
+        "LifeStance Health Group, Inc.  (CIK 0001845257)"
+      ],
+      "trade": {
+        "owner": "TPG GP A, LLC",
+        "ticker": "LFST",
+        "code": "S",
+        "shares": 42458592,
+        "price": 13.88,
         "acquired": false,
         "form": "4"
       }
@@ -196,239 +419,18 @@
       }
     },
     {
-      "id": "0001976408-26-001014:primary_doc.xml",
+      "id": "0001984784-26-000037:wk-form4_1796418683.xml",
       "filed": "2026-12-03",
       "names": [
-        "Aharon Yaron  (CIK 0002081587)",
-        "Nayax Ltd.  (CIK 0001901279)"
+        "Gupta Vikram  (CIK 0001984784)",
+        "SYNAPTICS Inc  (CIK 0000817720)"
       ],
       "trade": {
-        "owner": "Aharon Yaron",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 1911,
-        "price": 53,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001013:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Shteiman Mark  (CIK 0002072237)",
-        "Allot Ltd.  (CIK 0001365767)"
-      ],
-      "trade": {
-        "owner": "Shteiman Mark",
-        "ticker": "ALLT",
-        "code": "S",
-        "shares": 5000,
-        "price": 8.89,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001012:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Tauman Yair  (CIK 0002029762)",
-        "RADWARE LTD  (CIK 0001094366)"
-      ],
-      "trade": {
-        "owner": "Tauman Yair",
-        "ticker": "RDWR",
-        "code": "S",
-        "shares": 935,
-        "price": 39.5544,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001011:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Goldriech Rivkah  (CIK 0002045516)",
-        "RADWARE LTD  (CIK 0001094366)"
-      ],
-      "trade": {
-        "owner": "Goldriech Rivkah",
-        "ticker": "RDWR",
-        "code": "S",
-        "shares": 4610,
-        "price": 41,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001010:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Elimelech Arik  (CIK 0002110975)",
-        "ZIM Integrated Shipping Services Ltd.  (CIK 0001654126)"
-      ],
-      "trade": {
-        "owner": "Elimelech Arik",
-        "ticker": "ZIM",
-        "code": "S",
-        "shares": 10727,
-        "price": 30.8,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001968243-26-000060:wk-form4_1796413283.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Russo Joseph J.  (CIK 0001968243)",
-        "VERIZON COMMUNICATIONS INC  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Russo Joseph J.",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 81.501,
-        "price": 13.54,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001950027-26-000059:wk-form4_1796413446.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Venkatesh Vandana  (CIK 0001950027)",
-        "VERIZON COMMUNICATIONS INC  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Venkatesh Vandana",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 94.279,
-        "price": 13.54,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001899399-26-000008:wk-form4_1796412428.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "McGee Derek  (CIK 0001899399)",
-        "Origin Bancorp, Inc.  (CIK 0001516912)"
-      ],
-      "trade": {
-        "owner": "McGee Derek",
-        "ticker": "OBK",
-        "code": "P",
-        "shares": 55,
-        "price": 49.42,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001862458-26-000013:wk-form4_1796393096.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Doraiswamy Vinayak  (CIK 0001862458)",
-        "AtriCure, Inc.  (CIK 0001323885)"
-      ],
-      "trade": {
-        "owner": "Doraiswamy Vinayak",
-        "ticker": "ATRC",
-        "code": "S",
-        "shares": 6000,
-        "price": 54.79,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001760581-26-000089:wk-form4_1796413233.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Malady Kyle  (CIK 0001760581)",
-        "VERIZON COMMUNICATIONS INC  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Malady Kyle",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 128.356,
-        "price": 13.54,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001750052-26-000058:wk-form4_1796413362.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Stillwell Mary-Lee  (CIK 0001750052)",
-        "VERIZON COMMUNICATIONS INC  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Stillwell Mary-Lee",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 43.164,
-        "price": 13.54,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001713974-26-000004:form4-12042026_081203.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Lam David  (CIK 0001713974)",
-        "RIVERVIEW BANCORP INC  (CIK 0001041368)"
-      ],
-      "trade": {
-        "owner": "Lam David",
-        "ticker": "RVSB",
-        "code": "A",
-        "shares": 4193,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001683168-26-009305:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Bentley Sheldon Richard  (CIK 0002044249)",
-        "CLOUDASTRUCTURE, INC.  (CIK 0001709628)"
-      ],
-      "trade": {
-        "owner": "Bentley Sheldon Richard",
-        "ticker": "CSAI",
-        "code": "S",
-        "shares": 1500,
-        "price": 0.45,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001657302-26-000003:primarydocument.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Bracy Kevin  (CIK 0001657302)",
-        "HUNT J B TRANSPORT SERVICES INC  (CIK 0000728535)"
-      ],
-      "trade": {
-        "owner": "Bracy Kevin",
-        "ticker": "JBHT",
-        "code": "G",
-        "shares": 215,
-        "price": 0,
+        "owner": "Gupta Vikram",
+        "ticker": "SYNA",
+        "code": "F",
+        "shares": 7762,
+        "price": 116,
         "acquired": false,
         "form": "4"
       }
