@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-04T21:57:18.214Z",
+    "asOf": "2026-12-05T03:50:11.801Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -20,6 +20,23 @@
         "ticker": "SIBN",
         "code": "A",
         "shares": 12842,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002164062-26-000006:wk-form4_1796421864.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Coyle Michael Charles  (CIK 0002164062)",
+        "Teads Holding Co.  (CIK 0001454938)"
+      ],
+      "trade": {
+        "owner": "Coyle Michael Charles",
+        "ticker": "TEAD",
+        "code": "A",
+        "shares": 300000,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -162,6 +179,23 @@
       }
     },
     {
+      "id": "0002114109-26-000005:form4-12042026_101234.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Pellaton Eric Adrien  (CIK 0002114109)",
+        "SEALSQ Corp  (CIK 0001951222)"
+      ],
+      "trade": {
+        "owner": "Pellaton Eric Adrien",
+        "ticker": "LAES",
+        "code": "A",
+        "shares": 7287,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002111538-26-000007:wk-form4_1796409919.xml",
       "filed": "2026-12-02",
       "names": [
@@ -226,6 +260,40 @@
         "shares": 2000,
         "price": 114.96,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002075661-26-000004:form4-12042026_051218.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Elze Christian  (CIK 0002075661)",
+        "Protalix BioTherapeutics, Inc.  (CIK 0001006281)"
+      ],
+      "trade": {
+        "owner": "Elze Christian",
+        "ticker": "PLX",
+        "code": "M",
+        "shares": 708,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002074423-26-000004:primarydocument.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Colpoys Michael D  (CIK 0002074423)",
+        "NATIONAL FUEL GAS CO  (CIK 0000070145)"
+      ],
+      "trade": {
+        "owner": "Colpoys Michael D",
+        "ticker": "NFG",
+        "code": "J",
+        "shares": 2,
+        "price": 79.083,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -298,140 +366,70 @@
       }
     },
     {
-      "id": "0002046735-26-000005:edgardoc.xml",
+      "id": "0002061219-26-000029:wk-form4_1796422693.xml",
       "filed": "2026-12-02",
       "names": [
-        "Dolev Ido  (CIK 0002046735)",
-        "ONTO INNOVATION INC.  (CIK 0000704532)"
+        "King Ryan A  (CIK 0002061219)",
+        "Chime Financial, Inc.  (CIK 0001795586)"
       ],
       "trade": {
-        "owner": "Dolev Ido",
-        "ticker": "ONTO",
-        "code": "F",
-        "shares": 3248,
-        "price": 194.71,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002045027-26-000007:form4-12042026_091214.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Davis Hugh M.  (CIK 0002045027)",
-        "Aclaris Therapeutics, Inc.  (CIK 0001557746)"
-      ],
-      "trade": {
-        "owner": "Davis Hugh M.",
-        "ticker": "ACRS",
-        "code": "M",
-        "shares": 26750,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002043192-26-000008:form4-12042026_021228.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "WEISSMAN FRANCESCA  (CIK 0002043192)",
-        "EDGEWELL PERSONAL CARE Co  (CIK 0001096752)"
-      ],
-      "trade": {
-        "owner": "WEISSMAN FRANCESCA",
-        "ticker": "EPC",
-        "code": "M",
-        "shares": 2295,
+        "owner": "King Ryan A",
+        "ticker": "CHYM",
+        "code": "C",
+        "shares": 351849,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002029837-26-000004:wk-form4_1796418316.xml",
+      "id": "0002060195-26-000004:primarydocument.xml",
       "filed": "2026-12-03",
       "names": [
-        "Gilbert Greg M.  (CIK 0002029837)",
-        "Concentra Group Holdings Parent, Inc.  (CIK 0002014596)"
+        "Hartz Lee E  (CIK 0002060195)",
+        "NATIONAL FUEL GAS CO  (CIK 0000070145)"
       ],
       "trade": {
-        "owner": "Gilbert Greg M.",
-        "ticker": "CON",
-        "code": "S",
-        "shares": 9097,
-        "price": 42.9551,
-        "acquired": false,
+        "owner": "Hartz Lee E",
+        "ticker": "NFG",
+        "code": "J",
+        "shares": 123,
+        "price": 79.083,
+        "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002009638-26-000008:primarydocument.xml",
-      "filed": "2026-12-03",
+      "id": "0002055888-26-000004:primarydocument.xml",
+      "filed": "2025-12-03",
       "names": [
-        "Hyman Ryan L  (CIK 0002009638)",
-        "SPIRE INC  (CIK 0001126956)"
+        "Del Vecchio Joseph N  (CIK 0002055888)",
+        "NATIONAL FUEL GAS CO  (CIK 0000070145)"
       ],
       "trade": {
-        "owner": "Hyman Ryan L",
-        "ticker": "SR",
-        "code": "S",
-        "shares": 2010,
-        "price": 85.4,
-        "acquired": false,
+        "owner": "Del Vecchio Joseph N",
+        "ticker": "NFG",
+        "code": "A",
+        "shares": 2650,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002006737-26-000008:form4-12042026_041218.xml",
+      "id": "0002050978-26-000010:form4-12042026_101226.xml",
       "filed": "2026-12-02",
       "names": [
-        "Grabscheid Eduard  (CIK 0002006737)",
-        "JFrog Ltd  (CIK 0001800667)"
+        "Lightheart Charmaine  (CIK 0002050978)",
+        "RIVERVIEW BANCORP INC  (CIK 0001041368)"
       ],
       "trade": {
-        "owner": "Grabscheid Eduard",
-        "ticker": "FROG",
-        "code": "S",
-        "shares": 8784,
-        "price": 113.11,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002004810-26-000004:wk-form4_1796419971.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Grandis Meade P.  (CIK 0002004810)",
-        "MARKEL GROUP INC.  (CIK 0001096343)"
-      ],
-      "trade": {
-        "owner": "Grandis Meade P.",
-        "ticker": "MKL",
-        "code": "F",
-        "shares": 11.137,
-        "price": 1953.09,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001999371-26-027056:tpg-form4_120426.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "COULTER JAMES G  (CIK 0001099776)",
-        "TPG GP A, LLC  (CIK 0001903793)",
-        "WINKELRIED JON  (CIK 0001366946)",
-        "LifeStance Health Group, Inc.  (CIK 0001845257)"
-      ],
-      "trade": {
-        "owner": "TPG GP A, LLC",
-        "ticker": "LFST",
-        "code": "S",
-        "shares": 42458592,
-        "price": 13.88,
-        "acquired": false,
+        "owner": "Lightheart Charmaine",
+        "ticker": "RVSB",
+        "code": "A",
+        "shares": 1953,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     }
