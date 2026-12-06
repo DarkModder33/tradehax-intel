@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-05T21:17:08.513Z",
+    "asOf": "2026-12-06T12:20:02.580Z",
     "source": "Nasdaq calendars",
-    "rows": 49,
+    "rows": 52,
     "delay": "daily",
     "unavailable": false
   },
@@ -44,7 +44,7 @@
       "marketCap": "$123,722,400",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "2"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -58,6 +58,32 @@
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "2"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-04",
+      "eps": "($0.64)",
+      "surprise": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "JFIN",
+      "name": "Jiayin Group Inc.",
+      "marketCap": "$61,748,864",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-04",
+      "eps": "$0.30",
+      "surprise": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "CMCM",
+      "name": "Cheetah Mobile Inc.",
+      "marketCap": "$58,298,816",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -109,7 +135,20 @@
       "marketCap": "$12,909,360",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "2"
+      "noOfEsts": "N/A"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-04",
+      "eps": "($0.07)",
+      "surprise": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "CETY",
+      "name": "Clean Energy Technologies, Inc.",
+      "marketCap": "$10,097,868",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -567,15 +606,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-05T21:17:08.513Z",
+      "asOf": "2026-12-06T12:20:02.580Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 9,
+      "rows": 12,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-05T21:17:09.545Z",
+      "asOf": "2026-12-06T12:20:02.702Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
