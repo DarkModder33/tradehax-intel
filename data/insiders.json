@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T21:17:54.094Z",
+    "asOf": "2026-12-07T21:47:51.154Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -55,6 +55,23 @@
         "code": "P",
         "shares": 199827,
         "price": 14.2368,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002146790-26-000035:wk-form4_1796679057.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Narayanadas Vivek  (CIK 0002146790)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Narayanadas Vivek",
+        "ticker": "OKLO",
+        "code": "M",
+        "shares": 1014,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +162,23 @@
       }
     },
     {
+      "id": "0002115144-26-000016:wk-form4_1796678979.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "PAEPER HOLLY Beth  (CIK 0002115144)",
+        "LITTELFUSE INC /DE  (LFUS)  (CIK 0000889331)"
+      ],
+      "trade": {
+        "owner": "PAEPER HOLLY Beth",
+        "ticker": "LFUS",
+        "code": "A",
+        "shares": 1,
+        "price": 404.35,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002109337-26-000024:primary_doc.xml",
       "filed": "2026-12-04",
       "names": [
@@ -175,6 +209,40 @@
         "shares": 720,
         "price": 298.8901,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108589-26-000029:wk-form4_1796679221.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Verma Shiv  (CIK 0002108589)",
+        "Robinhood Markets, Inc.  (HOOD)  (CIK 0001783879)"
+      ],
+      "trade": {
+        "owner": "Verma Shiv",
+        "ticker": "HOOD",
+        "code": "S",
+        "shares": 538,
+        "price": 70.722,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002081396-26-000012:wk-form4_1796679003.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Hamed Karim Wagdy  (CIK 0002081396)",
+        "LITTELFUSE INC /DE  (LFUS)  (CIK 0000889331)"
+      ],
+      "trade": {
+        "owner": "Hamed Karim Wagdy",
+        "ticker": "LFUS",
+        "code": "A",
+        "shares": 5,
+        "price": 404.35,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -247,6 +315,23 @@
       }
     },
     {
+      "id": "0002071751-26-000004:wk-form4_1796679339.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Blue David Lawrence  (CIK 0002071751)",
+        "SHOULDER INNOVATIONS, INC.  (SI)  (CIK 0001699350)"
+      ],
+      "trade": {
+        "owner": "Blue David Lawrence",
+        "ticker": "SI",
+        "code": "S",
+        "shares": 11967,
+        "price": 26.2043,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002071271-26-000024:primary_doc.xml",
       "filed": "2026-12-07",
       "names": [
@@ -260,6 +345,40 @@
         "shares": 417,
         "price": 40.75,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002063082-26-000009:wk-form4_1796679139.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Parison Amy  (CIK 0002063082)",
+        "Editas Medicine, Inc.  (EDIT)  (CIK 0001650664)"
+      ],
+      "trade": {
+        "owner": "Parison Amy",
+        "ticker": "EDIT",
+        "code": "S",
+        "shares": 461,
+        "price": 1.9965,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002058905-26-000010:edgardoc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "HAMNER KRISTAN A  (CIK 0002058905)",
+        "Watermark Utilities  (CWT)  (CIK 0001035201)"
+      ],
+      "trade": {
+        "owner": "HAMNER KRISTAN A",
+        "ticker": "CWT",
+        "code": "F",
+        "shares": 42,
+        "price": 50.76,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -310,125 +429,6 @@
         "code": "S",
         "shares": 1080,
         "price": 69.98,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001986135-26-000002:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Mueller Frederick Charles  (CIK 0001986135)",
-        "Verano Holdings Corp.  (VRNO)  (CIK 0001848416)"
-      ],
-      "trade": {
-        "owner": "Mueller Frederick Charles",
-        "ticker": "VRNO",
-        "code": "M",
-        "shares": 757,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001031:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Greenberg Aaron Samuel  (CIK 0002081569)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Greenberg Aaron Samuel",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 77,
-        "price": 53.11,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001030:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Furman Carly Lisanne  (CIK 0002081572)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Furman Carly Lisanne",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 96,
-        "price": 53.11,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001029:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Manor Sagit  (CIK 0001999977)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Manor Sagit",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 123,
-        "price": 53.11,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001028:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Tepper Oren  (CIK 0002081585)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Tepper Oren",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 65,
-        "price": 53.11,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001027:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Sever Michal  (CIK 0002110874)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Sever Michal",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 34,
-        "price": 53.11,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001026:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Goldriech Rivkah  (CIK 0002045516)",
-        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
-      ],
-      "trade": {
-        "owner": "Goldriech Rivkah",
-        "ticker": "RDWR",
-        "code": "S",
-        "shares": 6445,
-        "price": 41.7413,
         "acquired": false,
         "form": "4"
       }
