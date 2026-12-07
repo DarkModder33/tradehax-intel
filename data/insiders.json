@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T13:47:50.022Z",
+    "asOf": "2026-12-07T14:17:51.050Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,40 @@
       }
     },
     {
+      "id": "0002117129-26-000004:wk-form4_1796652359.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Nes Ragnar  (CIK 0002117129)",
+        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
+      ],
+      "trade": {
+        "owner": "Nes Ragnar",
+        "ticker": "GLNG",
+        "code": "A",
+        "shares": 50000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117001-26-000002:wk-form4_1796651900.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Maranhao Eduardo Da Cunha Andrade  (CIK 0002117001)",
+        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
+      ],
+      "trade": {
+        "owner": "Maranhao Eduardo Da Cunha Andrade",
+        "ticker": "GLNG",
+        "code": "A",
+        "shares": 150000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002109337-26-000024:primary_doc.xml",
       "filed": "2026-12-04",
       "names": [
@@ -56,6 +90,74 @@
         "shares": 6072,
         "price": 2.0431,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001026:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Goldriech Rivkah  (CIK 0002045516)",
+        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
+      ],
+      "trade": {
+        "owner": "Goldriech Rivkah",
+        "ticker": "RDWR",
+        "code": "S",
+        "shares": 6445,
+        "price": 41.7413,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001025:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Tauman Yair  (CIK 0002029762)",
+        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
+      ],
+      "trade": {
+        "owner": "Tauman Yair",
+        "ticker": "RDWR",
+        "code": "S",
+        "shares": 1964,
+        "price": 41.6941,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001024:primary_doc.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Moshe Meir  (CIK 0002031729)",
+        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
+      ],
+      "trade": {
+        "owner": "Moshe Meir",
+        "ticker": "RDWR",
+        "code": "S",
+        "shares": 11619,
+        "price": 40.2131,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001023:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Metanes Abdallah  (CIK 0002112373)",
+        "ZIM Integrated Shipping Services Ltd.  (ZIM)  (CIK 0001654126)"
+      ],
+      "trade": {
+        "owner": "Metanes Abdallah",
+        "ticker": "ZIM",
+        "code": "S",
+        "shares": 9259,
+        "price": 31.0006,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -150,6 +252,57 @@
       }
     },
     {
+      "id": "0001539497-26-003194:ownership.xml",
+      "filed": "2026-06-04",
+      "names": [
+        "TZENOV IVO LATCHEZAROV  (CIK 0002165683)",
+        "LanzaTech Global, Inc.  (LNZA, LNZAW)  (CIK 0001843724)"
+      ],
+      "trade": {
+        "owner": "TZENOV IVO LATCHEZAROV",
+        "ticker": "LNZA",
+        "code": "P",
+        "shares": 1000,
+        "price": 6.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001539497-26-003193:ownership.xml",
+      "filed": "2026-06-04",
+      "names": [
+        "SITEGROUND CAPITAL LTD  (CIK 0002164892)",
+        "LanzaTech Global, Inc.  (LNZA, LNZAW)  (CIK 0001843724)"
+      ],
+      "trade": {
+        "owner": "SITEGROUND CAPITAL LTD",
+        "ticker": "LNZA",
+        "code": "P",
+        "shares": 1000,
+        "price": 6.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055526:ownership.xml",
+      "filed": "2026-11-01",
+      "names": [
+        "TIERNEY TERRENCE MCGILL  (CIK 0001785835)",
+        "Polomar Health Services, Inc.  (PMHS)  (CIK 0001265521)"
+      ],
+      "trade": {
+        "owner": "TIERNEY TERRENCE MCGILL",
+        "ticker": "PMHS",
+        "code": "A",
+        "shares": 500000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-055512:ownership.xml",
       "filed": "2026-12-04",
       "names": [
@@ -218,6 +371,57 @@
       }
     },
     {
+      "id": "0001214659-26-015119:marketforms-74497.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "McClure Beverley J.  (CIK 0001577358)",
+        "HORACE MANN EDUCATORS CORP /DE/  (HMN)  (CIK 0000850141)"
+      ],
+      "trade": {
+        "owner": "McClure Beverley J.",
+        "ticker": "HMN",
+        "code": "S",
+        "shares": 790,
+        "price": 50.1,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001207179-26-000018:wk-form4_1796652315.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Skjong Morten  (CIK 0002116996)",
+        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
+      ],
+      "trade": {
+        "owner": "Skjong Morten",
+        "ticker": "GLNG",
+        "code": "A",
+        "shares": 50000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001207179-26-000016:wk-form4_1796652253.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Staubo Karl Fredrik  (CIK 0002117342)",
+        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
+      ],
+      "trade": {
+        "owner": "Staubo Karl Fredrik",
+        "ticker": "GLNG",
+        "code": "A",
+        "shares": 500000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001199552-26-000004:wk-form4_1796647949.xml",
       "filed": "2026-12-04",
       "names": [
@@ -230,210 +434,6 @@
         "code": "P",
         "shares": 36000,
         "price": 2.785,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-488916:ownership.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Tamari Shahar  (CIK 0001964142)",
-        "Global-E Online Ltd.  (GLBE)  (CIK 0001835963)"
-      ],
-      "trade": {
-        "owner": "Tamari Shahar",
-        "ticker": "GLBE",
-        "code": "S",
-        "shares": 24999,
-        "price": 37.1502,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-488844:ownership.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 574000,
-        "price": 0.1248,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-488828:ownership.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
-        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
-      ],
-      "trade": {
-        "owner": "HO LAWRENCE YAU LUNG",
-        "ticker": "MSC",
-        "code": "P",
-        "shares": 1200,
-        "price": 0.275,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-488825:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Rodberg James  (CIK 0001961970)",
-        "Sight Sciences, Inc.  (SGHT)  (CIK 0001531177)"
-      ],
-      "trade": {
-        "owner": "Rodberg James",
-        "ticker": "SGHT",
-        "code": "S",
-        "shares": 2496,
-        "price": 11.833,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005542:ownership.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Shavit Shenhav Tal  (CIK 0001978618)",
-        "CHECK POINT SOFTWARE TECHNOLOGIES LTD  (CHKP)  (CIK 0001015922)"
-      ],
-      "trade": {
-        "owner": "Shavit Shenhav Tal",
-        "ticker": "CHKP",
-        "code": "S",
-        "shares": 15000,
-        "price": 179.6836,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005539:ownership.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Nissan Yitzhak  (CIK 0001970576)",
-        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
-      ],
-      "trade": {
-        "owner": "Nissan Yitzhak",
-        "ticker": "ELTK",
-        "code": "P",
-        "shares": 2200,
-        "price": 5.7672,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001135278-26-000004:form4-12072026_011245.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "ADAMS GUY W  (CIK 0001135278)",
-        "READING INTERNATIONAL INC  (RDI, RDIB)  (CIK 0000716634)"
-      ],
-      "trade": {
-        "owner": "ADAMS GUY W",
-        "ticker": "RDI",
-        "code": "A",
-        "shares": 35000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-135005:tm2631298-1_4seq1.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Sheppard Andrew Jeremy  (CIK 0001964990)",
-        "GDEV Inc.  (GDEV)  (CIK 0001848739)"
-      ],
-      "trade": {
-        "owner": "Sheppard Andrew Jeremy",
-        "ticker": "GDEV",
-        "code": "S",
-        "shares": 8418,
-        "price": 7.51,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-134989:tm2631287-2_4seq1.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Wu Yuao  (CIK 0002120901)",
-        "Amber International Holding Ltd  (AMBR)  (CIK 0001697818)"
-      ],
-      "trade": {
-        "owner": "Wu Yuao",
-        "ticker": "AMBR",
-        "code": "J",
-        "shares": 4620646,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000018926-26-000082:wk-form4_1796649044.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Fowler James  (CIK 0001987925)",
-        "Lumen Technologies, Inc.  (LUMN)  (CIK 0000018926)"
-      ],
-      "trade": {
-        "owner": "Fowler James",
-        "ticker": "LUMN",
-        "code": "P",
-        "shares": 25773.195,
-        "price": 3.8789,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002164705-26-000003:primarydocument.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Baker Ray Merville Jr  (CIK 0002164705)",
-        "SI-BONE, Inc.  (CIK 0001459839)"
-      ],
-      "trade": {
-        "owner": "Baker Ray Merville Jr",
-        "ticker": "SIBN",
-        "code": "A",
-        "shares": 12842,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002164062-26-000006:wk-form4_1796421864.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Coyle Michael Charles  (CIK 0002164062)",
-        "Teads Holding Co.  (CIK 0001454938)"
-      ],
-      "trade": {
-        "owner": "Coyle Michael Charles",
-        "ticker": "TEAD",
-        "code": "A",
-        "shares": 300000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }

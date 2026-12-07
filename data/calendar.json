@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-07T13:49:31.561Z",
+    "asOf": "2026-12-07T14:19:09.719Z",
     "source": "Nasdaq calendars",
-    "rows": 11,
+    "rows": 15,
     "delay": "daily",
     "unavailable": false
   },
@@ -149,11 +149,55 @@
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
+    },
+    {
+      "kind": "economic",
+      "date": "2026-12-07",
+      "gmt": "18:50",
+      "country": "Japan",
+      "eventName": "Foreign Reserves (USD)",
+      "actual": "1,168.5B",
+      "consensus": " ",
+      "previous": "1,179.1B",
+      "description": "Official reserve assets comprises foreign currency reserves, IMF reserve position, SDRs and gold. A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative."
+    },
+    {
+      "kind": "economic",
+      "date": "2026-12-07",
+      "gmt": "19:29",
+      "country": "Australia",
+      "eventName": "ANZ Job Advertisements",
+      "actual": "4.1%",
+      "consensus": " ",
+      "previous": "0.6%",
+      "description": "The Australia and New Zealand Banking Group (ANZ) Job Advertisements report measures the change in the number of jobs advertised in the major daily newspapers and websites covering the capital cities. This report tends to have a greater impact when it is released ahead of government employment data.&lt;BR/&gt;&lt;BR/&gt;A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD."
+    },
+    {
+      "kind": "economic",
+      "date": "2026-12-07",
+      "gmt": "19:30",
+      "country": "Australia",
+      "eventName": "ANZ Job Advertisements",
+      "actual": "-3.2%",
+      "consensus": " ",
+      "previous": "4.1%",
+      "description": "The Australia and New Zealand Banking Group (ANZ) Job Advertisements report measures the change in the number of jobs advertised in the major daily newspapers and websites covering the capital cities. This report tends to have a greater impact when it is released ahead of government employment data.&lt;BR/&gt;&lt;BR/&gt;A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD."
+    },
+    {
+      "kind": "economic",
+      "date": "2026-12-07",
+      "gmt": "All Day",
+      "country": "Russia",
+      "eventName": "Russia - Non Trading Day",
+      "actual": " ",
+      "consensus": " ",
+      "previous": " ",
+      "description": ""
     }
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-07T13:49:31.561Z",
+      "asOf": "2026-12-07T14:19:09.719Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 11,
       "delay": "daily",
@@ -161,13 +205,12 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": null,
+      "asOf": "2026-12-07T14:19:09.769Z",
       "source": "Nasdaq calendar/economicevents",
-      "rows": 0,
-      "delay": "n/a",
-      "unavailable": true,
-      "stale": true,
-      "error": "Nasdaq calendar/economicevents returned no rows for 2026-12-02"
+      "rows": 4,
+      "delay": "daily",
+      "stale": false,
+      "unavailable": false
     },
     "fomc": {
       "asOf": null,
