@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T14:17:51.050Z",
+    "asOf": "2026-12-07T14:47:51.432Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -286,6 +286,74 @@
       }
     },
     {
+      "id": "0001505732-26-000124:wk-form4_1796654052.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Porto Carl M  (CIK 0001650466)",
+        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
+      ],
+      "trade": {
+        "owner": "Porto Carl M",
+        "ticker": "BWFG",
+        "code": "P",
+        "shares": 324,
+        "price": 67.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001505732-26-000122:wk-form4_1796653967.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Dale Eric J  (CIK 0001607527)",
+        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
+      ],
+      "trade": {
+        "owner": "Dale Eric J",
+        "ticker": "BWFG",
+        "code": "P",
+        "shares": 526,
+        "price": 67.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001505732-26-000120:wk-form4_1796653930.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Drexler Blake S  (CIK 0001607538)",
+        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
+      ],
+      "trade": {
+        "owner": "Drexler Blake S",
+        "ticker": "BWFG",
+        "code": "P",
+        "shares": 114,
+        "price": 67.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001505732-26-000118:wk-form4_1796653868.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Dunne Jeffrey R  (CIK 0001968428)",
+        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
+      ],
+      "trade": {
+        "owner": "Dunne Jeffrey R",
+        "ticker": "BWFG",
+        "code": "P",
+        "shares": 258,
+        "price": 67.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-055526:ownership.xml",
       "filed": "2026-11-01",
       "names": [
@@ -366,74 +434,6 @@
         "code": "A",
         "shares": 35000,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001214659-26-015119:marketforms-74497.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "McClure Beverley J.  (CIK 0001577358)",
-        "HORACE MANN EDUCATORS CORP /DE/  (HMN)  (CIK 0000850141)"
-      ],
-      "trade": {
-        "owner": "McClure Beverley J.",
-        "ticker": "HMN",
-        "code": "S",
-        "shares": 790,
-        "price": 50.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001207179-26-000018:wk-form4_1796652315.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Skjong Morten  (CIK 0002116996)",
-        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
-      ],
-      "trade": {
-        "owner": "Skjong Morten",
-        "ticker": "GLNG",
-        "code": "A",
-        "shares": 50000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001207179-26-000016:wk-form4_1796652253.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Staubo Karl Fredrik  (CIK 0002117342)",
-        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
-      ],
-      "trade": {
-        "owner": "Staubo Karl Fredrik",
-        "ticker": "GLNG",
-        "code": "A",
-        "shares": 500000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199552-26-000004:wk-form4_1796647949.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "TISHMAN STEVEN  (CIK 0001199552)",
-        "Grab Holdings Ltd  (GRAB, GRABW)  (CIK 0001855612)"
-      ],
-      "trade": {
-        "owner": "TISHMAN STEVEN",
-        "ticker": "GRAB",
-        "code": "P",
-        "shares": 36000,
-        "price": 2.785,
         "acquired": true,
         "form": "4"
       }

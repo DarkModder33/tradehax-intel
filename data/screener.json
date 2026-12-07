@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T14:19:13.393Z",
+    "asOf": "2026-12-07T14:49:38.215Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -10,66 +10,10 @@
   "rows": [
     {
       "symbol": "NVDA",
-      "price": 138.81,
-      "change": -7.8103266,
-      "volume": 345830899,
+      "price": 129.05,
+      "change": -7.03119,
+      "volume": 92147658,
       "name": "NVIDIA Corporation"
-    },
-    {
-      "symbol": "ANT",
-      "price": 126,
-      "change": 4.0978184,
-      "volume": 1041799,
-      "name": "Anthropic, PBC"
-    },
-    {
-      "symbol": "SNDK",
-      "price": 102.46,
-      "change": 1.3251545,
-      "volume": 155570832,
-      "name": "Sandisk Corporation"
-    },
-    {
-      "symbol": "INTC",
-      "price": 58.51,
-      "change": -7.2153554,
-      "volume": 110337105,
-      "name": "Intel Corporation"
-    },
-    {
-      "symbol": "PATH",
-      "price": 10.44,
-      "change": -8.50132,
-      "volume": 81503560,
-      "name": "UiPath, Inc."
-    },
-    {
-      "symbol": "GRAB",
-      "price": 2.79,
-      "change": -1.4134263,
-      "volume": 78506161,
-      "name": "Grab Holdings Limited"
-    },
-    {
-      "symbol": "IREN",
-      "price": 14.48,
-      "change": -11.165643,
-      "volume": 77519945,
-      "name": "IREN LIMITED"
-    },
-    {
-      "symbol": "F",
-      "price": 11.98,
-      "change": 5.83039,
-      "volume": 76503033,
-      "name": "Ford Motor Company"
-    },
-    {
-      "symbol": "IONQ",
-      "price": 30.99,
-      "change": -10.537,
-      "volume": 72794644,
-      "name": "IonQ, Inc."
     },
     {
       "symbol": "AES",
@@ -79,109 +23,165 @@
       "name": "The AES Corporation"
     },
     {
+      "symbol": "ANT",
+      "price": 118.7,
+      "change": -5.7968736,
+      "volume": 36624685,
+      "name": "Anthropic, PBC"
+    },
+    {
+      "symbol": "SNDK",
+      "price": 90.39,
+      "change": -11.780207,
+      "volume": 29362057,
+      "name": "Sandisk Corporation"
+    },
+    {
       "symbol": "SPCX",
-      "price": 132.01,
-      "change": -4.8508077,
-      "volume": 71974552,
+      "price": 131.045,
+      "change": -0.7310025,
+      "volume": 26636795,
       "name": "Space Exploration Technologies "
     },
     {
-      "symbol": "MSTR",
-      "price": 64.4,
-      "change": -9.244641,
-      "volume": 67920570,
-      "name": "Strategy Inc"
-    },
-    {
-      "symbol": "WULF",
-      "price": 11.03,
-      "change": -14.496124,
-      "volume": 64349576,
-      "name": "TeraWulf Inc."
-    },
-    {
-      "symbol": "RIG",
-      "price": 4.84,
-      "change": -1.02249,
-      "volume": 51700207,
-      "name": "Transocean Ltd (Switzerland)"
-    },
-    {
-      "symbol": "SOFI",
-      "price": 12.94,
-      "change": -4.0059347,
-      "volume": 61664334,
-      "name": "SoFi Technologies, Inc."
-    },
-    {
-      "symbol": "NIO",
-      "price": 2.4,
-      "change": -4,
-      "volume": 59152292,
-      "name": "NIO Inc."
-    },
-    {
-      "symbol": "AAL",
-      "price": 12.26,
-      "change": -2.3107567,
-      "volume": 58007901,
-      "name": "American Airlines Group, Inc."
-    },
-    {
-      "symbol": "ORCL",
-      "price": 97.52,
-      "change": -9.44378,
-      "volume": 56002153,
-      "name": "Oracle Corporation"
-    },
-    {
-      "symbol": "HL",
-      "price": 13,
-      "change": 0.853372,
-      "volume": 55740703,
-      "name": "Hecla Mining Company"
-    },
-    {
-      "symbol": "NOK",
-      "price": 7.92,
-      "change": -3.88349,
-      "volume": 55490468,
-      "name": "Nokia Corporation Sponsored"
+      "symbol": "TSLA",
+      "price": 363.95,
+      "change": -11.3722105,
+      "volume": 20612195,
+      "name": "Tesla, Inc."
     },
     {
       "symbol": "CRWV",
-      "price": 47.94,
-      "change": -12.229953,
-      "volume": 7793256,
+      "price": 46.31,
+      "change": -3.3993688,
+      "volume": 17744557,
       "name": "CoreWeave, Inc."
     },
     {
-      "symbol": "CIFR",
-      "price": 7,
-      "change": -5.2774,
-      "volume": 52894575,
-      "name": "Cipher Digital Inc."
+      "symbol": "IREN",
+      "price": 13.345,
+      "change": -7.8383927,
+      "volume": 15629793,
+      "name": "IREN LIMITED"
+    },
+    {
+      "symbol": "IONQ",
+      "price": 32.15,
+      "change": 3.744357,
+      "volume": 13291051,
+      "name": "IonQ, Inc."
+    },
+    {
+      "symbol": "MSTR",
+      "price": 63.48,
+      "change": -1.4285744,
+      "volume": 13201295,
+      "name": "Strategy Inc"
+    },
+    {
+      "symbol": "INTC",
+      "price": 55.465,
+      "change": -5.2042356,
+      "volume": 12320987,
+      "name": "Intel Corporation"
     },
     {
       "symbol": "BMNR",
-      "price": 12.27,
-      "change": -6.83371,
-      "volume": 46963237,
+      "price": 11.9751,
+      "change": -2.4034495,
+      "volume": 9255091,
       "name": "BitMine Immersion Technologies,"
     },
     {
-      "symbol": "NU",
-      "price": 11.99,
-      "change": -1.39803,
-      "volume": 49967357,
-      "name": "Nu Holdings Ltd."
+      "symbol": "MU",
+      "price": 663.41,
+      "change": -8.7570715,
+      "volume": 7760113,
+      "name": "Micron Technology, Inc."
     },
     {
-      "symbol": "CDE",
-      "price": 13.38,
-      "change": 1.98171,
-      "volume": 48485271,
-      "name": "Coeur Mining, Inc."
+      "symbol": "VAL",
+      "price": 78.14,
+      "change": 0.33385,
+      "volume": 6816564,
+      "name": "Valaris Limited"
+    },
+    {
+      "symbol": "NOK",
+      "price": 7.76,
+      "change": -2.0202,
+      "volume": 6849095,
+      "name": "Nokia Corporation Sponsored"
+    },
+    {
+      "symbol": "NIO",
+      "price": 2.3401,
+      "change": -2.495835,
+      "volume": 6634131,
+      "name": "NIO Inc."
+    },
+    {
+      "symbol": "WULF",
+      "price": 10.18,
+      "change": -7.70625,
+      "volume": 7120942,
+      "name": "TeraWulf Inc."
+    },
+    {
+      "symbol": "TECH",
+      "price": 72.99,
+      "change": 0,
+      "volume": 6610732,
+      "name": "Bio-Techne Corp"
+    },
+    {
+      "symbol": "APLD",
+      "price": 13.575,
+      "change": -6.3147,
+      "volume": 6575830,
+      "name": "Applied Digital Corporation"
+    },
+    {
+      "symbol": "GRAB",
+      "price": 2.82,
+      "change": 1.0752678,
+      "volume": 6540412,
+      "name": "Grab Holdings Limited"
+    },
+    {
+      "symbol": "RGTI",
+      "price": 11.2072,
+      "change": 4.985479,
+      "volume": 6297059,
+      "name": "Rigetti Computing, Inc."
+    },
+    {
+      "symbol": "NBIS",
+      "price": 96.745,
+      "change": -4.82538,
+      "volume": 6264093,
+      "name": "Nebius Group N.V."
+    },
+    {
+      "symbol": "ORCL",
+      "price": 93.395,
+      "change": -4.229902,
+      "volume": 6173410,
+      "name": "Oracle Corporation"
+    },
+    {
+      "symbol": "CIFR",
+      "price": 6.515,
+      "change": -6.921454,
+      "volume": 5802063,
+      "name": "Cipher Digital Inc."
+    },
+    {
+      "symbol": "QBTS",
+      "price": 9.9682,
+      "change": 4.818081,
+      "volume": 5669488,
+      "name": "D-Wave Quantum Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
