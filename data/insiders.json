@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T18:48:12.220Z",
+    "asOf": "2026-12-07T19:47:47.934Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002162891-26-000002:wk-form4_1796672217.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Stierman Jeffrey A.  (CIK 0002162891)",
+        "DONALDSON Co INC  (DCI)  (CIK 0000029644)"
+      ],
+      "trade": {
+        "owner": "Stierman Jeffrey A.",
+        "ticker": "DCI",
+        "code": "A",
+        "shares": 3500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002150506-26-000005:wk-form4_1796644810.xml",
       "filed": "2026-12-03",
@@ -315,6 +332,23 @@
       }
     },
     {
+      "id": "0001969133-26-000012:wk-form4_1796670464.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Sanden Blayne  (CIK 0001969133)",
+        "WAFD INC  (WAFD, WAFDP)  (CIK 0000936528)"
+      ],
+      "trade": {
+        "owner": "Sanden Blayne",
+        "ticker": "WAFD",
+        "code": "A",
+        "shares": 1250,
+        "price": 25.46,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001870473-26-000036:form4-12072026_051240.xml",
       "filed": "2026-12-04",
       "names": [
@@ -400,40 +434,6 @@
         "code": "P",
         "shares": 5000,
         "price": 71.969,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001741547-26-000012:wk-form4_1796664253.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Suggs Sean M.  (CIK 0001741547)",
-        "RENASANT CORP  (RNST)  (CIK 0000715072)"
-      ],
-      "trade": {
-        "owner": "Suggs Sean M.",
-        "ticker": "RNST",
-        "code": "S",
-        "shares": 8929,
-        "price": 38.18,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001703359-26-000008:ownership.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "FIKE CARIN L  (CIK 0001703359)",
-        "KROGER CO  (KR)  (CIK 0000056873)"
-      ],
-      "trade": {
-        "owner": "FIKE CARIN L",
-        "ticker": "KR",
-        "code": "M",
-        "shares": 6239,
-        "price": 28.05,
         "acquired": true,
         "form": "4"
       }
