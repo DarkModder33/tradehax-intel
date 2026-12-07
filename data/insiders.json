@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T15:17:49.898Z",
+    "asOf": "2026-12-07T15:47:55.857Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -388,6 +388,23 @@
       }
     },
     {
+      "id": "0001493152-26-055540:ownership.xml",
+      "filed": "2026-12-05",
+      "names": [
+        "Pershing Edward  (CIK 0001689739)",
+        "PROVECTUS BIOPHARMACEUTICALS, INC.  (PVCT)  (CIK 0000315545)"
+      ],
+      "trade": {
+        "owner": "Pershing Edward",
+        "ticker": "PVCT",
+        "code": "M",
+        "shares": 28320,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-055526:ownership.xml",
       "filed": "2026-11-01",
       "names": [
@@ -417,23 +434,6 @@
         "code": "P",
         "shares": 4449,
         "price": 0.8575,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055505:ownership.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Jiang David T  (CIK 0002090185)",
-        "NextTrip, Inc.  (NTRP)  (CIK 0000788611)"
-      ],
-      "trade": {
-        "owner": "Jiang David T",
-        "ticker": "NTRP",
-        "code": "P",
-        "shares": 384666,
-        "price": 1.01,
         "acquired": true,
         "form": "4"
       }
