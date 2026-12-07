@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T17:47:52.536Z",
+    "asOf": "2026-12-07T18:18:02.922Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -107,6 +107,91 @@
         "shares": 47,
         "price": 23.096,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001031:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Greenberg Aaron Samuel  (CIK 0002081569)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Greenberg Aaron Samuel",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 77,
+        "price": 53.11,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001030:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Furman Carly Lisanne  (CIK 0002081572)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Furman Carly Lisanne",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 96,
+        "price": 53.11,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001029:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Manor Sagit  (CIK 0001999977)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Manor Sagit",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 123,
+        "price": 53.11,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001028:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Tepper Oren  (CIK 0002081585)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Tepper Oren",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 65,
+        "price": 53.11,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001027:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Sever Michal  (CIK 0002110874)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Sever Michal",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 34,
+        "price": 53.11,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -349,91 +434,6 @@
         "code": "P",
         "shares": 2000,
         "price": 9.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-077627:wk-form4_1796659054.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Horton Amy  (CIK 0001371523)",
-        "ARTIVION, INC.  (AORT)  (CIK 0000784199)"
-      ],
-      "trade": {
-        "owner": "Horton Amy",
-        "ticker": "AORT",
-        "code": "S",
-        "shares": 6560,
-        "price": 19.1161,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-077551:wk-form4_1796650499.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Brown Michael Ashby Sutherland  (CIK 0002134354)",
-        "Teamshares Inc  (TMS, TMSWW)  (CIK 0002048951)"
-      ],
-      "trade": {
-        "owner": "Brown Michael Ashby Sutherland",
-        "ticker": "TMS",
-        "code": "P",
-        "shares": 26572,
-        "price": 3.57,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001624433-26-000009:wk-form4_1796663304.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Callaway Amanda L  (CIK 0001624433)",
-        "Healthcare Realty Trust Inc  (HR)  (CIK 0001360604)"
-      ],
-      "trade": {
-        "owner": "Callaway Amanda L",
-        "ticker": "HR",
-        "code": "F",
-        "shares": 992,
-        "price": 20.74,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001557321-26-000008:wk-form4_1796665457.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Noone John E  (CIK 0001557321)",
-        "MID PENN BANCORP INC  (MPB)  (CIK 0000879635)"
-      ],
-      "trade": {
-        "owner": "Noone John E",
-        "ticker": "MPB",
-        "code": "P",
-        "shares": 1000,
-        "price": 32.6998,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001539497-26-003194:ownership.xml",
-      "filed": "2026-06-04",
-      "names": [
-        "TZENOV IVO LATCHEZAROV  (CIK 0002165683)",
-        "LanzaTech Global, Inc.  (LNZA, LNZAW)  (CIK 0001843724)"
-      ],
-      "trade": {
-        "owner": "TZENOV IVO LATCHEZAROV",
-        "ticker": "LNZA",
-        "code": "P",
-        "shares": 1000,
-        "price": 6.5,
         "acquired": true,
         "form": "4"
       }
