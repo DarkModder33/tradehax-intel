@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T14:47:51.432Z",
+    "asOf": "2026-12-07T15:17:49.898Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -175,6 +175,40 @@
         "shares": 9000,
         "price": 0.86,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001859690-26-000200:form4.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Wilder Ben Simon  (CIK 0002101275)",
+        "Arqit Quantum Inc.  (ARQQ)  (CIK 0001859690)"
+      ],
+      "trade": {
+        "owner": "Wilder Ben Simon",
+        "ticker": "ARQQ",
+        "code": "S",
+        "shares": 1200,
+        "price": 25,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001828128-26-000002:primary_01.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Feeney John J.  (CIK 0001828128)",
+        "RBC Bearings INC  (RBC)  (CIK 0001324948)"
+      ],
+      "trade": {
+        "owner": "Feeney John J.",
+        "ticker": "RBC",
+        "code": "S",
+        "shares": 150,
+        "price": 525.145,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -400,40 +434,6 @@
         "code": "P",
         "shares": 384666,
         "price": 1.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055501:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "LOO SEE YUEN  (CIK 0002159016)",
-        "Bradbury Capital Inc.  (BBCI, BBCIW)  (CIK 0001986694)"
-      ],
-      "trade": {
-        "owner": "LOO SEE YUEN",
-        "ticker": "BBCI",
-        "code": "P",
-        "shares": 45000,
-        "price": 3.45,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001463193-26-000006:form4-12072026_011221.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "McEachern Douglas James  (CIK 0001463193)",
-        "READING INTERNATIONAL INC  (RDI, RDIB)  (CIK 0000716634)"
-      ],
-      "trade": {
-        "owner": "McEachern Douglas James",
-        "ticker": "RDI",
-        "code": "A",
-        "shares": 35000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
