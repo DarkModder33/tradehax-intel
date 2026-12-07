@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T12:18:18.282Z",
+    "asOf": "2026-12-07T12:47:47.102Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -73,6 +73,23 @@
         "shares": 45000,
         "price": 3.45,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-488916:ownership.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Tamari Shahar  (CIK 0001964142)",
+        "Global-E Online Ltd.  (GLBE)  (CIK 0001835963)"
+      ],
+      "trade": {
+        "owner": "Tamari Shahar",
+        "ticker": "GLBE",
+        "code": "S",
+        "shares": 24999,
+        "price": 37.1502,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -412,23 +429,6 @@
         "code": "A",
         "shares": 128.356,
         "price": 13.54,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109966-26-000011:form4-12042026_041206.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Cao Sean Wuxiong  (CIK 0002109966)",
-        "NovaBridge Biosciences  (CIK 0001778016)"
-      ],
-      "trade": {
-        "owner": "Cao Sean Wuxiong",
-        "ticker": "NBP",
-        "code": "M",
-        "shares": 58784,
-        "price": null,
         "acquired": true,
         "form": "4"
       }
