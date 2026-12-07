@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T19:47:47.934Z",
+    "asOf": "2026-12-07T20:17:55.150Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "P",
         "shares": 199827,
         "price": 14.2368,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141866-26-000008:wk-form4_1796673084.xml",
+      "filed": "2026-11-17",
+      "names": [
+        "Roeder Clinton William  (CIK 0002141866)",
+        "TEAM INC  (TISI)  (CIK 0000318833)"
+      ],
+      "trade": {
+        "owner": "Roeder Clinton William",
+        "ticker": "TISI",
+        "code": "P",
+        "shares": 1980,
+        "price": 23.25,
         "acquired": true,
         "form": "4"
       }
@@ -417,23 +434,6 @@
         "code": "P",
         "shares": 7230,
         "price": 8.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001749894-26-000009:primarydocument.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Sidhu Samvir S.  (CIK 0001749894)",
-        "Customers Bancorp, Inc.  (CUBB, CUBI)  (CIK 0001488813)"
-      ],
-      "trade": {
-        "owner": "Sidhu Samvir S.",
-        "ticker": "CUBI",
-        "code": "P",
-        "shares": 5000,
-        "price": 71.969,
         "acquired": true,
         "form": "4"
       }
