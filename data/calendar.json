@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-07T13:19:35.165Z",
+    "asOf": "2026-12-07T13:49:31.561Z",
     "source": "Nasdaq calendars",
-    "rows": 16,
+    "rows": 11,
     "delay": "daily",
     "unavailable": false
   },
@@ -15,7 +15,7 @@
       "time": "time-after-hours",
       "symbol": "TOL",
       "name": "Toll Brothers, Inc.",
-      "marketCap": "$13,265,481,700",
+      "marketCap": "$13,412,917,200",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$4.88",
       "noOfEsts": "7"
@@ -28,21 +28,8 @@
       "time": "time-after-hours",
       "symbol": "ODC",
       "name": "Oil-Dri Corporation Of America",
-      "marketCap": "$989,335,550",
+      "marketCap": "$980,217,860",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-07",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.29",
-      "time": "time-pre-market",
-      "symbol": "MOMO",
-      "name": "Hello Group Inc. ",
-      "marketCap": "$593,944,580",
-      "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
     },
@@ -54,7 +41,7 @@
       "time": "time-after-hours",
       "symbol": "SGU",
       "name": "Star Group, L.P.",
-      "marketCap": "$424,249,024",
+      "marketCap": "$422,608,448",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -67,7 +54,7 @@
       "time": "time-not-supplied",
       "symbol": "CURR",
       "name": "Currenc Group Inc.",
-      "marketCap": "$251,511,424",
+      "marketCap": "$272,844,992",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -93,9 +80,22 @@
       "time": "time-not-supplied",
       "symbol": "AIV",
       "name": "Apartment Investment and Management Company",
-      "marketCap": "$196,926,160",
+      "marketCap": "$198,384,880",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
+      "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-07",
+      "lastYearRptDt": "11/24/2025",
+      "lastYearEPS": "$1.32",
+      "time": "time-not-supplied",
+      "symbol": "GDEV",
+      "name": "GDEV Inc.",
+      "marketCap": "$139,940,272",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$1.33",
       "noOfEsts": "1"
     },
     {
@@ -106,23 +106,10 @@
       "time": "time-not-supplied",
       "symbol": "LOT",
       "name": "Lotus Technology Inc.",
-      "marketCap": "$127,326,424",
+      "marketCap": "$120,777,104",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-07",
-      "lastYearRptDt": "11/24/2025",
-      "lastYearEPS": "$1.32",
-      "time": "time-not-supplied",
-      "symbol": "GDEV",
-      "name": "GDEV Inc.",
-      "marketCap": "$127,053,424",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$1.33",
-      "noOfEsts": "1"
     },
     {
       "kind": "earnings",
@@ -132,7 +119,7 @@
       "time": "time-not-supplied",
       "symbol": "CBAT",
       "name": "CBAK Energy Technology Limited",
-      "marketCap": "$90,418,752",
+      "marketCap": "$86,341,040",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
@@ -145,7 +132,7 @@
       "time": "time-not-supplied",
       "symbol": "GDC",
       "name": "GD Culture Group Limited",
-      "marketCap": "$3,280,050",
+      "marketCap": "$3,008,655",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -158,72 +145,29 @@
       "time": "time-not-supplied",
       "symbol": "IPST",
       "name": "IP Strategy Holdings, Inc.",
-      "marketCap": "$1,324,591",
+      "marketCap": "$1,324,690",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
-    },
-    {
-      "kind": "economic",
-      "date": "2026-12-07",
-      "gmt": "18:50",
-      "country": "Japan",
-      "eventName": "Foreign Reserves (USD)",
-      "actual": "1,168.5B",
-      "consensus": " ",
-      "previous": "1,179.1B",
-      "description": "Official reserve assets comprises foreign currency reserves, IMF reserve position, SDRs and gold. A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative."
-    },
-    {
-      "kind": "economic",
-      "date": "2026-12-07",
-      "gmt": "19:29",
-      "country": "Australia",
-      "eventName": "ANZ Job Advertisements",
-      "actual": "4.1%",
-      "consensus": " ",
-      "previous": "0.6%",
-      "description": "The Australia and New Zealand Banking Group (ANZ) Job Advertisements report measures the change in the number of jobs advertised in the major daily newspapers and websites covering the capital cities. This report tends to have a greater impact when it is released ahead of government employment data.&lt;BR/&gt;&lt;BR/&gt;A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD."
-    },
-    {
-      "kind": "economic",
-      "date": "2026-12-07",
-      "gmt": "19:30",
-      "country": "Australia",
-      "eventName": "ANZ Job Advertisements",
-      "actual": "-3.2%",
-      "consensus": " ",
-      "previous": "4.1%",
-      "description": "The Australia and New Zealand Banking Group (ANZ) Job Advertisements report measures the change in the number of jobs advertised in the major daily newspapers and websites covering the capital cities. This report tends to have a greater impact when it is released ahead of government employment data.&lt;BR/&gt;&lt;BR/&gt;A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD."
-    },
-    {
-      "kind": "economic",
-      "date": "2026-12-07",
-      "gmt": "All Day",
-      "country": "Russia",
-      "eventName": "Russia - Non Trading Day",
-      "actual": " ",
-      "consensus": " ",
-      "previous": " ",
-      "description": ""
     }
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-07T13:19:35.165Z",
+      "asOf": "2026-12-07T13:49:31.561Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 12,
+      "rows": 11,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-07T13:19:38.189Z",
+      "asOf": null,
       "source": "Nasdaq calendar/economicevents",
-      "rows": 4,
-      "delay": "daily",
-      "stale": false,
-      "unavailable": false
+      "rows": 0,
+      "delay": "n/a",
+      "unavailable": true,
+      "stale": true,
+      "error": "Nasdaq calendar/economicevents returned no rows for 2026-12-02"
     },
     "fomc": {
       "asOf": null,

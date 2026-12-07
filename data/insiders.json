@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T13:18:18.168Z",
+    "asOf": "2026-12-07T13:47:50.022Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "P",
         "shares": 199827,
         "price": 14.2368,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002118024-26-000002:wk-form4_1796651106.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Chan Dexter  (CIK 0002118024)",
+        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
+      ],
+      "trade": {
+        "owner": "Chan Dexter",
+        "ticker": "GLNG",
+        "code": "A",
+        "shares": 30000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -82,6 +99,57 @@
       }
     },
     {
+      "id": "0001655341-26-000003:form4-12072026_011218.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Codding Judy Bond  (CIK 0001655341)",
+        "READING INTERNATIONAL INC  (RDI, RDIB)  (CIK 0000716634)"
+      ],
+      "trade": {
+        "owner": "Codding Judy Bond",
+        "ticker": "RDI",
+        "code": "A",
+        "shares": 35000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001654954-26-010388:section16.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "DUKES REAGAN TUCK  (CIK 0002093485)",
+        "PEDEVCO CORP  (PED)  (CIK 0001141197)"
+      ],
+      "trade": {
+        "owner": "DUKES REAGAN TUCK",
+        "ticker": "PED",
+        "code": "P",
+        "shares": 2000,
+        "price": 9.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-077551:wk-form4_1796650499.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Brown Michael Ashby Sutherland  (CIK 0002134354)",
+        "Teamshares Inc  (TMS, TMSWW)  (CIK 0002048951)"
+      ],
+      "trade": {
+        "owner": "Brown Michael Ashby Sutherland",
+        "ticker": "TMS",
+        "code": "P",
+        "shares": 26572,
+        "price": 3.57,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-055512:ownership.xml",
       "filed": "2026-12-04",
       "names": [
@@ -128,6 +196,23 @@
         "code": "P",
         "shares": 45000,
         "price": 3.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001463193-26-000006:form4-12072026_011221.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "McEachern Douglas James  (CIK 0001463193)",
+        "READING INTERNATIONAL INC  (RDI, RDIB)  (CIK 0000716634)"
+      ],
+      "trade": {
+        "owner": "McEachern Douglas James",
+        "ticker": "RDI",
+        "code": "A",
+        "shares": 35000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -252,6 +337,23 @@
       }
     },
     {
+      "id": "0001135278-26-000004:form4-12072026_011245.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "ADAMS GUY W  (CIK 0001135278)",
+        "READING INTERNATIONAL INC  (RDI, RDIB)  (CIK 0000716634)"
+      ],
+      "trade": {
+        "owner": "ADAMS GUY W",
+        "ticker": "RDI",
+        "code": "A",
+        "shares": 35000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001104659-26-135005:tm2631298-1_4seq1.xml",
       "filed": "2026-12-03",
       "names": [
@@ -332,108 +434,6 @@
         "code": "A",
         "shares": 300000,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002152042-26-000002:primary_doc.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Sheldon Nathan Patrick  (CIK 0002152042)",
-        "Third Lake Partners Alternative Yield Strategy Fund  (CIK 0002128647)"
-      ],
-      "trade": {
-        "owner": "Sheldon Nathan Patrick",
-        "ticker": "PAISX",
-        "code": "P",
-        "shares": 206.782,
-        "price": 24.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002134585-26-000001:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Sowers Richard L.  (CIK 0002134585)",
-        "Private Bancorp of America, Inc.  (CIK 0001705284)"
-      ],
-      "trade": {
-        "owner": "Sowers Richard L.",
-        "ticker": "PBAM",
-        "code": "A",
-        "shares": 9494,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002129321-26-000020:wk-form4_1796420411.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "AMES SOPHIE C  (CIK 0002129321)",
-        "D-Wave Quantum Inc.  (CIK 0001907982)"
-      ],
-      "trade": {
-        "owner": "AMES SOPHIE C",
-        "ticker": "QBTS",
-        "code": "S",
-        "shares": 17275,
-        "price": 10.1786,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002124256-26-000010:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "BERHO CORONA LORENZO MANUEL  (CIK 0002124256)",
-        "Vesta Real Estate Corporation, S.A.B. de C.V.  (CIK 0001969373)"
-      ],
-      "trade": {
-        "owner": "BERHO CORONA LORENZO MANUEL",
-        "ticker": "VTMX",
-        "code": "S",
-        "shares": 9412,
-        "price": 3.55,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000045:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "IRSA INVESTMENTS & REPRESENTATIONS INC  (CIK 0000933267)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "IRS",
-        "code": "S",
-        "shares": 9970,
-        "price": 1.12,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000044:primary_doc.xml",
-      "filed": "2026-11-27",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "CRESUD INC  (CIK 0001034957)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "CRESY",
-        "code": "P",
-        "shares": 12990,
-        "price": 0.87,
         "acquired": true,
         "form": "4"
       }
