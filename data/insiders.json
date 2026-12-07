@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T17:17:54.241Z",
+    "asOf": "2026-12-07T17:47:52.536Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -196,6 +196,23 @@
       }
     },
     {
+      "id": "0001870473-26-000036:form4-12072026_051240.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Shattuck Katherine W  (CIK 0001870473)",
+        "CITIZENS & NORTHERN CORP  (CZNC)  (CIK 0000810958)"
+      ],
+      "trade": {
+        "owner": "Shattuck Katherine W",
+        "ticker": "CZNC",
+        "code": "P",
+        "shares": 8,
+        "price": 26.5161,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001859690-26-000200:form4.xml",
       "filed": "2026-12-03",
       "names": [
@@ -264,6 +281,40 @@
         "code": "P",
         "shares": 5000,
         "price": 71.969,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001741547-26-000012:wk-form4_1796664253.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Suggs Sean M.  (CIK 0001741547)",
+        "RENASANT CORP  (RNST)  (CIK 0000715072)"
+      ],
+      "trade": {
+        "owner": "Suggs Sean M.",
+        "ticker": "RNST",
+        "code": "S",
+        "shares": 8929,
+        "price": 38.18,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001667211-26-000034:form4-12072026_051226.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Pellegrino Frank G  (CIK 0001667211)",
+        "CITIZENS & NORTHERN CORP  (CZNC)  (CIK 0000810958)"
+      ],
+      "trade": {
+        "owner": "Pellegrino Frank G",
+        "ticker": "CZNC",
+        "code": "P",
+        "shares": 175,
+        "price": 26.5161,
         "acquired": true,
         "form": "4"
       }
@@ -354,6 +405,23 @@
       }
     },
     {
+      "id": "0001557321-26-000008:wk-form4_1796665457.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Noone John E  (CIK 0001557321)",
+        "MID PENN BANCORP INC  (MPB)  (CIK 0000879635)"
+      ],
+      "trade": {
+        "owner": "Noone John E",
+        "ticker": "MPB",
+        "code": "P",
+        "shares": 1000,
+        "price": 32.6998,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001539497-26-003194:ownership.xml",
       "filed": "2026-06-04",
       "names": [
@@ -366,74 +434,6 @@
         "code": "P",
         "shares": 1000,
         "price": 6.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001539497-26-003193:ownership.xml",
-      "filed": "2026-06-04",
-      "names": [
-        "SITEGROUND CAPITAL LTD  (CIK 0002164892)",
-        "LanzaTech Global, Inc.  (LNZA, LNZAW)  (CIK 0001843724)"
-      ],
-      "trade": {
-        "owner": "SITEGROUND CAPITAL LTD",
-        "ticker": "LNZA",
-        "code": "P",
-        "shares": 1000,
-        "price": 6.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001505732-26-000124:wk-form4_1796654052.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Porto Carl M  (CIK 0001650466)",
-        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
-      ],
-      "trade": {
-        "owner": "Porto Carl M",
-        "ticker": "BWFG",
-        "code": "P",
-        "shares": 324,
-        "price": 67.99,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001505732-26-000122:wk-form4_1796653967.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Dale Eric J  (CIK 0001607527)",
-        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
-      ],
-      "trade": {
-        "owner": "Dale Eric J",
-        "ticker": "BWFG",
-        "code": "P",
-        "shares": 526,
-        "price": 67.99,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001505732-26-000120:wk-form4_1796653930.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Drexler Blake S  (CIK 0001607538)",
-        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
-      ],
-      "trade": {
-        "owner": "Drexler Blake S",
-        "ticker": "BWFG",
-        "code": "P",
-        "shares": 114,
-        "price": 67.99,
         "acquired": true,
         "form": "4"
       }
