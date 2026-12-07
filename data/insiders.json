@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T12:47:47.102Z",
+    "asOf": "2026-12-07T13:18:18.168Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,62 @@
       }
     },
     {
+      "id": "0001976408-26-001022:primary_doc.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Chairman David  (CIK 0001971553)",
+        "Valens Semiconductor Ltd.  (VLN)  (CIK 0001863006)"
+      ],
+      "trade": {
+        "owner": "Chairman David",
+        "ticker": "VLN",
+        "code": "M",
+        "shares": 9000,
+        "price": 0.86,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001772921-26-000061:wk-form4_1796648984.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015  (CIK 0001887308)",
+        "Singleton Philip Austin Jr.  (CIK 0001789635)",
+        "Singleton Asset Management, LLC  (CIK 0001886667)",
+        "Auburn OWMH, LLLP  (CIK 0001887311)",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015  (CIK 0001887309)",
+        "Singleton Michelle  (CIK 0001887310)",
+        "OneWater Marine Inc.  (ONEW)  (CIK 0001772921)"
+      ],
+      "trade": {
+        "owner": "Singleton Philip Austin Jr.",
+        "ticker": "ONEW",
+        "code": "P",
+        "shares": 7230,
+        "price": 8.46,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055512:ownership.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 4449,
+        "price": 0.8575,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-055505:ownership.xml",
       "filed": "2026-12-03",
       "names": [
@@ -72,6 +128,23 @@
         "code": "P",
         "shares": 45000,
         "price": 3.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199552-26-000004:wk-form4_1796647949.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "TISHMAN STEVEN  (CIK 0001199552)",
+        "Grab Holdings Ltd  (GRAB, GRABW)  (CIK 0001855612)"
+      ],
+      "trade": {
+        "owner": "TISHMAN STEVEN",
+        "ticker": "GRAB",
+        "code": "P",
+        "shares": 36000,
+        "price": 2.785,
         "acquired": true,
         "form": "4"
       }
@@ -213,6 +286,23 @@
       }
     },
     {
+      "id": "0000018926-26-000082:wk-form4_1796649044.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Fowler James  (CIK 0001987925)",
+        "Lumen Technologies, Inc.  (LUMN)  (CIK 0000018926)"
+      ],
+      "trade": {
+        "owner": "Fowler James",
+        "ticker": "LUMN",
+        "code": "P",
+        "shares": 25773.195,
+        "price": 3.8789,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002164705-26-000003:primarydocument.xml",
       "filed": "2026-12-03",
       "names": [
@@ -344,91 +434,6 @@
         "code": "P",
         "shares": 12990,
         "price": 0.87,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002118015-26-000010:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Berho Carranza Diego  (CIK 0002118015)",
-        "Vesta Real Estate Corporation, S.A.B. de C.V.  (CIK 0001969373)"
-      ],
-      "trade": {
-        "owner": "Berho Carranza Diego",
-        "ticker": "VTMX",
-        "code": "S",
-        "shares": 17500,
-        "price": 3.54,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117905-26-000058:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Sousa Mauad Bruno  (CIK 0002117905)",
-        "Aura Minerals Inc.  (CIK 0001468642)"
-      ],
-      "trade": {
-        "owner": "Sousa Mauad Bruno",
-        "ticker": "AUGO",
-        "code": "S",
-        "shares": 5483,
-        "price": 24.3267,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114109-26-000005:form4-12042026_101234.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Pellaton Eric Adrien  (CIK 0002114109)",
-        "SEALSQ Corp  (CIK 0001951222)"
-      ],
-      "trade": {
-        "owner": "Pellaton Eric Adrien",
-        "ticker": "LAES",
-        "code": "A",
-        "shares": 7287,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111538-26-000007:wk-form4_1796409919.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "D'Antuono Christopher T.  (CIK 0002111538)",
-        "NEW JERSEY RESOURCES CORP  (CIK 0000356309)"
-      ],
-      "trade": {
-        "owner": "D'Antuono Christopher T.",
-        "ticker": "NJR",
-        "code": "I",
-        "shares": 1613.6994,
-        "price": 55.99,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111103-26-000049:wk-form4_1796413413.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Villanueva Rodriguez Alfonso  (CIK 0002111103)",
-        "VERIZON COMMUNICATIONS INC  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Villanueva Rodriguez Alfonso",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 128.356,
-        "price": 13.54,
         "acquired": true,
         "form": "4"
       }
