@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T16:47:51.573Z",
+    "asOf": "2026-12-07T17:17:54.241Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -252,6 +252,23 @@
       }
     },
     {
+      "id": "0001749894-26-000009:primarydocument.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Sidhu Samvir S.  (CIK 0001749894)",
+        "Customers Bancorp, Inc.  (CUBB, CUBI)  (CIK 0001488813)"
+      ],
+      "trade": {
+        "owner": "Sidhu Samvir S.",
+        "ticker": "CUBI",
+        "code": "P",
+        "shares": 5000,
+        "price": 71.969,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001655341-26-000003:form4-12072026_011218.xml",
       "filed": "2026-12-03",
       "names": [
@@ -316,6 +333,23 @@
         "shares": 26572,
         "price": 3.57,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001624433-26-000009:wk-form4_1796663304.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Callaway Amanda L  (CIK 0001624433)",
+        "Healthcare Realty Trust Inc  (HR)  (CIK 0001360604)"
+      ],
+      "trade": {
+        "owner": "Callaway Amanda L",
+        "ticker": "HR",
+        "code": "F",
+        "shares": 992,
+        "price": 20.74,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -401,40 +435,6 @@
         "shares": 114,
         "price": 67.99,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001505732-26-000118:wk-form4_1796653868.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Dunne Jeffrey R  (CIK 0001968428)",
-        "Bankwell Financial Group, Inc.  (BWFG)  (CIK 0001505732)"
-      ],
-      "trade": {
-        "owner": "Dunne Jeffrey R",
-        "ticker": "BWFG",
-        "code": "P",
-        "shares": 258,
-        "price": 67.99,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055540:ownership.xml",
-      "filed": "2026-12-05",
-      "names": [
-        "Pershing Edward  (CIK 0001689739)",
-        "PROVECTUS BIOPHARMACEUTICALS, INC.  (PVCT)  (CIK 0000315545)"
-      ],
-      "trade": {
-        "owner": "Pershing Edward",
-        "ticker": "PVCT",
-        "code": "M",
-        "shares": 28320,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
