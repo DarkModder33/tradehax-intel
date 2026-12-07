@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T18:18:02.922Z",
+    "asOf": "2026-12-07T18:48:12.220Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -94,6 +94,23 @@
       }
     },
     {
+      "id": "0002071271-26-000024:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Oakley Clark  (CIK 0001434114)",
+        "WILSON BANK HOLDING CO  (WBHC)  (CIK 0000885275)"
+      ],
+      "trade": {
+        "owner": "Oakley Clark",
+        "ticker": "NONE",
+        "code": "M",
+        "shares": 417,
+        "price": 40.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002048966-26-000004:wk-form4_1796661131.xml",
       "filed": "2026-12-04",
       "names": [
@@ -107,6 +124,23 @@
         "shares": 47,
         "price": 23.096,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002014240-26-000008:ownership.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Nichols Brian W  (CIK 0002014240)",
+        "KROGER CO  (KR)  (CIK 0000056873)"
+      ],
+      "trade": {
+        "owner": "Nichols Brian W",
+        "ticker": "KR",
+        "code": "S",
+        "shares": 1080,
+        "price": 69.98,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -388,52 +422,18 @@
       }
     },
     {
-      "id": "0001667211-26-000034:form4-12072026_051226.xml",
+      "id": "0001703359-26-000008:ownership.xml",
       "filed": "2026-12-04",
       "names": [
-        "Pellegrino Frank G  (CIK 0001667211)",
-        "CITIZENS & NORTHERN CORP  (CZNC)  (CIK 0000810958)"
+        "FIKE CARIN L  (CIK 0001703359)",
+        "KROGER CO  (KR)  (CIK 0000056873)"
       ],
       "trade": {
-        "owner": "Pellegrino Frank G",
-        "ticker": "CZNC",
-        "code": "P",
-        "shares": 175,
-        "price": 26.5161,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001655341-26-000003:form4-12072026_011218.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Codding Judy Bond  (CIK 0001655341)",
-        "READING INTERNATIONAL INC  (RDI, RDIB)  (CIK 0000716634)"
-      ],
-      "trade": {
-        "owner": "Codding Judy Bond",
-        "ticker": "RDI",
-        "code": "A",
-        "shares": 35000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001654954-26-010388:section16.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "DUKES REAGAN TUCK  (CIK 0002093485)",
-        "PEDEVCO CORP  (PED)  (CIK 0001141197)"
-      ],
-      "trade": {
-        "owner": "DUKES REAGAN TUCK",
-        "ticker": "PED",
-        "code": "P",
-        "shares": 2000,
-        "price": 9.5,
+        "owner": "FIKE CARIN L",
+        "ticker": "KR",
+        "code": "M",
+        "shares": 6239,
+        "price": 28.05,
         "acquired": true,
         "form": "4"
       }
