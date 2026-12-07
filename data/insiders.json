@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T22:17:52.561Z",
+    "asOf": "2026-12-07T22:47:48.981Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -264,6 +264,40 @@
       }
     },
     {
+      "id": "0002080407-26-000022:wk-form4_1796682721.xml",
+      "filed": "2026-12-05",
+      "names": [
+        "Clifford Katherine Lee  (CIK 0002080407)",
+        "Accenture plc  (ACN)  (CIK 0001467373)"
+      ],
+      "trade": {
+        "owner": "Clifford Katherine Lee",
+        "ticker": "ACN",
+        "code": "A",
+        "shares": 1518,
+        "price": 257.525,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002080406-26-000022:wk-form4_1796682738.xml",
+      "filed": "2026-12-05",
+      "names": [
+        "Hogan Catherine Kiernan  (CIK 0002080406)",
+        "Accenture plc  (ACN)  (CIK 0001467373)"
+      ],
+      "trade": {
+        "owner": "Hogan Catherine Kiernan",
+        "ticker": "ACN",
+        "code": "A",
+        "shares": 1584,
+        "price": 257.525,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002073801-26-000054:form4-12072026_041217.xml",
       "filed": "2026-12-03",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 42,
         "price": 50.76,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002048966-26-000004:wk-form4_1796661131.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "HEGNA SHAUNA  (CIK 0002048966)",
-        "NORTHRIM BANCORP INC  (NRIM)  (CIK 0001163370)"
-      ],
-      "trade": {
-        "owner": "HEGNA SHAUNA",
-        "ticker": "NRIM",
-        "code": "P",
-        "shares": 47,
-        "price": 23.096,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002044904-26-000007:wk-form4_1796678188.xml",
-      "filed": "2026-12-05",
-      "names": [
-        "Burton Darren  (CIK 0002044904)",
-        "Amentum Holdings, Inc.  (AMTM)  (CIK 0002011286)"
-      ],
-      "trade": {
-        "owner": "Burton Darren",
-        "ticker": "AMTM",
-        "code": "M",
-        "shares": 2722,
-        "price": null,
-        "acquired": true,
         "form": "4"
       }
     }
