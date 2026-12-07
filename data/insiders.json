@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T15:47:55.857Z",
+    "asOf": "2026-12-07T16:17:53.106Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -269,6 +269,23 @@
       }
     },
     {
+      "id": "0001628280-26-077627:wk-form4_1796659054.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Horton Amy  (CIK 0001371523)",
+        "ARTIVION, INC.  (AORT)  (CIK 0000784199)"
+      ],
+      "trade": {
+        "owner": "Horton Amy",
+        "ticker": "AORT",
+        "code": "S",
+        "shares": 6560,
+        "price": 19.1161,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-077551:wk-form4_1796650499.xml",
       "filed": "2026-12-03",
       "names": [
@@ -417,23 +434,6 @@
         "code": "A",
         "shares": 500000,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055512:ownership.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 4449,
-        "price": 0.8575,
         "acquired": true,
         "form": "4"
       }
