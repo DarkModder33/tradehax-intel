@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T21:47:51.154Z",
+    "asOf": "2026-12-07T22:17:52.561Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -106,6 +106,23 @@
         "code": "A",
         "shares": 160000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002137808-26-000005:form4-12072026_101218.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Research Alliance Holdings V LLC  (CIK 0002137808)",
+        "Research Alliance Corp V  (RACV)  (CIK 0002137779)"
+      ],
+      "trade": {
+        "owner": "Research Alliance Holdings V LLC",
+        "ticker": "RACV",
+        "code": "A",
+        "shares": 262000,
+        "price": 10,
         "acquired": true,
         "form": "4"
       }
@@ -413,23 +430,6 @@
         "shares": 2722,
         "price": null,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002014240-26-000008:ownership.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Nichols Brian W  (CIK 0002014240)",
-        "KROGER CO  (KR)  (CIK 0000056873)"
-      ],
-      "trade": {
-        "owner": "Nichols Brian W",
-        "ticker": "KR",
-        "code": "S",
-        "shares": 1080,
-        "price": 69.98,
-        "acquired": false,
         "form": "4"
       }
     }
