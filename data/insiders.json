@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-06T22:48:10.435Z",
+    "asOf": "2026-12-07T12:18:18.282Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,193 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002150506-26-000005:wk-form4_1796644810.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Yetimoglu John  (CIK 0002150506)",
+        "Biohaven Ltd.  (BHVN)  (CIK 0001935979)"
+      ],
+      "trade": {
+        "owner": "Yetimoglu John",
+        "ticker": "BHVN",
+        "code": "P",
+        "shares": 199827,
+        "price": 14.2368,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002109337-26-000024:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "WANG CHUN KAI  (CIK 0002109337)",
+        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
+      ],
+      "trade": {
+        "owner": "WANG CHUN KAI",
+        "ticker": "OWLS",
+        "code": "P",
+        "shares": 6072,
+        "price": 2.0431,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055505:ownership.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Jiang David T  (CIK 0002090185)",
+        "NextTrip, Inc.  (NTRP)  (CIK 0000788611)"
+      ],
+      "trade": {
+        "owner": "Jiang David T",
+        "ticker": "NTRP",
+        "code": "P",
+        "shares": 384666,
+        "price": 1.01,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055501:ownership.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "LOO SEE YUEN  (CIK 0002159016)",
+        "Bradbury Capital Inc.  (BBCI, BBCIW)  (CIK 0001986694)"
+      ],
+      "trade": {
+        "owner": "LOO SEE YUEN",
+        "ticker": "BBCI",
+        "code": "P",
+        "shares": 45000,
+        "price": 3.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-488844:ownership.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 574000,
+        "price": 0.1248,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-488828:ownership.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
+        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
+      ],
+      "trade": {
+        "owner": "HO LAWRENCE YAU LUNG",
+        "ticker": "MSC",
+        "code": "P",
+        "shares": 1200,
+        "price": 0.275,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-488825:ownership.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Rodberg James  (CIK 0001961970)",
+        "Sight Sciences, Inc.  (SGHT)  (CIK 0001531177)"
+      ],
+      "trade": {
+        "owner": "Rodberg James",
+        "ticker": "SGHT",
+        "code": "S",
+        "shares": 2496,
+        "price": 11.833,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005542:ownership.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Shavit Shenhav Tal  (CIK 0001978618)",
+        "CHECK POINT SOFTWARE TECHNOLOGIES LTD  (CHKP)  (CIK 0001015922)"
+      ],
+      "trade": {
+        "owner": "Shavit Shenhav Tal",
+        "ticker": "CHKP",
+        "code": "S",
+        "shares": 15000,
+        "price": 179.6836,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005539:ownership.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Nissan Yitzhak  (CIK 0001970576)",
+        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
+      ],
+      "trade": {
+        "owner": "Nissan Yitzhak",
+        "ticker": "ELTK",
+        "code": "P",
+        "shares": 2200,
+        "price": 5.7672,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-135005:tm2631298-1_4seq1.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Sheppard Andrew Jeremy  (CIK 0001964990)",
+        "GDEV Inc.  (GDEV)  (CIK 0001848739)"
+      ],
+      "trade": {
+        "owner": "Sheppard Andrew Jeremy",
+        "ticker": "GDEV",
+        "code": "S",
+        "shares": 8418,
+        "price": 7.51,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-134989:tm2631287-2_4seq1.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Wu Yuao  (CIK 0002120901)",
+        "Amber International Holding Ltd  (AMBR)  (CIK 0001697818)"
+      ],
+      "trade": {
+        "owner": "Wu Yuao",
+        "ticker": "AMBR",
+        "code": "J",
+        "shares": 4620646,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002164705-26-000003:primarydocument.xml",
       "filed": "2026-12-03",
@@ -242,193 +429,6 @@
         "code": "M",
         "shares": 58784,
         "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002093735-26-000012:wk-form4_1796419150.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Arora Ajay K  (CIK 0002093735)",
-        "AMEREN CORP  (CIK 0001002910)"
-      ],
-      "trade": {
-        "owner": "Arora Ajay K",
-        "ticker": "AEE",
-        "code": "S",
-        "shares": 2000,
-        "price": 114.96,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002075661-26-000004:form4-12042026_051218.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Elze Christian  (CIK 0002075661)",
-        "Protalix BioTherapeutics, Inc.  (CIK 0001006281)"
-      ],
-      "trade": {
-        "owner": "Elze Christian",
-        "ticker": "PLX",
-        "code": "M",
-        "shares": 708,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002074423-26-000004:primarydocument.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Colpoys Michael D  (CIK 0002074423)",
-        "NATIONAL FUEL GAS CO  (CIK 0000070145)"
-      ],
-      "trade": {
-        "owner": "Colpoys Michael D",
-        "ticker": "NFG",
-        "code": "J",
-        "shares": 2,
-        "price": 79.083,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071751-26-000003:wk-form4_1796419762.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Blue David Lawrence  (CIK 0002071751)",
-        "SHOULDER INNOVATIONS, INC.  (CIK 0001699350)"
-      ],
-      "trade": {
-        "owner": "Blue David Lawrence",
-        "ticker": "SI",
-        "code": "S",
-        "shares": 11966,
-        "price": 22.1191,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070582-26-000007:wk-form4_1796419425.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Ahearn Matthew Fraser  (CIK 0002070582)",
-        "SHOULDER INNOVATIONS, INC.  (CIK 0001699350)"
-      ],
-      "trade": {
-        "owner": "Ahearn Matthew Fraser",
-        "ticker": "SI",
-        "code": "S",
-        "shares": 24300,
-        "price": 22.2929,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000359:form4.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Caezza Nicholas  (CIK 0002080056)",
-        "Butterfly Network, Inc.  (CIK 0001804176)"
-      ],
-      "trade": {
-        "owner": "Caezza Nicholas",
-        "ticker": "BFLY",
-        "code": "S",
-        "shares": 1694,
-        "price": 6.304,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002061485-26-000007:wk-form4_1796419921.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Wilson Simon  (CIK 0002061485)",
-        "MARKEL GROUP INC.  (CIK 0001096343)"
-      ],
-      "trade": {
-        "owner": "Wilson Simon",
-        "ticker": "MKL",
-        "code": "F",
-        "shares": 151.34,
-        "price": 1953.09,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002061219-26-000029:wk-form4_1796422693.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "King Ryan A  (CIK 0002061219)",
-        "Chime Financial, Inc.  (CIK 0001795586)"
-      ],
-      "trade": {
-        "owner": "King Ryan A",
-        "ticker": "CHYM",
-        "code": "C",
-        "shares": 351849,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060195-26-000004:primarydocument.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Hartz Lee E  (CIK 0002060195)",
-        "NATIONAL FUEL GAS CO  (CIK 0000070145)"
-      ],
-      "trade": {
-        "owner": "Hartz Lee E",
-        "ticker": "NFG",
-        "code": "J",
-        "shares": 123,
-        "price": 79.083,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002055888-26-000004:primarydocument.xml",
-      "filed": "2025-12-03",
-      "names": [
-        "Del Vecchio Joseph N  (CIK 0002055888)",
-        "NATIONAL FUEL GAS CO  (CIK 0000070145)"
-      ],
-      "trade": {
-        "owner": "Del Vecchio Joseph N",
-        "ticker": "NFG",
-        "code": "A",
-        "shares": 2650,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002050978-26-000010:form4-12042026_101226.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Lightheart Charmaine  (CIK 0002050978)",
-        "RIVERVIEW BANCORP INC  (CIK 0001041368)"
-      ],
-      "trade": {
-        "owner": "Lightheart Charmaine",
-        "ticker": "RVSB",
-        "code": "A",
-        "shares": 1953,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
