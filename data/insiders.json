@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T20:17:55.150Z",
+    "asOf": "2026-12-07T20:47:49.054Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -124,6 +124,23 @@
         "shares": 6072,
         "price": 2.0431,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002109043-26-000003:wk-form4_1796675174.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Gaur Sameer  (CIK 0002109043)",
+        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (WAB)  (CIK 0000943452)"
+      ],
+      "trade": {
+        "owner": "Gaur Sameer",
+        "ticker": "WAB",
+        "code": "S",
+        "shares": 720,
+        "price": 298.8901,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -413,28 +430,6 @@
         "shares": 150,
         "price": 525.145,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001772921-26-000061:wk-form4_1796648984.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Philip Singleton Irrevocable Trust, dated December 24, 2015  (CIK 0001887308)",
-        "Singleton Philip Austin Jr.  (CIK 0001789635)",
-        "Singleton Asset Management, LLC  (CIK 0001886667)",
-        "Auburn OWMH, LLLP  (CIK 0001887311)",
-        "Austin Singleton Irrevocable Trust, dated December 30, 2015  (CIK 0001887309)",
-        "Singleton Michelle  (CIK 0001887310)",
-        "OneWater Marine Inc.  (ONEW)  (CIK 0001772921)"
-      ],
-      "trade": {
-        "owner": "Singleton Philip Austin Jr.",
-        "ticker": "ONEW",
-        "code": "P",
-        "shares": 7230,
-        "price": 8.46,
-        "acquired": true,
         "form": "4"
       }
     }
