@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T20:47:49.054Z",
+    "asOf": "2026-12-07T21:17:54.094Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -20,6 +20,23 @@
         "ticker": "DCI",
         "code": "A",
         "shares": 3500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002160813-26-000007:wk-form4_1796677961.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Hernandez David Christopher  (CIK 0002160813)",
+        "HALLIBURTON CO  (HAL)  (CIK 0000045012)"
+      ],
+      "trade": {
+        "owner": "Hernandez David Christopher",
+        "ticker": "HAL",
+        "code": "A",
+        "shares": 6203,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -55,6 +72,23 @@
         "code": "P",
         "shares": 1980,
         "price": 23.25,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002138489-26-000004:form4-12072026_091202.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Edelberg Jay  (CIK 0002138489)",
+        "Altimmune, Inc.  (ALT)  (CIK 0001326190)"
+      ],
+      "trade": {
+        "owner": "Edelberg Jay",
+        "ticker": "ALT",
+        "code": "A",
+        "shares": 160000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +179,74 @@
       }
     },
     {
+      "id": "0002073801-26-000054:form4-12072026_041217.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Mulligan Brendan  (CIK 0002073801)",
+        "Figma, Inc.  (FIG)  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Mulligan Brendan",
+        "ticker": "FIG",
+        "code": "S",
+        "shares": 9107,
+        "price": 17.5918,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073591-26-000042:form4-12072026_041213.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Voskanian Shaunt  (CIK 0002073591)",
+        "Figma, Inc.  (FIG)  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Voskanian Shaunt",
+        "ticker": "FIG",
+        "code": "S",
+        "shares": 132059,
+        "price": 17.1134,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073590-26-000041:form4-12072026_041219.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Melwani Praveer  (CIK 0002073590)",
+        "Figma, Inc.  (FIG)  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Melwani Praveer",
+        "ticker": "FIG",
+        "code": "S",
+        "shares": 81884,
+        "price": 17.512,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073587-26-000047:form4-12072026_041215.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Herb Tyler  (CIK 0002073587)",
+        "Figma, Inc.  (FIG)  (CIK 0001579878)"
+      ],
+      "trade": {
+        "owner": "Herb Tyler",
+        "ticker": "FIG",
+        "code": "S",
+        "shares": 709,
+        "price": 17.24,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002071271-26-000024:primary_doc.xml",
       "filed": "2026-12-07",
       "names": [
@@ -179,6 +281,23 @@
       }
     },
     {
+      "id": "0002044904-26-000007:wk-form4_1796678188.xml",
+      "filed": "2026-12-05",
+      "names": [
+        "Burton Darren  (CIK 0002044904)",
+        "Amentum Holdings, Inc.  (AMTM)  (CIK 0002011286)"
+      ],
+      "trade": {
+        "owner": "Burton Darren",
+        "ticker": "AMTM",
+        "code": "M",
+        "shares": 2722,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002014240-26-000008:ownership.xml",
       "filed": "2026-12-04",
       "names": [
@@ -192,6 +311,23 @@
         "shares": 1080,
         "price": 69.98,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001986135-26-000002:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Mueller Frederick Charles  (CIK 0001986135)",
+        "Verano Holdings Corp.  (VRNO)  (CIK 0001848416)"
+      ],
+      "trade": {
+        "owner": "Mueller Frederick Charles",
+        "ticker": "VRNO",
+        "code": "M",
+        "shares": 757,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -293,142 +429,6 @@
         "code": "S",
         "shares": 6445,
         "price": 41.7413,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001025:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Tauman Yair  (CIK 0002029762)",
-        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
-      ],
-      "trade": {
-        "owner": "Tauman Yair",
-        "ticker": "RDWR",
-        "code": "S",
-        "shares": 1964,
-        "price": 41.6941,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001024:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Moshe Meir  (CIK 0002031729)",
-        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
-      ],
-      "trade": {
-        "owner": "Moshe Meir",
-        "ticker": "RDWR",
-        "code": "S",
-        "shares": 11619,
-        "price": 40.2131,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001023:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Metanes Abdallah  (CIK 0002112373)",
-        "ZIM Integrated Shipping Services Ltd.  (ZIM)  (CIK 0001654126)"
-      ],
-      "trade": {
-        "owner": "Metanes Abdallah",
-        "ticker": "ZIM",
-        "code": "S",
-        "shares": 9259,
-        "price": 31.0006,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001022:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Chairman David  (CIK 0001971553)",
-        "Valens Semiconductor Ltd.  (VLN)  (CIK 0001863006)"
-      ],
-      "trade": {
-        "owner": "Chairman David",
-        "ticker": "VLN",
-        "code": "M",
-        "shares": 9000,
-        "price": 0.86,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001969133-26-000012:wk-form4_1796670464.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Sanden Blayne  (CIK 0001969133)",
-        "WAFD INC  (WAFD, WAFDP)  (CIK 0000936528)"
-      ],
-      "trade": {
-        "owner": "Sanden Blayne",
-        "ticker": "WAFD",
-        "code": "A",
-        "shares": 1250,
-        "price": 25.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001870473-26-000036:form4-12072026_051240.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Shattuck Katherine W  (CIK 0001870473)",
-        "CITIZENS & NORTHERN CORP  (CZNC)  (CIK 0000810958)"
-      ],
-      "trade": {
-        "owner": "Shattuck Katherine W",
-        "ticker": "CZNC",
-        "code": "P",
-        "shares": 8,
-        "price": 26.5161,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001859690-26-000200:form4.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Wilder Ben Simon  (CIK 0002101275)",
-        "Arqit Quantum Inc.  (ARQQ)  (CIK 0001859690)"
-      ],
-      "trade": {
-        "owner": "Wilder Ben Simon",
-        "ticker": "ARQQ",
-        "code": "S",
-        "shares": 1200,
-        "price": 25,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001828128-26-000002:primary_01.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Feeney John J.  (CIK 0001828128)",
-        "RBC Bearings INC  (RBC)  (CIK 0001324948)"
-      ],
-      "trade": {
-        "owner": "Feeney John J.",
-        "ticker": "RBC",
-        "code": "S",
-        "shares": 150,
-        "price": 525.145,
         "acquired": false,
         "form": "4"
       }
