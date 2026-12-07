@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T16:17:53.106Z",
+    "asOf": "2026-12-07T16:47:51.573Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,23 @@
         "code": "P",
         "shares": 6072,
         "price": 2.0431,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002048966-26-000004:wk-form4_1796661131.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "HEGNA SHAUNA  (CIK 0002048966)",
+        "NORTHRIM BANCORP INC  (NRIM)  (CIK 0001163370)"
+      ],
+      "trade": {
+        "owner": "HEGNA SHAUNA",
+        "ticker": "NRIM",
+        "code": "P",
+        "shares": 47,
+        "price": 23.096,
         "acquired": true,
         "form": "4"
       }
@@ -418,23 +435,6 @@
         "shares": 28320,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055526:ownership.xml",
-      "filed": "2026-11-01",
-      "names": [
-        "TIERNEY TERRENCE MCGILL  (CIK 0001785835)",
-        "Polomar Health Services, Inc.  (PMHS)  (CIK 0001265521)"
-      ],
-      "trade": {
-        "owner": "TIERNEY TERRENCE MCGILL",
-        "ticker": "PMHS",
-        "code": "A",
-        "shares": 500000,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
