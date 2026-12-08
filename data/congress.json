@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-08T18:17:51.556Z",
+    "asOf": "2026-12-08T18:47:51.616Z",
     "source": "House Clerk periodic transaction reports",
-    "rows": 1065,
+    "rows": 1069,
     "delay": "daily",
     "stale": false,
     "unavailable": false
@@ -254,6 +254,25 @@
       "filed": "2026-11-24",
       "docId": "20036875",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+    },
+    {
+      "ticker": "TBLA",
+      "asset": "Taboola.com Ltd. - Ordinary Shares (TBLA)",
+      "assetType": "ST",
+      "type": "Sale",
+      "owner": "Self",
+      "transactionDate": "2026-11-16",
+      "notifiedDate": "2026-12-02",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Daniel Goldman",
+      "party": "Democrat",
+      "chamber": "House",
+      "district": "NY10",
+      "filed": "2026-12-07",
+      "docId": "20037942",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
     },
     {
       "ticker": "AAPL",
@@ -1774,6 +1793,63 @@
       "filed": "2026-11-12",
       "docId": "20035831",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
+    },
+    {
+      "ticker": "CVX",
+      "asset": "Chevron Corporation Common Stock (CVX)",
+      "assetType": "ST",
+      "type": "Partial sale",
+      "owner": "SP",
+      "transactionDate": "2026-11-02",
+      "notifiedDate": "2026-12-01",
+      "amount": "$15,001 - $50,000",
+      "amountLow": 15001,
+      "amountHigh": 50000,
+      "member": "Carol Devine Miller",
+      "party": "Republican",
+      "chamber": "House",
+      "district": "WV01",
+      "filed": "2026-12-07",
+      "docId": "20037987",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+    },
+    {
+      "ticker": "EOG",
+      "asset": "EOG Resources, Inc. Common Stock (EOG)",
+      "assetType": "ST",
+      "type": "Partial sale",
+      "owner": "SP",
+      "transactionDate": "2026-11-02",
+      "notifiedDate": "2026-12-01",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Carol Devine Miller",
+      "party": "Republican",
+      "chamber": "House",
+      "district": "WV01",
+      "filed": "2026-12-07",
+      "docId": "20037987",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+    },
+    {
+      "ticker": "SPGI",
+      "asset": "S&P Global Inc. Common Stock (SPGI)",
+      "assetType": "ST",
+      "type": "Purchase",
+      "owner": "SP",
+      "transactionDate": "2026-11-02",
+      "notifiedDate": "2026-12-01",
+      "amount": "$15,001 - $50,000",
+      "amountLow": 15001,
+      "amountHigh": 50000,
+      "member": "Carol Devine Miller",
+      "party": "Republican",
+      "chamber": "House",
+      "district": "WV01",
+      "filed": "2026-12-07",
+      "docId": "20037987",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
     },
     {
       "ticker": "BBIO",
@@ -20244,10 +20320,10 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     }
   ],
-  "note": "1,065 trades parsed from 139 electronic House filings in the last 120 days. 19 scanned paper filings have no text and are linked, not parsed.",
+  "note": "1,069 trades parsed from 141 electronic House filings in the last 120 days. 19 scanned paper filings have no text and are linked, not parsed.",
   "counts": {
-    "filings": 158,
-    "parsed": 139,
+    "filings": 160,
+    "parsed": 141,
     "scanned": 19,
     "errors": 0
   },
@@ -20883,9 +20959,31 @@
     {
       "docId": "20035186",
       "status": "parsed"
+    },
+    {
+      "docId": "20037987",
+      "status": "parsed"
+    },
+    {
+      "docId": "20037942",
+      "status": "parsed"
     }
   ],
   "filings": [
+    {
+      "name": "Hon. Carol Devine Miller",
+      "state": "WV01",
+      "filed": "2026-12-07",
+      "docId": "20037987",
+      "year": 2026
+    },
+    {
+      "name": "Hon. Daniel Goldman",
+      "state": "NY10",
+      "filed": "2026-12-07",
+      "docId": "20037942",
+      "year": 2026
+    },
     {
       "name": "Hon. Greg Steube",
       "state": "FL17",
