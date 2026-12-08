@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T22:47:51.083Z",
+    "asOf": "2026-12-08T23:29:38.930Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -230,6 +230,40 @@
       }
     },
     {
+      "id": "0002088869-26-000010:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "SWENSON PETER G  (CIK 0001234991)",
+        "Park Dental Partners, Inc.  (PARK)  (CIK 0002069604)"
+      ],
+      "trade": {
+        "owner": "SWENSON PETER G",
+        "ticker": "PARK",
+        "code": "S",
+        "shares": 4886,
+        "price": 16.45,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002088869-26-000009:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Bernander Christopher James  (CIK 0002089730)",
+        "Park Dental Partners, Inc.  (PARK)  (CIK 0002069604)"
+      ],
+      "trade": {
+        "owner": "Bernander Christopher James",
+        "ticker": "PARK",
+        "code": "S",
+        "shares": 1067,
+        "price": 17.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002086191-26-000003:primary_doc.xml",
       "filed": "2026-12-01",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 5821,
         "price": null,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000373:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Capps Kathleen S.  (CIK 0002085127)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Capps Kathleen S.",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 322,
-        "price": 10.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000371:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Trout Harry R. III  (CIK 0002085123)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Trout Harry R. III",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 537,
-        "price": 10.08,
-        "acquired": false,
         "form": "4"
       }
     }
