@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T17:48:06.025Z",
+    "asOf": "2026-12-08T18:17:51.281Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -124,6 +124,23 @@
         "shares": 118,
         "price": null,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001984784-26-000039:wk-form4_1796753620.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Gupta Vikram  (CIK 0001984784)",
+        "SYNAPTICS Inc  (SYNA)  (CIK 0000817720)"
+      ],
+      "trade": {
+        "owner": "Gupta Vikram",
+        "ticker": "SYNA",
+        "code": "S",
+        "shares": 2550,
+        "price": 115.26,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -413,23 +430,6 @@
         "shares": 4000,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-077835:wk-form4_1796739871.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "CRAWFORD EDWARD F  (CIK 0000935861)",
-        "PARK OHIO HOLDINGS CORP  (PKOH)  (CIK 0000076282)"
-      ],
-      "trade": {
-        "owner": "CRAWFORD EDWARD F",
-        "ticker": "PKOH",
-        "code": "G",
-        "shares": 98466,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
