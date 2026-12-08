@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T18:47:51.128Z",
+    "asOf": "2026-12-08T19:17:55.135Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "P",
         "shares": 300173,
         "price": 14.9087,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117905-26-000060:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "C",
+        "shares": 140998,
+        "price": 71,
         "acquired": true,
         "form": "4"
       }
@@ -412,23 +429,6 @@
         "code": "M",
         "shares": 20910,
         "price": 151.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-077847:wk-form4_1796743247.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "VEXLER AMIR VADIM  (CIK 0002004642)",
-        "CENTRUS ENERGY CORP  (LEU)  (CIK 0001065059)"
-      ],
-      "trade": {
-        "owner": "VEXLER AMIR VADIM",
-        "ticker": "LEU",
-        "code": "M",
-        "shares": 4000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
