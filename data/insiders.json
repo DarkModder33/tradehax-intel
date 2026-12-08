@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T07:53:23.493Z",
+    "asOf": "2026-12-08T12:17:53.511Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,91 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002150506-26-000007:wk-form4_1796731102.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Yetimoglu John  (CIK 0002150506)",
+        "Biohaven Ltd.  (BHVN)  (CIK 0001935979)"
+      ],
+      "trade": {
+        "owner": "Yetimoglu John",
+        "ticker": "BHVN",
+        "code": "P",
+        "shares": 300173,
+        "price": 14.9087,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055748:ownership.xml",
+      "filed": "2026-11-23",
+      "names": [
+        "Lau Kok Fong  (CIK 0002168093)",
+        "TechCreate Group Ltd.  (TCGLF)  (CIK 0002047190)"
+      ],
+      "trade": {
+        "owner": "Lau Kok Fong",
+        "ticker": "TCGLF",
+        "code": "D",
+        "shares": 40000,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-127428:marketforms-74510.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Heshmatpour Amir F  (CIK 0001443035)",
+        "NEONC TECHNOLOGIES HOLDINGS, INC.  (NTHI)  (CIK 0001979414)"
+      ],
+      "trade": {
+        "owner": "Heshmatpour Amir F",
+        "ticker": "NTHI",
+        "code": "P",
+        "shares": 34280,
+        "price": 2.301,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490214:ownership.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "LEE CHAE  (CIK 0001548322)",
+        "MAGNACHIP SEMICONDUCTOR Corp  (MX)  (CIK 0001325702)"
+      ],
+      "trade": {
+        "owner": "LEE CHAE",
+        "ticker": "MX",
+        "code": "P",
+        "shares": 10000,
+        "price": 2.2361,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-135391:tm2631466-1_4seq1.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Qiu Wenbin  (CIK 0001975717)",
+        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Qiu Wenbin",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 6650,
+        "price": 2.96,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002168130-26-000006:wk-form4_1796688686.xml",
       "filed": "2026-12-03",
@@ -346,91 +431,6 @@
         "shares": 1584,
         "price": 257.525,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073801-26-000054:form4-12072026_041217.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Mulligan Brendan  (CIK 0002073801)",
-        "Figma, Inc.  (FIG)  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Mulligan Brendan",
-        "ticker": "FIG",
-        "code": "S",
-        "shares": 9107,
-        "price": 17.5918,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073591-26-000042:form4-12072026_041213.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Voskanian Shaunt  (CIK 0002073591)",
-        "Figma, Inc.  (FIG)  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Voskanian Shaunt",
-        "ticker": "FIG",
-        "code": "S",
-        "shares": 132059,
-        "price": 17.1134,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073590-26-000041:form4-12072026_041219.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Melwani Praveer  (CIK 0002073590)",
-        "Figma, Inc.  (FIG)  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Melwani Praveer",
-        "ticker": "FIG",
-        "code": "S",
-        "shares": 81884,
-        "price": 17.512,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073587-26-000047:form4-12072026_041215.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Herb Tyler  (CIK 0002073587)",
-        "Figma, Inc.  (FIG)  (CIK 0001579878)"
-      ],
-      "trade": {
-        "owner": "Herb Tyler",
-        "ticker": "FIG",
-        "code": "S",
-        "shares": 709,
-        "price": 17.24,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071751-26-000004:wk-form4_1796679339.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Blue David Lawrence  (CIK 0002071751)",
-        "SHOULDER INNOVATIONS, INC.  (SI)  (CIK 0001699350)"
-      ],
-      "trade": {
-        "owner": "Blue David Lawrence",
-        "ticker": "SI",
-        "code": "S",
-        "shares": 11967,
-        "price": 26.2043,
-        "acquired": false,
         "form": "4"
       }
     }
