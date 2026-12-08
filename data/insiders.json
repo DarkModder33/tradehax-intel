@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T12:48:18.941Z",
+    "asOf": "2026-12-08T13:17:55.864Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,40 @@
       }
     },
     {
+      "id": "0001753926-26-002351:form4.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Williams Gregg  (CIK 0001624919)",
+        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
+      ],
+      "trade": {
+        "owner": "Williams Gregg",
+        "ticker": "VANI",
+        "code": "P",
+        "shares": 9151,
+        "price": 1.27,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055768:ownership.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 6100,
+        "price": 0.8231,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-055748:ownership.xml",
       "filed": "2026-11-23",
       "names": [
@@ -55,6 +89,40 @@
         "code": "D",
         "shares": 40000,
         "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-127454:ownership.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "David Matthew T  (CIK 0001811612)",
+        "Actinium Pharmaceuticals, Inc.  (ATNM)  (CIK 0001388320)"
+      ],
+      "trade": {
+        "owner": "David Matthew T",
+        "ticker": "ATNM",
+        "code": "P",
+        "shares": 28000,
+        "price": 0.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-127453:ownership.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Knoll Scott W.  (CIK 0002129435)",
+        "Elmet Group Co.  (ELMT)  (CIK 0002101698)"
+      ],
+      "trade": {
+        "owner": "Knoll Scott W.",
+        "ticker": "ELMT",
+        "code": "S",
+        "shares": 25000,
+        "price": 18.77,
         "acquired": false,
         "form": "4"
       }
@@ -191,6 +259,23 @@
         "code": "P",
         "shares": 10000,
         "price": 2.2361,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-135413:tm2631479-1_4seq1.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Lange Udo  (CIK 0002125168)",
+        "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)"
+      ],
+      "trade": {
+        "owner": "Lange Udo",
+        "ticker": "CRGO",
+        "code": "P",
+        "shares": 80000,
+        "price": 0.62,
         "acquired": true,
         "form": "4"
       }
@@ -345,91 +430,6 @@
         "code": "A",
         "shares": 160000,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002137808-26-000005:form4-12072026_101218.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Research Alliance Holdings V LLC  (CIK 0002137808)",
-        "Research Alliance Corp V  (RACV)  (CIK 0002137779)"
-      ],
-      "trade": {
-        "owner": "Research Alliance Holdings V LLC",
-        "ticker": "RACV",
-        "code": "A",
-        "shares": 262000,
-        "price": 10,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002118024-26-000002:wk-form4_1796651106.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Chan Dexter  (CIK 0002118024)",
-        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
-      ],
-      "trade": {
-        "owner": "Chan Dexter",
-        "ticker": "GLNG",
-        "code": "A",
-        "shares": 30000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117129-26-000004:wk-form4_1796652359.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Nes Ragnar  (CIK 0002117129)",
-        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
-      ],
-      "trade": {
-        "owner": "Nes Ragnar",
-        "ticker": "GLNG",
-        "code": "A",
-        "shares": 50000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117001-26-000002:wk-form4_1796651900.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Maranhao Eduardo Da Cunha Andrade  (CIK 0002117001)",
-        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
-      ],
-      "trade": {
-        "owner": "Maranhao Eduardo Da Cunha Andrade",
-        "ticker": "GLNG",
-        "code": "A",
-        "shares": 150000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115144-26-000016:wk-form4_1796678979.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "PAEPER HOLLY Beth  (CIK 0002115144)",
-        "LITTELFUSE INC /DE  (LFUS)  (CIK 0000889331)"
-      ],
-      "trade": {
-        "owner": "PAEPER HOLLY Beth",
-        "ticker": "LFUS",
-        "code": "A",
-        "shares": 1,
-        "price": 404.35,
         "acquired": true,
         "form": "4"
       }
