@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T22:17:57.312Z",
+    "asOf": "2026-12-08T22:47:51.083Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -230,6 +230,23 @@
       }
     },
     {
+      "id": "0002086191-26-000003:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Berk Frederick R.  (CIK 0002086191)",
+        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
+      ],
+      "trade": {
+        "owner": "Berk Frederick R.",
+        "ticker": "ELWT",
+        "code": "P",
+        "shares": 1275,
+        "price": 3.24,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002084950-26-000018:form4-12082026_091249.xml",
       "filed": "2026-12-04",
       "names": [
@@ -264,6 +281,23 @@
       }
     },
     {
+      "id": "0002081261-26-000002:form4-12082026_101249.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Morrell Katie Lynn  (CIK 0002081261)",
+        "Bridgewater Bancshares Inc  (BWB, BWBBP)  (CIK 0001341317)"
+      ],
+      "trade": {
+        "owner": "Morrell Katie Lynn",
+        "ticker": "BWB",
+        "code": "F",
+        "shares": 440,
+        "price": 19.82,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002080671-26-000018:wk-form4_1796764497.xml",
       "filed": "2026-12-07",
       "names": [
@@ -276,6 +310,23 @@
         "code": "G",
         "shares": 3000,
         "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002080505-26-000006:form4-12082026_101200.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Stejskal Jessica Anne  (CIK 0002080505)",
+        "Bridgewater Bancshares Inc  (BWB, BWBBP)  (CIK 0001341317)"
+      ],
+      "trade": {
+        "owner": "Stejskal Jessica Anne",
+        "ticker": "BWB",
+        "code": "F",
+        "shares": 419,
+        "price": 19.82,
         "acquired": false,
         "form": "4"
       }
@@ -377,57 +428,6 @@
         "ticker": "ENTA",
         "code": "S",
         "shares": 537,
-        "price": 10.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000369:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Rottinghaus Scott T.  (CIK 0001942407)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Rottinghaus Scott T.",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 791,
-        "price": 10.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000367:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Or Yat Sun  (CIK 0001571212)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Or Yat Sun",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 2368,
-        "price": 10.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000365:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Luu Brendan  (CIK 0001842369)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Luu Brendan",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 2086,
         "price": 10.08,
         "acquired": false,
         "form": "4"
