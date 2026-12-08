@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T20:18:34.143Z",
+    "asOf": "2026-12-08T20:47:50.531Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -230,6 +230,23 @@
       }
     },
     {
+      "id": "0001917558-26-000008:wk-form4_1796761138.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Larsen Larry C  (CIK 0001917558)",
+        "WILLIAMS COMPANIES, INC.  (WMB)  (CIK 0000107263)"
+      ],
+      "trade": {
+        "owner": "Larsen Larry C",
+        "ticker": "WMB",
+        "code": "S",
+        "shares": 13000,
+        "price": 72.94,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001830165-26-000052:wk-form4_1796747134.xml",
       "filed": "2026-12-04",
       "names": [
@@ -349,6 +366,23 @@
       }
     },
     {
+      "id": "0001703388-26-000030:wk-form4_1796761077.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Wilson Terrance Lane  (CIK 0001703388)",
+        "WILLIAMS COMPANIES, INC.  (WMB)  (CIK 0000107263)"
+      ],
+      "trade": {
+        "owner": "Wilson Terrance Lane",
+        "ticker": "WMB",
+        "code": "S",
+        "shares": 4000,
+        "price": 72.56,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001701893-26-000006:wk-form4_1796740346.xml",
       "filed": "2026-12-04",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 83037,
         "price": 34.94,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001688289-26-000023:wk-form4_1796749484.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Chadwick Shelly Marie  (CIK 0001688289)",
-        "MATERION Corp  (MTRN)  (CIK 0001104657)"
-      ],
-      "trade": {
-        "owner": "Chadwick Shelly Marie",
-        "ticker": "MTRN",
-        "code": "A",
-        "shares": 8,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001666600-26-000006:wk-form4_1796739877.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Noznesky Justin J  (CIK 0001666600)",
-        "AtriCure, Inc.  (ATRC)  (CIK 0001323885)"
-      ],
-      "trade": {
-        "owner": "Noznesky Justin J",
-        "ticker": "ATRC",
-        "code": "S",
-        "shares": 17032,
-        "price": 60.21,
-        "acquired": false,
         "form": "4"
       }
     }
