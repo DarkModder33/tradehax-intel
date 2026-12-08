@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T13:47:55.928Z",
+    "asOf": "2026-12-08T14:17:52.812Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -73,6 +73,23 @@
         "shares": 1803,
         "price": 45,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055778:ownership.xml",
+      "filed": "2026-09-03",
+      "names": [
+        "HORNIG GEORGE  (CIK 0001275810)",
+        "Polomar Health Services, Inc.  (PMHS)  (CIK 0001265521)"
+      ],
+      "trade": {
+        "owner": "HORNIG GEORGE",
+        "ticker": "PMHS",
+        "code": "P",
+        "shares": 42502,
+        "price": 0.22,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -157,6 +174,23 @@
         "code": "P",
         "shares": 34280,
         "price": 2.301,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490307:ownership.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Sutherland Paul Howard  (CIK 0001552487)",
+        "GAIA, INC  (GAIA)  (CIK 0001089872)"
+      ],
+      "trade": {
+        "owner": "Sutherland Paul Howard",
+        "ticker": "GAIA",
+        "code": "P",
+        "shares": 1794,
+        "price": 1.1906,
         "acquired": true,
         "form": "4"
       }
@@ -281,6 +315,23 @@
       }
     },
     {
+      "id": "0001122976-26-000150:form4.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Moh Woon Keat  (CIK 0001796125)",
+        "AVIENT CORP  (AVNT)  (CIK 0001122976)"
+      ],
+      "trade": {
+        "owner": "Moh Woon Keat",
+        "ticker": "AVNT",
+        "code": "M",
+        "shares": 2170,
+        "price": 34.1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001104659-26-135413:tm2631479-1_4seq1.xml",
       "filed": "2026-12-04",
       "names": [
@@ -378,58 +429,6 @@
         "code": "P",
         "shares": 199827,
         "price": 14.2368,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150162-26-000001:primary_doc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Balmon Investments Inc.  (CIK 0001880365)",
-        "Estate of Alvin Libin  (CIK 0002150162)",
-        "Riley Exploration Permian, Inc.  (REPX)  (CIK 0001001614)"
-      ],
-      "trade": {
-        "owner": "Estate of Alvin Libin",
-        "ticker": "REPX",
-        "code": "S",
-        "shares": 11003,
-        "price": 39.3153,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002146790-26-000035:wk-form4_1796679057.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Narayanadas Vivek  (CIK 0002146790)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Narayanadas Vivek",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 1014,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141866-26-000008:wk-form4_1796673084.xml",
-      "filed": "2026-11-17",
-      "names": [
-        "Roeder Clinton William  (CIK 0002141866)",
-        "TEAM INC  (TISI)  (CIK 0000318833)"
-      ],
-      "trade": {
-        "owner": "Roeder Clinton William",
-        "ticker": "TISI",
-        "code": "P",
-        "shares": 1980,
-        "price": 23.25,
         "acquired": true,
         "form": "4"
       }
