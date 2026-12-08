@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T16:52:50.262Z",
+    "asOf": "2026-12-08T17:18:06.721Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -37,6 +37,23 @@
         "ticker": "SPB",
         "code": "A",
         "shares": 2359,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002072270-26-000016:wk-form4_1796749500.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Fashinpaur Melissa A  (CIK 0002072270)",
+        "MATERION Corp  (MTRN)  (CIK 0001104657)"
+      ],
+      "trade": {
+        "owner": "Fashinpaur Melissa A",
+        "ticker": "MTRN",
+        "code": "A",
+        "shares": 1,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -213,6 +230,23 @@
       }
     },
     {
+      "id": "0001783201-26-000008:form4-12082026_051242.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Abson Jeremy  (CIK 0001783201)",
+        "ESCO TECHNOLOGIES INC  (ESE)  (CIK 0000866706)"
+      ],
+      "trade": {
+        "owner": "Abson Jeremy",
+        "ticker": "ESE",
+        "code": "P",
+        "shares": 1378,
+        "price": 217.7,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001769844-26-000020:wk-form4_1796747095.xml",
       "filed": "2026-12-04",
       "names": [
@@ -298,6 +332,23 @@
       }
     },
     {
+      "id": "0001688289-26-000023:wk-form4_1796749484.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Chadwick Shelly Marie  (CIK 0001688289)",
+        "MATERION Corp  (MTRN)  (CIK 0001104657)"
+      ],
+      "trade": {
+        "owner": "Chadwick Shelly Marie",
+        "ticker": "MTRN",
+        "code": "A",
+        "shares": 8,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001666600-26-000006:wk-form4_1796739877.xml",
       "filed": "2026-12-07",
       "names": [
@@ -311,6 +362,23 @@
         "shares": 17032,
         "price": 60.21,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-077875:wk-form4_1796749428.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Soderstrom Gustav  (CIK 0001848565)",
+        "Spotify Technology S.A.  (SPOT)  (CIK 0001639920)"
+      ],
+      "trade": {
+        "owner": "Soderstrom Gustav",
+        "ticker": "SPOT",
+        "code": "M",
+        "shares": 20910,
+        "price": 151.25,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -362,74 +430,6 @@
         "shares": 1803,
         "price": 45,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001609239-26-000004:wk-form4_1796748009.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Pugliese John  (CIK 0001609239)",
-        "PROVIDENT FINANCIAL SERVICES INC  (PFS)  (CIK 0001178970)"
-      ],
-      "trade": {
-        "owner": "Pugliese John",
-        "ticker": "PFS",
-        "code": "G",
-        "shares": 1000,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001505744-26-000019:wk-form4_1796747100.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Johnson Stephen L  (CIK 0001505744)",
-        "SCOTTS MIRACLE-GRO CO  (SMG)  (CIK 0000825542)"
-      ],
-      "trade": {
-        "owner": "Johnson Stephen L",
-        "ticker": "SMG",
-        "code": "A",
-        "shares": 157,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055790:ownership.xml",
-      "filed": "2026-11-16",
-      "names": [
-        "Christiansen Soren Bo  (CIK 0001923366)",
-        "SkyAI, Inc.  (SKYA, SKYAW)  (CIK 0001737995)"
-      ],
-      "trade": {
-        "owner": "Christiansen Soren Bo",
-        "ticker": "SKYA",
-        "code": "D",
-        "shares": 24,
-        "price": 3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055778:ownership.xml",
-      "filed": "2026-09-03",
-      "names": [
-        "HORNIG GEORGE  (CIK 0001275810)",
-        "Polomar Health Services, Inc.  (PMHS)  (CIK 0001265521)"
-      ],
-      "trade": {
-        "owner": "HORNIG GEORGE",
-        "ticker": "PMHS",
-        "code": "P",
-        "shares": 42502,
-        "price": 0.22,
-        "acquired": true,
         "form": "4"
       }
     }
