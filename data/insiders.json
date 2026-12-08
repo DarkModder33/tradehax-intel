@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T15:47:53.299Z",
+    "asOf": "2026-12-08T16:17:50.335Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -60,6 +60,23 @@
       }
     },
     {
+      "id": "0001825274-26-000014:wk-form4_1796745518.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Langs Bradford N.  (CIK 0001825274)",
+        "Carter Bankshares, Inc.  (CARE)  (CIK 0001829576)"
+      ],
+      "trade": {
+        "owner": "Langs Bradford N.",
+        "ticker": "CARE",
+        "code": "S",
+        "shares": 1200,
+        "price": 27.1301,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001794012-26-000012:form4-12082026_021207.xml",
       "filed": "2026-12-07",
       "names": [
@@ -106,6 +123,23 @@
         "code": "A",
         "shares": 23781,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001694418-26-000010:ownership.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "COSSET YAEL  (CIK 0001694418)",
+        "KROGER CO  (KR)  (CIK 0000056873)"
+      ],
+      "trade": {
+        "owner": "COSSET YAEL",
+        "ticker": "KR",
+        "code": "M",
+        "shares": 83037,
+        "price": 34.94,
         "acquired": true,
         "form": "4"
       }
@@ -394,40 +428,6 @@
         "ticker": "PRKS",
         "code": "A",
         "shares": 1968,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-490263:ownership.xml",
-      "filed": "2026-08-31",
-      "names": [
-        "Swanson Marc  (CIK 0001570328)",
-        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
-      ],
-      "trade": {
-        "owner": "Swanson Marc",
-        "ticker": "PRKS",
-        "code": "A",
-        "shares": 7873,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-490262:ownership.xml",
-      "filed": "2026-08-31",
-      "names": [
-        "Connelly Kevin M.  (CIK 0002085103)",
-        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
-      ],
-      "trade": {
-        "owner": "Connelly Kevin M.",
-        "ticker": "PRKS",
-        "code": "A",
-        "shares": 910,
         "price": 0,
         "acquired": true,
         "form": "4"
