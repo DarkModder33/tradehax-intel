@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T14:17:52.812Z",
+    "asOf": "2026-12-08T14:48:00.290Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0002083284-26-000004:wk-form4_1796740340.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Qadir Faisal  (CIK 0002083284)",
+        "Spectrum Brands Holdings, Inc.  (SPB)  (CIK 0000109177)"
+      ],
+      "trade": {
+        "owner": "Qadir Faisal",
+        "ticker": "SPB",
+        "code": "A",
+        "shares": 2359,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001034:primary_doc.xml",
       "filed": "2026-12-07",
       "names": [
@@ -38,6 +55,23 @@
         "code": "S",
         "shares": 5600,
         "price": 9.5387,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001794012-26-000012:form4-12082026_021207.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Tahir Jamil A.  (CIK 0001794012)",
+        "AUDIOEYE INC  (AEYE)  (CIK 0001362190)"
+      ],
+      "trade": {
+        "owner": "Tahir Jamil A.",
+        "ticker": "AEYE",
+        "code": "S",
+        "shares": 17169,
+        "price": 13.2612,
         "acquired": false,
         "form": "4"
       }
@@ -60,6 +94,57 @@
       }
     },
     {
+      "id": "0001701893-26-000006:wk-form4_1796740346.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Zargar Ehsan  (CIK 0001701893)",
+        "Spectrum Brands Holdings, Inc.  (SPB)  (CIK 0000109177)"
+      ],
+      "trade": {
+        "owner": "Zargar Ehsan",
+        "ticker": "SPB",
+        "code": "A",
+        "shares": 23781,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001666600-26-000006:wk-form4_1796739877.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Noznesky Justin J  (CIK 0001666600)",
+        "AtriCure, Inc.  (ATRC)  (CIK 0001323885)"
+      ],
+      "trade": {
+        "owner": "Noznesky Justin J",
+        "ticker": "ATRC",
+        "code": "S",
+        "shares": 17032,
+        "price": 60.21,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-077835:wk-form4_1796739871.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "CRAWFORD EDWARD F  (CIK 0000935861)",
+        "PARK OHIO HOLDINGS CORP  (PKOH)  (CIK 0000076282)"
+      ],
+      "trade": {
+        "owner": "CRAWFORD EDWARD F",
+        "ticker": "PKOH",
+        "code": "G",
+        "shares": 98466,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-077824:wk-form4_1796737476.xml",
       "filed": "2026-12-04",
       "names": [
@@ -72,6 +157,23 @@
         "code": "S",
         "shares": 1803,
         "price": 45,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055790:ownership.xml",
+      "filed": "2026-11-16",
+      "names": [
+        "Christiansen Soren Bo  (CIK 0001923366)",
+        "SkyAI, Inc.  (SKYA, SKYAW)  (CIK 0001737995)"
+      ],
+      "trade": {
+        "owner": "Christiansen Soren Bo",
+        "ticker": "SKYA",
+        "code": "D",
+        "shares": 24,
+        "price": 3,
         "acquired": false,
         "form": "4"
       }
@@ -124,6 +226,23 @@
         "shares": 40000,
         "price": 0,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001365833-26-000006:wk-form4_1796740352.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Maura David M  (CIK 0001365833)",
+        "Spectrum Brands Holdings, Inc.  (SPB)  (CIK 0000109177)"
+      ],
+      "trade": {
+        "owner": "Maura David M",
+        "ticker": "SPB",
+        "code": "A",
+        "shares": 89178,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -310,125 +429,6 @@
         "code": "P",
         "shares": 10000,
         "price": 2.2361,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001122976-26-000150:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Moh Woon Keat  (CIK 0001796125)",
-        "AVIENT CORP  (AVNT)  (CIK 0001122976)"
-      ],
-      "trade": {
-        "owner": "Moh Woon Keat",
-        "ticker": "AVNT",
-        "code": "M",
-        "shares": 2170,
-        "price": 34.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-135413:tm2631479-1_4seq1.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Lange Udo  (CIK 0002125168)",
-        "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)"
-      ],
-      "trade": {
-        "owner": "Lange Udo",
-        "ticker": "CRGO",
-        "code": "P",
-        "shares": 80000,
-        "price": 0.62,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-135391:tm2631466-1_4seq1.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Qiu Wenbin  (CIK 0001975717)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Qiu Wenbin",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 6650,
-        "price": 2.96,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002168130-26-000006:wk-form4_1796688686.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Arrasmith Kuhl Sara Brooks  (CIK 0002168130)",
-        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
-      ],
-      "trade": {
-        "owner": "Arrasmith Kuhl Sara Brooks",
-        "ticker": "ACIW",
-        "code": "A",
-        "shares": 21450,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002162891-26-000002:wk-form4_1796672217.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Stierman Jeffrey A.  (CIK 0002162891)",
-        "DONALDSON Co INC  (DCI)  (CIK 0000029644)"
-      ],
-      "trade": {
-        "owner": "Stierman Jeffrey A.",
-        "ticker": "DCI",
-        "code": "A",
-        "shares": 3500,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002160813-26-000007:wk-form4_1796677961.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Hernandez David Christopher  (CIK 0002160813)",
-        "HALLIBURTON CO  (HAL)  (CIK 0000045012)"
-      ],
-      "trade": {
-        "owner": "Hernandez David Christopher",
-        "ticker": "HAL",
-        "code": "A",
-        "shares": 6203,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150506-26-000005:wk-form4_1796644810.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Yetimoglu John  (CIK 0002150506)",
-        "Biohaven Ltd.  (BHVN)  (CIK 0001935979)"
-      ],
-      "trade": {
-        "owner": "Yetimoglu John",
-        "ticker": "BHVN",
-        "code": "P",
-        "shares": 199827,
-        "price": 14.2368,
         "acquired": true,
         "form": "4"
       }
