@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T21:17:46.473Z",
+    "asOf": "2026-12-08T21:48:06.157Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0002144566-26-000009:wk-form4_1796765417.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Peluso Michael A  (CIK 0002144566)",
+        "FIRST BUSEY CORP /NV/  (BUSE, BUSEP)  (CIK 0000314489)"
+      ],
+      "trade": {
+        "owner": "Peluso Michael A",
+        "ticker": "BUSE",
+        "code": "F",
+        "shares": 398,
+        "price": 26.77,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002137804-26-000007:wk-form4_1796764532.xml",
       "filed": "2026-12-04",
       "names": [
@@ -37,6 +54,23 @@
         "ticker": "MDT",
         "code": "M",
         "shares": 3307,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002132452-26-000004:primarydocument.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Hartley Chad Jeffrey  (CIK 0002132452)",
+        "ASTEC INDUSTRIES INC  (ASTE)  (CIK 0000792987)"
+      ],
+      "trade": {
+        "owner": "Hartley Chad Jeffrey",
+        "ticker": "ASTE",
+        "code": "A",
+        "shares": 45,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -196,6 +230,23 @@
       }
     },
     {
+      "id": "0002084950-26-000018:form4-12082026_091249.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Fang Chen  (CIK 0002084950)",
+        "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604)"
+      ],
+      "trade": {
+        "owner": "Fang Chen",
+        "ticker": "BTGO",
+        "code": "F",
+        "shares": 356,
+        "price": 3.21,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002083284-26-000004:wk-form4_1796740340.xml",
       "filed": "2026-12-04",
       "names": [
@@ -230,6 +281,23 @@
       }
     },
     {
+      "id": "0002076280-26-000012:form4-12082026_091228.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Stoddard Thomas D  (CIK 0002076280)",
+        "Cboe Global Markets, Inc.  (CBOE)  (CIK 0001374310)"
+      ],
+      "trade": {
+        "owner": "Stoddard Thomas D",
+        "ticker": "CBOE",
+        "code": "A",
+        "shares": 236,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002072270-26-000016:wk-form4_1796749500.xml",
       "filed": "2026-12-04",
       "names": [
@@ -247,189 +315,121 @@
       }
     },
     {
-      "id": "0002058195-26-000004:form4-12082026_041211.xml",
-      "filed": "2026-12-05",
-      "names": [
-        "Auck Samuel Andrew  (CIK 0002058195)",
-        "Pursuit Attractions & Hospitality, Inc.  (PRSU)  (CIK 0000884219)"
-      ],
-      "trade": {
-        "owner": "Auck Samuel Andrew",
-        "ticker": "PRSU",
-        "code": "F",
-        "shares": 550,
-        "price": 50.12,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002055903-26-000002:wk-form4_1796763033.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Wyskiel John  (CIK 0002055903)",
-        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
-      ],
-      "trade": {
-        "owner": "Wyskiel John",
-        "ticker": "BLBD",
-        "code": "F",
-        "shares": 17108,
-        "price": 58.21,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002054671-26-000006:form4-12082026_091217.xml",
+      "id": "0002064832-26-000373:form4.xml",
       "filed": "2026-12-04",
       "names": [
-        "Burson Andrea Richards  (CIK 0002054671)",
-        "NCR Atleos Corp  (NATL)  (CIK 0001974138)"
+        "Capps Kathleen S.  (CIK 0002085127)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
       ],
       "trade": {
-        "owner": "Burson Andrea Richards",
-        "ticker": "NATL",
-        "code": "F",
-        "shares": 644,
-        "price": 49.86,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002053100-26-000014:wk-form4_1796747106.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Miaritis Nick  (CIK 0002053100)",
-        "SCOTTS MIRACLE-GRO CO  (SMG)  (CIK 0000825542)"
-      ],
-      "trade": {
-        "owner": "Miaritis Nick",
-        "ticker": "SMG",
-        "code": "A",
-        "shares": 72,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002051327-26-000024:form4-12082026_041213.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Canup Edward G  (CIK 0002051327)",
-        "COLONY BANKCORP INC  (CBAN)  (CIK 0000711669)"
-      ],
-      "trade": {
-        "owner": "Canup Edward G",
-        "ticker": "CBAN",
-        "code": "P",
-        "shares": 1000,
-        "price": 18.7,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002049705-26-000018:wk-form4_1796763792.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Metzfield Dennis  (CIK 0002049705)",
-        "Booz Allen Hamilton Holding Corp  (BAH)  (CIK 0001443646)"
-      ],
-      "trade": {
-        "owner": "Metzfield Dennis",
-        "ticker": "BAH",
+        "owner": "Capps Kathleen S.",
+        "ticker": "ENTA",
         "code": "S",
-        "shares": 191,
-        "price": 99.91,
+        "shares": 322,
+        "price": 10.08,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0002043334-26-000010:wk-form4_1796747083.xml",
+      "id": "0002064832-26-000371:form4.xml",
       "filed": "2026-12-04",
       "names": [
-        "Candelino Roberto  (CIK 0002043334)",
-        "SCOTTS MIRACLE-GRO CO  (SMG)  (CIK 0000825542)"
+        "Trout Harry R. III  (CIK 0002085123)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
       ],
       "trade": {
-        "owner": "Candelino Roberto",
-        "ticker": "SMG",
-        "code": "A",
-        "shares": 77,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002016813-26-000025:form4-12082026_041204.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Ohlgart Christiane  (CIK 0002016813)",
-        "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
-      ],
-      "trade": {
-        "owner": "Ohlgart Christiane",
-        "ticker": "FTNT",
+        "owner": "Trout Harry R. III",
+        "ticker": "ENTA",
         "code": "S",
-        "shares": 43,
-        "price": 180,
+        "shares": 537,
+        "price": 10.08,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001985704-26-000015:wk-form4_1796747117.xml",
+      "id": "0002064832-26-000369:form4.xml",
       "filed": "2026-12-04",
       "names": [
-        "Kingdon Mark D  (CIK 0001985704)",
-        "SCOTTS MIRACLE-GRO CO  (SMG)  (CIK 0000825542)"
+        "Rottinghaus Scott T.  (CIK 0001942407)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
       ],
       "trade": {
-        "owner": "Kingdon Mark D",
-        "ticker": "SMG",
-        "code": "A",
-        "shares": 118,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001984784-26-000039:wk-form4_1796753620.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Gupta Vikram  (CIK 0001984784)",
-        "SYNAPTICS Inc  (SYNA)  (CIK 0000817720)"
-      ],
-      "trade": {
-        "owner": "Gupta Vikram",
-        "ticker": "SYNA",
+        "owner": "Rottinghaus Scott T.",
+        "ticker": "ENTA",
         "code": "S",
-        "shares": 2550,
-        "price": 115.26,
+        "shares": 791,
+        "price": 10.08,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001976408-26-001035:primary_doc.xml",
-      "filed": "2026-12-07",
+      "id": "0002064832-26-000367:form4.xml",
+      "filed": "2026-12-04",
       "names": [
-        "Offer Or  (CIK 0001910424)",
-        "SIMILARWEB LTD.  (SMWB)  (CIK 0001842731)"
+        "Or Yat Sun  (CIK 0001571212)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
       ],
       "trade": {
-        "owner": "Offer Or",
-        "ticker": "SMWB",
-        "code": "M",
-        "shares": 65000,
-        "price": 2.71,
-        "acquired": true,
+        "owner": "Or Yat Sun",
+        "ticker": "ENTA",
+        "code": "S",
+        "shares": 2368,
+        "price": 10.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000365:form4.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Luu Brendan  (CIK 0001842369)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
+      ],
+      "trade": {
+        "owner": "Luu Brendan",
+        "ticker": "ENTA",
+        "code": "S",
+        "shares": 2086,
+        "price": 10.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000363:form4.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Kieffer Tara Lynn  (CIK 0001834835)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
+      ],
+      "trade": {
+        "owner": "Kieffer Tara Lynn",
+        "ticker": "ENTA",
+        "code": "S",
+        "shares": 2086,
+        "price": 10.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000361:form4.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Luly Jay R.  (CIK 0001571211)",
+        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
+      ],
+      "trade": {
+        "owner": "Luly Jay R.",
+        "ticker": "ENTA",
+        "code": "S",
+        "shares": 4699,
+        "price": 10.08,
+        "acquired": false,
         "form": "4"
       }
     }
