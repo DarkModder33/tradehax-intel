@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T21:48:06.157Z",
+    "asOf": "2026-12-08T22:17:57.312Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -298,6 +298,23 @@
       }
     },
     {
+      "id": "0002074423-26-000006:primarydocument.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Colpoys Michael D  (CIK 0002074423)",
+        "NATIONAL FUEL GAS CO  (NFG)  (CIK 0000070145)"
+      ],
+      "trade": {
+        "owner": "Colpoys Michael D",
+        "ticker": "NFG",
+        "code": "M",
+        "shares": 1384,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002072270-26-000016:wk-form4_1796749500.xml",
       "filed": "2026-12-04",
       "names": [
@@ -310,6 +327,23 @@
         "code": "A",
         "shares": 1,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002068884-26-000009:wk-form4_1796766537.xml",
+      "filed": "2026-12-05",
+      "names": [
+        "McMahon Stephen A  (CIK 0002068884)",
+        "Dynatrace, Inc.  (DT)  (CIK 0001773383)"
+      ],
+      "trade": {
+        "owner": "McMahon Stephen A",
+        "ticker": "DT",
+        "code": "M",
+        "shares": 5821,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -394,40 +428,6 @@
         "ticker": "ENTA",
         "code": "S",
         "shares": 2086,
-        "price": 10.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000363:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Kieffer Tara Lynn  (CIK 0001834835)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Kieffer Tara Lynn",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 2086,
-        "price": 10.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000361:form4.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Luly Jay R.  (CIK 0001571211)",
-        "ENANTA PHARMACEUTICALS INC  (ENTA)  (CIK 0001177648)"
-      ],
-      "trade": {
-        "owner": "Luly Jay R.",
-        "ticker": "ENTA",
-        "code": "S",
-        "shares": 4699,
         "price": 10.08,
         "acquired": false,
         "form": "4"
