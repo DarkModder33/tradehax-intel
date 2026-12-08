@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-07T22:47:48.981Z",
+    "asOf": "2026-12-08T01:53:24.405Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002168130-26-000006:wk-form4_1796688686.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Arrasmith Kuhl Sara Brooks  (CIK 0002168130)",
+        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
+      ],
+      "trade": {
+        "owner": "Arrasmith Kuhl Sara Brooks",
+        "ticker": "ACIW",
+        "code": "A",
+        "shares": 21450,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002162891-26-000002:wk-form4_1796672217.xml",
       "filed": "2026-12-03",
@@ -56,6 +73,24 @@
         "shares": 199827,
         "price": 14.2368,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002150162-26-000001:primary_doc.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Balmon Investments Inc.  (CIK 0001880365)",
+        "Estate of Alvin Libin  (CIK 0002150162)",
+        "Riley Exploration Permian, Inc.  (REPX)  (CIK 0001001614)"
+      ],
+      "trade": {
+        "owner": "Estate of Alvin Libin",
+        "ticker": "REPX",
+        "code": "S",
+        "shares": 11003,
+        "price": 39.3153,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -264,6 +299,23 @@
       }
     },
     {
+      "id": "0002080452-26-000015:wk-form4_1796689977.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Leibrock Robert William  (CIK 0002080452)",
+        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
+      ],
+      "trade": {
+        "owner": "Leibrock Robert William",
+        "ticker": "ACIW",
+        "code": "A",
+        "shares": 21450,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002080407-26-000022:wk-form4_1796682721.xml",
       "filed": "2026-12-05",
       "names": [
@@ -378,57 +430,6 @@
         "code": "S",
         "shares": 11967,
         "price": 26.2043,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071271-26-000024:primary_doc.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Oakley Clark  (CIK 0001434114)",
-        "WILSON BANK HOLDING CO  (WBHC)  (CIK 0000885275)"
-      ],
-      "trade": {
-        "owner": "Oakley Clark",
-        "ticker": "NONE",
-        "code": "M",
-        "shares": 417,
-        "price": 40.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002063082-26-000009:wk-form4_1796679139.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Parison Amy  (CIK 0002063082)",
-        "Editas Medicine, Inc.  (EDIT)  (CIK 0001650664)"
-      ],
-      "trade": {
-        "owner": "Parison Amy",
-        "ticker": "EDIT",
-        "code": "S",
-        "shares": 461,
-        "price": 1.9965,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002058905-26-000010:edgardoc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "HAMNER KRISTAN A  (CIK 0002058905)",
-        "Watermark Utilities  (CWT)  (CIK 0001035201)"
-      ],
-      "trade": {
-        "owner": "HAMNER KRISTAN A",
-        "ticker": "CWT",
-        "code": "F",
-        "shares": 42,
-        "price": 50.76,
         "acquired": false,
         "form": "4"
       }
