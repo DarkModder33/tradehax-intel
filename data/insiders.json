@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T17:18:06.721Z",
+    "asOf": "2026-12-08T17:48:06.025Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "P",
         "shares": 300173,
         "price": 14.9087,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117905-26-000059:primary_doc.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "C",
+        "shares": 51282,
+        "price": 71.0847,
         "acquired": true,
         "form": "4"
       }
@@ -412,23 +429,6 @@
         "code": "G",
         "shares": 98466,
         "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-077824:wk-form4_1796737476.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "FOGARTY PATRICK W  (CIK 0001206682)",
-        "PARK OHIO HOLDINGS CORP  (PKOH)  (CIK 0000076282)"
-      ],
-      "trade": {
-        "owner": "FOGARTY PATRICK W",
-        "ticker": "PKOH",
-        "code": "S",
-        "shares": 1803,
-        "price": 45,
         "acquired": false,
         "form": "4"
       }
