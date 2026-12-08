@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T19:47:57.391Z",
+    "asOf": "2026-12-08T20:18:34.143Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -315,6 +315,23 @@
       }
     },
     {
+      "id": "0001757747-26-000007:wk-form4_1796760952.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "PICKLE DEBBIE L.  (CIK 0001757747)",
+        "WILLIAMS COMPANIES, INC.  (WMB)  (CIK 0000107263)"
+      ],
+      "trade": {
+        "owner": "PICKLE DEBBIE L.",
+        "ticker": "WMB",
+        "code": "S",
+        "shares": 29650,
+        "price": 72.43,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001753926-26-002351:form4.xml",
       "filed": "2026-12-04",
       "names": [
@@ -413,23 +430,6 @@
         "shares": 17032,
         "price": 60.21,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-077895:wk-form4_1796757436.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Redfearn Brett Wilson  (CIK 0002140438)",
-        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
-      ],
-      "trade": {
-        "owner": "Redfearn Brett Wilson",
-        "ticker": "SECZ",
-        "code": "M",
-        "shares": 73700,
-        "price": 0.38,
-        "acquired": true,
         "form": "4"
       }
     }
