@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T13:17:55.864Z",
+    "asOf": "2026-12-08T13:47:55.928Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -56,6 +56,23 @@
         "shares": 9151,
         "price": 1.27,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-077824:wk-form4_1796737476.xml",
+      "filed": "2026-12-04",
+      "names": [
+        "FOGARTY PATRICK W  (CIK 0001206682)",
+        "PARK OHIO HOLDINGS CORP  (PKOH)  (CIK 0000076282)"
+      ],
+      "trade": {
+        "owner": "FOGARTY PATRICK W",
+        "ticker": "PKOH",
+        "code": "S",
+        "shares": 1803,
+        "price": 45,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -413,23 +430,6 @@
         "code": "P",
         "shares": 1980,
         "price": 23.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002138489-26-000004:form4-12072026_091202.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Edelberg Jay  (CIK 0002138489)",
-        "Altimmune, Inc.  (ALT)  (CIK 0001326190)"
-      ],
-      "trade": {
-        "owner": "Edelberg Jay",
-        "ticker": "ALT",
-        "code": "A",
-        "shares": 160000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
