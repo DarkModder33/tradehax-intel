@@ -1,3016 +1,15 @@
 {
   "meta": {
-    "asOf": "2026-12-08T12:18:25.402Z",
+    "asOf": "2026-12-08T12:48:36.896Z",
     "source": "Cboe delayed, Alpaca indicative open interest",
-    "rows": 500,
+    "rows": 0,
     "delay": "daily",
     "stale": false,
     "unavailable": false,
     "coverage": 1
   },
-  "rows": [
-    {
-      "symbol": "SPY261231C00775000",
-      "previous": 243648,
-      "current": 143676,
-      "change": -99972
-    },
-    {
-      "symbol": "SPY261209P00715000",
-      "previous": 1291,
-      "current": 68861,
-      "change": 67570
-    },
-    {
-      "symbol": "HYG270115P00075000",
-      "previous": 188867,
-      "current": 256223,
-      "change": 67356
-    },
-    {
-      "symbol": "SPY261209P00705000",
-      "previous": 5213,
-      "current": 72334,
-      "change": 67121
-    },
-    {
-      "symbol": "NVDA270219P00120000",
-      "previous": 180771,
-      "current": 116033,
-      "change": -64738
-    },
-    {
-      "symbol": "NVDA270416P00080000",
-      "previous": 115856,
-      "current": 56872,
-      "change": -58984
-    },
-    {
-      "symbol": "HYG270319P00076000",
-      "previous": 21318,
-      "current": 76518,
-      "change": 55200
-    },
-    {
-      "symbol": "NVDA270219C00185000",
-      "previous": 111998,
-      "current": 165966,
-      "change": 53968
-    },
-    {
-      "symbol": "NVDA270219C00145000",
-      "previous": 18345,
-      "current": 70247,
-      "change": 51902
-    },
-    {
-      "symbol": "NVDA270219C00155000",
-      "previous": 60861,
-      "current": 10064,
-      "change": -50797
-    },
-    {
-      "symbol": "MSFT270115C00495000",
-      "previous": 2810,
-      "current": 53013,
-      "change": 50203
-    },
-    {
-      "symbol": "NVDA270219C00200000",
-      "previous": 129170,
-      "current": 82495,
-      "change": -46675
-    },
-    {
-      "symbol": "NVDA270319C00145000",
-      "previous": 6418,
-      "current": 49481,
-      "change": 43063
-    },
-    {
-      "symbol": "NVDA270319C00155000",
-      "previous": 53319,
-      "current": 12950,
-      "change": -40369
-    },
-    {
-      "symbol": "IWM261231P00242000",
-      "previous": 63210,
-      "current": 26491,
-      "change": -36719
-    },
-    {
-      "symbol": "IWM261231P00250000",
-      "previous": 67185,
-      "current": 31231,
-      "change": -35954
-    },
-    {
-      "symbol": "TLT270521C00085000",
-      "previous": 160811,
-      "current": 195471,
-      "change": 34660
-    },
-    {
-      "symbol": "AMD270416P00170000",
-      "previous": 112533,
-      "current": 80068,
-      "change": -32465
-    },
-    {
-      "symbol": "HYG261211P00076000",
-      "previous": 61147,
-      "current": 92862,
-      "change": 31715
-    },
-    {
-      "symbol": "NVDA261218C00170000",
-      "previous": 107206,
-      "current": 76981,
-      "change": -30225
-    },
-    {
-      "symbol": "SMH261209P00300000",
-      "previous": 34,
-      "current": 30098,
-      "change": 30064
-    },
-    {
-      "symbol": "NVDA270115P00080000",
-      "previous": 96492,
-      "current": 67291,
-      "change": -29201
-    },
-    {
-      "symbol": "SPY261211P00660000",
-      "previous": 50050,
-      "current": 21953,
-      "change": -28097
-    },
-    {
-      "symbol": "SPY270108C00750000",
-      "previous": 1795,
-      "current": 29681,
-      "change": 27886
-    },
-    {
-      "symbol": "SPY270108C00765000",
-      "previous": 916,
-      "current": 28667,
-      "change": 27751
-    },
-    {
-      "symbol": "TLT270115P00079000",
-      "previous": 143997,
-      "current": 169006,
-      "change": 25009
-    },
-    {
-      "symbol": "IWM261218P00261000",
-      "previous": 21619,
-      "current": 46530,
-      "change": 24911
-    },
-    {
-      "symbol": "QQQ261218P00710000",
-      "previous": 28898,
-      "current": 4583,
-      "change": -24315
-    },
-    {
-      "symbol": "ORCL270319P00070000",
-      "previous": 1843,
-      "current": 25673,
-      "change": 23830
-    },
-    {
-      "symbol": "SMH261209P00317500",
-      "previous": 12,
-      "current": 22814,
-      "change": 22802
-    },
-    {
-      "symbol": "HYG270416P00070000",
-      "previous": 18088,
-      "current": 40806,
-      "change": 22718
-    },
-    {
-      "symbol": "QQQ261211P00555000",
-      "previous": 8556,
-      "current": 30861,
-      "change": 22305
-    },
-    {
-      "symbol": "AMD270219P00260000",
-      "previous": 75481,
-      "current": 54142,
-      "change": -21339
-    },
-    {
-      "symbol": "SPY261211P00685000",
-      "previous": 46469,
-      "current": 25409,
-      "change": -21060
-    },
-    {
-      "symbol": "IWM261210P00269000",
-      "previous": 370,
-      "current": 20149,
-      "change": 19779
-    },
-    {
-      "symbol": "TLT270617C00087000",
-      "previous": 428,
-      "current": 20091,
-      "change": 19663
-    },
-    {
-      "symbol": "TLT270617P00076000",
-      "previous": 1101,
-      "current": 20744,
-      "change": 19643
-    },
-    {
-      "symbol": "NVDA270115P00120000",
-      "previous": 82917,
-      "current": 64105,
-      "change": -18812
-    },
-    {
-      "symbol": "HYG270319P00069000",
-      "previous": 102,
-      "current": 18586,
-      "change": 18484
-    },
-    {
-      "symbol": "TSLA261214C00390000",
-      "previous": 51,
-      "current": 18286,
-      "change": 18235
-    },
-    {
-      "symbol": "QQQ261218P00600000",
-      "previous": 82048,
-      "current": 64552,
-      "change": -17496
-    },
-    {
-      "symbol": "SPY261210P00715000",
-      "previous": 36025,
-      "current": 19131,
-      "change": -16894
-    },
-    {
-      "symbol": "HYG270219P00076000",
-      "previous": 192362,
-      "current": 175882,
-      "change": -16480
-    },
-    {
-      "symbol": "HYG270319P00075000",
-      "previous": 57913,
-      "current": 73576,
-      "change": 15663
-    },
-    {
-      "symbol": "QQQ261218P00540000",
-      "previous": 59730,
-      "current": 44247,
-      "change": -15483
-    },
-    {
-      "symbol": "NVDA261209C00225000",
-      "previous": 153,
-      "current": 15636,
-      "change": 15483
-    },
-    {
-      "symbol": "TLT270319P00079000",
-      "previous": 6572,
-      "current": 21743,
-      "change": 15171
-    },
-    {
-      "symbol": "SPY261210P00730000",
-      "previous": 40439,
-      "current": 25359,
-      "change": -15080
-    },
-    {
-      "symbol": "HYG270319P00070000",
-      "previous": 176591,
-      "current": 191621,
-      "change": 15030
-    },
-    {
-      "symbol": "AAPL270115C00365000",
-      "previous": 24894,
-      "current": 39405,
-      "change": 14511
-    },
-    {
-      "symbol": "IWM261211P00259000",
-      "previous": 1631,
-      "current": 15877,
-      "change": 14246
-    },
-    {
-      "symbol": "NVDA261218P00210000",
-      "previous": 23864,
-      "current": 9716,
-      "change": -14148
-    },
-    {
-      "symbol": "QQQ261218P00635000",
-      "previous": 72285,
-      "current": 86285,
-      "change": 14000
-    },
-    {
-      "symbol": "IWM261210P00268000",
-      "previous": 16145,
-      "current": 2558,
-      "change": -13587
-    },
-    {
-      "symbol": "MSTR270122C00145000",
-      "previous": 61,
-      "current": 13251,
-      "change": 13190
-    },
-    {
-      "symbol": "SPY261211P00715000",
-      "previous": 9653,
-      "current": 22828,
-      "change": 13175
-    },
-    {
-      "symbol": "NVDA270115P00090000",
-      "previous": 28554,
-      "current": 41294,
-      "change": 12740
-    },
-    {
-      "symbol": "HYG261224P00076000",
-      "previous": 153,
-      "current": 12666,
-      "change": 12513
-    },
-    {
-      "symbol": "SPY261208P00702000",
-      "previous": 601,
-      "current": 12753,
-      "change": 12152
-    },
-    {
-      "symbol": "SPY261214P00680000",
-      "previous": 445,
-      "current": 12488,
-      "change": 12043
-    },
-    {
-      "symbol": "TLT261211C00081000",
-      "previous": 21808,
-      "current": 33817,
-      "change": 12009
-    },
-    {
-      "symbol": "IWM261218P00262000",
-      "previous": 39356,
-      "current": 51240,
-      "change": 11884
-    },
-    {
-      "symbol": "SPY261211P00700000",
-      "previous": 14283,
-      "current": 26132,
-      "change": 11849
-    },
-    {
-      "symbol": "MSFT270115C00540000",
-      "previous": 21751,
-      "current": 33542,
-      "change": 11791
-    },
-    {
-      "symbol": "SPY261209P00702000",
-      "previous": 139,
-      "current": 11819,
-      "change": 11680
-    },
-    {
-      "symbol": "NVDA261211C00140000",
-      "previous": 20124,
-      "current": 31679,
-      "change": 11555
-    },
-    {
-      "symbol": "SPY261218P00695000",
-      "previous": 44183,
-      "current": 32936,
-      "change": -11247
-    },
-    {
-      "symbol": "SPY261218P00692000",
-      "previous": 0,
-      "current": 11178,
-      "change": 11178
-    },
-    {
-      "symbol": "IWM270115P00255000",
-      "previous": 70378,
-      "current": 81419,
-      "change": 11041
-    },
-    {
-      "symbol": "NVDA261209C00140000",
-      "previous": 3388,
-      "current": 14154,
-      "change": 10766
-    },
-    {
-      "symbol": "TSLA270115C00400000",
-      "previous": 33242,
-      "current": 22870,
-      "change": -10372
-    },
-    {
-      "symbol": "NVDA270617C00480000",
-      "previous": 51049,
-      "current": 61291,
-      "change": 10242
-    },
-    {
-      "symbol": "HYG261218P00075000",
-      "previous": 660015,
-      "current": 649857,
-      "change": -10158
-    },
-    {
-      "symbol": "SPY261208C00733000",
-      "previous": 1373,
-      "current": 11450,
-      "change": 10077
-    },
-    {
-      "symbol": "XLF261224P00056000",
-      "previous": 268,
-      "current": 10265,
-      "change": 9997
-    },
-    {
-      "symbol": "XLF261224C00057000",
-      "previous": 1424,
-      "current": 11420,
-      "change": 9996
-    },
-    {
-      "symbol": "HYG270115C00077000",
-      "previous": 155538,
-      "current": 165249,
-      "change": 9711
-    },
-    {
-      "symbol": "HYG270115P00076000",
-      "previous": 385461,
-      "current": 394899,
-      "change": 9438
-    },
-    {
-      "symbol": "NVDA270219C00250000",
-      "previous": 31100,
-      "current": 21673,
-      "change": -9427
-    },
-    {
-      "symbol": "ORCL261218P00090000",
-      "previous": 37064,
-      "current": 27759,
-      "change": -9305
-    },
-    {
-      "symbol": "IWM261210P00263000",
-      "previous": 11623,
-      "current": 2345,
-      "change": -9278
-    },
-    {
-      "symbol": "QQQ261209P00645000",
-      "previous": 1986,
-      "current": 11251,
-      "change": 9265
-    },
-    {
-      "symbol": "NVDA261218P00085000",
-      "previous": 24262,
-      "current": 15008,
-      "change": -9254
-    },
-    {
-      "symbol": "NVDA270219C00150000",
-      "previous": 63029,
-      "current": 72263,
-      "change": 9234
-    },
-    {
-      "symbol": "NVDA261218C00150000",
-      "previous": 33234,
-      "current": 42424,
-      "change": 9190
-    },
-    {
-      "symbol": "NVDA261209C00130000",
-      "previous": 162,
-      "current": 9246,
-      "change": 9084
-    },
-    {
-      "symbol": "XLF270115P00051000",
-      "previous": 99943,
-      "current": 90866,
-      "change": -9077
-    },
-    {
-      "symbol": "IWM261218P00263000",
-      "previous": 53227,
-      "current": 44169,
-      "change": -9058
-    },
-    {
-      "symbol": "HYG261218P00070000",
-      "previous": 193960,
-      "current": 184903,
-      "change": -9057
-    },
-    {
-      "symbol": "IWM261210P00266000",
-      "previous": 11648,
-      "current": 20662,
-      "change": 9014
-    },
-    {
-      "symbol": "XLE270917P00052000",
-      "previous": 307,
-      "current": 9307,
-      "change": 9000
-    },
-    {
-      "symbol": "NVDA261211C00135000",
-      "previous": 1606,
-      "current": 10544,
-      "change": 8938
-    },
-    {
-      "symbol": "TLT261218C00082000",
-      "previous": 135765,
-      "current": 144552,
-      "change": 8787
-    },
-    {
-      "symbol": "NVDA270416P00090000",
-      "previous": 76244,
-      "current": 67539,
-      "change": -8705
-    },
-    {
-      "symbol": "NVDA261211C00150000",
-      "previous": 22723,
-      "current": 31415,
-      "change": 8692
-    },
-    {
-      "symbol": "QQQ261208P00623000",
-      "previous": 174,
-      "current": 8772,
-      "change": 8598
-    },
-    {
-      "symbol": "QQQ261218P00660000",
-      "previous": 58559,
-      "current": 49963,
-      "change": -8596
-    },
-    {
-      "symbol": "IWM261221P00250000",
-      "previous": 0,
-      "current": 8433,
-      "change": 8433
-    },
-    {
-      "symbol": "NVDA270319P00120000",
-      "previous": 16358,
-      "current": 24780,
-      "change": 8422
-    },
-    {
-      "symbol": "QQQ261208P00540000",
-      "previous": 175,
-      "current": 8431,
-      "change": 8256
-    },
-    {
-      "symbol": "NVDA270319P00130000",
-      "previous": 23417,
-      "current": 31633,
-      "change": 8216
-    },
-    {
-      "symbol": "NVDA261209C00150000",
-      "previous": 5175,
-      "current": 13382,
-      "change": 8207
-    },
-    {
-      "symbol": "NVDA261209P00120000",
-      "previous": 4013,
-      "current": 12106,
-      "change": 8093
-    },
-    {
-      "symbol": "NVDA270617P00050000",
-      "previous": 6275,
-      "current": 14142,
-      "change": 7867
-    },
-    {
-      "symbol": "SPY261208P00720000",
-      "previous": 2318,
-      "current": 10154,
-      "change": 7836
-    },
-    {
-      "symbol": "QQQ261210C00650000",
-      "previous": 194,
-      "current": 7954,
-      "change": 7760
-    },
-    {
-      "symbol": "PLTR261211C00197500",
-      "previous": 282,
-      "current": 7883,
-      "change": 7601
-    },
-    {
-      "symbol": "HYG261218P00076000",
-      "previous": 255026,
-      "current": 247427,
-      "change": -7599
-    },
-    {
-      "symbol": "SPY261208C00732000",
-      "previous": 987,
-      "current": 8503,
-      "change": 7516
-    },
-    {
-      "symbol": "NVDA261211C00130000",
-      "previous": 1807,
-      "current": 9263,
-      "change": 7456
-    },
-    {
-      "symbol": "NVDA261211C00145000",
-      "previous": 6276,
-      "current": 13657,
-      "change": 7381
-    },
-    {
-      "symbol": "NVDA270115P00220000",
-      "previous": 23959,
-      "current": 16653,
-      "change": -7306
-    },
-    {
-      "symbol": "SPY261211P00725000",
-      "previous": 27371,
-      "current": 20191,
-      "change": -7180
-    },
-    {
-      "symbol": "NVDA270319C00130000",
-      "previous": 5017,
-      "current": 12145,
-      "change": 7128
-    },
-    {
-      "symbol": "TSLA261209P00367500",
-      "previous": 685,
-      "current": 7807,
-      "change": 7122
-    },
-    {
-      "symbol": "QQQ261231P00605000",
-      "previous": 7294,
-      "current": 14408,
-      "change": 7114
-    },
-    {
-      "symbol": "IWM270416P00220000",
-      "previous": 1986,
-      "current": 9077,
-      "change": 7091
-    },
-    {
-      "symbol": "SPY261216P00680000",
-      "previous": 155,
-      "current": 7210,
-      "change": 7055
-    },
-    {
-      "symbol": "XLE261218C00065000",
-      "previous": 56697,
-      "current": 49670,
-      "change": -7027
-    },
-    {
-      "symbol": "HYG270115P00074000",
-      "previous": 128830,
-      "current": 121863,
-      "change": -6967
-    },
-    {
-      "symbol": "SPY270115P00690000",
-      "previous": 28193,
-      "current": 35150,
-      "change": 6957
-    },
-    {
-      "symbol": "AMZN270115C00300000",
-      "previous": 77585,
-      "current": 84541,
-      "change": 6956
-    },
-    {
-      "symbol": "WMT270108P00117000",
-      "previous": 0,
-      "current": 6901,
-      "change": 6901
-    },
-    {
-      "symbol": "NVDA270319P00105000",
-      "previous": 27181,
-      "current": 34064,
-      "change": 6883
-    },
-    {
-      "symbol": "SPY261218P00720000",
-      "previous": 45081,
-      "current": 38202,
-      "change": -6879
-    },
-    {
-      "symbol": "IWM261218P00268000",
-      "previous": 34049,
-      "current": 27202,
-      "change": -6847
-    },
-    {
-      "symbol": "GLD270319C00425000",
-      "previous": 2863,
-      "current": 9599,
-      "change": 6736
-    },
-    {
-      "symbol": "AMD270115P00250000",
-      "previous": 8559,
-      "current": 15278,
-      "change": 6719
-    },
-    {
-      "symbol": "NVDA270115P00125000",
-      "previous": 41053,
-      "current": 47728,
-      "change": 6675
-    },
-    {
-      "symbol": "COIN261218C00140000",
-      "previous": 12285,
-      "current": 5614,
-      "change": -6671
-    },
-    {
-      "symbol": "NVDA270115C00155000",
-      "previous": 36264,
-      "current": 42870,
-      "change": 6606
-    },
-    {
-      "symbol": "IWM270416P00245000",
-      "previous": 2787,
-      "current": 9343,
-      "change": 6556
-    },
-    {
-      "symbol": "NVDA261209C00135000",
-      "previous": 225,
-      "current": 6777,
-      "change": 6552
-    },
-    {
-      "symbol": "SPY261208P00708000",
-      "previous": 769,
-      "current": 7251,
-      "change": 6482
-    },
-    {
-      "symbol": "QQQ261208C00651000",
-      "previous": 270,
-      "current": 6722,
-      "change": 6452
-    },
-    {
-      "symbol": "AMD270115P00260000",
-      "previous": 4334,
-      "current": 10691,
-      "change": 6357
-    },
-    {
-      "symbol": "SPY261211C00750000",
-      "previous": 7424,
-      "current": 13780,
-      "change": 6356
-    },
-    {
-      "symbol": "BA270115P00145000",
-      "previous": 2326,
-      "current": 8626,
-      "change": 6300
-    },
-    {
-      "symbol": "TSLA261224P00390000",
-      "previous": 8671,
-      "current": 2381,
-      "change": -6290
-    },
-    {
-      "symbol": "NVDA261211P00100000",
-      "previous": 13537,
-      "current": 19672,
-      "change": 6135
-    },
-    {
-      "symbol": "NVDA270122C00135000",
-      "previous": 217,
-      "current": 6332,
-      "change": 6115
-    },
-    {
-      "symbol": "TSLA270115P00320000",
-      "previous": 10390,
-      "current": 16459,
-      "change": 6069
-    },
-    {
-      "symbol": "SPY261208C00730000",
-      "previous": 1873,
-      "current": 7886,
-      "change": 6013
-    },
-    {
-      "symbol": "XLF290119P00050000",
-      "previous": 62,
-      "current": 6065,
-      "change": 6003
-    },
-    {
-      "symbol": "XLF280121C00065000",
-      "previous": 4697,
-      "current": 10697,
-      "change": 6000
-    },
-    {
-      "symbol": "HYG261224P00075500",
-      "previous": 414,
-      "current": 6370,
-      "change": 5956
-    },
-    {
-      "symbol": "NVDA261209C00165000",
-      "previous": 3671,
-      "current": 9604,
-      "change": 5933
-    },
-    {
-      "symbol": "PLTR261218C00165000",
-      "previous": 13798,
-      "current": 8007,
-      "change": -5791
-    },
-    {
-      "symbol": "META270219C00710000",
-      "previous": 1397,
-      "current": 7160,
-      "change": 5763
-    },
-    {
-      "symbol": "NVDA261209P00115000",
-      "previous": 1022,
-      "current": 6713,
-      "change": 5691
-    },
-    {
-      "symbol": "AAPL261211C00362500",
-      "previous": 1480,
-      "current": 7167,
-      "change": 5687
-    },
-    {
-      "symbol": "NVDA261211C00155000",
-      "previous": 11022,
-      "current": 16704,
-      "change": 5682
-    },
-    {
-      "symbol": "SPY261211P00755000",
-      "previous": 9131,
-      "current": 3475,
-      "change": -5656
-    },
-    {
-      "symbol": "QQQ261209C00658000",
-      "previous": 222,
-      "current": 5846,
-      "change": 5624
-    },
-    {
-      "symbol": "QQQ261218P00630000",
-      "previous": 52222,
-      "current": 57839,
-      "change": 5617
-    },
-    {
-      "symbol": "GOOGL270115C00320000",
-      "previous": 20058,
-      "current": 25673,
-      "change": 5615
-    },
-    {
-      "symbol": "QQQ261208C00672000",
-      "previous": 1684,
-      "current": 7293,
-      "change": 5609
-    },
-    {
-      "symbol": "NVDA270115C00130000",
-      "previous": 16739,
-      "current": 22277,
-      "change": 5538
-    },
-    {
-      "symbol": "PLTR261211C00185000",
-      "previous": 9728,
-      "current": 15173,
-      "change": 5445
-    },
-    {
-      "symbol": "SPY261208P00718000",
-      "previous": 388,
-      "current": 5832,
-      "change": 5444
-    },
-    {
-      "symbol": "NFLX261211C00065000",
-      "previous": 3565,
-      "current": 8995,
-      "change": 5430
-    },
-    {
-      "symbol": "SPY261218C00742000",
-      "previous": 8383,
-      "current": 13808,
-      "change": 5425
-    },
-    {
-      "symbol": "NVDA270319C00175000",
-      "previous": 22347,
-      "current": 27770,
-      "change": 5423
-    },
-    {
-      "symbol": "NVDA270115C00310000",
-      "previous": 27078,
-      "current": 21662,
-      "change": -5416
-    },
-    {
-      "symbol": "SPY261217P00718000",
-      "previous": 10,
-      "current": 5388,
-      "change": 5378
-    },
-    {
-      "symbol": "SPY261231P00680000",
-      "previous": 12495,
-      "current": 17862,
-      "change": 5367
-    },
-    {
-      "symbol": "META261211C00700000",
-      "previous": 2282,
-      "current": 7638,
-      "change": 5356
-    },
-    {
-      "symbol": "GLD270115C00370000",
-      "previous": 7295,
-      "current": 12648,
-      "change": 5353
-    },
-    {
-      "symbol": "TLT261211C00080500",
-      "previous": 12347,
-      "current": 7005,
-      "change": -5342
-    },
-    {
-      "symbol": "SPY261208C00725000",
-      "previous": 769,
-      "current": 6105,
-      "change": 5336
-    },
-    {
-      "symbol": "GOOGL270617P00130000",
-      "previous": 356,
-      "current": 5691,
-      "change": 5335
-    },
-    {
-      "symbol": "IWM261218P00257000",
-      "previous": 49263,
-      "current": 43955,
-      "change": -5308
-    },
-    {
-      "symbol": "MSFT270219P00415000",
-      "previous": 3117,
-      "current": 8392,
-      "change": 5275
-    },
-    {
-      "symbol": "NVDA290119C00480000",
-      "previous": 11241,
-      "current": 16405,
-      "change": 5164
-    },
-    {
-      "symbol": "AAPL270115C00355000",
-      "previous": 32042,
-      "current": 37166,
-      "change": 5124
-    },
-    {
-      "symbol": "NVDA261218P00200000",
-      "previous": 71770,
-      "current": 66652,
-      "change": -5118
-    },
-    {
-      "symbol": "MSFT261224C00520000",
-      "previous": 353,
-      "current": 5465,
-      "change": 5112
-    },
-    {
-      "symbol": "HYG270319P00072000",
-      "previous": 26189,
-      "current": 31277,
-      "change": 5088
-    },
-    {
-      "symbol": "HYG261218C00077000",
-      "previous": 106690,
-      "current": 111772,
-      "change": 5082
-    },
-    {
-      "symbol": "SPY261208P00700000",
-      "previous": 7185,
-      "current": 12258,
-      "change": 5073
-    },
-    {
-      "symbol": "SPY261208P00710000",
-      "previous": 13168,
-      "current": 8098,
-      "change": -5070
-    },
-    {
-      "symbol": "QQQ261209C00664000",
-      "previous": 249,
-      "current": 5311,
-      "change": 5062
-    },
-    {
-      "symbol": "QQQ261218P00580000",
-      "previous": 83151,
-      "current": 78102,
-      "change": -5049
-    },
-    {
-      "symbol": "SPY270115P00760000",
-      "previous": 15711,
-      "current": 10698,
-      "change": -5013
-    },
-    {
-      "symbol": "XLE270219P00063000",
-      "previous": 5252,
-      "current": 10252,
-      "change": 5000
-    },
-    {
-      "symbol": "IWM261218P00266000",
-      "previous": 17899,
-      "current": 22896,
-      "change": 4997
-    },
-    {
-      "symbol": "NVDA270122C00170000",
-      "previous": 925,
-      "current": 5912,
-      "change": 4987
-    },
-    {
-      "symbol": "TLT261218C00083500",
-      "previous": 8866,
-      "current": 13848,
-      "change": 4982
-    },
-    {
-      "symbol": "MSFT270108C00540000",
-      "previous": 125,
-      "current": 5107,
-      "change": 4982
-    },
-    {
-      "symbol": "NFLX271217C00070000",
-      "previous": 16887,
-      "current": 21867,
-      "change": 4980
-    },
-    {
-      "symbol": "IWM270115P00260000",
-      "previous": 71821,
-      "current": 66874,
-      "change": -4947
-    },
-    {
-      "symbol": "TLT270115C00085000",
-      "previous": 129162,
-      "current": 134109,
-      "change": 4947
-    },
-    {
-      "symbol": "SPY270115P00710000",
-      "previous": 29103,
-      "current": 24170,
-      "change": -4933
-    },
-    {
-      "symbol": "MSFT270108C00545000",
-      "previous": 215,
-      "current": 5143,
-      "change": 4928
-    },
-    {
-      "symbol": "IWM261218P00245000",
-      "previous": 51745,
-      "current": 46821,
-      "change": -4924
-    },
-    {
-      "symbol": "TSLA261209C00400000",
-      "previous": 296,
-      "current": 5214,
-      "change": 4918
-    },
-    {
-      "symbol": "IWM261208P00269000",
-      "previous": 332,
-      "current": 5249,
-      "change": 4917
-    },
-    {
-      "symbol": "ORCL261218C00105000",
-      "previous": 2371,
-      "current": 7285,
-      "change": 4914
-    },
-    {
-      "symbol": "SPY261209P00685000",
-      "previous": 44980,
-      "current": 49882,
-      "change": 4902
-    },
-    {
-      "symbol": "NVDA261221C00160000",
-      "previous": 0,
-      "current": 4857,
-      "change": 4857
-    },
-    {
-      "symbol": "QQQ261209C00660000",
-      "previous": 1121,
-      "current": 5968,
-      "change": 4847
-    },
-    {
-      "symbol": "NVDA261209P00110000",
-      "previous": 2004,
-      "current": 6841,
-      "change": 4837
-    },
-    {
-      "symbol": "SPY261208C00721000",
-      "previous": 37,
-      "current": 4872,
-      "change": 4835
-    },
-    {
-      "symbol": "QQQ270319P00585000",
-      "previous": 6861,
-      "current": 11696,
-      "change": 4835
-    },
-    {
-      "symbol": "SPY261231P00688000",
-      "previous": 1010,
-      "current": 5793,
-      "change": 4783
-    },
-    {
-      "symbol": "SPY261209C00733000",
-      "previous": 710,
-      "current": 5486,
-      "change": 4776
-    },
-    {
-      "symbol": "SPY261218C00735000",
-      "previous": 16160,
-      "current": 20923,
-      "change": 4763
-    },
-    {
-      "symbol": "BAC270115P00055000",
-      "previous": 27293,
-      "current": 22533,
-      "change": -4760
-    },
-    {
-      "symbol": "QQQ261211P00605000",
-      "previous": 2182,
-      "current": 6914,
-      "change": 4732
-    },
-    {
-      "symbol": "XLF261218P00054000",
-      "previous": 132795,
-      "current": 137512,
-      "change": 4717
-    },
-    {
-      "symbol": "NVDA261211P00120000",
-      "previous": 9267,
-      "current": 13984,
-      "change": 4717
-    },
-    {
-      "symbol": "NVDA261218C00130000",
-      "previous": 25073,
-      "current": 29777,
-      "change": 4704
-    },
-    {
-      "symbol": "QQQ261218P00640000",
-      "previous": 51370,
-      "current": 46669,
-      "change": -4701
-    },
-    {
-      "symbol": "NVDA261209C00145000",
-      "previous": 6537,
-      "current": 11225,
-      "change": 4688
-    },
-    {
-      "symbol": "SPY261209C00728000",
-      "previous": 306,
-      "current": 4973,
-      "change": 4667
-    },
-    {
-      "symbol": "QQQ261208C00670000",
-      "previous": 1632,
-      "current": 6282,
-      "change": 4650
-    },
-    {
-      "symbol": "TSLA261211C00375000",
-      "previous": 275,
-      "current": 4922,
-      "change": 4647
-    },
-    {
-      "symbol": "NVDA270115P00100000",
-      "previous": 229339,
-      "current": 224720,
-      "change": -4619
-    },
-    {
-      "symbol": "SMH270219C00500000",
-      "previous": 7431,
-      "current": 12036,
-      "change": 4605
-    },
-    {
-      "symbol": "QQQ261218C00670000",
-      "previous": 33833,
-      "current": 38428,
-      "change": 4595
-    },
-    {
-      "symbol": "SPY261231P00701000",
-      "previous": 688,
-      "current": 5256,
-      "change": 4568
-    },
-    {
-      "symbol": "SPY261208C00723000",
-      "previous": 55,
-      "current": 4591,
-      "change": 4536
-    },
-    {
-      "symbol": "IWM270115C00275000",
-      "previous": 17184,
-      "current": 21720,
-      "change": 4536
-    },
-    {
-      "symbol": "HYG270416P00075000",
-      "previous": 32978,
-      "current": 37468,
-      "change": 4490
-    },
-    {
-      "symbol": "SPY261208C00734000",
-      "previous": 1225,
-      "current": 5708,
-      "change": 4483
-    },
-    {
-      "symbol": "IWM270219C00275000",
-      "previous": 6377,
-      "current": 10852,
-      "change": 4475
-    },
-    {
-      "symbol": "NVDA261209P00100000",
-      "previous": 1048,
-      "current": 5501,
-      "change": 4453
-    },
-    {
-      "symbol": "SPY261209C00734000",
-      "previous": 1187,
-      "current": 5636,
-      "change": 4449
-    },
-    {
-      "symbol": "META261211C00710000",
-      "previous": 943,
-      "current": 5374,
-      "change": 4431
-    },
-    {
-      "symbol": "AMZN261211C00272500",
-      "previous": 1503,
-      "current": 5926,
-      "change": 4423
-    },
-    {
-      "symbol": "NVDA261218C00165000",
-      "previous": 30622,
-      "current": 35043,
-      "change": 4421
-    },
-    {
-      "symbol": "AAPL261211C00367500",
-      "previous": 1643,
-      "current": 6045,
-      "change": 4402
-    },
-    {
-      "symbol": "NVDA270319C00405000",
-      "previous": 7532,
-      "current": 11930,
-      "change": 4398
-    },
-    {
-      "symbol": "GLD270115C00385000",
-      "previous": 9494,
-      "current": 13886,
-      "change": 4392
-    },
-    {
-      "symbol": "GLD270917C00475000",
-      "previous": 255,
-      "current": 4624,
-      "change": 4369
-    },
-    {
-      "symbol": "BAC261218P00052500",
-      "previous": 11386,
-      "current": 7034,
-      "change": -4352
-    },
-    {
-      "symbol": "GLD270319P00330000",
-      "previous": 18249,
-      "current": 22592,
-      "change": 4343
-    },
-    {
-      "symbol": "SPY261208C00724000",
-      "previous": 128,
-      "current": 4469,
-      "change": 4341
-    },
-    {
-      "symbol": "NVDA261231P00115000",
-      "previous": 5727,
-      "current": 10067,
-      "change": 4340
-    },
-    {
-      "symbol": "TSLA261211C00380000",
-      "previous": 1210,
-      "current": 5511,
-      "change": 4301
-    },
-    {
-      "symbol": "SPY261208C00729000",
-      "previous": 1052,
-      "current": 5351,
-      "change": 4299
-    },
-    {
-      "symbol": "NVDA261218C00140000",
-      "previous": 19158,
-      "current": 23402,
-      "change": 4244
-    },
-    {
-      "symbol": "NVDA261209P00125000",
-      "previous": 2033,
-      "current": 6271,
-      "change": 4238
-    },
-    {
-      "symbol": "GLD270917C00400000",
-      "previous": 8093,
-      "current": 12319,
-      "change": 4226
-    },
-    {
-      "symbol": "NVDA270617C00140000",
-      "previous": 6602,
-      "current": 10822,
-      "change": 4220
-    },
-    {
-      "symbol": "QQQ261218P00620000",
-      "previous": 72457,
-      "current": 68247,
-      "change": -4210
-    },
-    {
-      "symbol": "NVDA270115P00095000",
-      "previous": 20917,
-      "current": 25122,
-      "change": 4205
-    },
-    {
-      "symbol": "NVDA270115C00165000",
-      "previous": 61726,
-      "current": 65902,
-      "change": 4176
-    },
-    {
-      "symbol": "AMD261218C00490000",
-      "previous": 12132,
-      "current": 8000,
-      "change": -4132
-    },
-    {
-      "symbol": "TSLA261209C00367500",
-      "previous": 9,
-      "current": 4125,
-      "change": 4116
-    },
-    {
-      "symbol": "IWM261218P00254000",
-      "previous": 27818,
-      "current": 31929,
-      "change": 4111
-    },
-    {
-      "symbol": "NVDA261209C00142000",
-      "previous": 727,
-      "current": 4815,
-      "change": 4088
-    },
-    {
-      "symbol": "SPY270115P00745000",
-      "previous": 10186,
-      "current": 14268,
-      "change": 4082
-    },
-    {
-      "symbol": "IWM261211C00273000",
-      "previous": 720,
-      "current": 4796,
-      "change": 4076
-    },
-    {
-      "symbol": "PLTR261211C00195000",
-      "previous": 9568,
-      "current": 13628,
-      "change": 4060
-    },
-    {
-      "symbol": "NVDA270917C00150000",
-      "previous": 6019,
-      "current": 10053,
-      "change": 4034
-    },
-    {
-      "symbol": "NVDA270115P00115000",
-      "previous": 22879,
-      "current": 26906,
-      "change": 4027
-    },
-    {
-      "symbol": "NVDA270617P00130000",
-      "previous": 40554,
-      "current": 44573,
-      "change": 4019
-    },
-    {
-      "symbol": "IWM261211C00278000",
-      "previous": 5497,
-      "current": 9502,
-      "change": 4005
-    },
-    {
-      "symbol": "SPY261208C00731000",
-      "previous": 1605,
-      "current": 5604,
-      "change": 3999
-    },
-    {
-      "symbol": "NVDA270416C00150000",
-      "previous": 5558,
-      "current": 9545,
-      "change": 3987
-    },
-    {
-      "symbol": "AAPL261218P00340000",
-      "previous": 24235,
-      "current": 20304,
-      "change": -3931
-    },
-    {
-      "symbol": "NVDA261209P00130000",
-      "previous": 6598,
-      "current": 10528,
-      "change": 3930
-    },
-    {
-      "symbol": "SPY261208C00727000",
-      "previous": 484,
-      "current": 4394,
-      "change": 3910
-    },
-    {
-      "symbol": "NVDA270416P00120000",
-      "previous": 7740,
-      "current": 11642,
-      "change": 3902
-    },
-    {
-      "symbol": "QQQ261208P00645000",
-      "previous": 10396,
-      "current": 6503,
-      "change": -3893
-    },
-    {
-      "symbol": "NVDA261209C00172500",
-      "previous": 1086,
-      "current": 4972,
-      "change": 3886
-    },
-    {
-      "symbol": "NVDA270122C00180000",
-      "previous": 1484,
-      "current": 5357,
-      "change": 3873
-    },
-    {
-      "symbol": "SPY261208P00715000",
-      "previous": 5589,
-      "current": 9443,
-      "change": 3854
-    },
-    {
-      "symbol": "SPY261218C00724000",
-      "previous": 816,
-      "current": 4658,
-      "change": 3842
-    },
-    {
-      "symbol": "SPY261211C00752000",
-      "previous": 7489,
-      "current": 3673,
-      "change": -3816
-    },
-    {
-      "symbol": "MSTR261218P00015000",
-      "previous": 10399,
-      "current": 14215,
-      "change": 3816
-    },
-    {
-      "symbol": "SPY261208C00722000",
-      "previous": 234,
-      "current": 4036,
-      "change": 3802
-    },
-    {
-      "symbol": "SPY261211P00712000",
-      "previous": 8504,
-      "current": 4730,
-      "change": -3774
-    },
-    {
-      "symbol": "IWM261231P00260000",
-      "previous": 4273,
-      "current": 8044,
-      "change": 3771
-    },
-    {
-      "symbol": "NVDA270219P00130000",
-      "previous": 22454,
-      "current": 26188,
-      "change": 3734
-    },
-    {
-      "symbol": "AMZN270319P00225000",
-      "previous": 9359,
-      "current": 13079,
-      "change": 3720
-    },
-    {
-      "symbol": "NVDA261209C00170000",
-      "previous": 6814,
-      "current": 10533,
-      "change": 3719
-    },
-    {
-      "symbol": "NVDA261211P00105000",
-      "previous": 2042,
-      "current": 5743,
-      "change": 3701
-    },
-    {
-      "symbol": "NFLX270115C00075000",
-      "previous": 25103,
-      "current": 21402,
-      "change": -3701
-    },
-    {
-      "symbol": "NVDA270219C00130000",
-      "previous": 4383,
-      "current": 8082,
-      "change": 3699
-    },
-    {
-      "symbol": "QQQ261209C00670000",
-      "previous": 859,
-      "current": 4538,
-      "change": 3679
-    },
-    {
-      "symbol": "NVDA261218P00205000",
-      "previous": 10408,
-      "current": 6732,
-      "change": -3676
-    },
-    {
-      "symbol": "QQQ261208C00645000",
-      "previous": 346,
-      "current": 4014,
-      "change": 3668
-    },
-    {
-      "symbol": "META270416C00900000",
-      "previous": 196,
-      "current": 3860,
-      "change": 3664
-    },
-    {
-      "symbol": "SPY261209P00717000",
-      "previous": 396,
-      "current": 4027,
-      "change": 3631
-    },
-    {
-      "symbol": "SPY270617C00790000",
-      "previous": 4661,
-      "current": 8286,
-      "change": 3625
-    },
-    {
-      "symbol": "SPY270115P00675000",
-      "previous": 16623,
-      "current": 20233,
-      "change": 3610
-    },
-    {
-      "symbol": "SPY261209P00700000",
-      "previous": 1418,
-      "current": 5017,
-      "change": 3599
-    },
-    {
-      "symbol": "NVDA261218P00080000",
-      "previous": 57162,
-      "current": 53568,
-      "change": -3594
-    },
-    {
-      "symbol": "XLF270115P00055000",
-      "previous": 81077,
-      "current": 84663,
-      "change": 3586
-    },
-    {
-      "symbol": "NVDA261211P00125000",
-      "previous": 9137,
-      "current": 12713,
-      "change": 3576
-    },
-    {
-      "symbol": "ORCL261218C00130000",
-      "previous": 15458,
-      "current": 11888,
-      "change": -3570
-    },
-    {
-      "symbol": "TSLA261211P00230000",
-      "previous": 5916,
-      "current": 2347,
-      "change": -3569
-    },
-    {
-      "symbol": "BAC270115C00052500",
-      "previous": 26479,
-      "current": 30038,
-      "change": 3559
-    },
-    {
-      "symbol": "SPY261215P00675000",
-      "previous": 237,
-      "current": 3795,
-      "change": 3558
-    },
-    {
-      "symbol": "SPY261208C00735000",
-      "previous": 2403,
-      "current": 5949,
-      "change": 3546
-    },
-    {
-      "symbol": "SPY261208P00722000",
-      "previous": 497,
-      "current": 4022,
-      "change": 3525
-    },
-    {
-      "symbol": "QQQ270319P00590000",
-      "previous": 12906,
-      "current": 16425,
-      "change": 3519
-    },
-    {
-      "symbol": "IWM270115P00280000",
-      "previous": 25825,
-      "current": 22313,
-      "change": -3512
-    },
-    {
-      "symbol": "NFLX270219C00060000",
-      "previous": 5136,
-      "current": 8644,
-      "change": 3508
-    },
-    {
-      "symbol": "NVDA261218C00174000",
-      "previous": 5777,
-      "current": 9283,
-      "change": 3506
-    },
-    {
-      "symbol": "SPY261208P00719000",
-      "previous": 695,
-      "current": 4192,
-      "change": 3497
-    },
-    {
-      "symbol": "SPY261208C00728000",
-      "previous": 1275,
-      "current": 4770,
-      "change": 3495
-    },
-    {
-      "symbol": "QQQ261208C00656000",
-      "previous": 452,
-      "current": 3918,
-      "change": 3466
-    },
-    {
-      "symbol": "NVDA270319C00150000",
-      "previous": 23067,
-      "current": 26530,
-      "change": 3463
-    },
-    {
-      "symbol": "SPY261209C00725000",
-      "previous": 294,
-      "current": 3742,
-      "change": 3448
-    },
-    {
-      "symbol": "QQQ261208P00641000",
-      "previous": 337,
-      "current": 3783,
-      "change": 3446
-    },
-    {
-      "symbol": "BAC270115C00050000",
-      "previous": 29976,
-      "current": 33400,
-      "change": 3424
-    },
-    {
-      "symbol": "AMZN270115P00235000",
-      "previous": 19831,
-      "current": 16425,
-      "change": -3406
-    },
-    {
-      "symbol": "IWM261211C00277000",
-      "previous": 4078,
-      "current": 7473,
-      "change": 3395
-    },
-    {
-      "symbol": "NVDA270319C00170000",
-      "previous": 57203,
-      "current": 60558,
-      "change": 3355
-    },
-    {
-      "symbol": "MSTR270917P00035000",
-      "previous": 768,
-      "current": 4117,
-      "change": 3349
-    },
-    {
-      "symbol": "TSLA270115P00200000",
-      "previous": 13229,
-      "current": 9887,
-      "change": -3342
-    },
-    {
-      "symbol": "NVDA270108C00135000",
-      "previous": 5892,
-      "current": 2556,
-      "change": -3336
-    },
-    {
-      "symbol": "NVDA261224C00170000",
-      "previous": 7092,
-      "current": 10418,
-      "change": 3326
-    },
-    {
-      "symbol": "TLT261218P00078500",
-      "previous": 1634,
-      "current": 4958,
-      "change": 3324
-    },
-    {
-      "symbol": "IWM261210P00261000",
-      "previous": 4033,
-      "current": 727,
-      "change": -3306
-    },
-    {
-      "symbol": "QQQ270617P00650000",
-      "previous": 34809,
-      "current": 38098,
-      "change": 3289
-    },
-    {
-      "symbol": "XLF261218P00051000",
-      "previous": 46170,
-      "current": 49452,
-      "change": 3282
-    },
-    {
-      "symbol": "TSLA261218P00365000",
-      "previous": 3757,
-      "current": 7030,
-      "change": 3273
-    },
-    {
-      "symbol": "IWM261210C00282000",
-      "previous": 78,
-      "current": 3350,
-      "change": 3272
-    },
-    {
-      "symbol": "QQQ261208C00655000",
-      "previous": 1751,
-      "current": 5010,
-      "change": 3259
-    },
-    {
-      "symbol": "XLF270115P00045000",
-      "previous": 34580,
-      "current": 37838,
-      "change": 3258
-    },
-    {
-      "symbol": "AMZN270219C00260000",
-      "previous": 12552,
-      "current": 15807,
-      "change": 3255
-    },
-    {
-      "symbol": "MSTR261211P00030000",
-      "previous": 9975,
-      "current": 13218,
-      "change": 3243
-    },
-    {
-      "symbol": "QQQ261208P00525000",
-      "previous": 503,
-      "current": 3742,
-      "change": 3239
-    },
-    {
-      "symbol": "NVDA270319C00165000",
-      "previous": 18178,
-      "current": 21416,
-      "change": 3238
-    },
-    {
-      "symbol": "SPY261208P00704000",
-      "previous": 325,
-      "current": 3552,
-      "change": 3227
-    },
-    {
-      "symbol": "XLF261218P00052000",
-      "previous": 67380,
-      "current": 64164,
-      "change": -3216
-    },
-    {
-      "symbol": "NVDA261218C00133000",
-      "previous": 492,
-      "current": 3708,
-      "change": 3216
-    },
-    {
-      "symbol": "SPY261208C00720000",
-      "previous": 718,
-      "current": 3931,
-      "change": 3213
-    },
-    {
-      "symbol": "MSTR270319C00060000",
-      "previous": 129,
-      "current": 3335,
-      "change": 3206
-    },
-    {
-      "symbol": "NVDA261211P00110000",
-      "previous": 7658,
-      "current": 10849,
-      "change": 3191
-    },
-    {
-      "symbol": "QQQ261208C00648000",
-      "previous": 48,
-      "current": 3238,
-      "change": 3190
-    },
-    {
-      "symbol": "SPY261209C00761000",
-      "previous": 434,
-      "current": 3619,
-      "change": 3185
-    },
-    {
-      "symbol": "TLT261218C00083000",
-      "previous": 151152,
-      "current": 147968,
-      "change": -3184
-    },
-    {
-      "symbol": "HYG261218P00077000",
-      "previous": 273894,
-      "current": 270714,
-      "change": -3180
-    },
-    {
-      "symbol": "SPY261208P00721000",
-      "previous": 492,
-      "current": 3669,
-      "change": 3177
-    },
-    {
-      "symbol": "NVDA261209C00155000",
-      "previous": 7987,
-      "current": 11163,
-      "change": 3176
-    },
-    {
-      "symbol": "QQQ261208C00646000",
-      "previous": 32,
-      "current": 3203,
-      "change": 3171
-    },
-    {
-      "symbol": "QQQ261211P00620000",
-      "previous": 27809,
-      "current": 30978,
-      "change": 3169
-    },
-    {
-      "symbol": "NFLX261211C00063000",
-      "previous": 5736,
-      "current": 8901,
-      "change": 3165
-    },
-    {
-      "symbol": "SPY261215P00685000",
-      "previous": 359,
-      "current": 3518,
-      "change": 3159
-    },
-    {
-      "symbol": "NVDA270115C00185000",
-      "previous": 45252,
-      "current": 48411,
-      "change": 3159
-    },
-    {
-      "symbol": "NVDA290119C00270000",
-      "previous": 11520,
-      "current": 14666,
-      "change": 3146
-    },
-    {
-      "symbol": "NVDA270617C00170000",
-      "previous": 52506,
-      "current": 55648,
-      "change": 3142
-    },
-    {
-      "symbol": "NVDA261214C00130000",
-      "previous": 90,
-      "current": 3228,
-      "change": 3138
-    },
-    {
-      "symbol": "SPY261211C00730000",
-      "previous": 3418,
-      "current": 6551,
-      "change": 3133
-    },
-    {
-      "symbol": "QQQ261209P00430000",
-      "previous": 32,
-      "current": 3162,
-      "change": 3130
-    },
-    {
-      "symbol": "TSLA261218C00365000",
-      "previous": 2548,
-      "current": 5669,
-      "change": 3121
-    },
-    {
-      "symbol": "QQQ261218P00650000",
-      "previous": 68646,
-      "current": 65534,
-      "change": -3112
-    },
-    {
-      "symbol": "BAC280121C00050000",
-      "previous": 19034,
-      "current": 22138,
-      "change": 3104
-    },
-    {
-      "symbol": "IWM261218C00270000",
-      "previous": 32394,
-      "current": 29292,
-      "change": -3102
-    },
-    {
-      "symbol": "TLT270115C00081000",
-      "previous": 24878,
-      "current": 27977,
-      "change": 3099
-    },
-    {
-      "symbol": "NVDA261224C00150000",
-      "previous": 10883,
-      "current": 13973,
-      "change": 3090
-    },
-    {
-      "symbol": "NVDA270617P00100000",
-      "previous": 60623,
-      "current": 63707,
-      "change": 3084
-    },
-    {
-      "symbol": "SPY261208C00726000",
-      "previous": 195,
-      "current": 3272,
-      "change": 3077
-    },
-    {
-      "symbol": "TSLA261218P00480000",
-      "previous": 3098,
-      "current": 37,
-      "change": -3061
-    },
-    {
-      "symbol": "NVDA261209C00133000",
-      "previous": 67,
-      "current": 3100,
-      "change": 3033
-    },
-    {
-      "symbol": "QQQ271217C00720000",
-      "previous": 8002,
-      "current": 11006,
-      "change": 3004
-    },
-    {
-      "symbol": "QQQ261218P00735000",
-      "previous": 3101,
-      "current": 101,
-      "change": -3000
-    },
-    {
-      "symbol": "AAPL261218P00180000",
-      "previous": 3872,
-      "current": 6869,
-      "change": 2997
-    },
-    {
-      "symbol": "QQQ270917P00650000",
-      "previous": 17567,
-      "current": 20560,
-      "change": 2993
-    },
-    {
-      "symbol": "SPY261218P00680000",
-      "previous": 44001,
-      "current": 46992,
-      "change": 2991
-    },
-    {
-      "symbol": "MSTR270917C00085000",
-      "previous": 88,
-      "current": 3072,
-      "change": 2984
-    },
-    {
-      "symbol": "NVDA280121P00140000",
-      "previous": 46862,
-      "current": 43882,
-      "change": -2980
-    },
-    {
-      "symbol": "TSLA270115C00450000",
-      "previous": 28254,
-      "current": 25280,
-      "change": -2974
-    },
-    {
-      "symbol": "QQQ261218P00520000",
-      "previous": 14170,
-      "current": 17138,
-      "change": 2968
-    },
-    {
-      "symbol": "MSTR270115P00020000",
-      "previous": 4046,
-      "current": 7010,
-      "change": 2964
-    },
-    {
-      "symbol": "TSLA261218P00475000",
-      "previous": 2996,
-      "current": 33,
-      "change": -2963
-    },
-    {
-      "symbol": "QQQ261218P00634000",
-      "previous": 4062,
-      "current": 1107,
-      "change": -2955
-    },
-    {
-      "symbol": "QQQ261208P00535000",
-      "previous": 136,
-      "current": 3088,
-      "change": 2952
-    },
-    {
-      "symbol": "QQQ270319C00785000",
-      "previous": 11492,
-      "current": 14435,
-      "change": 2943
-    },
-    {
-      "symbol": "SPY261208P00724000",
-      "previous": 855,
-      "current": 3787,
-      "change": 2932
-    },
-    {
-      "symbol": "IWM261221P00260000",
-      "previous": 0,
-      "current": 2930,
-      "change": 2930
-    },
-    {
-      "symbol": "AAPL261211C00360000",
-      "previous": 6946,
-      "current": 9876,
-      "change": 2930
-    },
-    {
-      "symbol": "QQQ270115C00690000",
-      "previous": 27132,
-      "current": 24237,
-      "change": -2895
-    },
-    {
-      "symbol": "MSTR270319P00020000",
-      "previous": 988,
-      "current": 3877,
-      "change": 2889
-    },
-    {
-      "symbol": "HYG270219C00077000",
-      "previous": 25530,
-      "current": 28413,
-      "change": 2883
-    },
-    {
-      "symbol": "QQQ261208C00650000",
-      "previous": 813,
-      "current": 3680,
-      "change": 2867
-    },
-    {
-      "symbol": "NVDA270917P00130000",
-      "previous": 19501,
-      "current": 22353,
-      "change": 2852
-    },
-    {
-      "symbol": "IWM270115P00215000",
-      "previous": 15857,
-      "current": 18708,
-      "change": 2851
-    },
-    {
-      "symbol": "TLT261218C00088000",
-      "previous": 55338,
-      "current": 58186,
-      "change": 2848
-    },
-    {
-      "symbol": "ORCL270115C00110000",
-      "previous": 11309,
-      "current": 14149,
-      "change": 2840
-    },
-    {
-      "symbol": "TLT270108C00081000",
-      "previous": 1086,
-      "current": 3924,
-      "change": 2838
-    },
-    {
-      "symbol": "NVDA261231C00135000",
-      "previous": 1139,
-      "current": 3975,
-      "change": 2836
-    },
-    {
-      "symbol": "SPY261211P00723000",
-      "previous": 4876,
-      "current": 7711,
-      "change": 2835
-    },
-    {
-      "symbol": "QQQ261211P00595000",
-      "previous": 1225,
-      "current": 4057,
-      "change": 2832
-    },
-    {
-      "symbol": "QQQ261211C00655000",
-      "previous": 1554,
-      "current": 4376,
-      "change": 2822
-    },
-    {
-      "symbol": "TSLA261211C00400000",
-      "previous": 3166,
-      "current": 5988,
-      "change": 2822
-    },
-    {
-      "symbol": "NVDA261218P00220000",
-      "previous": 5145,
-      "current": 2325,
-      "change": -2820
-    },
-    {
-      "symbol": "AMZN261211C00275000",
-      "previous": 7906,
-      "current": 10718,
-      "change": 2812
-    },
-    {
-      "symbol": "AAPL261211C00365000",
-      "previous": 8155,
-      "current": 10961,
-      "change": 2806
-    },
-    {
-      "symbol": "NFLX270319P00052500",
-      "previous": 8139,
-      "current": 10945,
-      "change": 2806
-    },
-    {
-      "symbol": "SPY261214P00712000",
-      "previous": 3750,
-      "current": 945,
-      "change": -2805
-    },
-    {
-      "symbol": "QQQ261208P00633000",
-      "previous": 358,
-      "current": 3161,
-      "change": 2803
-    },
-    {
-      "symbol": "QQQ261215P00600000",
-      "previous": 278,
-      "current": 3081,
-      "change": 2803
-    },
-    {
-      "symbol": "NVDA270115C00135000",
-      "previous": 20207,
-      "current": 23009,
-      "change": 2802
-    },
-    {
-      "symbol": "QQQ261214P00600000",
-      "previous": 769,
-      "current": 3566,
-      "change": 2797
-    },
-    {
-      "symbol": "QQQ261210C00665000",
-      "previous": 1109,
-      "current": 3904,
-      "change": 2795
-    },
-    {
-      "symbol": "ORCL261231P00090000",
-      "previous": 2383,
-      "current": 5174,
-      "change": 2791
-    },
-    {
-      "symbol": "IWM261211P00261000",
-      "previous": 6555,
-      "current": 9343,
-      "change": 2788
-    },
-    {
-      "symbol": "NFLX261218C00076000",
-      "previous": 13912,
-      "current": 16698,
-      "change": 2786
-    },
-    {
-      "symbol": "IWM270219P00250000",
-      "previous": 26874,
-      "current": 24091,
-      "change": -2783
-    },
-    {
-      "symbol": "TSLA271217P00020000",
-      "previous": 3924,
-      "current": 6703,
-      "change": 2779
-    },
-    {
-      "symbol": "NVDA270917P00120000",
-      "previous": 24674,
-      "current": 27446,
-      "change": 2772
-    },
-    {
-      "symbol": "SPY261218P00630000",
-      "previous": 31466,
-      "current": 28698,
-      "change": -2768
-    },
-    {
-      "symbol": "NVDA261231P00105000",
-      "previous": 5394,
-      "current": 2638,
-      "change": -2756
-    },
-    {
-      "symbol": "NVDA281215P00015000",
-      "previous": 8499,
-      "current": 11250,
-      "change": 2751
-    },
-    {
-      "symbol": "NVDA270115C00180000",
-      "previous": 92936,
-      "current": 95686,
-      "change": 2750
-    },
-    {
-      "symbol": "NVDA270115C00160000",
-      "previous": 100432,
-      "current": 97689,
-      "change": -2743
-    },
-    {
-      "symbol": "SPY261214P00701000",
-      "previous": 3743,
-      "current": 1034,
-      "change": -2709
-    },
-    {
-      "symbol": "NVDA261211C00133000",
-      "previous": 135,
-      "current": 2839,
-      "change": 2704
-    },
-    {
-      "symbol": "SPY261218C00730000",
-      "previous": 16158,
-      "current": 18857,
-      "change": 2699
-    },
-    {
-      "symbol": "IWM270319C00280000",
-      "previous": 31795,
-      "current": 34489,
-      "change": 2694
-    },
-    {
-      "symbol": "NFLX261218C00077000",
-      "previous": 9967,
-      "current": 7281,
-      "change": -2686
-    },
-    {
-      "symbol": "SPY261208P00716000",
-      "previous": 666,
-      "current": 3349,
-      "change": 2683
-    },
-    {
-      "symbol": "TSLA261218P00340000",
-      "previous": 8272,
-      "current": 10954,
-      "change": 2682
-    },
-    {
-      "symbol": "NVDA261214P00125000",
-      "previous": 682,
-      "current": 3359,
-      "change": 2677
-    },
-    {
-      "symbol": "NVDA261231C00155000",
-      "previous": 12356,
-      "current": 15033,
-      "change": 2677
-    },
-    {
-      "symbol": "SPY261218P00610000",
-      "previous": 49314,
-      "current": 51990,
-      "change": 2676
-    },
-    {
-      "symbol": "QQQ261211P00600000",
-      "previous": 7869,
-      "current": 10539,
-      "change": 2670
-    },
-    {
-      "symbol": "GLD270115C00350000",
-      "previous": 28753,
-      "current": 31423,
-      "change": 2670
-    },
-    {
-      "symbol": "NVDA261209C00138000",
-      "previous": 840,
-      "current": 3510,
-      "change": 2670
-    },
-    {
-      "symbol": "NVDA270319P00150000",
-      "previous": 67193,
-      "current": 64523,
-      "change": -2670
-    },
-    {
-      "symbol": "QQQ261209P00603000",
-      "previous": 191,
-      "current": 2859,
-      "change": 2668
-    },
-    {
-      "symbol": "QQQ261211P00640000",
-      "previous": 10250,
-      "current": 12918,
-      "change": 2668
-    },
-    {
-      "symbol": "NVDA270219C00190000",
-      "previous": 20491,
-      "current": 23156,
-      "change": 2665
-    },
-    {
-      "symbol": "XLF270319P00057000",
-      "previous": 26795,
-      "current": 29458,
-      "change": 2663
-    },
-    {
-      "symbol": "COIN270617C00130000",
-      "previous": 125,
-      "current": 2788,
-      "change": 2663
-    },
-    {
-      "symbol": "IWM261209P00270000",
-      "previous": 2007,
-      "current": 4665,
-      "change": 2658
-    },
-    {
-      "symbol": "NVDA270917C00200000",
-      "previous": 16212,
-      "current": 18859,
-      "change": 2647
-    },
-    {
-      "symbol": "AMZN261211P00245000",
-      "previous": 2677,
-      "current": 5323,
-      "change": 2646
-    },
-    {
-      "symbol": "QQQ270115C00695000",
-      "previous": 33982,
-      "current": 36624,
-      "change": 2642
-    },
-    {
-      "symbol": "SPY261211C00723000",
-      "previous": 288,
-      "current": 2915,
-      "change": 2627
-    },
-    {
-      "symbol": "COIN261211P00065000",
-      "previous": 2790,
-      "current": 5416,
-      "change": 2626
-    },
-    {
-      "symbol": "SPY261211P00615000",
-      "previous": 8447,
-      "current": 5822,
-      "change": -2625
-    },
-    {
-      "symbol": "QQQ261218P00645000",
-      "previous": 38908,
-      "current": 36292,
-      "change": -2616
-    },
-    {
-      "symbol": "AMD261216C00550000",
-      "previous": 172,
-      "current": 2778,
-      "change": 2606
-    },
-    {
-      "symbol": "NVDA261231P00125000",
-      "previous": 13201,
-      "current": 10603,
-      "change": -2598
-    },
-    {
-      "symbol": "QQQ261208C00658000",
-      "previous": 513,
-      "current": 3101,
-      "change": 2588
-    },
-    {
-      "symbol": "SMH261209P00332500",
-      "previous": 14,
-      "current": 2602,
-      "change": 2588
-    },
-    {
-      "symbol": "NFLX261218C00072000",
-      "previous": 10093,
-      "current": 7516,
-      "change": -2577
-    },
-    {
-      "symbol": "NVDA261211C00143000",
-      "previous": 1153,
-      "current": 3725,
-      "change": 2572
-    },
-    {
-      "symbol": "AAPL261209P00325000",
-      "previous": 7394,
-      "current": 9952,
-      "change": 2558
-    },
-    {
-      "symbol": "SPY261211P00750000",
-      "previous": 2760,
-      "current": 204,
-      "change": -2556
-    },
-    {
-      "symbol": "ORCL261211P00092000",
-      "previous": 453,
-      "current": 3008,
-      "change": 2555
-    },
-    {
-      "symbol": "QQQ261208C00660000",
-      "previous": 1275,
-      "current": 3829,
-      "change": 2554
-    },
-    {
-      "symbol": "QQQ261208P00619000",
-      "previous": 439,
-      "current": 2992,
-      "change": 2553
-    },
-    {
-      "symbol": "NVDA261209P00124000",
-      "previous": 389,
-      "current": 2931,
-      "change": 2542
-    },
-    {
-      "symbol": "BAC270115P00060000",
-      "previous": 5630,
-      "current": 3089,
-      "change": -2541
-    },
-    {
-      "symbol": "QQQ261208P00635000",
-      "previous": 1084,
-      "current": 3617,
-      "change": 2533
-    },
-    {
-      "symbol": "SPY261208P00712000",
-      "previous": 2025,
-      "current": 4554,
-      "change": 2529
-    },
-    {
-      "symbol": "AMD280616P00200000",
-      "previous": 6514,
-      "current": 9041,
-      "change": 2527
-    },
-    {
-      "symbol": "ORCL261231P00100000",
-      "previous": 1478,
-      "current": 3986,
-      "change": 2508
-    },
-    {
-      "symbol": "TSLA261218C00360000",
-      "previous": 5004,
-      "current": 7502,
-      "change": 2498
-    },
-    {
-      "symbol": "SPY270115P00640000",
-      "previous": 16804,
-      "current": 19287,
-      "change": 2483
-    },
-    {
-      "symbol": "ORCL261218P00055000",
-      "previous": 1738,
-      "current": 4220,
-      "change": 2482
-    },
-    {
-      "symbol": "GLD261211P00340000",
-      "previous": 881,
-      "current": 3355,
-      "change": 2474
-    },
-    {
-      "symbol": "MSTR261224C00066000",
-      "previous": 0,
-      "current": 2474,
-      "change": 2474
-    },
-    {
-      "symbol": "SPY261211P00705000",
-      "previous": 21519,
-      "current": 19047,
-      "change": -2472
-    },
-    {
-      "symbol": "QQQ270219P00600000",
-      "previous": 12534,
-      "current": 14999,
-      "change": 2465
-    },
-    {
-      "symbol": "MSFT261218C00565000",
-      "previous": 23453,
-      "current": 20990,
-      "change": -2463
-    },
-    {
-      "symbol": "SPY261221C00665000",
-      "previous": 0,
-      "current": 2461,
-      "change": 2461
-    },
-    {
-      "symbol": "AMZN261211C00260000",
-      "previous": 10337,
-      "current": 12794,
-      "change": 2457
-    },
-    {
-      "symbol": "SPY261218P00705000",
-      "previous": 13256,
-      "current": 15708,
-      "change": 2452
-    },
-    {
-      "symbol": "NVDA261209P00128000",
-      "previous": 382,
-      "current": 2833,
-      "change": 2451
-    },
-    {
-      "symbol": "QQQ261218P00615000",
-      "previous": 23612,
-      "current": 21180,
-      "change": -2432
-    },
-    {
-      "symbol": "NVDA261209C00131000",
-      "previous": 36,
-      "current": 2467,
-      "change": 2431
-    },
-    {
-      "symbol": "QQQ271217P00620000",
-      "previous": 4877,
-      "current": 7300,
-      "change": 2423
-    },
-    {
-      "symbol": "NVDA261211C00200000",
-      "previous": 22800,
-      "current": 25219,
-      "change": 2419
-    },
-    {
-      "symbol": "AVGO261221C00310000",
-      "previous": 0,
-      "current": 2418,
-      "change": 2418
-    },
-    {
-      "symbol": "SPY261208P00703000",
-      "previous": 722,
-      "current": 3136,
-      "change": 2414
-    },
-    {
-      "symbol": "ORCL271217P00100000",
-      "previous": 34002,
-      "current": 31596,
-      "change": -2406
-    },
-    {
-      "symbol": "NVDA261209C00215000",
-      "previous": 127,
-      "current": 2532,
-      "change": 2405
-    },
-    {
-      "symbol": "QQQ261218C00700000",
-      "previous": 113163,
-      "current": 110759,
-      "change": -2404
-    },
-    {
-      "symbol": "SPY261214P00690000",
-      "previous": 434,
-      "current": 2836,
-      "change": 2402
-    },
-    {
-      "symbol": "SPY261211P00749000",
-      "previous": 2498,
-      "current": 106,
-      "change": -2392
-    },
-    {
-      "symbol": "SMH261209C00460000",
-      "previous": 91,
-      "current": 2481,
-      "change": 2390
-    },
-    {
-      "symbol": "NVDA261231C00150000",
-      "previous": 7738,
-      "current": 10125,
-      "change": 2387
-    },
-    {
-      "symbol": "QQQ261231P00610000",
-      "previous": 14222,
-      "current": 11839,
-      "change": -2383
-    },
-    {
-      "symbol": "IWM261211P00267000",
-      "previous": 967,
-      "current": 3342,
-      "change": 2375
-    },
-    {
-      "symbol": "NVDA270122P00110000",
-      "previous": 172,
-      "current": 2543,
-      "change": 2371
-    },
-    {
-      "symbol": "SMH261214C00422500",
-      "previous": 0,
-      "current": 2366,
-      "change": 2366
-    },
-    {
-      "symbol": "MSTR270115P00005000",
-      "previous": 28141,
-      "current": 30506,
-      "change": 2365
-    },
-    {
-      "symbol": "QQQ270331P00590000",
-      "previous": 644,
-      "current": 2994,
-      "change": 2350
-    },
-    {
-      "symbol": "QQQ261211C00650000",
-      "previous": 1567,
-      "current": 3915,
-      "change": 2348
-    },
-    {
-      "symbol": "NVDA261211C00160000",
-      "previous": 22236,
-      "current": 24576,
-      "change": 2340
-    },
-    {
-      "symbol": "QQQ261208P00644000",
-      "previous": 561,
-      "current": 2896,
-      "change": 2335
-    },
-    {
-      "symbol": "SMH261214P00422500",
-      "previous": 79,
-      "current": 2408,
-      "change": 2329
-    },
-    {
-      "symbol": "SPY261208P00706000",
-      "previous": 483,
-      "current": 2811,
-      "change": 2328
-    },
-    {
-      "symbol": "QQQ261208P00625000",
-      "previous": 3107,
-      "current": 5430,
-      "change": 2323
-    },
-    {
-      "symbol": "AMZN290615C00340000",
-      "previous": 31,
-      "current": 2347,
-      "change": 2316
-    },
-    {
-      "symbol": "NVDA280121C00250000",
-      "previous": 45835,
-      "current": 48143,
-      "change": 2308
-    },
-    {
-      "symbol": "NVDA261221C00150000",
-      "previous": 0,
-      "current": 2301,
-      "change": 2301
-    },
-    {
-      "symbol": "QQQ270331P00585000",
-      "previous": 356,
-      "current": 2655,
-      "change": 2299
-    },
-    {
-      "symbol": "SPY270115P00705000",
-      "previous": 28265,
-      "current": 30561,
-      "change": 2296
-    },
-    {
-      "symbol": "IWM270115P00265000",
-      "previous": 60544,
-      "current": 62826,
-      "change": 2282
-    },
-    {
-      "symbol": "NVDA261209P00123000",
-      "previous": 381,
-      "current": 2659,
-      "change": 2278
-    }
-  ],
-  "note": "500 contracts changed.",
+  "rows": [],
+  "note": "0 contracts changed.",
   "snapshot": {
     "B1SPY261211C00520000": 0,
     "B1SPY261211P00520000": 0,
@@ -111874,1006 +108873,1006 @@
     "AVGO290119P00540000": 59,
     "AVGO290119C00560000": 1027,
     "AVGO290119P00560000": 52,
-    "BRKB270108P00630000": 0,
-    "BRKB261224C00700000": 0,
-    "BRKB261211P00460000": 0,
-    "BRKB261218P00510000": 0,
-    "BRKB261211P00355000": 0,
-    "BRKB261224C00310000": 0,
-    "BRKB261211P00415000": 0,
-    "BRKB261218C00570000": 0,
-    "BRKB270108P00615000": 0,
-    "BRKB270108C00580000": 0,
-    "BRKB270115C00460000": 0,
-    "BRKB261224C00520000": 0,
-    "BRKB270108C00445000": 0,
-    "BRKB270108P00590000": 0,
-    "BRKB261218C00587500": 0,
-    "BRKB261231C00310000": 0,
-    "BRKB261231C00320000": 0,
-    "BRKB261231C00500000": 0,
-    "BRKB270108P00620000": 0,
-    "BRKB261224P00425000": 0,
-    "BRKB261218P00470000": 0,
-    "BRKB270108P00390000": 0,
-    "BRKB270115C00350000": 0,
-    "BRKB261211C00310000": 0,
-    "BRKB270115P00510000": 0,
-    "BRKB270108C00460000": 0,
-    "BRKB261218C00650000": 0,
-    "BRKB261211C00415000": 0,
-    "BRKB261211C00587500": 0,
-    "BRKB270108P00425000": 0,
-    "BRKB261231C00480000": 0,
-    "BRKB261231P00615000": 0,
-    "BRKB270122C00440000": 0,
-    "BRKB261211P00320000": 0,
-    "BRKB261231P00405000": 0,
-    "BRKB261211C00460000": 0,
-    "BRKB270108C00635000": 0,
-    "BRKB270108C00650000": 0,
-    "BRKB261231P00455000": 0,
-    "BRKB261224C00430000": 0,
-    "BRKB261218P00420000": 0,
-    "BRKB261218P00720000": 0,
-    "BRKB261224C00405000": 0,
-    "BRKB261218P00475000": 0,
-    "BRKB261218C00410000": 0,
-    "BRKB270115P00730000": 0,
-    "BRKB270115C00640000": 0,
-    "BRKB261224P00680000": 0,
-    "BRKB261218C00270000": 0,
-    "BRKB261218P00540000": 0,
-    "BRKB270115P00280000": 0,
-    "BRKB270115C00495000": 0,
-    "BRKB261231P00520000": 0,
-    "BRKB270115C00360000": 0,
-    "BRKB270108C00485000": 0,
-    "BRKB270108C00700000": 0,
-    "BRKB261224C00425000": 0,
-    "BRKB261231C00530000": 0,
-    "BRKB270115C00740000": 0,
-    "BRKB261218P00270000": 0,
-    "BRKB261224P00650000": 0,
-    "BRKB261218C00380000": 0,
-    "BRKB261218C00592500": 0,
-    "BRKB261218C00455000": 0,
-    "BRKB261218P00500000": 0,
-    "BRKB261224P00567500": 0,
-    "BRKB261224C00592500": 0,
-    "BRKB261224P00515000": 0,
-    "BRKB261211C00300000": 0,
-    "BRKB261218C00370000": 0,
-    "BRKB261211P00490000": 0,
-    "BRKB261224C00515000": 0,
-    "BRKB261224C00500000": 0,
-    "BRKB270115C00270000": 0,
-    "BRKB261231C00670000": 0,
-    "BRKB270108C00565000": 0,
-    "BRKB261224C00475000": 0,
-    "BRKB261231P00625000": 0,
-    "BRKB270108P00410000": 0,
-    "BRKB270108C00380000": 0,
-    "BRKB270115C00505000": 0,
-    "BRKB261231P00635000": 0,
-    "BRKB261231C00535000": 0,
-    "BRKB261218C00740000": 0,
-    "BRKB270108C00505000": 0,
-    "BRKB261224P00415000": 0,
-    "BRKB261224C00615000": 0,
-    "BRKB261231C00370000": 0,
-    "BRKB261218P00700000": 0,
-    "BRKB270115C00260000": 0,
-    "BRKB261224P00340000": 0,
-    "BRKB270108P00680000": 0,
-    "BRKB261224C00605000": 0,
-    "BRKB261218C00485000": 0,
-    "BRKB270122C00350000": 0,
-    "BRKB261211P00565000": 0,
-    "BRKB261218P00495000": 0,
-    "BRKB261224P00550000": 0,
-    "BRKB261211P00500000": 0,
-    "BRKB270108P00430000": 0,
-    "BRKB270115P00480000": 0,
-    "BRKB261218C00435000": 0,
-    "BRKB261218P00440000": 0,
-    "BRKB261224P00410000": 0,
-    "BRKB261231C00495000": 0,
-    "BRKB261211C00505000": 0,
-    "BRKB261211C00430000": 0,
-    "BRKB261211C00485000": 0,
-    "BRKB270115P00550000": 0,
-    "BRKB261218C00280000": 0,
-    "BRKB270115C00390000": 0,
-    "BRKB261218P00390000": 0,
-    "BRKB261231C00575000": 0,
-    "BRKB270115C00240000": 0,
-    "BRKB270115P00430000": 0,
-    "BRKB261218P00230000": 0,
-    "BRKB261231P00450000": 0,
-    "BRKB270115P00380000": 0,
-    "BRKB261218C00365000": 0,
-    "BRKB261231C00460000": 0,
-    "BRKB261218C00520000": 0,
-    "BRKB261231P00420000": 0,
-    "BRKB270108P00575000": 0,
-    "BRKB261218C00585000": 0,
-    "BRKB261231C00455000": 0,
-    "BRKB270115P00690000": 0,
-    "BRKB261211C00685000": 0,
-    "BRKB270115C00610000": 0,
-    "BRKB261218C00340000": 0,
-    "BRKB261224C00690000": 0,
-    "BRKB261224P00300000": 0,
-    "BRKB261231C00395000": 0,
-    "BRKB261224C00570000": 0,
-    "BRKB261231P00430000": 0,
-    "BRKB261231C00615000": 0,
-    "BRKB261231C00375000": 0,
-    "BRKB270115P00670000": 0,
-    "BRKB270122C00355000": 0,
-    "BRKB261224C00410000": 0,
-    "BRKB261211C00680000": 0,
-    "BRKB261218P00375000": 0,
-    "BRKB270108P00625000": 0,
-    "BRKB261224P00390000": 0,
-    "BRKB261211C00640000": 0,
-    "BRKB261211C00540000": 0,
-    "BRKB261218P00567500": 0,
-    "BRKB270108C00605000": 0,
-    "BRKB261224P00445000": 0,
-    "BRKB261218C00567500": 0,
-    "BRKB261211C00570000": 0,
-    "BRKB270115P00665000": 0,
-    "BRKB270122C00390000": 0,
-    "BRKB261231C00365000": 0,
-    "BRKB270115P00570000": 0,
-    "BRKB261218P00562500": 0,
-    "BRKB261211P00595000": 0,
-    "BRKB261224C00585000": 0,
-    "BRKB261218C00505000": 0,
-    "BRKB261211C00435000": 0,
-    "BRKB261231P00575000": 0,
-    "BRKB261218C00330000": 0,
-    "BRKB270108C00515000": 0,
-    "BRKB270108P00330000": 0,
-    "BRKB270108P00370000": 0,
-    "BRKB261231P00290000": 0,
-    "BRKB261211C00515000": 0,
-    "BRKB261211P00585000": 0,
-    "BRKB261224P00655000": 0,
-    "BRKB261218P00340000": 0,
-    "BRKB261211C00700000": 0,
-    "BRKB261224C00680000": 0,
-    "BRKB270108C00500000": 0,
-    "BRKB270115P00545000": 0,
-    "BRKB270115C00490000": 0,
-    "BRKB261211P00300000": 0,
-    "BRKB270115C00470000": 0,
-    "BRKB261211P00577500": 0,
-    "BRKB270108P00665000": 0,
-    "BRKB270108P00435000": 0,
-    "BRKB261224C00562500": 0,
-    "BRKB270122C00290000": 0,
-    "BRKB270115C00330000": 0,
-    "BRKB270108C00390000": 0,
-    "BRKB261211P00510000": 0,
-    "BRKB270108C00400000": 0,
-    "BRKB270108C00405000": 0,
-    "BRKB261218P00290000": 0,
-    "BRKB261231P00570000": 0,
-    "BRKB261211P00280000": 0,
-    "BRKB261218C00440000": 0,
-    "BRKB261211P00645000": 0,
-    "BRKB270115C00380000": 0,
-    "BRKB270115C00680000": 0,
-    "BRKB261231P00390000": 0,
-    "BRKB270115C00430000": 0,
-    "BRKB261211P00405000": 0,
-    "BRKB261224P00587500": 0,
-    "BRKB261231P00410000": 0,
-    "BRKB261224P00535000": 0,
-    "BRKB261211P00470000": 0,
-    "BRKB270108P00540000": 0,
-    "BRKB261231C00475000": 0,
-    "BRKB261218P00320000": 0,
-    "BRKB261218C00465000": 0,
-    "BRKB270108C00360000": 0,
-    "BRKB270108C00495000": 0,
-    "BRKB261211C00650000": 0,
-    "BRKB270108P00535000": 0,
-    "BRKB261231C00580000": 0,
-    "BRKB261211P00605000": 0,
-    "BRKB270115C00370000": 0,
-    "BRKB270108P00685000": 0,
-    "BRKB261211C00600000": 0,
-    "BRKB270115C00555000": 0,
-    "BRKB261218P00580000": 0,
-    "BRKB261224C00455000": 0,
-    "BRKB261231C00405000": 0,
-    "BRKB270108C00600000": 0,
-    "BRKB261231P00485000": 0,
-    "BRKB261218C00595000": 0,
-    "BRKB261211C00495000": 0,
-    "BRKB261224C00330000": 0,
-    "BRKB270108P00310000": 0,
-    "BRKB261218C00445000": 0,
-    "BRKB261211C00500000": 0,
-    "BRKB261211C00567500": 0,
-    "BRKB261218P00530000": 0,
-    "BRKB261211P00485000": 0,
-    "BRKB270108P00700000": 0,
-    "BRKB270115C00590000": 0,
-    "BRKB270108P00365000": 0,
-    "BRKB261224C00465000": 0,
-    "BRKB261231P00555000": 0,
-    "BRKB261218C00390000": 0,
-    "BRKB261231C00435000": 0,
-    "BRKB261211P00555000": 0,
-    "BRKB270115C00615000": 0,
-    "BRKB270108P00355000": 0,
-    "BRKB270115P00565000": 0,
-    "BRKB261218C00385000": 0,
-    "BRKB261218P00740000": 0,
-    "BRKB261224P00585000": 0,
-    "BRKB270108C00430000": 0,
-    "BRKB270108C00455000": 0,
-    "BRKB261211P00350000": 0,
-    "BRKB261231P00300000": 0,
-    "BRKB270115C00750000": 0,
-    "BRKB261211P00635000": 0,
-    "BRKB261211C00425000": 0,
-    "BRKB261224C00355000": 0,
-    "BRKB261211P00530000": 0,
-    "BRKB261218P00430000": 0,
-    "BRKB261218C00500000": 0,
-    "BRKB261211C00510000": 0,
-    "BRKB261224C00660000": 0,
-    "BRKB270115P00495000": 0,
-    "BRKB270108C00355000": 0,
-    "BRKB270122C00415000": 0,
-    "BRKB270108P00465000": 0,
-    "BRKB261218P00570000": 0,
-    "BRKB261231C00350000": 0,
-    "BRKB270108C00330000": 0,
-    "BRKB261224P00570000": 0,
-    "BRKB270115P00390000": 0,
-    "BRKB261211P00650000": 0,
-    "BRKB261231P00680000": 0,
-    "BRKB261218P00400000": 0,
-    "BRKB261218C00680000": 0,
-    "BRKB261231P00375000": 0,
-    "BRKB261211P00580000": 0,
-    "BRKB261211C00670000": 0,
-    "BRKB261231P00650000": 0,
-    "BRKB270115C00575000": 0,
-    "BRKB270115C00570000": 0,
-    "BRKB261218C00530000": 0,
-    "BRKB261218P00435000": 0,
-    "BRKB261231P00320000": 0,
-    "BRKB261224P00577500": 0,
-    "BRKB270108C00585000": 0,
-    "BRKB261211C00620000": 0,
-    "BRKB270108C00480000": 0,
-    "BRKB270115P00290000": 0,
-    "BRKB270115P00320000": 0,
-    "BRKB261218C00395000": 0,
-    "BRKB270108C00685000": 0,
-    "BRKB261231P00560000": 0,
-    "BRKB270108P00290000": 0,
-    "BRKB270108C00440000": 0,
-    "BRKB261224C00595000": 0,
-    "BRKB270122C00405000": 0,
-    "BRKB261224P00605000": 0,
-    "BRKB261231C00430000": 0,
-    "BRKB261224P00600000": 0,
-    "BRKB270115C00620000": 0,
-    "BRKB261218C00640000": 0,
-    "BRKB261218C00700000": 0,
-    "BRKB270108P00550000": 0,
-    "BRKB270108P00660000": 0,
-    "BRKB261224P00480000": 0,
-    "BRKB261211P00550000": 0,
-    "BRKB261231C00400000": 0,
-    "BRKB261231C00675000": 0,
-    "BRKB270115P00360000": 0,
-    "BRKB261224P00665000": 0,
-    "BRKB270115P00515000": 0,
-    "BRKB270108P00580000": 0,
-    "BRKB270108C00470000": 0,
-    "BRKB261211P00610000": 0,
-    "BRKB261211P00520000": 0,
-    "BRKB270108P00600000": 0,
-    "BRKB270115P00525000": 0,
-    "BRKB261211P00340000": 0,
-    "BRKB261224C00365000": 0,
-    "BRKB261211P00535000": 0,
-    "BRKB270115C00730000": 0,
-    "BRKB261218C00240000": 0,
-    "BRKB261224C00567500": 0,
-    "BRKB270108P00605000": 0,
-    "BRKB261218C00690000": 0,
-    "BRKB261218P00525000": 0,
-    "BRKB261231C00360000": 0,
-    "BRKB261218P00595000": 0,
-    "BRKB261218P00220000": 0,
-    "BRKB261231P00580000": 0,
-    "BRKB261231C00390000": 0,
-    "BRKB261231P00350000": 0,
-    "BRKB261211C00615000": 0,
-    "BRKB261211C00575000": 0,
-    "BRKB261218P00365000": 0,
-    "BRKB261211C00370000": 0,
-    "BRKB261218P00330000": 0,
-    "BRKB261218P00505000": 0,
-    "BRKB270122C00435000": 0,
-    "BRKB261224C00340000": 0,
-    "BRKB270108P00300000": 0,
     "BRKB261211P00680000": 0,
-    "BRKB261218P00590000": 0,
-    "BRKB270115P00630000": 0,
-    "BRKB261231C00560000": 0,
-    "BRKB270115C00310000": 0,
-    "BRKB261218C00470000": 0,
-    "BRKB261231P00600000": 0,
-    "BRKB270115P00640000": 0,
-    "BRKB261218P00395000": 0,
-    "BRKB261211P00480000": 0,
-    "BRKB270108P00480000": 0,
-    "BRKB261224C00635000": 0,
-    "BRKB261211C00320000": 0,
-    "BRKB261231P00525000": 0,
-    "BRKB261211P00570000": 0,
-    "BRKB270115C00400000": 0,
-    "BRKB261218C00565000": 0,
-    "BRKB261231P00505000": 0,
-    "BRKB270108P00440000": 0,
-    "BRKB270115P00720000": 0,
-    "BRKB261224P00510000": 0,
-    "BRKB261218C00450000": 0,
-    "BRKB261211C00445000": 0,
-    "BRKB261211P00625000": 0,
-    "BRKB261218P00425000": 0,
-    "BRKB261231C00540000": 0,
-    "BRKB261224P00700000": 0,
-    "BRKB261231C00505000": 0,
-    "BRKB261231P00370000": 0,
-    "BRKB261211P00675000": 0,
-    "BRKB261231C00485000": 0,
-    "BRKB261231C00700000": 0,
-    "BRKB261218P00455000": 0,
-    "BRKB270108C00545000": 0,
-    "BRKB261224C00625000": 0,
-    "BRKB261211C00470000": 0,
-    "BRKB270115C00440000": 0,
-    "BRKB261224P00350000": 0,
-    "BRKB261224C00610000": 0,
-    "BRKB270108P00320000": 0,
-    "BRKB270108C00450000": 0,
-    "BRKB270115P00490000": 0,
-    "BRKB261211P00440000": 0,
-    "BRKB261218P00355000": 0,
-    "BRKB270108P00485000": 0,
-    "BRKB261211P00562500": 0,
-    "BRKB270115C00660000": 0,
-    "BRKB270115P00370000": 0,
-    "BRKB261231C00515000": 0,
-    "BRKB261224C00582500": 0,
-    "BRKB270122C00425000": 0,
-    "BRKB261224C00640000": 0,
-    "BRKB261218P00545000": 0,
-    "BRKB261231C00555000": 0,
-    "BRKB270122C00300000": 0,
-    "BRKB261224C00655000": 0,
-    "BRKB261231C00630000": 0,
-    "BRKB270108P00470000": 0,
-    "BRKB261224C00670000": 0,
-    "BRKB261231C00590000": 0,
-    "BRKB270108C00550000": 0,
-    "BRKB261224C00665000": 0,
-    "BRKB270115C00595000": 0,
-    "BRKB261211C00330000": 0,
-    "BRKB261211C00290000": 0,
-    "BRKB261231P00510000": 0,
-    "BRKB261211C00480000": 0,
-    "BRKB261224P00370000": 0,
-    "BRKB261218P00560000": 0,
-    "BRKB270115P00620000": 0,
-    "BRKB270115P00645000": 0,
-    "BRKB261218P00640000": 0,
-    "BRKB261231P00365000": 0,
-    "BRKB270108P00640000": 0,
-    "BRKB261218P00730000": 0,
-    "BRKB261211P00505000": 0,
-    "BRKB261218P00555000": 0,
-    "BRKB261224C00360000": 0,
-    "BRKB261224P00360000": 0,
-    "BRKB261218C00320000": 0,
-    "BRKB261218C00260000": 0,
-    "BRKB261211P00582500": 0,
-    "BRKB270108C00290000": 0,
-    "BRKB261218C00615000": 0,
-    "BRKB261224C00440000": 0,
-    "BRKB261224P00430000": 0,
-    "BRKB261224C00710000": 0,
-    "BRKB270108P00360000": 0,
-    "BRKB261224P00420000": 0,
-    "BRKB261211P00567500": 0,
-    "BRKB261218P00465000": 0,
-    "BRKB261231P00590000": 0,
-    "BRKB270115C00550000": 0,
-    "BRKB270108P00455000": 0,
-    "BRKB261224C00400000": 0,
-    "BRKB270108C00320000": 0,
-    "BRKB261211C00675000": 0,
-    "BRKB261224P00630000": 0,
-    "BRKB270115P00440000": 0,
-    "BRKB261231C00545000": 0,
-    "BRKB270115P00655000": 0,
-    "BRKB270122C00340000": 0,
-    "BRKB261218C00540000": 0,
-    "BRKB261218P00577500": 0,
-    "BRKB261211C00355000": 0,
-    "BRKB270115C00580000": 0,
-    "BRKB261231P00490000": 0,
-    "BRKB261218P00670000": 0,
-    "BRKB261231P00435000": 0,
-    "BRKB261218C00250000": 0,
-    "BRKB270115P00585000": 0,
-    "BRKB261224P00395000": 0,
-    "BRKB270115C00290000": 0,
-    "BRKB261224P00485000": 0,
-    "BRKB261231C00420000": 0,
-    "BRKB261218C00562500": 0,
-    "BRKB261218C00475000": 0,
-    "BRKB270115C00700000": 0,
-    "BRKB261224C00445000": 0,
-    "BRKB261231P00440000": 0,
-    "BRKB261211C00580000": 0,
-    "BRKB270115C00560000": 0,
-    "BRKB261224C00375000": 0,
-    "BRKB261224P00685000": 0,
-    "BRKB270108C00625000": 0,
-    "BRKB261231C00610000": 0,
-    "BRKB261211C00610000": 0,
-    "BRKB261224P00455000": 0,
-    "BRKB270108C00595000": 0,
-    "BRKB270108P00420000": 0,
-    "BRKB270115C00510000": 0,
-    "BRKB270108P00555000": 0,
-    "BRKB270108P00385000": 0,
-    "BRKB261211C00390000": 0,
-    "BRKB261211P00660000": 0,
-    "BRKB261218C00415000": 0,
-    "BRKB261211C00420000": 0,
-    "BRKB261224C00650000": 0,
-    "BRKB270115P00420000": 0,
-    "BRKB270108C00310000": 0,
-    "BRKB270108P00645000": 0,
-    "BRKB261231P00470000": 0,
-    "BRKB261218C00605000": 0,
-    "BRKB261211C00630000": 0,
+    "BRKB270115C00565000": 0,
+    "BRKB261224P00465000": 0,
+    "BRKB261224C00555000": 0,
+    "BRKB261211P00690000": 0,
     "BRKB270115P00635000": 0,
-    "BRKB261211P00572500": 0,
-    "BRKB261224P00670000": 0,
-    "BRKB270115C00585000": 0,
-    "BRKB261231C00660000": 0,
-    "BRKB270115P00410000": 0,
-    "BRKB261224C00577500": 0,
-    "BRKB270115P00740000": 0,
-    "BRKB270115C00655000": 0,
-    "BRKB261231C00330000": 0,
-    "BRKB270108P00525000": 0,
+    "BRKB261218P00400000": 0,
+    "BRKB261224P00565000": 0,
+    "BRKB261211C00495000": 0,
+    "BRKB261224P00690000": 0,
+    "BRKB261218C00710000": 0,
+    "BRKB261218C00355000": 0,
+    "BRKB270108P00375000": 0,
+    "BRKB261218C00240000": 0,
+    "BRKB270115P00440000": 0,
+    "BRKB270108C00350000": 0,
     "BRKB261218C00625000": 0,
-    "BRKB261231P00565000": 0,
-    "BRKB261224C00450000": 0,
+    "BRKB261231C00430000": 0,
+    "BRKB261211P00575000": 0,
+    "BRKB261218C00450000": 0,
+    "BRKB261218P00405000": 0,
     "BRKB261211P00670000": 0,
+    "BRKB270108P00400000": 0,
+    "BRKB261218C00690000": 0,
+    "BRKB261218P00635000": 0,
+    "BRKB270115C00320000": 0,
+    "BRKB270115C00495000": 0,
+    "BRKB261218C00560000": 0,
+    "BRKB261224P00425000": 0,
+    "BRKB261211C00500000": 0,
+    "BRKB270108P00595000": 0,
+    "BRKB261218P00740000": 0,
+    "BRKB261224C00577500": 0,
+    "BRKB261218C00615000": 0,
+    "BRKB270108P00350000": 0,
+    "BRKB261224C00582500": 0,
+    "BRKB261224P00320000": 0,
+    "BRKB261211C00580000": 0,
+    "BRKB270115C00690000": 0,
+    "BRKB270108C00485000": 0,
+    "BRKB270115P00645000": 0,
+    "BRKB270108P00585000": 0,
+    "BRKB270115C00550000": 0,
+    "BRKB261224P00385000": 0,
+    "BRKB261231P00490000": 0,
+    "BRKB261211C00455000": 0,
+    "BRKB270108C00465000": 0,
+    "BRKB261224P00410000": 0,
+    "BRKB261224P00360000": 0,
+    "BRKB261218C00500000": 0,
+    "BRKB261231C00595000": 0,
+    "BRKB261224C00592500": 0,
+    "BRKB270115C00675000": 0,
+    "BRKB261231P00405000": 0,
+    "BRKB270108C00395000": 0,
+    "BRKB261224C00680000": 0,
+    "BRKB270108P00515000": 0,
+    "BRKB261231P00615000": 0,
+    "BRKB270108C00385000": 0,
+    "BRKB270115P00530000": 0,
+    "BRKB270122C00425000": 0,
+    "BRKB261231C00635000": 0,
+    "BRKB270108C00565000": 0,
+    "BRKB261211P00540000": 0,
+    "BRKB261211C00410000": 0,
+    "BRKB261218C00310000": 0,
+    "BRKB261231P00355000": 0,
+    "BRKB270108P00425000": 0,
+    "BRKB261211C00670000": 0,
+    "BRKB270115P00670000": 0,
+    "BRKB270115P00640000": 0,
+    "BRKB261211P00480000": 0,
+    "BRKB261231C00680000": 0,
+    "BRKB261211P00455000": 0,
+    "BRKB261224C00600000": 0,
+    "BRKB261218C00580000": 0,
+    "BRKB270108C00550000": 0,
+    "BRKB270122C00430000": 0,
+    "BRKB261218P00680000": 0,
+    "BRKB270122C00310000": 0,
+    "BRKB261211C00577500": 0,
+    "BRKB261211P00585000": 0,
+    "BRKB261211C00380000": 0,
+    "BRKB261224C00480000": 0,
+    "BRKB261211C00560000": 0,
+    "BRKB270108P00365000": 0,
+    "BRKB261231C00450000": 0,
+    "BRKB270108C00400000": 0,
+    "BRKB261231P00460000": 0,
+    "BRKB270115P00280000": 0,
+    "BRKB270115P00615000": 0,
+    "BRKB261218C00410000": 0,
+    "BRKB261224P00610000": 0,
+    "BRKB270122C00420000": 0,
+    "BRKB261224C00575000": 0,
+    "BRKB261218C00635000": 0,
+    "BRKB261218P00260000": 0,
+    "BRKB261211C00675000": 0,
+    "BRKB261211C00340000": 0,
+    "BRKB270108C00635000": 0,
+    "BRKB261231P00640000": 0,
+    "BRKB270115C00340000": 0,
+    "BRKB270108P00680000": 0,
+    "BRKB261231P00660000": 0,
+    "BRKB270108C00610000": 0,
+    "BRKB261211P00610000": 0,
+    "BRKB261224C00685000": 0,
+    "BRKB261224C00390000": 0,
+    "BRKB270115P00710000": 0,
+    "BRKB261224C00525000": 0,
+    "BRKB270108P00360000": 0,
+    "BRKB261218C00515000": 0,
+    "BRKB270108P00655000": 0,
+    "BRKB261231C00445000": 0,
+    "BRKB261218P00455000": 0,
+    "BRKB261224C00380000": 0,
+    "BRKB270108P00505000": 0,
+    "BRKB261211P00375000": 0,
+    "BRKB270108P00530000": 0,
+    "BRKB261231P00395000": 0,
+    "BRKB270108P00670000": 0,
+    "BRKB261224P00525000": 0,
+    "BRKB270115C00440000": 0,
+    "BRKB270108C00500000": 0,
+    "BRKB261211C00600000": 0,
+    "BRKB270115C00685000": 0,
+    "BRKB261231P00340000": 0,
+    "BRKB261211P00395000": 0,
+    "BRKB270115P00320000": 0,
+    "BRKB261218C00455000": 0,
+    "BRKB261224C00585000": 0,
+    "BRKB270108P00355000": 0,
+    "BRKB270115C00420000": 0,
+    "BRKB261211P00490000": 0,
+    "BRKB270115C00680000": 0,
+    "BRKB270108P00390000": 0,
+    "BRKB261218P00560000": 0,
+    "BRKB261231P00525000": 0,
+    "BRKB261218P00220000": 0,
+    "BRKB261218P00425000": 0,
+    "BRKB270115C00740000": 0,
     "BRKB261224C00395000": 0,
     "BRKB261231P00530000": 0,
-    "BRKB261218C00577500": 0,
-    "BRKB261231P00380000": 0,
-    "BRKB270108P00375000": 0,
-    "BRKB261231P00310000": 0,
-    "BRKB261224P00540000": 0,
-    "BRKB261218P00690000": 0,
-    "BRKB270115C00480000": 0,
-    "BRKB261224C00470000": 0,
-    "BRKB261218P00600000": 0,
-    "BRKB270122C00380000": 0,
-    "BRKB261231P00595000": 0,
-    "BRKB261211C00595000": 0,
-    "BRKB270108C00710000": 0,
-    "BRKB261224P00475000": 0,
-    "BRKB261231P00445000": 0,
-    "BRKB261211P00370000": 0,
-    "BRKB261211C00530000": 0,
-    "BRKB270108P00495000": 0,
-    "BRKB261231P00330000": 0,
-    "BRKB261231P00400000": 0,
-    "BRKB270108C00530000": 0,
-    "BRKB270115P00660000": 0,
-    "BRKB261231C00655000": 0,
-    "BRKB261211C00562500": 0,
-    "BRKB261218P00605000": 0,
-    "BRKB261218C00560000": 0,
-    "BRKB261218P00625000": 0,
-    "BRKB261211C00340000": 0,
-    "BRKB270115C00710000": 0,
-    "BRKB261231P00480000": 0,
-    "BRKB261211P00465000": 0,
-    "BRKB270115C00450000": 0,
-    "BRKB270108C00675000": 0,
-    "BRKB261224C00645000": 0,
-    "BRKB270108P00635000": 0,
-    "BRKB270115P00610000": 0,
-    "BRKB270115P00460000": 0,
-    "BRKB261218C00355000": 0,
-    "BRKB270115C00525000": 0,
-    "BRKB261231P00475000": 0,
-    "BRKB261224P00710000": 0,
-    "BRKB261218C00230000": 0,
-    "BRKB270108C00615000": 0,
-    "BRKB261224P00645000": 0,
-    "BRKB270115C00540000": 0,
-    "BRKB261218P00660000": 0,
-    "BRKB261224P00400000": 0,
-    "BRKB270108P00610000": 0,
-    "BRKB261224C00300000": 0,
-    "BRKB261211P00425000": 0,
-    "BRKB261224C00555000": 0,
-    "BRKB261218C00582500": 0,
-    "BRKB261224C00460000": 0,
-    "BRKB261231C00680000": 0,
-    "BRKB261218P00370000": 0,
-    "BRKB261224C00565000": 0,
-    "BRKB261231C00450000": 0,
-    "BRKB261218P00450000": 0,
-    "BRKB261211C00560000": 0,
-    "BRKB270115C00720000": 0,
-    "BRKB261224C00385000": 0,
-    "BRKB261224P00625000": 0,
-    "BRKB261211P00575000": 0,
-    "BRKB261211C00710000": 0,
-    "BRKB261211C00535000": 0,
-    "BRKB261231C00415000": 0,
-    "BRKB270115P00270000": 0,
-    "BRKB261211C00440000": 0,
-    "BRKB261211C00585000": 0,
-    "BRKB261231P00690000": 0,
-    "BRKB261224P00355000": 0,
-    "BRKB261224P00565000": 0,
-    "BRKB261218P00380000": 0,
-    "BRKB270122C00320000": 0,
-    "BRKB261224C00505000": 0,
-    "BRKB261231C00510000": 0,
-    "BRKB270115C00410000": 0,
-    "BRKB270115P00625000": 0,
-    "BRKB270122C00420000": 0,
-    "BRKB261211P00665000": 0,
-    "BRKB261224C00560000": 0,
-    "BRKB261211C00450000": 0,
-    "BRKB270115P00685000": 0,
-    "BRKB261218C00580000": 0,
-    "BRKB261218P00300000": 0,
-    "BRKB261211C00625000": 0,
-    "BRKB261218P00550000": 0,
-    "BRKB270115C00340000": 0,
-    "BRKB261231C00620000": 0,
-    "BRKB270115C00420000": 0,
-    "BRKB270108C00350000": 0,
-    "BRKB261211P00435000": 0,
-    "BRKB270108C00410000": 0,
-    "BRKB261211C00375000": 0,
-    "BRKB261211C00555000": 0,
-    "BRKB261224C00490000": 0,
-    "BRKB261218C00400000": 0,
-    "BRKB270108C00655000": 0,
-    "BRKB261211C00577500": 0,
-    "BRKB261218P00385000": 0,
-    "BRKB261224C00290000": 0,
-    "BRKB270122C00385000": 0,
-    "BRKB261218P00710000": 0,
-    "BRKB270115C00685000": 0,
-    "BRKB261231C00625000": 0,
-    "BRKB261211P00360000": 0,
-    "BRKB261218P00260000": 0,
-    "BRKB261231P00610000": 0,
-    "BRKB261224P00460000": 0,
-    "BRKB261211C00665000": 0,
-    "BRKB261224P00500000": 0,
-    "BRKB261224P00545000": 0,
-    "BRKB270115C00635000": 0,
-    "BRKB261218C00375000": 0,
-    "BRKB261224P00330000": 0,
-    "BRKB261211C00385000": 0,
-    "BRKB261218P00592500": 0,
-    "BRKB270108C00575000": 0,
-    "BRKB261218P00210000": 0,
-    "BRKB261231C00640000": 0,
-    "BRKB261218C00425000": 0,
-    "BRKB261218P00535000": 0,
-    "BRKB270115P00260000": 0,
-    "BRKB261224P00530000": 0,
-    "BRKB261224C00510000": 0,
-    "BRKB261224P00440000": 0,
-    "BRKB261231P00540000": 0,
-    "BRKB270115C00530000": 0,
-    "BRKB261224C00435000": 0,
-    "BRKB261231P00360000": 0,
-    "BRKB261218P00650000": 0,
-    "BRKB261211C00635000": 0,
-    "BRKB261224C00550000": 0,
-    "BRKB270108P00445000": 0,
-    "BRKB261211P00310000": 0,
-    "BRKB261224P00615000": 0,
-    "BRKB270108C00670000": 0,
-    "BRKB261231C00650000": 0,
-    "BRKB261211C00590000": 0,
-    "BRKB261231C00570000": 0,
-    "BRKB261231P00685000": 0,
-    "BRKB261218P00565000": 0,
-    "BRKB261231P00640000": 0,
-    "BRKB261231P00655000": 0,
-    "BRKB261231C00585000": 0,
-    "BRKB261231P00660000": 0,
-    "BRKB261231C00300000": 0,
-    "BRKB261218C00405000": 0,
-    "BRKB270108P00415000": 0,
-    "BRKB270115C00500000": 0,
-    "BRKB270115C00675000": 0,
-    "BRKB261224P00310000": 0,
-    "BRKB261231C00410000": 0,
-    "BRKB261218C00710000": 0,
-    "BRKB270122C00360000": 0,
-    "BRKB261211P00395000": 0,
-    "BRKB261224P00495000": 0,
-    "BRKB261218P00515000": 0,
-    "BRKB270108P00510000": 0,
-    "BRKB261211P00655000": 0,
-    "BRKB270115C00320000": 0,
-    "BRKB270108P00395000": 0,
-    "BRKB261211C00545000": 0,
-    "BRKB261218C00360000": 0,
-    "BRKB261211C00565000": 0,
-    "BRKB261224P00582500": 0,
-    "BRKB270108C00365000": 0,
-    "BRKB270115C00280000": 0,
-    "BRKB261218P00360000": 0,
-    "BRKB270108P00405000": 0,
-    "BRKB270108C00475000": 0,
-    "BRKB261218P00615000": 0,
-    "BRKB261218C00590000": 0,
-    "BRKB261211P00560000": 0,
-    "BRKB261211C00605000": 0,
-    "BRKB261211C00475000": 0,
-    "BRKB261224P00505000": 0,
-    "BRKB270115P00500000": 0,
-    "BRKB270108P00650000": 0,
-    "BRKB270115C00625000": 0,
-    "BRKB270108C00520000": 0,
-    "BRKB270122C00430000": 0,
-    "BRKB261218P00572500": 0,
-    "BRKB261211P00600000": 0,
-    "BRKB261211P00700000": 0,
-    "BRKB270115C00600000": 0,
-    "BRKB261218C00610000": 0,
-    "BRKB261224P00375000": 0,
-    "BRKB261218C00535000": 0,
-    "BRKB261218P00405000": 0,
-    "BRKB261231P00340000": 0,
-    "BRKB261224C00630000": 0,
-    "BRKB261218C00620000": 0,
-    "BRKB270108C00490000": 0,
-    "BRKB270108P00655000": 0,
-    "BRKB261231P00665000": 0,
-    "BRKB261231C00520000": 0,
-    "BRKB261218P00280000": 0,
-    "BRKB270108C00375000": 0,
-    "BRKB261211C00350000": 0,
-    "BRKB261218C00300000": 0,
-    "BRKB261218P00410000": 0,
-    "BRKB261211P00710000": 0,
-    "BRKB270115C00690000": 0,
-    "BRKB261211C00525000": 0,
-    "BRKB270108P00565000": 0,
-    "BRKB261211C00395000": 0,
-    "BRKB261224C00495000": 0,
-    "BRKB261218C00210000": 0,
-    "BRKB261218C00660000": 0,
-    "BRKB270115P00580000": 0,
-    "BRKB261211C00592500": 0,
-    "BRKB270108P00530000": 0,
-    "BRKB261224C00590000": 0,
-    "BRKB261211C00360000": 0,
-    "BRKB270108C00540000": 0,
-    "BRKB261218C00350000": 0,
-    "BRKB261218P00490000": 0,
-    "BRKB270108C00640000": 0,
-    "BRKB261211P00420000": 0,
-    "BRKB261218P00310000": 0,
-    "BRKB261211C00380000": 0,
-    "BRKB261224C00370000": 0,
-    "BRKB261224C00480000": 0,
-    "BRKB261224C00380000": 0,
-    "BRKB261231C00440000": 0,
-    "BRKB270108P00490000": 0,
-    "BRKB270115P00250000": 0,
-    "BRKB261231P00545000": 0,
-    "BRKB261211P00330000": 0,
-    "BRKB270108C00660000": 0,
-    "BRKB261224P00590000": 0,
-    "BRKB261224P00525000": 0,
-    "BRKB270108P00560000": 0,
-    "BRKB261211C00520000": 0,
-    "BRKB270115P00555000": 0,
-    "BRKB261231C00605000": 0,
-    "BRKB270108C00385000": 0,
-    "BRKB261224C00530000": 0,
-    "BRKB261211C00655000": 0,
-    "BRKB270122C00375000": 0,
-    "BRKB261218P00445000": 0,
-    "BRKB270115C00670000": 0,
-    "BRKB261218C00635000": 0,
-    "BRKB270115P00605000": 0,
-    "BRKB270115P00470000": 0,
-    "BRKB270115C00665000": 0,
-    "BRKB261218C00600000": 0,
-    "BRKB270115P00575000": 0,
-    "BRKB270108P00460000": 0,
-    "BRKB270115P00595000": 0,
-    "BRKB270115P00400000": 0,
-    "BRKB270108C00680000": 0,
-    "BRKB261231C00665000": 0,
-    "BRKB261218C00515000": 0,
-    "BRKB261231P00710000": 0,
-    "BRKB270115P00560000": 0,
-    "BRKB261211P00450000": 0,
-    "BRKB261218P00630000": 0,
-    "BRKB261231P00535000": 0,
-    "BRKB270115C00650000": 0,
-    "BRKB261231C00340000": 0,
-    "BRKB261224P00640000": 0,
-    "BRKB270108C00620000": 0,
-    "BRKB270108P00500000": 0,
-    "BRKB261211C00465000": 0,
-    "BRKB261224C00540000": 0,
-    "BRKB261218C00525000": 0,
-    "BRKB270108P00505000": 0,
-    "BRKB270122C00310000": 0,
-    "BRKB261231C00600000": 0,
-    "BRKB261211P00495000": 0,
-    "BRKB261211C00582500": 0,
-    "BRKB261231P00630000": 0,
-    "BRKB270108C00340000": 0,
-    "BRKB270115P00675000": 0,
-    "BRKB261224P00635000": 0,
-    "BRKB270115P00505000": 0,
-    "BRKB261231C00690000": 0,
-    "BRKB261218C00730000": 0,
-    "BRKB261211P00620000": 0,
-    "BRKB261218P00610000": 0,
-    "BRKB261224C00600000": 0,
-    "BRKB261231C00380000": 0,
-    "BRKB261218C00495000": 0,
-    "BRKB261224P00660000": 0,
-    "BRKB261224P00580000": 0,
-    "BRKB261224P00365000": 0,
-    "BRKB261224P00380000": 0,
-    "BRKB270108C00610000": 0,
-    "BRKB270115P00300000": 0,
-    "BRKB270115C00630000": 0,
-    "BRKB261211P00380000": 0,
     "BRKB270115P00700000": 0,
+    "BRKB261224P00670000": 0,
+    "BRKB270115P00605000": 0,
+    "BRKB261218C00360000": 0,
+    "BRKB261211P00355000": 0,
+    "BRKB270115P00450000": 0,
+    "BRKB261218P00445000": 0,
+    "BRKB270115P00330000": 0,
+    "BRKB261224P00395000": 0,
+    "BRKB270115P00610000": 0,
+    "BRKB261224C00430000": 0,
+    "BRKB270115C00290000": 0,
+    "BRKB270108C00585000": 0,
+    "BRKB261224C00530000": 0,
+    "BRKB261218P00645000": 0,
+    "BRKB261231P00420000": 0,
+    "BRKB270108P00550000": 0,
+    "BRKB261231P00595000": 0,
+    "BRKB261224P00590000": 0,
+    "BRKB261224P00700000": 0,
+    "BRKB261224C00330000": 0,
+    "BRKB261231P00375000": 0,
+    "BRKB270115P00675000": 0,
+    "BRKB261231C00630000": 0,
+    "BRKB261218C00505000": 0,
+    "BRKB270108P00405000": 0,
+    "BRKB261224C00310000": 0,
+    "BRKB261218C00445000": 0,
+    "BRKB261218C00577500": 0,
+    "BRKB261224C00470000": 0,
+    "BRKB261231C00370000": 0,
+    "BRKB261231P00510000": 0,
+    "BRKB261211C00570000": 0,
+    "BRKB261224C00595000": 0,
+    "BRKB261218C00605000": 0,
+    "BRKB261211C00360000": 0,
+    "BRKB261211C00475000": 0,
+    "BRKB270115P00250000": 0,
+    "BRKB261218P00475000": 0,
+    "BRKB261218C00587500": 0,
+    "BRKB261231P00495000": 0,
+    "BRKB261218P00575000": 0,
+    "BRKB261218P00485000": 0,
+    "BRKB261218P00592500": 0,
+    "BRKB270108P00500000": 0,
+    "BRKB261218P00310000": 0,
+    "BRKB261224P00380000": 0,
+    "BRKB261211P00595000": 0,
+    "BRKB261224P00587500": 0,
+    "BRKB270108P00330000": 0,
+    "BRKB270108P00385000": 0,
+    "BRKB261211P00485000": 0,
+    "BRKB261211C00365000": 0,
+    "BRKB261211P00550000": 0,
+    "BRKB270108P00460000": 0,
+    "BRKB270108C00375000": 0,
+    "BRKB261224C00340000": 0,
+    "BRKB261218P00670000": 0,
+    "BRKB261231C00340000": 0,
+    "BRKB270115P00690000": 0,
+    "BRKB270115P00750000": 0,
+    "BRKB270115C00240000": 0,
+    "BRKB261211C00635000": 0,
+    "BRKB270108P00430000": 0,
+    "BRKB270108P00420000": 0,
+    "BRKB261218P00480000": 0,
+    "BRKB270115C00370000": 0,
+    "BRKB261211C00582500": 0,
+    "BRKB261211P00555000": 0,
+    "BRKB270122C00395000": 0,
+    "BRKB261224C00360000": 0,
+    "BRKB261231P00655000": 0,
+    "BRKB261218P00720000": 0,
+    "BRKB261211C00450000": 0,
+    "BRKB261211P00410000": 0,
+    "BRKB261224C00420000": 0,
+    "BRKB261211P00385000": 0,
+    "BRKB261231C00535000": 0,
+    "BRKB261218P00505000": 0,
+    "BRKB261218C00415000": 0,
+    "BRKB261218P00360000": 0,
+    "BRKB261218C00570000": 0,
+    "BRKB261211P00330000": 0,
+    "BRKB261218P00385000": 0,
+    "BRKB261224P00680000": 0,
+    "BRKB261231P00590000": 0,
+    "BRKB261211P00625000": 0,
+    "BRKB270115P00630000": 0,
+    "BRKB261231C00360000": 0,
+    "BRKB261231P00430000": 0,
+    "BRKB270108C00590000": 0,
+    "BRKB261224P00390000": 0,
+    "BRKB270115C00480000": 0,
+    "BRKB270115P00550000": 0,
+    "BRKB261224C00567500": 0,
+    "BRKB261218P00515000": 0,
+    "BRKB270108P00410000": 0,
+    "BRKB261218P00582500": 0,
+    "BRKB270108P00630000": 0,
+    "BRKB261231C00670000": 0,
+    "BRKB270122C00370000": 0,
+    "BRKB270108P00415000": 0,
+    "BRKB270115P00350000": 0,
+    "BRKB261218C00250000": 0,
+    "BRKB270115C00640000": 0,
+    "BRKB261231P00330000": 0,
+    "BRKB270115P00360000": 0,
+    "BRKB270115P00600000": 0,
+    "BRKB270108C00685000": 0,
+    "BRKB261211P00495000": 0,
+    "BRKB261211P00650000": 0,
+    "BRKB261224P00685000": 0,
+    "BRKB270115P00270000": 0,
+    "BRKB270108C00330000": 0,
+    "BRKB261218C00540000": 0,
     "BRKB261211P00290000": 0,
-    "BRKB261231P00585000": 0,
-    "BRKB270115P00650000": 0,
+    "BRKB261218C00600000": 0,
+    "BRKB270108P00660000": 0,
+    "BRKB261211C00385000": 0,
+    "BRKB261218P00600000": 0,
     "BRKB261224C00545000": 0,
-    "BRKB270108C00690000": 0,
-    "BRKB261231C00425000": 0,
-    "BRKB261211P00545000": 0,
-    "BRKB270115C00230000": 0,
+    "BRKB261211C00645000": 0,
+    "BRKB261231C00365000": 0,
+    "BRKB270115C00660000": 0,
+    "BRKB261218P00690000": 0,
+    "BRKB261231P00690000": 0,
+    "BRKB270108C00310000": 0,
+    "BRKB261211C00510000": 0,
+    "BRKB270122C00300000": 0,
+    "BRKB261211C00330000": 0,
+    "BRKB270108C00410000": 0,
+    "BRKB261218C00650000": 0,
+    "BRKB270115P00290000": 0,
+    "BRKB270115C00545000": 0,
+    "BRKB261211P00475000": 0,
+    "BRKB261224C00440000": 0,
+    "BRKB261218C00630000": 0,
+    "BRKB261231C00505000": 0,
+    "BRKB261224P00620000": 0,
+    "BRKB270122C00415000": 0,
+    "BRKB261211P00470000": 0,
+    "BRKB261211P00460000": 0,
+    "BRKB261218P00500000": 0,
+    "BRKB270115C00280000": 0,
+    "BRKB270108P00560000": 0,
+    "BRKB261231C00525000": 0,
+    "BRKB270108C00430000": 0,
+    "BRKB270115P00400000": 0,
+    "BRKB261224P00635000": 0,
+    "BRKB261224C00670000": 0,
+    "BRKB270108C00555000": 0,
+    "BRKB270108P00310000": 0,
+    "BRKB261218P00470000": 0,
+    "BRKB261211P00365000": 0,
+    "BRKB261218C00720000": 0,
+    "BRKB261218P00420000": 0,
+    "BRKB261211C00665000": 0,
+    "BRKB261231C00310000": 0,
+    "BRKB270108C00560000": 0,
+    "BRKB270115C00410000": 0,
+    "BRKB270115C00250000": 0,
+    "BRKB270122C00355000": 0,
+    "BRKB270115C00555000": 0,
+    "BRKB261231P00445000": 0,
+    "BRKB261224C00650000": 0,
+    "BRKB261218C00520000": 0,
+    "BRKB261218C00582500": 0,
+    "BRKB261211P00587500": 0,
+    "BRKB261211C00572500": 0,
+    "BRKB261224P00480000": 0,
+    "BRKB261211P00665000": 0,
+    "BRKB261211P00425000": 0,
+    "BRKB261218C00370000": 0,
+    "BRKB261218P00395000": 0,
+    "BRKB270108C00675000": 0,
+    "BRKB261218P00440000": 0,
+    "BRKB261231P00450000": 0,
+    "BRKB270108C00665000": 0,
+    "BRKB270108P00710000": 0,
+    "BRKB261218C00640000": 0,
+    "BRKB261231P00585000": 0,
+    "BRKB270115C00720000": 0,
+    "BRKB270108C00355000": 0,
+    "BRKB270108P00480000": 0,
+    "BRKB261224C00660000": 0,
+    "BRKB261218C00567500": 0,
+    "BRKB261224C00570000": 0,
+    "BRKB270115P00370000": 0,
+    "BRKB261231C00660000": 0,
+    "BRKB261211P00577500": 0,
+    "BRKB270115C00505000": 0,
+    "BRKB261224C00635000": 0,
+    "BRKB261211P00390000": 0,
+    "BRKB261218C00585000": 0,
+    "BRKB261218C00340000": 0,
+    "BRKB261211P00320000": 0,
+    "BRKB261218C00270000": 0,
+    "BRKB270108C00620000": 0,
+    "BRKB261224P00582500": 0,
+    "BRKB270115P00480000": 0,
+    "BRKB261224P00450000": 0,
+    "BRKB261218P00230000": 0,
+    "BRKB261231P00410000": 0,
+    "BRKB270108C00535000": 0,
+    "BRKB261224C00385000": 0,
+    "BRKB270115C00390000": 0,
+    "BRKB261231C00650000": 0,
+    "BRKB270115C00605000": 0,
+    "BRKB261218C00485000": 0,
+    "BRKB270108C00670000": 0,
+    "BRKB270115P00740000": 0,
+    "BRKB270115C00580000": 0,
+    "BRKB261211C00680000": 0,
+    "BRKB261211P00450000": 0,
+    "BRKB270115C00625000": 0,
+    "BRKB270108C00545000": 0,
+    "BRKB261218P00430000": 0,
+    "BRKB261224C00465000": 0,
+    "BRKB261231C00415000": 0,
+    "BRKB261218C00535000": 0,
+    "BRKB270122C00350000": 0,
+    "BRKB270115P00510000": 0,
+    "BRKB261224P00440000": 0,
+    "BRKB261224P00562500": 0,
+    "BRKB261231C00605000": 0,
+    "BRKB270108C00515000": 0,
+    "BRKB261211C00405000": 0,
+    "BRKB261211C00650000": 0,
+    "BRKB270122C00435000": 0,
+    "BRKB261224C00615000": 0,
+    "BRKB270108P00590000": 0,
+    "BRKB261211C00350000": 0,
+    "BRKB261218P00250000": 0,
+    "BRKB261218P00280000": 0,
+    "BRKB261231P00605000": 0,
+    "BRKB261231C00520000": 0,
+    "BRKB261218P00585000": 0,
+    "BRKB261211C00440000": 0,
+    "BRKB261231P00515000": 0,
+    "BRKB261231P00600000": 0,
+    "BRKB261218C00490000": 0,
+    "BRKB261211P00635000": 0,
+    "BRKB261224C00300000": 0,
+    "BRKB261218P00300000": 0,
+    "BRKB270108P00650000": 0,
+    "BRKB261224P00660000": 0,
+    "BRKB261211C00530000": 0,
+    "BRKB261218C00210000": 0,
+    "BRKB270115P00585000": 0,
+    "BRKB261231P00665000": 0,
+    "BRKB261218P00700000": 0,
     "BRKB261211C00550000": 0,
+    "BRKB270115P00535000": 0,
+    "BRKB261211C00425000": 0,
+    "BRKB261218C00610000": 0,
+    "BRKB270108P00520000": 0,
+    "BRKB261224P00572500": 0,
+    "BRKB261224C00625000": 0,
+    "BRKB261211C00400000": 0,
+    "BRKB261211C00610000": 0,
+    "BRKB261231P00415000": 0,
+    "BRKB261211P00435000": 0,
+    "BRKB261224P00520000": 0,
+    "BRKB270115P00495000": 0,
+    "BRKB261224P00505000": 0,
+    "BRKB261231P00360000": 0,
+    "BRKB261231C00655000": 0,
+    "BRKB270108P00570000": 0,
+    "BRKB270108P00370000": 0,
+    "BRKB261231C00455000": 0,
+    "BRKB261224C00455000": 0,
+    "BRKB270108C00580000": 0,
+    "BRKB261231P00675000": 0,
+    "BRKB270108P00470000": 0,
+    "BRKB270108P00300000": 0,
+    "BRKB261211P00465000": 0,
+    "BRKB261218C00220000": 0,
+    "BRKB270108C00490000": 0,
+    "BRKB270115P00515000": 0,
+    "BRKB261231P00540000": 0,
+    "BRKB261211C00555000": 0,
+    "BRKB261224C00520000": 0,
+    "BRKB261211P00445000": 0,
+    "BRKB270108C00540000": 0,
+    "BRKB261218C00260000": 0,
+    "BRKB261231C00390000": 0,
+    "BRKB270108P00290000": 0,
+    "BRKB261231P00535000": 0,
+    "BRKB261224P00355000": 0,
+    "BRKB270115P00720000": 0,
+    "BRKB261218C00290000": 0,
+    "BRKB261211P00582500": 0,
+    "BRKB261218C00400000": 0,
+    "BRKB261211C00515000": 0,
+    "BRKB261231P00390000": 0,
+    "BRKB270108C00290000": 0,
+    "BRKB261224P00460000": 0,
+    "BRKB270115P00420000": 0,
+    "BRKB261211P00615000": 0,
+    "BRKB270108C00360000": 0,
+    "BRKB270108P00485000": 0,
+    "BRKB261231P00310000": 0,
+    "BRKB270108C00420000": 0,
+    "BRKB270108C00650000": 0,
+    "BRKB270122C00400000": 0,
+    "BRKB261231P00480000": 0,
+    "BRKB261218P00730000": 0,
+    "BRKB261211C00700000": 0,
+    "BRKB261218C00440000": 0,
+    "BRKB261231C00425000": 0,
+    "BRKB261231P00520000": 0,
+    "BRKB270108C00510000": 0,
+    "BRKB261224C00587500": 0,
+    "BRKB261224P00400000": 0,
+    "BRKB270108P00475000": 0,
+    "BRKB261231C00375000": 0,
+    "BRKB261218C00565000": 0,
+    "BRKB261211C00615000": 0,
+    "BRKB261224C00425000": 0,
+    "BRKB261231C00560000": 0,
+    "BRKB261224C00435000": 0,
+    "BRKB261211P00700000": 0,
+    "BRKB270115C00350000": 0,
+    "BRKB270115P00560000": 0,
+    "BRKB261224C00405000": 0,
+    "BRKB270115C00750000": 0,
+    "BRKB261218P00340000": 0,
+    "BRKB261218C00395000": 0,
+    "BRKB270115C00520000": 0,
+    "BRKB261218P00530000": 0,
+    "BRKB261224C00290000": 0,
+    "BRKB270108C00710000": 0,
+    "BRKB261224P00545000": 0,
+    "BRKB261211C00620000": 0,
+    "BRKB261231P00610000": 0,
+    "BRKB261224C00505000": 0,
+    "BRKB261231C00645000": 0,
+    "BRKB261211C00640000": 0,
+    "BRKB261231P00380000": 0,
+    "BRKB270108C00660000": 0,
+    "BRKB261224P00550000": 0,
+    "BRKB261211P00545000": 0,
+    "BRKB270108C00370000": 0,
+    "BRKB270108C00445000": 0,
+    "BRKB261218C00420000": 0,
+    "BRKB261224C00645000": 0,
+    "BRKB270108P00675000": 0,
+    "BRKB261211C00565000": 0,
+    "BRKB261218P00495000": 0,
+    "BRKB270108C00365000": 0,
+    "BRKB261231C00585000": 0,
+    "BRKB270108P00575000": 0,
+    "BRKB261224C00535000": 0,
+    "BRKB270108P00605000": 0,
+    "BRKB261224P00375000": 0,
+    "BRKB270115C00665000": 0,
+    "BRKB261218C00740000": 0,
+    "BRKB261211C00470000": 0,
+    "BRKB261231C00685000": 0,
+    "BRKB270115P00340000": 0,
+    "BRKB270115C00450000": 0,
+    "BRKB261211C00465000": 0,
+    "BRKB270115P00460000": 0,
+    "BRKB261231C00665000": 0,
+    "BRKB261218P00490000": 0,
+    "BRKB261218P00525000": 0,
+    "BRKB261211P00360000": 0,
+    "BRKB261224P00405000": 0,
+    "BRKB261224P00615000": 0,
+    "BRKB261224C00410000": 0,
+    "BRKB261211C00280000": 0,
+    "BRKB270108P00490000": 0,
+    "BRKB261224C00445000": 0,
+    "BRKB261224C00495000": 0,
+    "BRKB261231C00410000": 0,
+    "BRKB270115C00460000": 0,
+    "BRKB261211P00280000": 0,
+    "BRKB261224C00485000": 0,
+    "BRKB261218C00470000": 0,
+    "BRKB261218C00330000": 0,
+    "BRKB261218P00330000": 0,
+    "BRKB261211C00545000": 0,
+    "BRKB261218P00320000": 0,
+    "BRKB261218C00375000": 0,
+    "BRKB261211P00565000": 0,
+    "BRKB261218C00460000": 0,
+    "BRKB261231P00455000": 0,
+    "BRKB261231P00370000": 0,
+    "BRKB261231P00650000": 0,
+    "BRKB270115C00590000": 0,
+    "BRKB261224P00490000": 0,
+    "BRKB261224P00495000": 0,
+    "BRKB261231P00470000": 0,
+    "BRKB270122C00320000": 0,
+    "BRKB270108C00425000": 0,
+    "BRKB270108P00545000": 0,
+    "BRKB261211P00500000": 0,
+    "BRKB261211C00460000": 0,
+    "BRKB261218C00592500": 0,
+    "BRKB261231P00635000": 0,
+    "BRKB261224C00500000": 0,
+    "BRKB261211P00592500": 0,
+    "BRKB261224P00605000": 0,
+    "BRKB270108P00690000": 0,
+    "BRKB261211P00520000": 0,
+    "BRKB261231P00580000": 0,
+    "BRKB270108C00470000": 0,
+    "BRKB261218C00620000": 0,
+    "BRKB261218C00230000": 0,
+    "BRKB261211P00340000": 0,
+    "BRKB270115C00620000": 0,
+    "BRKB261218C00380000": 0,
+    "BRKB261211P00570000": 0,
+    "BRKB270115C00535000": 0,
+    "BRKB270115P00665000": 0,
+    "BRKB261211P00380000": 0,
+    "BRKB261231C00320000": 0,
+    "BRKB261224C00510000": 0,
+    "BRKB261231C00435000": 0,
+    "BRKB261231C00465000": 0,
+    "BRKB270115P00595000": 0,
+    "BRKB261224P00365000": 0,
+    "BRKB261218C00430000": 0,
+    "BRKB261218C00320000": 0,
+    "BRKB261224P00560000": 0,
+    "BRKB261218C00700000": 0,
+    "BRKB270122C00405000": 0,
+    "BRKB270108C00645000": 0,
+    "BRKB270115C00430000": 0,
+    "BRKB270115P00300000": 0,
+    "BRKB261218C00300000": 0,
+    "BRKB261218P00355000": 0,
+    "BRKB261218P00535000": 0,
+    "BRKB261211P00655000": 0,
+    "BRKB261211P00567500": 0,
+    "BRKB261224P00435000": 0,
+    "BRKB261211C00370000": 0,
+    "BRKB270115P00380000": 0,
+    "BRKB261224C00550000": 0,
+    "BRKB270108P00510000": 0,
+    "BRKB261211C00587500": 0,
+    "BRKB261218P00615000": 0,
+    "BRKB261218C00390000": 0,
+    "BRKB261211C00655000": 0,
+    "BRKB261224P00585000": 0,
+    "BRKB261218P00595000": 0,
+    "BRKB270115C00560000": 0,
+    "BRKB270108C00575000": 0,
+    "BRKB261231C00500000": 0,
+    "BRKB261224P00340000": 0,
+    "BRKB261224P00570000": 0,
+    "BRKB270115C00500000": 0,
+    "BRKB270108P00665000": 0,
+    "BRKB261218P00625000": 0,
+    "BRKB270108C00520000": 0,
+    "BRKB261231P00400000": 0,
+    "BRKB261218P00290000": 0,
+    "BRKB261224P00485000": 0,
+    "BRKB261211P00440000": 0,
+    "BRKB261211C00660000": 0,
+    "BRKB261218C00385000": 0,
+    "BRKB270115P00525000": 0,
+    "BRKB261231C00485000": 0,
+    "BRKB270108P00525000": 0,
+    "BRKB261231C00395000": 0,
+    "BRKB261224C00375000": 0,
+    "BRKB261218P00435000": 0,
+    "BRKB261218C00530000": 0,
+    "BRKB261231P00425000": 0,
+    "BRKB261218P00510000": 0,
+    "BRKB261211C00585000": 0,
+    "BRKB261218C00590000": 0,
+    "BRKB261218C00670000": 0,
+    "BRKB261218C00510000": 0,
+    "BRKB261211P00630000": 0,
+    "BRKB261231P00320000": 0,
+    "BRKB270108C00700000": 0,
+    "BRKB261231C00300000": 0,
+    "BRKB261218P00587500": 0,
+    "BRKB261224P00600000": 0,
+    "BRKB270108C00655000": 0,
+    "BRKB270108P00685000": 0,
+    "BRKB261218C00555000": 0,
+    "BRKB270115P00490000": 0,
+    "BRKB270108C00405000": 0,
+    "BRKB270108P00565000": 0,
+    "BRKB270115P00505000": 0,
+    "BRKB270115C00525000": 0,
+    "BRKB261231C00615000": 0,
+    "BRKB270115P00655000": 0,
+    "BRKB261231P00560000": 0,
+    "BRKB270108P00615000": 0,
+    "BRKB261231C00550000": 0,
+    "BRKB270115C00300000": 0,
+    "BRKB261224P00415000": 0,
+    "BRKB261218P00450000": 0,
+    "BRKB261231C00610000": 0,
+    "BRKB261231C00470000": 0,
+    "BRKB270115C00595000": 0,
+    "BRKB270108C00595000": 0,
+    "BRKB261231C00495000": 0,
+    "BRKB261211P00430000": 0,
+    "BRKB261211P00605000": 0,
+    "BRKB261231P00500000": 0,
+    "BRKB261224P00530000": 0,
+    "BRKB261211P00710000": 0,
+    "BRKB261211C00562500": 0,
+    "BRKB261218C00480000": 0,
+    "BRKB270108P00320000": 0,
+    "BRKB261231C00440000": 0,
+    "BRKB261211C00535000": 0,
+    "BRKB270115C00515000": 0,
+    "BRKB270115P00500000": 0,
+    "BRKB261231C00690000": 0,
+    "BRKB261231C00590000": 0,
+    "BRKB261224P00300000": 0,
+    "BRKB270115P00260000": 0,
+    "BRKB261231P00685000": 0,
+    "BRKB261211C00395000": 0,
+    "BRKB261211C00480000": 0,
+    "BRKB261211C00520000": 0,
+    "BRKB270108C00630000": 0,
+    "BRKB270115C00575000": 0,
+    "BRKB270115C00670000": 0,
+    "BRKB270108P00435000": 0,
+    "BRKB261224P00510000": 0,
+    "BRKB261224P00540000": 0,
+    "BRKB270108C00460000": 0,
+    "BRKB270115C00330000": 0,
+    "BRKB270108C00300000": 0,
+    "BRKB261224C00675000": 0,
+    "BRKB261231P00435000": 0,
+    "BRKB270108P00440000": 0,
+    "BRKB261211P00675000": 0,
+    "BRKB270108P00445000": 0,
+    "BRKB261218P00555000": 0,
+    "BRKB261211P00420000": 0,
+    "BRKB270108C00615000": 0,
+    "BRKB261231C00570000": 0,
+    "BRKB261211P00405000": 0,
+    "BRKB261218P00620000": 0,
+    "BRKB270115C00710000": 0,
+    "BRKB270108P00645000": 0,
+    "BRKB261211C00375000": 0,
+    "BRKB261218P00572500": 0,
+    "BRKB261211P00572500": 0,
+    "BRKB261218P00520000": 0,
+    "BRKB261218C00545000": 0,
+    "BRKB261231P00700000": 0,
+    "BRKB270108C00680000": 0,
+    "BRKB261218P00375000": 0,
+    "BRKB261224C00690000": 0,
+    "BRKB270115P00650000": 0,
+    "BRKB261231C00640000": 0,
+    "BRKB261224C00580000": 0,
+    "BRKB261224P00470000": 0,
+    "BRKB261218P00370000": 0,
+    "BRKB261211C00310000": 0,
+    "BRKB261218P00567500": 0,
+    "BRKB261231P00550000": 0,
+    "BRKB270115C00400000": 0,
+    "BRKB261224P00370000": 0,
+    "BRKB270115C00380000": 0,
+    "BRKB261211C00300000": 0,
+    "BRKB261231C00420000": 0,
+    "BRKB261211C00420000": 0,
+    "BRKB270108C00505000": 0,
+    "BRKB261211P00530000": 0,
+    "BRKB270115P00540000": 0,
+    "BRKB270108C00390000": 0,
+    "BRKB261211C00540000": 0,
+    "BRKB261218P00562500": 0,
+    "BRKB270115P00575000": 0,
+    "BRKB270108P00540000": 0,
+    "BRKB270115C00730000": 0,
+    "BRKB261211P00685000": 0,
+    "BRKB270115P00730000": 0,
+    "BRKB261211P00510000": 0,
+    "BRKB261224P00555000": 0,
+    "BRKB270122C00330000": 0,
+    "BRKB261218P00540000": 0,
+    "BRKB270108P00610000": 0,
+    "BRKB261231P00630000": 0,
+    "BRKB261224C00320000": 0,
+    "BRKB261224P00430000": 0,
+    "BRKB261218C00730000": 0,
+    "BRKB270108P00620000": 0,
+    "BRKB270115C00570000": 0,
+    "BRKB270108P00625000": 0,
+    "BRKB261211C00415000": 0,
+    "BRKB270115P00680000": 0,
+    "BRKB261224P00310000": 0,
+    "BRKB261218C00595000": 0,
+    "BRKB261218P00590000": 0,
+    "BRKB261211P00415000": 0,
+    "BRKB261218C00562500": 0,
+    "BRKB261218P00565000": 0,
+    "BRKB261231P00350000": 0,
+    "BRKB261211C00690000": 0,
+    "BRKB261231P00365000": 0,
+    "BRKB261224P00350000": 0,
+    "BRKB261224P00577500": 0,
+    "BRKB270115P00470000": 0,
+    "BRKB261211C00485000": 0,
+    "BRKB261231C00575000": 0,
+    "BRKB270108C00605000": 0,
+    "BRKB270115C00645000": 0,
+    "BRKB270108C00600000": 0,
+    "BRKB261224P00580000": 0,
+    "BRKB261218C00435000": 0,
+    "BRKB270108C00625000": 0,
+    "BRKB270122C00385000": 0,
+    "BRKB261224C00370000": 0,
+    "BRKB270115P00565000": 0,
+    "BRKB261224C00355000": 0,
+    "BRKB261231C00475000": 0,
+    "BRKB261224P00665000": 0,
+    "BRKB270115C00700000": 0,
+    "BRKB261218P00240000": 0,
+    "BRKB270122C00375000": 0,
+    "BRKB270108P00555000": 0,
+    "BRKB261231C00710000": 0,
+    "BRKB270108C00690000": 0,
+    "BRKB261211P00525000": 0,
+    "BRKB261231P00545000": 0,
+    "BRKB270115P00660000": 0,
+    "BRKB261231C00460000": 0,
+    "BRKB261224P00630000": 0,
+    "BRKB270115P00410000": 0,
+    "BRKB270115P00390000": 0,
+    "BRKB261211C00685000": 0,
+    "BRKB261231P00645000": 0,
+    "BRKB261218C00405000": 0,
+    "BRKB270115P00570000": 0,
+    "BRKB270108C00380000": 0,
+    "BRKB261218C00525000": 0,
+    "BRKB270115C00610000": 0,
+    "BRKB261211P00620000": 0,
+    "BRKB270108C00320000": 0,
+    "BRKB261224C00540000": 0,
+    "BRKB270108C00480000": 0,
+    "BRKB261211C00430000": 0,
+    "BRKB270115C00490000": 0,
+    "BRKB270108C00640000": 0,
+    "BRKB270108P00635000": 0,
+    "BRKB261224P00655000": 0,
+    "BRKB270108C00530000": 0,
+    "BRKB261231P00565000": 0,
+    "BRKB261231C00330000": 0,
+    "BRKB261231C00540000": 0,
+    "BRKB261218C00475000": 0,
+    "BRKB261218C00495000": 0,
+    "BRKB261224C00630000": 0,
+    "BRKB261224P00475000": 0,
+    "BRKB261218P00570000": 0,
+    "BRKB261211P00580000": 0,
+    "BRKB261218C00350000": 0,
+    "BRKB261231P00670000": 0,
+    "BRKB270115P00625000": 0,
+    "BRKB261211P00535000": 0,
+    "BRKB261224C00460000": 0,
+    "BRKB270108C00455000": 0,
+    "BRKB261218P00415000": 0,
+    "BRKB270115P00430000": 0,
+    "BRKB270115C00635000": 0,
+    "BRKB270108P00495000": 0,
+    "BRKB270115C00270000": 0,
+    "BRKB270115C00600000": 0,
+    "BRKB270115C00530000": 0,
+    "BRKB261224C00490000": 0,
+    "BRKB270115P00590000": 0,
+    "BRKB261211C00590000": 0,
+    "BRKB261224P00290000": 0,
+    "BRKB261224C00565000": 0,
+    "BRKB261218C00550000": 0,
+    "BRKB261224C00710000": 0,
+    "BRKB261218P00350000": 0,
+    "BRKB261211C00390000": 0,
+    "BRKB270115C00585000": 0,
+    "BRKB261211C00710000": 0,
+    "BRKB261218P00605000": 0,
+    "BRKB261231P00575000": 0,
+    "BRKB261218P00465000": 0,
+    "BRKB261231C00380000": 0,
+    "BRKB261211C00525000": 0,
+    "BRKB261218P00610000": 0,
+    "BRKB270108C00435000": 0,
+    "BRKB261231C00405000": 0,
+    "BRKB261218P00660000": 0,
+    "BRKB261231P00440000": 0,
+    "BRKB270108P00580000": 0,
+    "BRKB261218P00210000": 0,
+    "BRKB261218C00680000": 0,
+    "BRKB270115P00310000": 0,
+    "BRKB261218C00660000": 0,
+    "BRKB261231C00480000": 0,
+    "BRKB261231P00680000": 0,
+    "BRKB270122C00290000": 0,
+    "BRKB270108P00465000": 0,
+    "BRKB270122C00340000": 0,
+    "BRKB261211P00300000": 0,
+    "BRKB270115C00510000": 0,
+    "BRKB270108C00415000": 0,
+    "BRKB261218P00460000": 0,
+    "BRKB261231P00290000": 0,
+    "BRKB270122C00440000": 0,
+    "BRKB261211C00630000": 0,
+    "BRKB261211C00445000": 0,
+    "BRKB261224P00592500": 0,
+    "BRKB261224C00655000": 0,
+    "BRKB261224P00650000": 0,
+    "BRKB270108P00380000": 0,
+    "BRKB270115C00470000": 0,
+    "BRKB270122C00390000": 0,
+    "BRKB261218P00640000": 0,
+    "BRKB270115P00580000": 0,
+    "BRKB261224P00567500": 0,
+    "BRKB261211P00370000": 0,
+    "BRKB261231P00300000": 0,
+    "BRKB261211P00640000": 0,
+    "BRKB261211P00505000": 0,
+    "BRKB270108C00440000": 0,
+    "BRKB270115P00620000": 0,
+    "BRKB261211C00567500": 0,
+    "BRKB270108C00495000": 0,
+    "BRKB261231C00515000": 0,
+    "BRKB270122C00410000": 0,
+    "BRKB270108P00535000": 0,
+    "BRKB261218P00380000": 0,
+    "BRKB261224P00500000": 0,
+    "BRKB261224P00645000": 0,
+    "BRKB261218C00465000": 0,
+    "BRKB261231C00385000": 0,
+    "BRKB261211P00645000": 0,
+    "BRKB270115P00685000": 0,
+    "BRKB270108C00475000": 0,
+    "BRKB270122C00380000": 0,
+    "BRKB261211P00310000": 0,
+    "BRKB261224P00445000": 0,
+    "BRKB261211P00350000": 0,
+    "BRKB261231P00485000": 0,
+    "BRKB261231C00580000": 0,
+    "BRKB261231C00555000": 0,
+    "BRKB261218P00545000": 0,
+    "BRKB261224C00450000": 0,
+    "BRKB261224C00640000": 0,
+    "BRKB261224C00590000": 0,
+    "BRKB261224C00572500": 0,
+    "BRKB261224C00400000": 0,
+    "BRKB261211P00660000": 0,
+    "BRKB270115C00230000": 0,
+    "BRKB270108P00640000": 0,
+    "BRKB270115C00360000": 0,
+    "BRKB261231C00675000": 0,
+    "BRKB261218C00645000": 0,
+    "BRKB270108C00525000": 0,
+    "BRKB261218P00390000": 0,
+    "BRKB261218P00365000": 0,
+    "BRKB270115P00520000": 0,
+    "BRKB261218C00425000": 0,
+    "BRKB261211C00575000": 0,
+    "BRKB270115C00630000": 0,
+    "BRKB261231C00400000": 0,
     "BRKB261224C00415000": 0,
     "BRKB261218C00572500": 0,
-    "BRKB261218P00350000": 0,
-    "BRKB261211P00410000": 0,
-    "BRKB270115P00680000": 0,
-    "BRKB270108P00340000": 0,
-    "BRKB270108P00670000": 0,
-    "BRKB270108P00520000": 0,
-    "BRKB261231C00290000": 0,
-    "BRKB261218C00310000": 0,
-    "BRKB261231C00635000": 0,
-    "BRKB261218P00485000": 0,
-    "BRKB261211P00685000": 0,
-    "BRKB261218P00587500": 0,
-    "BRKB270108P00350000": 0,
-    "BRKB261218C00420000": 0,
-    "BRKB261218C00645000": 0,
-    "BRKB261211P00640000": 0,
-    "BRKB270115C00250000": 0,
-    "BRKB261211P00525000": 0,
-    "BRKB261231P00620000": 0,
-    "BRKB261224C00587500": 0,
-    "BRKB261224P00610000": 0,
-    "BRKB261211P00385000": 0,
-    "BRKB261218C00510000": 0,
-    "BRKB270115P00330000": 0,
-    "BRKB261231P00460000": 0,
-    "BRKB270108P00710000": 0,
-    "BRKB270122C00370000": 0,
-    "BRKB261224P00562500": 0,
-    "BRKB261211C00572500": 0,
-    "BRKB261211C00410000": 0,
-    "BRKB261231P00645000": 0,
-    "BRKB261218P00575000": 0,
-    "BRKB261224C00320000": 0,
-    "BRKB261231C00445000": 0,
-    "BRKB270108P00595000": 0,
-    "BRKB270108C00535000": 0,
-    "BRKB261231P00425000": 0,
-    "BRKB261231P00515000": 0,
-    "BRKB270108P00475000": 0,
-    "BRKB270108C00370000": 0,
-    "BRKB270115C00645000": 0,
-    "BRKB261211P00592500": 0,
-    "BRKB261211P00455000": 0,
-    "BRKB261211C00690000": 0,
-    "BRKB261224P00575000": 0,
-    "BRKB261211P00445000": 0,
-    "BRKB261224C00350000": 0,
-    "BRKB261231C00565000": 0,
-    "BRKB261211C00405000": 0,
-    "BRKB270115P00340000": 0,
-    "BRKB261211P00475000": 0,
-    "BRKB261218P00415000": 0,
-    "BRKB261211C00455000": 0,
-    "BRKB270122C00365000": 0,
-    "BRKB270108P00585000": 0,
-    "BRKB261224P00592500": 0,
-    "BRKB261218C00430000": 0,
-    "BRKB270108C00465000": 0,
-    "BRKB261218C00670000": 0,
-    "BRKB261231P00670000": 0,
-    "BRKB261211C00490000": 0,
-    "BRKB270115P00310000": 0,
-    "BRKB270108P00400000": 0,
-    "BRKB261224P00572500": 0,
-    "BRKB261218C00490000": 0,
-    "BRKB270108P00545000": 0,
-    "BRKB261224P00520000": 0,
-    "BRKB270108C00300000": 0,
-    "BRKB270122C00400000": 0,
-    "BRKB261231C00355000": 0,
-    "BRKB270115C00605000": 0,
-    "BRKB261224P00450000": 0,
-    "BRKB270108C00665000": 0,
-    "BRKB270108C00395000": 0,
-    "BRKB261224P00465000": 0,
-    "BRKB261231P00465000": 0,
-    "BRKB270115P00535000": 0,
-    "BRKB261224P00405000": 0,
-    "BRKB270108C00510000": 0,
-    "BRKB261218P00480000": 0,
-    "BRKB261224P00560000": 0,
-    "BRKB270108C00525000": 0,
-    "BRKB261218C00480000": 0,
-    "BRKB261218C00460000": 0,
-    "BRKB261231C00645000": 0,
-    "BRKB270115P00230000": 0,
-    "BRKB270115P00710000": 0,
-    "BRKB261218C00575000": 0,
-    "BRKB261224C00572500": 0,
-    "BRKB261224P00385000": 0,
-    "BRKB261211P00430000": 0,
-    "BRKB270122C00445000": 0,
-    "BRKB261231P00700000": 0,
-    "BRKB261218P00240000": 0,
-    "BRKB261218P00250000": 0,
-    "BRKB261224C00575000": 0,
-    "BRKB261231C00385000": 0,
-    "BRKB270108P00690000": 0,
-    "BRKB261231P00355000": 0,
-    "BRKB261211P00365000": 0,
-    "BRKB261224C00525000": 0,
-    "BRKB261224P00620000": 0,
-    "BRKB261231P00395000": 0,
-    "BRKB261218P00645000": 0,
-    "BRKB270108P00570000": 0,
-    "BRKB261218C00720000": 0,
-    "BRKB261211P00630000": 0,
-    "BRKB270115P00615000": 0,
-    "BRKB261224P00690000": 0,
-    "BRKB270108C00425000": 0,
-    "BRKB261231C00525000": 0,
-    "BRKB261224C00620000": 0,
-    "BRKB261224C00420000": 0,
-    "BRKB261211P00515000": 0,
-    "BRKB261218P00520000": 0,
-    "BRKB261218P00635000": 0,
-    "BRKB261211P00690000": 0,
-    "BRKB270108C00555000": 0,
-    "BRKB261211C00400000": 0,
-    "BRKB270108P00450000": 0,
-    "BRKB270108C00590000": 0,
-    "BRKB261211P00615000": 0,
-    "BRKB261224C00580000": 0,
-    "BRKB261224P00490000": 0,
-    "BRKB261224C00685000": 0,
-    "BRKB261231C00710000": 0,
-    "BRKB261231P00605000": 0,
-    "BRKB261231C00465000": 0,
-    "BRKB261224C00390000": 0,
-    "BRKB261231C00595000": 0,
-    "BRKB261224P00555000": 0,
-    "BRKB261231C00550000": 0,
-    "BRKB261218C00290000": 0,
-    "BRKB270115P00350000": 0,
-    "BRKB270115P00600000": 0,
-    "BRKB261231C00685000": 0,
-    "BRKB261218P00680000": 0,
-    "BRKB261231P00550000": 0,
-    "BRKB270115P00540000": 0,
-    "BRKB261211C00365000": 0,
-    "BRKB270108C00630000": 0,
-    "BRKB270122C00410000": 0,
-    "BRKB261224P00675000": 0,
-    "BRKB261211P00540000": 0,
-    "BRKB270108P00515000": 0,
-    "BRKB270115C00535000": 0,
-    "BRKB270115P00750000": 0,
-    "BRKB270108C00645000": 0,
-    "BRKB270108C00570000": 0,
-    "BRKB270115P00520000": 0,
-    "BRKB261218P00582500": 0,
-    "BRKB261231C00470000": 0,
-    "BRKB270122C00395000": 0,
-    "BRKB261218C00630000": 0,
-    "BRKB261231P00385000": 0,
-    "BRKB261218P00460000": 0,
-    "BRKB261231P00500000": 0,
-    "BRKB270108C00415000": 0,
-    "BRKB270108C00420000": 0,
-    "BRKB261211P00375000": 0,
-    "BRKB270108P00380000": 0,
-    "BRKB261224P00290000": 0,
-    "BRKB270115P00450000": 0,
-    "BRKB261231P00675000": 0,
-    "BRKB270115C00300000": 0,
-    "BRKB270122C00330000": 0,
-    "BRKB261211P00590000": 0,
-    "BRKB261224C00675000": 0,
-    "BRKB261224P00435000": 0,
-    "BRKB261224P00320000": 0,
-    "BRKB270108C00560000": 0,
-    "BRKB261224P00470000": 0,
-    "BRKB261231P00415000": 0,
-    "BRKB261211P00400000": 0,
-    "BRKB261224C00535000": 0,
-    "BRKB270115P00590000": 0,
-    "BRKB270115C00515000": 0,
-    "BRKB270108P00675000": 0,
-    "BRKB270108C00435000": 0,
-    "BRKB261224C00485000": 0,
-    "BRKB270115C00565000": 0,
-    "BRKB270115C00520000": 0,
-    "BRKB261211C00660000": 0,
-    "BRKB261218C00545000": 0,
-    "BRKB261211P00390000": 0,
-    "BRKB261218P00620000": 0,
+    "BRKB261211C00505000": 0,
     "BRKB261231C00490000": 0,
-    "BRKB270115P00530000": 0,
-    "BRKB261218P00585000": 0,
-    "BRKB270115P00240000": 0,
-    "BRKB261211C00645000": 0,
-    "BRKB261231P00495000": 0,
-    "BRKB261218C00220000": 0,
-    "BRKB261218C00555000": 0,
+    "BRKB261224P00675000": 0,
+    "BRKB261211C00290000": 0,
+    "BRKB261211C00592500": 0,
+    "BRKB270115C00650000": 0,
+    "BRKB270108P00450000": 0,
+    "BRKB261231P00555000": 0,
+    "BRKB270115P00555000": 0,
+    "BRKB261231C00290000": 0,
+    "BRKB270108P00600000": 0,
+    "BRKB261211C00490000": 0,
+    "BRKB261211C00595000": 0,
+    "BRKB261224C00562500": 0,
+    "BRKB261224C00605000": 0,
+    "BRKB261231P00475000": 0,
+    "BRKB261211P00560000": 0,
+    "BRKB261211P00515000": 0,
     "BRKB261224P00595000": 0,
-    "BRKB261218C00550000": 0,
-    "BRKB270115C00545000": 0,
-    "BRKB261211P00587500": 0,
-    "BRKB261211C00280000": 0,
+    "BRKB261211P00590000": 0,
+    "BRKB261231C00565000": 0,
+    "BRKB270115C00615000": 0,
+    "BRKB270108P00455000": 0,
+    "BRKB261231C00620000": 0,
+    "BRKB261231C00510000": 0,
+    "BRKB261224P00535000": 0,
+    "BRKB261224C00350000": 0,
+    "BRKB261231C00700000": 0,
+    "BRKB261231C00545000": 0,
+    "BRKB261218P00270000": 0,
+    "BRKB261218C00575000": 0,
+    "BRKB270108C00450000": 0,
+    "BRKB261218P00630000": 0,
+    "BRKB261231P00620000": 0,
+    "BRKB261218P00650000": 0,
+    "BRKB261231P00625000": 0,
+    "BRKB261224P00330000": 0,
+    "BRKB261224P00420000": 0,
+    "BRKB270108C00570000": 0,
+    "BRKB261218P00410000": 0,
+    "BRKB261211C00355000": 0,
+    "BRKB270115C00540000": 0,
+    "BRKB270115C00260000": 0,
+    "BRKB261231C00355000": 0,
+    "BRKB261211P00600000": 0,
+    "BRKB261211C00605000": 0,
+    "BRKB261224C00610000": 0,
+    "BRKB261224P00640000": 0,
+    "BRKB261231P00385000": 0,
+    "BRKB270115P00240000": 0,
+    "BRKB261231C00600000": 0,
+    "BRKB270108P00340000": 0,
+    "BRKB261218P00550000": 0,
+    "BRKB270115P00230000": 0,
+    "BRKB261218C00365000": 0,
+    "BRKB270108P00700000": 0,
+    "BRKB270115C00655000": 0,
+    "BRKB270115C00310000": 0,
+    "BRKB261211C00320000": 0,
+    "BRKB270122C00445000": 0,
+    "BRKB261224P00575000": 0,
+    "BRKB261211C00625000": 0,
+    "BRKB261218P00710000": 0,
+    "BRKB261211P00562500": 0,
+    "BRKB261231C00625000": 0,
+    "BRKB261231C00350000": 0,
+    "BRKB261224P00625000": 0,
+    "BRKB261231C00530000": 0,
+    "BRKB261211C00435000": 0,
+    "BRKB270122C00365000": 0,
+    "BRKB261224C00560000": 0,
+    "BRKB261231P00465000": 0,
+    "BRKB261231P00570000": 0,
+    "BRKB261224C00620000": 0,
+    "BRKB261218P00580000": 0,
+    "BRKB261224P00455000": 0,
+    "BRKB261224C00515000": 0,
+    "BRKB270122C00360000": 0,
+    "BRKB261231P00505000": 0,
+    "BRKB261224P00515000": 0,
+    "BRKB261224C00665000": 0,
+    "BRKB261211P00400000": 0,
+    "BRKB270108P00395000": 0,
+    "BRKB261224C00365000": 0,
+    "BRKB261218P00577500": 0,
+    "BRKB261231P00710000": 0,
+    "BRKB261224C00700000": 0,
+    "BRKB261218C00280000": 0,
+    "BRKB270108C00340000": 0,
+    "BRKB261224P00710000": 0,
+    "BRKB261224C00475000": 0,
+    "BRKB270115P00545000": 0,
     "JPM261127C00185000": 0,
     "JPM261127P00185000": 11,
     "JPM261127C00190000": 0,

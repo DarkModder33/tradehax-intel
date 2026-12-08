@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T12:19:40.756Z",
+    "asOf": "2026-12-08T12:49:31.078Z",
     "source": "Nasdaq calendars",
     "rows": 80,
     "delay": "daily",
@@ -18,7 +18,7 @@
       "marketCap": "$193,096,417,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -90,7 +90,7 @@
       "date": "2026-12-08",
       "lastYearRptDt": "12/09/2025",
       "lastYearEPS": "$0.24",
-      "time": "time-not-supplied",
+      "time": "time-pre-market",
       "symbol": "GME",
       "name": "GameStop Corporation",
       "marketCap": "$12,713,424,900",
@@ -265,7 +265,7 @@
       "marketCap": "$2,394,010,880",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -277,8 +277,8 @@
       "name": "Driven Brands Holdings Inc.",
       "marketCap": "$1,816,427,780",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.27",
-      "noOfEsts": "3"
+      "epsForecast": "$0.26",
+      "noOfEsts": "2"
     },
     {
       "kind": "earnings",
@@ -348,19 +348,6 @@
     {
       "kind": "earnings",
       "date": "2026-12-08",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
-      "time": "time-not-supplied",
-      "symbol": "ARQQ",
-      "name": "Arqit Quantum Inc.",
-      "marketCap": "$416,265,664",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-08",
       "lastYearRptDt": "12/23/2025",
       "lastYearEPS": "($4.71)",
       "time": "time-after-hours",
@@ -382,7 +369,7 @@
       "marketCap": "$249,180,928",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -394,8 +381,8 @@
       "name": "Designer Brands Inc.",
       "marketCap": "$214,718,304",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "$0.27",
-      "noOfEsts": "1"
+      "epsForecast": "$0.25",
+      "noOfEsts": "2"
     },
     {
       "kind": "earnings",
@@ -408,19 +395,6 @@
       "marketCap": "$155,617,568",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0.21",
-      "noOfEsts": "2"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-08",
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "$0.21",
-      "time": "time-not-supplied",
-      "symbol": "VNCE",
-      "name": "Vince Holding Corp.",
-      "marketCap": "$129,835,832",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "$0.36",
       "noOfEsts": "2"
     },
     {
@@ -447,7 +421,7 @@
       "marketCap": "$83,516,952",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -525,6 +499,32 @@
       "marketCap": "$35,123,660",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "($0.34)",
+      "noOfEsts": "N/A"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-08",
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.51",
+      "time": "time-not-supplied",
+      "symbol": "YRD",
+      "name": "Yiren Digital Ltd.",
+      "marketCap": "$31,487,096",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-08",
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "($0.41)",
+      "time": "time-not-supplied",
+      "symbol": "YQ",
+      "name": "17 Education & Technology Group Inc.",
+      "marketCap": "$28,224,788",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($0.15)",
       "noOfEsts": "1"
     },
     {
@@ -970,7 +970,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-08T12:19:40.756Z",
+      "asOf": "2026-12-08T12:49:31.078Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 40,
       "delay": "daily",
@@ -978,7 +978,7 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-08T12:19:40.775Z",
+      "asOf": "2026-12-08T12:49:32.096Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",

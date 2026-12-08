@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-08T12:17:53.511Z",
+    "asOf": "2026-12-08T12:48:18.941Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,23 @@
         "shares": 300173,
         "price": 14.9087,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001034:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Shteiman Mark  (CIK 0002072237)",
+        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
+      ],
+      "trade": {
+        "owner": "Shteiman Mark",
+        "ticker": "ALLT",
+        "code": "S",
+        "shares": 5600,
+        "price": 9.5387,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -55,6 +72,108 @@
         "code": "P",
         "shares": 34280,
         "price": 2.301,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490265:ownership.xml",
+      "filed": "2026-08-31",
+      "names": [
+        "Kelly Thomas Brian  (CIK 0002124679)",
+        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
+      ],
+      "trade": {
+        "owner": "Kelly Thomas Brian",
+        "ticker": "PRKS",
+        "code": "A",
+        "shares": 1968,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490264:ownership.xml",
+      "filed": "2026-08-31",
+      "names": [
+        "Miller Kyle Robert  (CIK 0001961478)",
+        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
+      ],
+      "trade": {
+        "owner": "Miller Kyle Robert",
+        "ticker": "PRKS",
+        "code": "A",
+        "shares": 1968,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490263:ownership.xml",
+      "filed": "2026-08-31",
+      "names": [
+        "Swanson Marc  (CIK 0001570328)",
+        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
+      ],
+      "trade": {
+        "owner": "Swanson Marc",
+        "ticker": "PRKS",
+        "code": "A",
+        "shares": 7873,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490262:ownership.xml",
+      "filed": "2026-08-31",
+      "names": [
+        "Connelly Kevin M.  (CIK 0002085103)",
+        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
+      ],
+      "trade": {
+        "owner": "Connelly Kevin M.",
+        "ticker": "PRKS",
+        "code": "A",
+        "shares": 910,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490261:ownership.xml",
+      "filed": "2026-08-31",
+      "names": [
+        "Dold Christopher  (CIK 0001671261)",
+        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
+      ],
+      "trade": {
+        "owner": "Dold Christopher",
+        "ticker": "PRKS",
+        "code": "A",
+        "shares": 1968,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-490260:ownership.xml",
+      "filed": "2026-08-31",
+      "names": [
+        "Forrester James W Jr  (CIK 0001962573)",
+        "United Parks & Resorts Inc.  (PRKS)  (CIK 0001564902)"
+      ],
+      "trade": {
+        "owner": "Forrester James W Jr",
+        "ticker": "PRKS",
+        "code": "A",
+        "shares": 1870,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -311,125 +430,6 @@
         "code": "A",
         "shares": 1,
         "price": 404.35,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109337-26-000024:primary_doc.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "WANG CHUN KAI  (CIK 0002109337)",
-        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
-      ],
-      "trade": {
-        "owner": "WANG CHUN KAI",
-        "ticker": "OWLS",
-        "code": "P",
-        "shares": 6072,
-        "price": 2.0431,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109043-26-000003:wk-form4_1796675174.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Gaur Sameer  (CIK 0002109043)",
-        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (WAB)  (CIK 0000943452)"
-      ],
-      "trade": {
-        "owner": "Gaur Sameer",
-        "ticker": "WAB",
-        "code": "S",
-        "shares": 720,
-        "price": 298.8901,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002108589-26-000029:wk-form4_1796679221.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Verma Shiv  (CIK 0002108589)",
-        "Robinhood Markets, Inc.  (HOOD)  (CIK 0001783879)"
-      ],
-      "trade": {
-        "owner": "Verma Shiv",
-        "ticker": "HOOD",
-        "code": "S",
-        "shares": 538,
-        "price": 70.722,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002081396-26-000012:wk-form4_1796679003.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Hamed Karim Wagdy  (CIK 0002081396)",
-        "LITTELFUSE INC /DE  (LFUS)  (CIK 0000889331)"
-      ],
-      "trade": {
-        "owner": "Hamed Karim Wagdy",
-        "ticker": "LFUS",
-        "code": "A",
-        "shares": 5,
-        "price": 404.35,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002080452-26-000015:wk-form4_1796689977.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Leibrock Robert William  (CIK 0002080452)",
-        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
-      ],
-      "trade": {
-        "owner": "Leibrock Robert William",
-        "ticker": "ACIW",
-        "code": "A",
-        "shares": 21450,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002080407-26-000022:wk-form4_1796682721.xml",
-      "filed": "2026-12-05",
-      "names": [
-        "Clifford Katherine Lee  (CIK 0002080407)",
-        "Accenture plc  (ACN)  (CIK 0001467373)"
-      ],
-      "trade": {
-        "owner": "Clifford Katherine Lee",
-        "ticker": "ACN",
-        "code": "A",
-        "shares": 1518,
-        "price": 257.525,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002080406-26-000022:wk-form4_1796682738.xml",
-      "filed": "2026-12-05",
-      "names": [
-        "Hogan Catherine Kiernan  (CIK 0002080406)",
-        "Accenture plc  (ACN)  (CIK 0001467373)"
-      ],
-      "trade": {
-        "owner": "Hogan Catherine Kiernan",
-        "ticker": "ACN",
-        "code": "A",
-        "shares": 1584,
-        "price": 257.525,
         "acquired": true,
         "form": "4"
       }
