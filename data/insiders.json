@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T18:47:49.496Z",
+    "asOf": "2026-12-09T19:17:52.756Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,40 @@
         "code": "P",
         "shares": 750000,
         "price": 14.6235,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002137182-26-000007:primary_doc.xml",
+      "filed": "2026-06-18",
+      "names": [
+        "Wright Michael G.  (CIK 0002137182)",
+        "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)"
+      ],
+      "trade": {
+        "owner": "Wright Michael G.",
+        "ticker": "CNXU",
+        "code": "I",
+        "shares": 250000,
+        "price": 0.001,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002137182-26-000006:primary_doc.xml",
+      "filed": "2026-05-26",
+      "names": [
+        "Wright Michael G.  (CIK 0002137182)",
+        "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)"
+      ],
+      "trade": {
+        "owner": "Wright Michael G.",
+        "ticker": "CNXU",
+        "code": "M",
+        "shares": 400000,
+        "price": 0.001,
         "acquired": true,
         "form": "4"
       }
@@ -128,6 +162,91 @@
       }
     },
     {
+      "id": "0002100449-26-000010:edgardoc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Nichols Brian S.  (CIK 0002100449)",
+        "CORVEL CORP  (CRVL)  (CIK 0000874866)"
+      ],
+      "trade": {
+        "owner": "Nichols Brian S.",
+        "ticker": "CRVL",
+        "code": "M",
+        "shares": 357,
+        "price": 51.997,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002061858-26-000009:primary_doc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Wang Anquan  (CIK 0002061858)",
+        "Webull Corp  (BULL, BULLW)  (CIK 0001866364)"
+      ],
+      "trade": {
+        "owner": "Wang Anquan",
+        "ticker": "BULL",
+        "code": "P",
+        "shares": 200000,
+        "price": 3.8875,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002056794-26-000008:wk-form4_1796839757.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Peterson Joseph C  (CIK 0002056794)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
+      ],
+      "trade": {
+        "owner": "Peterson Joseph C",
+        "ticker": "FRME",
+        "code": "A",
+        "shares": 5000,
+        "price": 36.04,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002047774-26-000009:wk-form4_1796837887.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Thau Daniel Mark  (CIK 0002047774)",
+        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
+      ],
+      "trade": {
+        "owner": "Thau Daniel Mark",
+        "ticker": "BLBD",
+        "code": "P",
+        "shares": 501,
+        "price": 42.64,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002005037-26-000018:primary_doc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Zagari Raffaele  (CIK 0002005037)",
+        "Star Bulk Carriers Corp.  (SBLK)  (CIK 0001386716)"
+      ],
+      "trade": {
+        "owner": "Zagari Raffaele",
+        "ticker": "SBLK",
+        "code": "S",
+        "shares": 10000,
+        "price": 28.74,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001978033-26-000004:form4-12092026_031225.xml",
       "filed": "2026-12-09",
       "names": [
@@ -196,6 +315,23 @@
       }
     },
     {
+      "id": "0001918146-26-000006:wk-form4_1796840079.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Vacheron Terry  (CIK 0001918146)",
+        "Invesco Ltd.  (IVZ)  (CIK 0000914208)"
+      ],
+      "trade": {
+        "owner": "Vacheron Terry",
+        "ticker": "IVZ",
+        "code": "F",
+        "shares": 276,
+        "price": 29.27,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001831269-26-000005:wk-form4_1796821484.xml",
       "filed": "2026-12-08",
       "names": [
@@ -247,180 +383,52 @@
       }
     },
     {
-      "id": "0001721957-26-000005:wk-form4_1796835176.xml",
+      "id": "0001736594-26-000023:wk-form4_1796839767.xml",
       "filed": "2026-12-08",
       "names": [
-        "SHANDS HILLIARD J  (CIK 0001721957)",
-        "SOUTHSIDE BANCSHARES INC  (SBSI)  (CIK 0000705432)"
+        "Scurlock Eva D.  (CIK 0001736594)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
       ],
       "trade": {
-        "owner": "SHANDS HILLIARD J",
-        "ticker": "SBSI",
-        "code": "G",
-        "shares": 4810,
-        "price": 0,
+        "owner": "Scurlock Eva D.",
+        "ticker": "FRME",
+        "code": "A",
+        "shares": 2500,
+        "price": 36.04,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001736431-26-000008:wk-form4_1796839887.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Kupor Jeffrey H  (CIK 0001736431)",
+        "Invesco Ltd.  (IVZ)  (CIK 0000914208)"
+      ],
+      "trade": {
+        "owner": "Kupor Jeffrey H",
+        "ticker": "IVZ",
+        "code": "F",
+        "shares": 747,
+        "price": 29.27,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001683168-26-009372:ownership.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Young Chi Kin Eric  (CIK 0002166880)",
-        "United KSK Corp  (UKSK)  (CIK 0001439264)"
-      ],
-      "trade": null
-    },
-    {
-      "id": "0001628280-26-078031:wk-form4_1796821234.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Comora Adam  (CIK 0001933088)",
-        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
-      ],
-      "trade": {
-        "owner": "Comora Adam",
-        "ticker": "OPAL",
-        "code": "P",
-        "shares": 30000,
-        "price": 0.87,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078017:wk-form4_1796814032.xml",
+      "id": "0001724873-26-000007:wk-form4_1796839732.xml",
       "filed": "2026-12-08",
       "names": [
-        "Lo Hoi Chun  (CIK 0002117963)",
-        "Prenetics Global Ltd  (PRE, PRENW)  (CIK 0001876431)"
+        "Harris Steven C  (CIK 0001724873)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
       ],
       "trade": {
-        "owner": "Lo Hoi Chun",
-        "ticker": "PRE",
-        "code": "M",
-        "shares": 7636,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055944:ownership.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 6416,
-        "price": 0.7781,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055943:ownership.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Lu Haitian  (CIK 0002121275)",
-        "Cango Inc.  (CANG)  (CIK 0001725123)"
-      ],
-      "trade": {
-        "owner": "Lu Haitian",
-        "ticker": "CANG",
-        "code": "M",
-        "shares": 1083,
-        "price": 0.001,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055939:ownership.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Grondin Richard  (CIK 0001819004)",
-        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
-      ],
-      "trade": {
-        "owner": "Grondin Richard",
-        "ticker": "PESI",
-        "code": "S",
-        "shares": 12579,
-        "price": 12.684,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-055922:ownership.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "LOO SEE YUEN  (CIK 0002159016)",
-        "Bradbury Capital Inc.  (BBCI, BBCIW)  (CIK 0001986694)"
-      ],
-      "trade": {
-        "owner": "LOO SEE YUEN",
-        "ticker": "BBCI",
-        "code": "P",
-        "shares": 21450,
-        "price": 4.05,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001477932-26-007474:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Siokas Grigorios  (CIK 0001660125)",
-        "Cosmos Health Inc.  (COSM)  (CIK 0001474167)"
-      ],
-      "trade": {
-        "owner": "Siokas Grigorios",
-        "ticker": "COSM",
-        "code": "P",
-        "shares": 51240,
-        "price": 2.42,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001425450-26-000102:wk-form4_1796832119.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Hite Fred  (CIK 0001298644)",
-        "ORTHOPEDIATRICS CORP  (KIDS)  (CIK 0001425450)"
-      ],
-      "trade": {
-        "owner": "Hite Fred",
-        "ticker": "KIDS",
-        "code": "S",
-        "shares": 10000,
-        "price": 33.18,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001300111-26-000007:form4-12092026_041219.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Sardano Joseph C  (CIK 0001300111)",
-        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
-      ],
-      "trade": {
-        "owner": "Sardano Joseph C",
-        "ticker": "SRTS",
-        "code": "P",
-        "shares": 25000,
-        "price": 2.1029,
+        "owner": "Harris Steven C",
+        "ticker": "FRME",
+        "code": "A",
+        "shares": 2500,
+        "price": 36.04,
         "acquired": true,
         "form": "4"
       }
