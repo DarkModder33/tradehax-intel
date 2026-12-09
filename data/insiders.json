@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T19:47:56.014Z",
+    "asOf": "2026-12-09T20:17:52.179Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -230,6 +230,40 @@
       }
     },
     {
+      "id": "0002053424-26-000026:wk-form4_1796846843.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "KONG-PICARELLO JENNIFER  (CIK 0002053424)",
+        "TEREX CORP  (TEX)  (CIK 0000097216)"
+      ],
+      "trade": {
+        "owner": "KONG-PICARELLO JENNIFER",
+        "ticker": "TEX",
+        "code": "A",
+        "shares": 23,
+        "price": 58.24,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002051619-26-000026:wk-form4_1796846887.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "CARROLL PATRICK S  (CIK 0002051619)",
+        "TEREX CORP  (TEX)  (CIK 0000097216)"
+      ],
+      "trade": {
+        "owner": "CARROLL PATRICK S",
+        "ticker": "TEX",
+        "code": "A",
+        "shares": 41,
+        "price": 58.24,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002047774-26-000009:wk-form4_1796837887.xml",
       "filed": "2026-12-08",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 1100,
         "price": 113.1247,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001822492-26-000163:wk-form4_1796826408.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "McCalla Anne  (CIK 0001870274)",
-        "Hillman Solutions Corp.  (HLMN)  (CIK 0001822492)"
-      ],
-      "trade": {
-        "owner": "McCalla Anne",
-        "ticker": "HLMN",
-        "code": "F",
-        "shares": 2692,
-        "price": 8.17,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001736594-26-000023:wk-form4_1796839767.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Scurlock Eva D.  (CIK 0001736594)",
-        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
-      ],
-      "trade": {
-        "owner": "Scurlock Eva D.",
-        "ticker": "FRME",
-        "code": "A",
-        "shares": 2500,
-        "price": 36.04,
-        "acquired": true,
         "form": "4"
       }
     }
