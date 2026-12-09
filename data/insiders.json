@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T16:47:50.752Z",
+    "asOf": "2026-12-09T17:17:52.836Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -247,6 +247,23 @@
       }
     },
     {
+      "id": "0001721957-26-000005:wk-form4_1796835176.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "SHANDS HILLIARD J  (CIK 0001721957)",
+        "SOUTHSIDE BANCSHARES INC  (SBSI)  (CIK 0000705432)"
+      ],
+      "trade": {
+        "owner": "SHANDS HILLIARD J",
+        "ticker": "SBSI",
+        "code": "G",
+        "shares": 4810,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001683168-26-009372:ownership.xml",
       "filed": "2026-12-02",
       "names": [
@@ -358,6 +375,23 @@
       }
     },
     {
+      "id": "0001477932-26-007474:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Siokas Grigorios  (CIK 0001660125)",
+        "Cosmos Health Inc.  (COSM)  (CIK 0001474167)"
+      ],
+      "trade": {
+        "owner": "Siokas Grigorios",
+        "ticker": "COSM",
+        "code": "P",
+        "shares": 51240,
+        "price": 2.42,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001425450-26-000102:wk-form4_1796832119.xml",
       "filed": "2026-12-07",
       "names": [
@@ -387,40 +421,6 @@
         "code": "P",
         "shares": 25000,
         "price": 2.1029,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001236030-26-000010:primary_doc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "KERSTEN GEERT R  (CIK 0001236030)",
-        "CEL SCI CORP  (CVM)  (CIK 0000725363)"
-      ],
-      "trade": {
-        "owner": "KERSTEN GEERT R",
-        "ticker": "CVM",
-        "code": "P",
-        "shares": 500000,
-        "price": 1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001235110-26-000068:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Hurt J. Christopher  (CIK 0001639218)",
-        "BUILD-A-BEAR WORKSHOP INC  (BBW)  (CIK 0001113809)"
-      ],
-      "trade": {
-        "owner": "Hurt J. Christopher",
-        "ticker": "BBW",
-        "code": "P",
-        "shares": 12000,
-        "price": 20.2807,
         "acquired": true,
         "form": "4"
       }
