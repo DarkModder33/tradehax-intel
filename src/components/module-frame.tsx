@@ -8,7 +8,7 @@ const FOOTER_COLUMNS = [
   { title: "Markets", links: [["/markets/", "Overview"], ["/screener/", "Movers"], ["/map/", "Heatmap"], ["/watchlist/", "Watchlists"], ["/outlook/", "Daily outlook"]] },
   { title: "Flow", links: [["/alerts/", "Smart money alerts"], ["/flow/", "Options flow"], ["/offex/", "Dark pool"], ["/gex/", "Gamma"]] },
   { title: "Intelligence", links: [["/terminal/", "AI Terminal"], ["/news/", "Market news"], ["/tickers/", "Ticker pages"], ["/earnings/", "Earnings"], ["/congress/", "Congress trades"]] },
-  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Pricing"], ["/account/", "Account"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"]] },
+  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Pricing"], ["/account/", "Account"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"], ["https://tradehax.net", "TradeHax services"]] },
 ] as const;
 
 export function SiteFooter() {
@@ -18,6 +18,11 @@ export function SiteFooter() {
         <div>
           <BrandLink size="lg" />
           <p className="mt-3 text-[12px] leading-relaxed text-muted-foreground">Institutional market intelligence for retail traders. Free to use, with an optional Pro plan.</p>
+          <p className="mt-2 text-[12px]">
+            <a href="https://tradehax.net" className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">
+              tradehax.net → services, repairs & builds
+            </a>
+          </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-6 sm:grid-cols-4">
           {FOOTER_COLUMNS.map((column) => (
@@ -25,7 +30,13 @@ export function SiteFooter() {
               <p className="eyebrow uppercase">{column.title}</p>
               <ul className="mt-2 grid gap-1.5">
                 {column.links.map(([href, label]) => (
-                  <li key={href}><Link href={href} className="text-[13px] text-foreground/80 hover:text-foreground">{label}</Link></li>
+                  <li key={href}>
+                    {href.startsWith("http") ? (
+                      <a href={href} className="text-[13px] text-foreground/80 hover:text-foreground" target="_blank" rel="noopener noreferrer">{label}</a>
+                    ) : (
+                      <Link href={href} className="text-[13px] text-foreground/80 hover:text-foreground">{label}</Link>
+                    )}
+                  </li>
                 ))}
               </ul>
             </div>
