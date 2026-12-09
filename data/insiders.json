@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T12:47:46.881Z",
+    "asOf": "2026-12-09T13:17:50.529Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0001976408-26-001038:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Moshe Meir  (CIK 0002031729)",
+        "RADWARE LTD  (RDWR)  (CIK 0001094366)"
+      ],
+      "trade": {
+        "owner": "Moshe Meir",
+        "ticker": "RDWR",
+        "code": "S",
+        "shares": 10000,
+        "price": 43.0215,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001037:primary_doc.xml",
       "filed": "2026-12-07",
       "names": [
@@ -94,6 +111,49 @@
       }
     },
     {
+      "id": "0001831269-26-000005:wk-form4_1796821484.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Johnson Kathleen E  (CIK 0001831269)",
+        "Lumen Technologies, Inc.  (LUMN)  (CIK 0000018926)"
+      ],
+      "trade": {
+        "owner": "Johnson Kathleen E",
+        "ticker": "LUMN",
+        "code": "P",
+        "shares": 52800,
+        "price": 3.8108,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009372:ownership.xml",
+      "filed": "2026-12-02",
+      "names": [
+        "Young Chi Kin Eric  (CIK 0002166880)",
+        "United KSK Corp  (UKSK)  (CIK 0001439264)"
+      ],
+      "trade": null
+    },
+    {
+      "id": "0001628280-26-078031:wk-form4_1796821234.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Comora Adam  (CIK 0001933088)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Comora Adam",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 30000,
+        "price": 0.87,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-078017:wk-form4_1796814032.xml",
       "filed": "2026-12-08",
       "names": [
@@ -106,6 +166,40 @@
         "code": "M",
         "shares": 7636,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055944:ownership.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 6416,
+        "price": 0.7781,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-055943:ownership.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Lu Haitian  (CIK 0002121275)",
+        "Cango Inc.  (CANG)  (CIK 0001725123)"
+      ],
+      "trade": {
+        "owner": "Lu Haitian",
+        "ticker": "CANG",
+        "code": "M",
+        "shares": 1083,
+        "price": 0.001,
         "acquired": true,
         "form": "4"
       }
@@ -140,6 +234,23 @@
         "code": "P",
         "shares": 21450,
         "price": 4.05,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001236030-26-000010:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "KERSTEN GEERT R  (CIK 0001236030)",
+        "CEL SCI CORP  (CVM)  (CIK 0000725363)"
+      ],
+      "trade": {
+        "owner": "KERSTEN GEERT R",
+        "ticker": "CVM",
+        "code": "P",
+        "shares": 500000,
+        "price": 1,
         "acquired": true,
         "form": "4"
       }
@@ -309,125 +420,6 @@
         "ticker": "TSM",
         "code": "P",
         "shares": 57,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000859:wk-form4_1796816255.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Wu Shien-Yang  (CIK 0002113784)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Wu Shien-Yang",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 58,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000858:wk-form4_1796816250.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Wu Yi-Huang  (CIK 0002136731)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Wu Yi-Huang",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 42,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000857:wk-form4_1796816243.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Wei Che-Chia  (CIK 0002113717)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Wei Che-Chia",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 156,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000850:wk-form4_1796816179.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Lin Chris Horng-Dar  (CIK 0002113756)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Lin Chris Horng-Dar",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 49,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000849:wk-form4_1796816174.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Lu Lee-Chung  (CIK 0002114032)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Lu Lee-Chung",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 53,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000848:wk-form4_1796816167.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Lin Shyue-Shyh  (CIK 0002114025)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Lin Shyue-Shyh",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 48,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000847:wk-form4_1796816160.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Lu Chin-Sheng  (CIK 0002135942)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Lu Chin-Sheng",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 39,
         "price": 70.14,
         "acquired": true,
         "form": "4"
