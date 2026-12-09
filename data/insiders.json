@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T13:47:55.501Z",
+    "asOf": "2026-12-09T14:18:10.622Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -73,6 +73,23 @@
         "shares": 8925,
         "price": 11.18,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117905-26-000061:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "S",
+        "shares": 438,
+        "price": 21.8844,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -158,6 +175,23 @@
         "shares": 52800,
         "price": 3.8108,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001828057-26-000024:wk-form4_1796824349.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "GOETTER GINA M  (CIK 0001828057)",
+        "HASBRO, INC.  (HAS)  (CIK 0000046080)"
+      ],
+      "trade": {
+        "owner": "GOETTER GINA M",
+        "ticker": "HAS",
+        "code": "S",
+        "shares": 1100,
+        "price": 113.1247,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -307,6 +341,23 @@
       }
     },
     {
+      "id": "0001193125-26-491593:ownership.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Sutherland Paul Howard  (CIK 0001552487)",
+        "GAIA, INC  (GAIA)  (CIK 0001089872)"
+      ],
+      "trade": {
+        "owner": "Sutherland Paul Howard",
+        "ticker": "GAIA",
+        "code": "P",
+        "shares": 2000,
+        "price": 1.165,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-491524:ownership.xml",
       "filed": "2026-12-07",
       "names": [
@@ -370,57 +421,6 @@
         "code": "P",
         "shares": 10000,
         "price": 3.03,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000868:wk-form4_1796816341.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Yuan Lipen  (CIK 0002114024)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Yuan Lipen",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 43,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000867:wk-form4_1796816335.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Yoo Chue-San  (CIK 0002113775)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Yoo Chue-San",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 54,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000866:wk-form4_1796816328.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Yeap Choh Fei  (CIK 0002113762)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Yeap Choh Fei",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 58,
-        "price": 70.14,
         "acquired": true,
         "form": "4"
       }
