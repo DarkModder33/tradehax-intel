@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T14:18:10.622Z",
+    "asOf": "2026-12-09T14:48:23.068Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -191,6 +191,23 @@
         "code": "S",
         "shares": 1100,
         "price": 113.1247,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001822492-26-000163:wk-form4_1796826408.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "McCalla Anne  (CIK 0001870274)",
+        "Hillman Solutions Corp.  (HLMN)  (CIK 0001822492)"
+      ],
+      "trade": {
+        "owner": "McCalla Anne",
+        "ticker": "HLMN",
+        "code": "F",
+        "shares": 2692,
+        "price": 8.17,
         "acquired": false,
         "form": "4"
       }
@@ -404,23 +421,6 @@
         "code": "P",
         "shares": 542,
         "price": 5.6,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-135737:tm2631563-1_4seq1.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Wu Junhua  (CIK 0001964084)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Wu Junhua",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 10000,
-        "price": 3.03,
         "acquired": true,
         "form": "4"
       }
