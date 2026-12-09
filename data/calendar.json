@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-09T07:12:04.238Z",
+    "asOf": "2026-12-09T12:19:48.131Z",
     "source": "Nasdaq calendars",
-    "rows": 80,
+    "rows": 79,
     "delay": "daily",
     "unavailable": false
   },
@@ -179,6 +179,19 @@
     {
       "kind": "earnings",
       "date": "2026-12-09",
+      "lastYearRptDt": "12/03/2025",
+      "lastYearEPS": "($0.19)",
+      "time": "time-after-hours",
+      "symbol": "MEI",
+      "name": "Methode Electronics, Inc.",
+      "marketCap": "$346,469,920",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "($0.32)",
+      "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-09",
       "lastYearRptDt": "12/10/2025",
       "lastYearEPS": "($0.92)",
       "time": "time-after-hours",
@@ -200,7 +213,7 @@
       "marketCap": "$287,814,752",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -257,19 +270,6 @@
     {
       "kind": "earnings",
       "date": "2026-12-09",
-      "lastYearRptDt": "12/10/2025",
-      "lastYearEPS": "$0.06",
-      "time": "time-not-supplied",
-      "symbol": "ELVA",
-      "name": "Electrovaya Inc.",
-      "marketCap": "$184,541,136",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0",
-      "noOfEsts": "4"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-09",
       "lastYearRptDt": "11/26/2025",
       "lastYearEPS": "($0.16)",
       "time": "time-not-supplied",
@@ -317,7 +317,7 @@
       "marketCap": "$98,152,264",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -330,20 +330,7 @@
       "marketCap": "$76,988,952",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-09",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.32)",
-      "time": "time-not-supplied",
-      "symbol": "NTRB",
-      "name": "Nutriband Inc.",
-      "marketCap": "$76,216,128",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -447,7 +434,7 @@
       "marketCap": "$13,267,247",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -460,7 +447,7 @@
       "marketCap": "$5,801,827",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -473,7 +460,7 @@
       "marketCap": "$5,603,941",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -486,7 +473,7 @@
       "marketCap": "$2,083,130",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -499,7 +486,7 @@
       "marketCap": "$1,684,625",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "5"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -970,15 +957,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-09T07:12:04.238Z",
+      "asOf": "2026-12-09T12:19:48.131Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 40,
+      "rows": 39,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-09T07:12:04.264Z",
+      "asOf": "2026-12-09T12:19:48.216Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
