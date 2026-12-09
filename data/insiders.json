@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T16:17:54.110Z",
+    "asOf": "2026-12-09T16:47:50.752Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -141,6 +141,23 @@
         "shares": 1835,
         "price": 35.515,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001040:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Mor Rafy  (CIK 0002125353)",
+        "TOWER SEMICONDUCTOR LTD  (TSEM)  (CIK 0000928876)"
+      ],
+      "trade": {
+        "owner": "Mor Rafy",
+        "ticker": "TSEM",
+        "code": "S",
+        "shares": 1011,
+        "price": 125.31,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -404,23 +421,6 @@
         "code": "P",
         "shares": 12000,
         "price": 20.2807,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-491728:ownership.xml",
-      "filed": "2026-10-09",
-      "names": [
-        "Herbst Timothy P  (CIK 0002099755)",
-        "GBank Financial Holdings Inc.  (GBFH)  (CIK 0001791145)"
-      ],
-      "trade": {
-        "owner": "Herbst Timothy P",
-        "ticker": "GBFH",
-        "code": "A",
-        "shares": 457,
-        "price": 19.45,
         "acquired": true,
         "form": "4"
       }
