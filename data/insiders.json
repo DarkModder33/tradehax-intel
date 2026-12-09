@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T15:48:18.738Z",
+    "asOf": "2026-12-09T16:17:54.110Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -341,6 +341,40 @@
       }
     },
     {
+      "id": "0001425450-26-000102:wk-form4_1796832119.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Hite Fred  (CIK 0001298644)",
+        "ORTHOPEDIATRICS CORP  (KIDS)  (CIK 0001425450)"
+      ],
+      "trade": {
+        "owner": "Hite Fred",
+        "ticker": "KIDS",
+        "code": "S",
+        "shares": 10000,
+        "price": 33.18,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001300111-26-000007:form4-12092026_041219.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Sardano Joseph C  (CIK 0001300111)",
+        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
+      ],
+      "trade": {
+        "owner": "Sardano Joseph C",
+        "ticker": "SRTS",
+        "code": "P",
+        "shares": 25000,
+        "price": 2.1029,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001236030-26-000010:primary_doc.xml",
       "filed": "2026-12-08",
       "names": [
@@ -375,52 +409,18 @@
       }
     },
     {
-      "id": "0001193125-26-491640:ownership.xml",
-      "filed": "2026-12-07",
+      "id": "0001193125-26-491728:ownership.xml",
+      "filed": "2026-10-09",
       "names": [
-        "Kuendig Thomas Martin  (CIK 0002088590)",
-        "XBiotech Inc.  (XBIT)  (CIK 0001626878)"
+        "Herbst Timothy P  (CIK 0002099755)",
+        "GBank Financial Holdings Inc.  (GBFH)  (CIK 0001791145)"
       ],
       "trade": {
-        "owner": "Kuendig Thomas Martin",
-        "ticker": "XBIT",
-        "code": "P",
-        "shares": 12500,
-        "price": 2.2121,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-491593:ownership.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Sutherland Paul Howard  (CIK 0001552487)",
-        "GAIA, INC  (GAIA)  (CIK 0001089872)"
-      ],
-      "trade": {
-        "owner": "Sutherland Paul Howard",
-        "ticker": "GAIA",
-        "code": "P",
-        "shares": 2000,
-        "price": 1.165,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-491524:ownership.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 615660,
-        "price": 0.1206,
+        "owner": "Herbst Timothy P",
+        "ticker": "GBFH",
+        "code": "A",
+        "shares": 457,
+        "price": 19.45,
         "acquired": true,
         "form": "4"
       }
