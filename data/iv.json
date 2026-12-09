@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-09T18:18:45.052Z",
+    "asOf": "2026-12-09T18:48:33.386Z",
     "source": "Cboe iv30",
-    "rows": 48,
+    "rows": 49,
     "delay": "about 15 min",
     "stale": false,
     "unavailable": false,
-    "coverage": 0.9411764705882353
+    "coverage": 0.9607843137254902
   },
   "rows": [
     {
@@ -77,9 +77,9 @@
     },
     {
       "symbol": "XLU",
-      "iv30": 15.268,
-      "close": 43.4969,
-      "asOf": "2026-12-09 18:03:32"
+      "iv30": 15.267,
+      "close": 43.505,
+      "asOf": "2026-12-09 18:44:33"
     },
     {
       "symbol": "XLRE",
@@ -137,168 +137,174 @@
     },
     {
       "symbol": "AMZN",
-      "iv30": 0.3515,
-      "close": 258.48,
-      "asOf": "2026-12-09T18:18:30.145Z"
+      "iv30": 34.633,
+      "close": 258,
+      "asOf": "2026-12-09 12:34:14"
     },
     {
       "symbol": "GOOGL",
-      "iv30": 0.4095,
-      "close": 281.47,
-      "asOf": "2026-12-09T18:18:30.640Z"
+      "iv30": 37.19,
+      "close": 282.91,
+      "asOf": "2026-12-09 12:34:15"
+    },
+    {
+      "symbol": "META",
+      "iv30": 41.09,
+      "close": 655.67,
+      "asOf": "2026-12-09 12:34:22"
     },
     {
       "symbol": "TSLA",
-      "iv30": 0.5563,
-      "close": 355.335,
-      "asOf": "2026-12-09T18:18:31.667Z"
+      "iv30": 48.975,
+      "close": 356.52,
+      "asOf": "2026-12-09 12:34:22"
     },
     {
       "symbol": "AVGO",
-      "iv30": 0.8663,
-      "close": 313.07,
-      "asOf": "2026-12-09T18:18:32.173Z"
+      "iv30": 63.162,
+      "close": 306.9,
+      "asOf": "2026-12-09 12:33:24"
     },
     {
       "symbol": "JPM",
-      "iv30": 0.2698,
-      "close": 312.82,
-      "asOf": "2026-12-09T18:18:33.151Z"
+      "iv30": 25.653,
+      "close": 312.03,
+      "asOf": "2026-12-09 14:42:26"
     },
     {
       "symbol": "V",
-      "iv30": 0.2119,
-      "close": 439.01,
-      "asOf": "2026-12-09T18:18:33.662Z"
+      "iv30": 24.204,
+      "close": 410.81,
+      "asOf": "2026-11-23 16:40:27"
     },
     {
       "symbol": "UNH",
-      "iv30": 0.3477,
-      "close": 359.28,
-      "asOf": "2026-12-09T18:18:34.169Z"
+      "iv30": 34.982,
+      "close": 357.75,
+      "asOf": "2026-12-08 01:05:00"
     },
     {
       "symbol": "XOM",
-      "iv30": 0.2608,
-      "close": 163.15,
-      "asOf": "2026-12-09T18:18:34.657Z"
+      "iv30": 28.739,
+      "close": 158.15,
+      "asOf": "2026-11-25 01:04:40"
     },
     {
       "symbol": "LLY",
-      "iv30": 0.3389,
-      "close": 1414.19,
-      "asOf": "2026-12-09T18:18:35.146Z"
+      "iv30": 34.434,
+      "close": 1379.0699,
+      "asOf": "2026-11-23 16:35:42"
     },
     {
       "symbol": "MA",
-      "iv30": 0.2207,
-      "close": 677.865,
-      "asOf": "2026-12-09T18:18:35.627Z"
+      "iv30": 24.455,
+      "close": 636.96,
+      "asOf": "2026-11-23 16:43:02"
     },
     {
       "symbol": "COST",
-      "iv30": 0.2485,
-      "close": 1080.34,
-      "asOf": "2026-12-09T18:18:36.120Z"
+      "iv30": 0.2554,
+      "close": 1080.49,
+      "asOf": "2026-12-09T18:48:24.905Z"
     },
     {
       "symbol": "HD",
-      "iv30": 0.2614,
-      "close": 350.195,
-      "asOf": "2026-12-09T18:18:36.621Z"
+      "iv30": 0.2528,
+      "close": 350.42,
+      "asOf": "2026-12-09T18:48:25.375Z"
     },
     {
       "symbol": "PG",
-      "iv30": 0.1814,
+      "iv30": 0.1673,
       "close": 175.86,
-      "asOf": "2026-12-09T18:18:37.105Z"
+      "asOf": "2026-12-09T18:48:25.842Z"
     },
     {
       "symbol": "JNJ",
-      "iv30": 0.2459,
-      "close": 264.13,
-      "asOf": "2026-12-09T18:18:37.588Z"
+      "iv30": 0.2406,
+      "close": 264.43,
+      "asOf": "2026-12-09T18:48:26.324Z"
     },
     {
       "symbol": "BAC",
-      "iv30": 0.2844,
-      "close": 46.36,
-      "asOf": "2026-12-09T18:18:38.099Z"
+      "iv30": 0.2793,
+      "close": 46.49,
+      "asOf": "2026-12-09T18:48:26.793Z"
     },
     {
       "symbol": "NFLX",
-      "iv30": 0.3786,
-      "close": 60.02,
-      "asOf": "2026-12-09T18:18:39.110Z"
+      "iv30": 0.3831,
+      "close": 60.06,
+      "asOf": "2026-12-09T18:48:27.733Z"
     },
     {
       "symbol": "CRM",
-      "iv30": 0.4164,
-      "close": 177.38,
-      "asOf": "2026-12-09T18:18:39.603Z"
+      "iv30": 0.4153,
+      "close": 177.3,
+      "asOf": "2026-12-09T18:48:28.199Z"
     },
     {
       "symbol": "ORCL",
-      "iv30": 0.8588,
-      "close": 99.43,
-      "asOf": "2026-12-09T18:18:40.129Z"
+      "iv30": 0.8843,
+      "close": 99.39,
+      "asOf": "2026-12-09T18:48:28.677Z"
     },
     {
       "symbol": "KO",
-      "iv30": 0.1935,
-      "close": 95.64,
-      "asOf": "2026-12-09T18:18:40.633Z"
+      "iv30": 0.2066,
+      "close": 95.495,
+      "asOf": "2026-12-09T18:48:29.142Z"
     },
     {
       "symbol": "WMT",
-      "iv30": 0.2425,
-      "close": 125.065,
-      "asOf": "2026-12-09T18:18:41.125Z"
+      "iv30": 0.2442,
+      "close": 124.835,
+      "asOf": "2026-12-09T18:48:29.612Z"
     },
     {
       "symbol": "CVX",
-      "iv30": 0.2405,
-      "close": 212.51,
-      "asOf": "2026-12-09T18:18:41.639Z"
+      "iv30": 0.2602,
+      "close": 212.34,
+      "asOf": "2026-12-09T18:48:30.075Z"
     },
     {
       "symbol": "MRK",
-      "iv30": 0.2658,
-      "close": 142.945,
-      "asOf": "2026-12-09T18:18:42.131Z"
+      "iv30": 0.2584,
+      "close": 143.12,
+      "asOf": "2026-12-09T18:48:30.534Z"
     },
     {
       "symbol": "ABBV",
-      "iv30": 0.2533,
-      "close": 288.875,
-      "asOf": "2026-12-09T18:18:42.618Z"
+      "iv30": 0.2572,
+      "close": 289.89,
+      "asOf": "2026-12-09T18:48:31.006Z"
     },
     {
       "symbol": "PLTR",
-      "iv30": 0.5085,
-      "close": 186.86,
-      "asOf": "2026-12-09T18:18:43.119Z"
+      "iv30": 0.5008,
+      "close": 187.82,
+      "asOf": "2026-12-09T18:48:31.505Z"
     },
     {
       "symbol": "COIN",
-      "iv30": 0.7741,
-      "close": 107.42,
-      "asOf": "2026-12-09T18:18:43.674Z"
+      "iv30": 0.7486,
+      "close": 108.07,
+      "asOf": "2026-12-09T18:48:31.979Z"
     },
     {
       "symbol": "MSTR",
-      "iv30": 0.9708,
-      "close": 69.93,
-      "asOf": "2026-12-09T18:18:44.161Z"
+      "iv30": 0.9739,
+      "close": 70.44,
+      "asOf": "2026-12-09T18:48:32.452Z"
     },
     {
       "symbol": "BA",
-      "iv30": 0.3397,
-      "close": 161.03,
-      "asOf": "2026-12-09T18:18:44.649Z"
+      "iv30": 0.3373,
+      "close": 162.005,
+      "asOf": "2026-12-09T18:48:32.984Z"
     }
   ],
-  "note": "Universe 48/51. Rank stays blank until 20 stored sessions.",
+  "note": "Universe 49/51. Rank stays blank until 20 stored sessions.",
   "history": {
     "series": {
       "SPY": [
@@ -1581,8 +1587,8 @@
         ],
         [
           "2026-12-09",
-          0.15268,
-          43.4969
+          0.15267,
+          43.505
         ]
       ],
       "XLRE": [
@@ -2651,8 +2657,8 @@
         ],
         [
           "2026-12-09",
-          0.3515,
-          258.48
+          0.34633,
+          258
         ]
       ],
       "GOOGL": [
@@ -2758,8 +2764,8 @@
         ],
         [
           "2026-12-09",
-          0.4095,
-          281.47
+          0.37189999999999995,
+          282.91
         ]
       ],
       "META": [
@@ -2962,8 +2968,8 @@
         ],
         [
           "2026-12-09",
-          0.5563,
-          355.335
+          0.48975,
+          356.52
         ]
       ],
       "AVGO": [
@@ -3069,8 +3075,8 @@
         ],
         [
           "2026-12-09",
-          0.8663,
-          313.07
+          0.63162,
+          306.9
         ]
       ],
       "JPM": [
@@ -3176,8 +3182,8 @@
         ],
         [
           "2026-12-09",
-          0.2698,
-          312.82
+          0.25653,
+          312.03
         ]
       ],
       "V": [
@@ -3283,8 +3289,8 @@
         ],
         [
           "2026-12-09",
-          0.2119,
-          439.01
+          0.24204,
+          410.81
         ]
       ],
       "UNH": [
@@ -3390,8 +3396,8 @@
         ],
         [
           "2026-12-09",
-          0.3477,
-          359.28
+          0.34982,
+          357.75
         ]
       ],
       "XOM": [
@@ -3497,8 +3503,8 @@
         ],
         [
           "2026-12-09",
-          0.2608,
-          163.15
+          0.28739000000000003,
+          158.15
         ]
       ],
       "LLY": [
@@ -3604,8 +3610,8 @@
         ],
         [
           "2026-12-09",
-          0.3389,
-          1414.19
+          0.34434,
+          1379.0699
         ]
       ],
       "MA": [
@@ -3711,8 +3717,8 @@
         ],
         [
           "2026-12-09",
-          0.2207,
-          677.865
+          0.24455,
+          636.96
         ]
       ],
       "COST": [
@@ -3818,8 +3824,8 @@
         ],
         [
           "2026-12-09",
-          0.2485,
-          1080.34
+          0.2554,
+          1080.49
         ]
       ],
       "HD": [
@@ -3925,8 +3931,8 @@
         ],
         [
           "2026-12-09",
-          0.2614,
-          350.195
+          0.2528,
+          350.42
         ]
       ],
       "PG": [
@@ -4032,7 +4038,7 @@
         ],
         [
           "2026-12-09",
-          0.1814,
+          0.1673,
           175.86
         ]
       ],
@@ -4139,8 +4145,8 @@
         ],
         [
           "2026-12-09",
-          0.2459,
-          264.13
+          0.2406,
+          264.43
         ]
       ],
       "BAC": [
@@ -4246,8 +4252,8 @@
         ],
         [
           "2026-12-09",
-          0.2844,
-          46.36
+          0.2793,
+          46.49
         ]
       ],
       "AMD": [
@@ -4420,8 +4426,8 @@
         ],
         [
           "2026-12-09",
-          0.3786,
-          60.02
+          0.3831,
+          60.06
         ]
       ],
       "CRM": [
@@ -4527,8 +4533,8 @@
         ],
         [
           "2026-12-09",
-          0.4164,
-          177.38
+          0.4153,
+          177.3
         ]
       ],
       "ORCL": [
@@ -4634,8 +4640,8 @@
         ],
         [
           "2026-12-09",
-          0.8588,
-          99.43
+          0.8843,
+          99.39
         ]
       ],
       "KO": [
@@ -4741,8 +4747,8 @@
         ],
         [
           "2026-12-09",
-          0.1935,
-          95.64
+          0.2066,
+          95.495
         ]
       ],
       "WMT": [
@@ -4848,8 +4854,8 @@
         ],
         [
           "2026-12-09",
-          0.2425,
-          125.065
+          0.2442,
+          124.835
         ]
       ],
       "CVX": [
@@ -4955,8 +4961,8 @@
         ],
         [
           "2026-12-09",
-          0.2405,
-          212.51
+          0.2602,
+          212.34
         ]
       ],
       "MRK": [
@@ -5062,8 +5068,8 @@
         ],
         [
           "2026-12-09",
-          0.2658,
-          142.945
+          0.2584,
+          143.12
         ]
       ],
       "ABBV": [
@@ -5169,8 +5175,8 @@
         ],
         [
           "2026-12-09",
-          0.2533,
-          288.875
+          0.2572,
+          289.89
         ]
       ],
       "PLTR": [
@@ -5276,8 +5282,8 @@
         ],
         [
           "2026-12-09",
-          0.5085,
-          186.86
+          0.5008,
+          187.82
         ]
       ],
       "COIN": [
@@ -5383,8 +5389,8 @@
         ],
         [
           "2026-12-09",
-          0.7741,
-          107.42
+          0.7486,
+          108.07
         ]
       ],
       "MSTR": [
@@ -5490,8 +5496,8 @@
         ],
         [
           "2026-12-09",
-          0.9708,
-          69.93
+          0.9739,
+          70.44
         ]
       ],
       "BA": [
@@ -5597,15 +5603,15 @@
         ],
         [
           "2026-12-09",
-          0.3397,
-          161.03
+          0.3373,
+          162.005
         ]
       ]
     }
   },
   "files": {
     "options-history.json": {
-      "asOf": "2026-12-09T18:18:45.052Z",
+      "asOf": "2026-12-09T18:48:33.386Z",
       "series": {
         "SPY": [
           {
@@ -5759,8 +5765,8 @@
             "putVolume": 7156329,
             "callPremium": 972174224,
             "putPremium": 805541086,
-            "netGex": -13154226261,
-            "flip": 734.9223209708988,
+            "netGex": -13015203857,
+            "flip": 734.931874887163,
             "regime": "short",
             "asOf": "2026-12-09 12:34:18"
           }
@@ -5917,8 +5923,8 @@
             "putVolume": 4492300,
             "callPremium": 865493651,
             "putPremium": 1445225925,
-            "netGex": -6586844857,
-            "flip": 662.083151236339,
+            "netGex": -6595949251,
+            "flip": 661.9844910145689,
             "regime": "short",
             "asOf": "2026-12-09 12:33:27"
           }
@@ -6075,8 +6081,8 @@
             "putVolume": 983425,
             "callPremium": 214874462,
             "putPremium": 123452658,
-            "netGex": -3845340570,
-            "flip": 283.9238045970706,
+            "netGex": -3854005444,
+            "flip": 283.91482223163837,
             "regime": "short",
             "asOf": "2026-12-09 12:33:24"
           }
@@ -6233,8 +6239,8 @@
             "putVolume": 10631,
             "callPremium": 6840720,
             "putPremium": 7402035,
-            "netGex": -222599204,
-            "flip": 519.5851499794804,
+            "netGex": -222665028,
+            "flip": 519.5771218408024,
             "regime": "short",
             "asOf": "2026-11-23 17:00:43"
           }
@@ -6391,8 +6397,8 @@
             "putVolume": 8962,
             "callPremium": 4673607,
             "putPremium": 4096826,
-            "netGex": -53937321,
-            "flip": 180.38851191677296,
+            "netGex": -53959233,
+            "flip": 180.38673900626296,
             "regime": "short",
             "asOf": "2026-11-23 15:43:24"
           }
@@ -6549,8 +6555,8 @@
             "putVolume": 41044,
             "callPremium": 3022009,
             "putPremium": 3689490,
-            "netGex": -328282649,
-            "flip": 59.30026495151056,
+            "netGex": -328082950,
+            "flip": 59.29802282811796,
             "regime": "short",
             "asOf": "2026-12-09 17:44:29"
           }
@@ -6707,8 +6713,8 @@
             "putVolume": 69536,
             "callPremium": 2979018,
             "putPremium": 4547894,
-            "netGex": 14335045,
-            "flip": 62.18933568458664,
+            "netGex": 14260764,
+            "flip": 62.19524193342143,
             "regime": "long",
             "asOf": "2026-12-09 14:10:23"
           }
@@ -6865,8 +6871,8 @@
             "putVolume": 7703,
             "callPremium": 1379639,
             "putPremium": 2057702,
-            "netGex": -55571359,
-            "flip": 190.78218722836823,
+            "netGex": -55569714,
+            "flip": 190.77756839350027,
             "regime": "short",
             "asOf": "2026-11-23 15:43:54"
           }
@@ -7023,8 +7029,8 @@
             "putVolume": 1296,
             "callPremium": 941101,
             "putPremium": 485816,
-            "netGex": -40165842,
-            "flip": 122.90282386418323,
+            "netGex": -40142275,
+            "flip": 122.89470344551547,
             "regime": "short",
             "asOf": "2026-11-23 15:44:04"
           }
@@ -7181,8 +7187,8 @@
             "putVolume": 5762,
             "callPremium": 4539654,
             "putPremium": 1509261,
-            "netGex": -87068467,
-            "flip": 177.32010735877836,
+            "netGex": -87095313,
+            "flip": 177.3094232136664,
             "regime": "short",
             "asOf": "2026-12-05 01:05:11"
           }
@@ -7339,8 +7345,8 @@
             "putVolume": 2400,
             "callPremium": 198144,
             "putPremium": 175066,
-            "netGex": -11239135,
-            "flip": 53.57738496268576,
+            "netGex": -11242645,
+            "flip": 53.57662031708422,
             "regime": "short",
             "asOf": "2026-12-02 01:04:30"
           }
@@ -7492,15 +7498,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 43.4969,
-            "callVolume": 9851,
-            "putVolume": 2604,
-            "callPremium": 1008547,
-            "putPremium": 122704,
-            "netGex": -30390529,
-            "flip": 44.20176795207408,
+            "spot": 43.505,
+            "callVolume": 10843,
+            "putVolume": 3603,
+            "callPremium": 1126140,
+            "putPremium": 153012,
+            "netGex": -29127806,
+            "flip": 44.19842432019643,
             "regime": "short",
-            "asOf": "2026-12-09 18:03:32"
+            "asOf": "2026-12-09 18:44:33"
           }
         ],
         "XLRE": [
@@ -7655,8 +7661,8 @@
             "putVolume": 2,
             "callPremium": 9423,
             "putPremium": 50,
-            "netGex": 913593,
-            "flip": 41.94271328534932,
+            "netGex": 913977,
+            "flip": 41.943242333056595,
             "regime": "long",
             "asOf": "2026-11-23 15:43:34"
           }
@@ -7813,8 +7819,8 @@
             "putVolume": 315,
             "callPremium": 57045,
             "putPremium": 65109,
-            "netGex": -4315298,
-            "flip": 106.44698244018531,
+            "netGex": -4322397,
+            "flip": 106.45224582333172,
             "regime": "short",
             "asOf": "2026-11-23 15:43:09"
           }
@@ -7971,8 +7977,8 @@
             "putVolume": 70863,
             "callPremium": 87830902,
             "putPremium": 105406512,
-            "netGex": 113953811,
-            "flip": 343.5034613588967,
+            "netGex": 111155379,
+            "flip": 343.517898712744,
             "regime": "long",
             "asOf": "2026-12-09 12:34:18"
           }
@@ -8129,8 +8135,8 @@
             "putVolume": 240668,
             "callPremium": 24077554,
             "putPremium": 34135763,
-            "netGex": 1141275374,
-            "flip": 79.60520968254447,
+            "netGex": 1147047592,
+            "flip": 79.60725937075918,
             "regime": "long",
             "asOf": "2026-12-09 12:34:19"
           }
@@ -8287,8 +8293,8 @@
             "putVolume": 361296,
             "callPremium": 2085498,
             "putPremium": 20251192,
-            "netGex": -4450129619,
-            "flip": 77.8767489672447,
+            "netGex": -4453320108,
+            "flip": 77.87603342528301,
             "regime": "short",
             "asOf": "2026-12-09 12:34:20"
           }
@@ -8445,8 +8451,8 @@
             "putVolume": 62036,
             "callPremium": 49590381,
             "putPremium": 79854780,
-            "netGex": -397830335,
-            "flip": 477.949021463314,
+            "netGex": -400425962,
+            "flip": 477.9963255161721,
             "regime": "short",
             "asOf": "2026-12-09 12:34:23"
           }
@@ -8603,8 +8609,8 @@
             "putVolume": 34936,
             "callPremium": 10326226,
             "putPremium": 5364978,
-            "netGex": 1025548696,
-            "flip": 340.83524353004213,
+            "netGex": 1022299961,
+            "flip": 340.882484466116,
             "regime": "long",
             "asOf": "2026-12-09 15:03:23"
           }
@@ -8761,8 +8767,8 @@
             "putVolume": 130691,
             "callPremium": 479745309,
             "putPremium": 113751634,
-            "netGex": 222724461,
-            "flip": 454.3486717781507,
+            "netGex": 223303577,
+            "flip": 454.38471738588555,
             "regime": "long",
             "asOf": "2026-12-09 12:34:22"
           }
@@ -8919,8 +8925,8 @@
             "putVolume": 1210799,
             "callPremium": 756659549,
             "putPremium": 1859282643,
-            "netGex": -236594792,
-            "flip": 133.01036479924795,
+            "netGex": -240069890,
+            "flip": 132.97099663894042,
             "regime": "short",
             "asOf": "2026-12-09 12:33:27"
           }
@@ -9072,15 +9078,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 258.48,
-            "callVolume": 1300,
-            "putVolume": 1983,
-            "callPremium": 2042662,
-            "putPremium": 1502200,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:30.145Z"
+            "spot": 258,
+            "callVolume": 282129,
+            "putVolume": 129686,
+            "callPremium": 138988385,
+            "putPremium": 51958096,
+            "netGex": 566913317,
+            "flip": 243.56536776864644,
+            "regime": "long",
+            "asOf": "2026-12-09 12:34:14"
           }
         ],
         "GOOGL": [
@@ -9230,15 +9236,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 281.47,
-            "callVolume": 1611,
-            "putVolume": 6945,
-            "callPremium": 2130939,
-            "putPremium": 15478659,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:30.640Z"
+            "spot": 282.91,
+            "callVolume": 164800,
+            "putVolume": 71663,
+            "callPremium": 122384907,
+            "putPremium": 79062247,
+            "netGex": 54261025,
+            "flip": 280.4544514834578,
+            "regime": "long",
+            "asOf": "2026-12-09 12:34:15"
           }
         ],
         "META": [
@@ -9388,15 +9394,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 648.325,
-            "callVolume": 807,
-            "putVolume": 814,
-            "callPremium": 4573509,
-            "putPremium": 1036609,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:31.147Z"
+            "spot": 655.67,
+            "callVolume": 206183,
+            "putVolume": 116675,
+            "callPremium": 378349371,
+            "putPremium": 162391056,
+            "netGex": 831949068,
+            "flip": 600.8047099175664,
+            "regime": "long",
+            "asOf": "2026-12-09 12:34:22"
           }
         ],
         "TSLA": [
@@ -9546,15 +9552,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 355.335,
-            "callVolume": 2116,
-            "putVolume": 2130,
-            "callPremium": 12477272,
-            "putPremium": 6673902,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:31.667Z"
+            "spot": 356.52,
+            "callVolume": 766243,
+            "putVolume": 480237,
+            "callPremium": 658412147,
+            "putPremium": 349323497,
+            "netGex": -87871626,
+            "flip": 359.5787838553616,
+            "regime": "short",
+            "asOf": "2026-12-09 12:34:22"
           }
         ],
         "AVGO": [
@@ -9704,15 +9710,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 313.07,
-            "callVolume": 1189,
-            "putVolume": 2216,
-            "callPremium": 10327107,
-            "putPremium": 21183563,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:32.173Z"
+            "spot": 306.9,
+            "callVolume": 91052,
+            "putVolume": 67034,
+            "callPremium": 133358039,
+            "putPremium": 79997311,
+            "netGex": -82332725,
+            "flip": 324.08687185976356,
+            "regime": "short",
+            "asOf": "2026-12-09 12:33:24"
           }
         ],
         "BRKB": [
@@ -9862,15 +9868,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 571.5,
-            "callVolume": 1784,
-            "putVolume": 765,
-            "callPremium": 13116936,
-            "putPremium": 906408,
+            "spot": 571.28,
+            "callVolume": 1792,
+            "putVolume": 784,
+            "callPremium": 13137302,
+            "putPremium": 923805,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:32.661Z"
+            "asOf": "2026-12-09T18:48:21.264Z"
           }
         ],
         "JPM": [
@@ -10020,15 +10026,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 312.82,
-            "callVolume": 1504,
-            "putVolume": 1329,
-            "callPremium": 14038911,
-            "putPremium": 1781785,
+            "spot": 312.03,
+            "callVolume": null,
+            "putVolume": null,
+            "callPremium": null,
+            "putPremium": null,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:33.151Z"
+            "asOf": "2026-12-09 14:42:26"
           }
         ],
         "V": [
@@ -10178,15 +10184,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 439.01,
-            "callVolume": 1328,
-            "putVolume": 998,
-            "callPremium": 4941136,
-            "putPremium": 430476,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:33.662Z"
+            "spot": 410.81,
+            "callVolume": 4838,
+            "putVolume": 5126,
+            "callPremium": 6056421,
+            "putPremium": 2184037,
+            "netGex": 66096188,
+            "flip": 379.20210993397245,
+            "regime": "long",
+            "asOf": "2026-11-23 16:40:27"
           }
         ],
         "UNH": [
@@ -10336,15 +10342,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 359.28,
-            "callVolume": 2116,
-            "putVolume": 3069,
-            "callPremium": 14427208,
-            "putPremium": 26712003,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:34.169Z"
+            "spot": 357.75,
+            "callVolume": 14803,
+            "putVolume": 16110,
+            "callPremium": 13398519,
+            "putPremium": 43732359,
+            "netGex": -617737,
+            "flip": 357.92906040020455,
+            "regime": "short",
+            "asOf": "2026-12-08 01:05:00"
           }
         ],
         "XOM": [
@@ -10494,15 +10500,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 163.15,
-            "callVolume": 2605,
-            "putVolume": 1465,
-            "callPremium": 12249514,
-            "putPremium": 1499819,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:34.657Z"
+            "spot": 158.15,
+            "callVolume": 22931,
+            "putVolume": 12390,
+            "callPremium": 7992308,
+            "putPremium": 7701124,
+            "netGex": 20474360,
+            "flip": 155.27278784961592,
+            "regime": "long",
+            "asOf": "2026-11-25 01:04:40"
           }
         ],
         "LLY": [
@@ -10652,15 +10658,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 1414.19,
-            "callVolume": 682,
-            "putVolume": 1126,
-            "callPremium": 17281619,
-            "putPremium": 2394968,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:35.146Z"
+            "spot": 1379.0699,
+            "callVolume": 6833,
+            "putVolume": 3619,
+            "callPremium": 68777230,
+            "putPremium": 8080111,
+            "netGex": 75455698,
+            "flip": 1290.2801599548363,
+            "regime": "long",
+            "asOf": "2026-11-23 16:35:42"
           }
         ],
         "MA": [
@@ -10810,15 +10816,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 677.865,
-            "callVolume": 577,
-            "putVolume": 878,
-            "callPremium": 4432861,
-            "putPremium": 252354,
-            "netGex": null,
-            "flip": null,
-            "regime": null,
-            "asOf": "2026-12-09T18:18:35.627Z"
+            "spot": 636.96,
+            "callVolume": 742,
+            "putVolume": 1716,
+            "callPremium": 961952,
+            "putPremium": 1998981,
+            "netGex": 21377433,
+            "flip": 605.3143531826032,
+            "regime": "long",
+            "asOf": "2026-11-23 16:43:02"
           }
         ],
         "COST": [
@@ -10968,15 +10974,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 1080.34,
-            "callVolume": 888,
-            "putVolume": 1796,
-            "callPremium": 9685202,
-            "putPremium": 2051042,
+            "spot": 1080.49,
+            "callVolume": 868,
+            "putVolume": 1790,
+            "callPremium": 9661829,
+            "putPremium": 2018968,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:36.120Z"
+            "asOf": "2026-12-09T18:48:24.905Z"
           }
         ],
         "HD": [
@@ -11126,15 +11132,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 350.195,
-            "callVolume": 3490,
-            "putVolume": 1099,
-            "callPremium": 18913523,
-            "putPremium": 1686954,
+            "spot": 350.42,
+            "callVolume": 3526,
+            "putVolume": 1073,
+            "callPremium": 19040290,
+            "putPremium": 1679046,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:36.621Z"
+            "asOf": "2026-12-09T18:48:25.375Z"
           }
         ],
         "PG": [
@@ -11285,14 +11291,14 @@
           {
             "date": "2026-12-09",
             "spot": 175.86,
-            "callVolume": 2550,
-            "putVolume": 1964,
-            "callPremium": 3767354,
-            "putPremium": 706695,
+            "callVolume": 2557,
+            "putVolume": 1969,
+            "callPremium": 3780893,
+            "putPremium": 701975,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:37.105Z"
+            "asOf": "2026-12-09T18:48:25.842Z"
           }
         ],
         "JNJ": [
@@ -11442,15 +11448,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 264.13,
-            "callVolume": 1942,
-            "putVolume": 1183,
-            "callPremium": 7540571,
-            "putPremium": 646964,
+            "spot": 264.43,
+            "callVolume": 1941,
+            "putVolume": 1182,
+            "callPremium": 7560715,
+            "putPremium": 640912,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:37.588Z"
+            "asOf": "2026-12-09T18:48:26.324Z"
           }
         ],
         "BAC": [
@@ -11600,15 +11606,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 46.36,
-            "callVolume": 3332,
-            "putVolume": 2877,
-            "callPremium": 1275042,
-            "putPremium": 1583458,
+            "spot": 46.49,
+            "callVolume": 3806,
+            "putVolume": 4129,
+            "callPremium": 1465251,
+            "putPremium": 2388388,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:38.099Z"
+            "asOf": "2026-12-09T18:48:26.793Z"
           }
         ],
         "AMD": [
@@ -11758,15 +11764,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 434.955,
-            "callVolume": 1607,
-            "putVolume": 1505,
-            "callPremium": 3516198,
-            "putPremium": 2472430,
+            "spot": 432.825,
+            "callVolume": 1627,
+            "putVolume": 1406,
+            "callPremium": 4803986,
+            "putPremium": 2474080,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:38.604Z"
+            "asOf": "2026-12-09T18:48:27.268Z"
           }
         ],
         "NFLX": [
@@ -11916,15 +11922,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 60.02,
-            "callVolume": 2609,
-            "putVolume": 5900,
-            "callPremium": 7562359,
-            "putPremium": 27556736,
+            "spot": 60.06,
+            "callVolume": 2795,
+            "putVolume": 5890,
+            "callPremium": 7551615,
+            "putPremium": 27554661,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:39.110Z"
+            "asOf": "2026-12-09T18:48:27.733Z"
           }
         ],
         "CRM": [
@@ -12074,15 +12080,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 177.38,
-            "callVolume": 1962,
-            "putVolume": 1313,
-            "callPremium": 1398338,
-            "putPremium": 5777821,
+            "spot": 177.3,
+            "callVolume": 1767,
+            "putVolume": 1288,
+            "callPremium": 1392018,
+            "putPremium": 5825784,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:39.603Z"
+            "asOf": "2026-12-09T18:48:28.199Z"
           }
         ],
         "ORCL": [
@@ -12232,15 +12238,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 99.43,
-            "callVolume": 2368,
-            "putVolume": 3192,
-            "callPremium": 2315285,
-            "putPremium": 20759527,
+            "spot": 99.39,
+            "callVolume": 2280,
+            "putVolume": 3267,
+            "callPremium": 2141083,
+            "putPremium": 20628334,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:40.129Z"
+            "asOf": "2026-12-09T18:48:28.677Z"
           }
         ],
         "KO": [
@@ -12390,15 +12396,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 95.64,
-            "callVolume": 4882,
-            "putVolume": 2199,
-            "callPremium": 11315463,
-            "putPremium": 714634,
+            "spot": 95.495,
+            "callVolume": 4905,
+            "putVolume": 2164,
+            "callPremium": 11337371,
+            "putPremium": 715682,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:40.633Z"
+            "asOf": "2026-12-09T18:48:29.142Z"
           }
         ],
         "WMT": [
@@ -12548,15 +12554,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 125.065,
-            "callVolume": 3159,
-            "putVolume": 2075,
-            "callPremium": 8058025,
-            "putPremium": 3044246,
+            "spot": 124.835,
+            "callVolume": 3002,
+            "putVolume": 2140,
+            "callPremium": 7810891,
+            "putPremium": 3054129,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:41.125Z"
+            "asOf": "2026-12-09T18:48:29.612Z"
           }
         ],
         "CVX": [
@@ -12706,15 +12712,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 212.51,
-            "callVolume": 2356,
-            "putVolume": 1569,
-            "callPremium": 11710440,
-            "putPremium": 1370276,
+            "spot": 212.34,
+            "callVolume": 2383,
+            "putVolume": 1565,
+            "callPremium": 11714269,
+            "putPremium": 1379061,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:41.639Z"
+            "asOf": "2026-12-09T18:48:30.075Z"
           }
         ],
         "MRK": [
@@ -12864,15 +12870,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 142.945,
-            "callVolume": 1251,
-            "putVolume": 1025,
-            "callPremium": 2421335,
-            "putPremium": 496958,
+            "spot": 143.12,
+            "callVolume": 1227,
+            "putVolume": 1044,
+            "callPremium": 2180076,
+            "putPremium": 498460,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:42.131Z"
+            "asOf": "2026-12-09T18:48:30.534Z"
           }
         ],
         "ABBV": [
@@ -13022,15 +13028,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 288.875,
-            "callVolume": 1837,
-            "putVolume": 876,
-            "callPremium": 5939300,
-            "putPremium": 505751,
+            "spot": 289.89,
+            "callVolume": 1830,
+            "putVolume": 885,
+            "callPremium": 5923135,
+            "putPremium": 504311,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:42.618Z"
+            "asOf": "2026-12-09T18:48:31.006Z"
           }
         ],
         "PLTR": [
@@ -13180,15 +13186,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 186.86,
-            "callVolume": 1291,
-            "putVolume": 1318,
-            "callPremium": 5391338,
-            "putPremium": 2567308,
+            "spot": 187.82,
+            "callVolume": 1379,
+            "putVolume": 1271,
+            "callPremium": 5446191,
+            "putPremium": 2581575,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:43.119Z"
+            "asOf": "2026-12-09T18:48:31.505Z"
           }
         ],
         "COIN": [
@@ -13338,15 +13344,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 107.42,
-            "callVolume": 2431,
-            "putVolume": 4946,
-            "callPremium": 1597539,
-            "putPremium": 60154236,
+            "spot": 108.07,
+            "callVolume": 2834,
+            "putVolume": 5005,
+            "callPremium": 2142436,
+            "putPremium": 60131374,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:43.674Z"
+            "asOf": "2026-12-09T18:48:31.979Z"
           }
         ],
         "MSTR": [
@@ -13496,15 +13502,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 69.93,
-            "callVolume": 4091,
-            "putVolume": 2076,
-            "callPremium": 1072044,
-            "putPremium": 20970628,
+            "spot": 70.44,
+            "callVolume": 4344,
+            "putVolume": 2011,
+            "callPremium": 1124172,
+            "putPremium": 20960418,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:44.161Z"
+            "asOf": "2026-12-09T18:48:32.452Z"
           }
         ],
         "BA": [
@@ -13654,15 +13660,15 @@
           },
           {
             "date": "2026-12-09",
-            "spot": 161.03,
-            "callVolume": 2334,
-            "putVolume": 21461,
-            "callPremium": 2054055,
-            "putPremium": 120930058,
+            "spot": 162.005,
+            "callVolume": 2552,
+            "putVolume": 20058,
+            "callPremium": 2259661,
+            "putPremium": 116480788,
             "netGex": null,
             "flip": null,
             "regime": null,
-            "asOf": "2026-12-09T18:18:44.649Z"
+            "asOf": "2026-12-09T18:48:32.984Z"
           }
         ]
       }
