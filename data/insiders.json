@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T12:17:55.906Z",
+    "asOf": "2026-12-09T12:47:46.881Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0002122411-26-000004:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Sharma Mani  (CIK 0002122411)",
+        "ASTRAZENECA PLC  (AZN)  (CIK 0000901832)"
+      ],
+      "trade": {
+        "owner": "Sharma Mani",
+        "ticker": "AZN",
+        "code": "A",
+        "shares": 1,
+        "price": 185.39,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002115263-26-000002:wk-form4_1796815710.xml",
       "filed": "2026-12-07",
       "names": [
@@ -38,6 +55,40 @@
         "code": "P",
         "shares": 64,
         "price": 70.14,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002109337-26-000025:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "WANG CHUN KAI  (CIK 0002109337)",
+        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
+      ],
+      "trade": {
+        "owner": "WANG CHUN KAI",
+        "ticker": "OWLS",
+        "code": "P",
+        "shares": 2760,
+        "price": 1.4765,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001037:primary_doc.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Erel Tami  (CIK 0002081586)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Erel Tami",
+        "ticker": "NYAX",
+        "code": "M",
+        "shares": 12985,
+        "price": 6.7,
         "acquired": true,
         "form": "4"
       }
@@ -377,57 +428,6 @@
         "ticker": "TSM",
         "code": "P",
         "shares": 39,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000846:wk-form4_1796816153.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Ku Yao-Ching  (CIK 0002135989)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Ku Yao-Ching",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 49,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000845:wk-form4_1796816146.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Jang Syun-Ming  (CIK 0002113688)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Jang Syun-Ming",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 51,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000844:wk-form4_1796816139.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Lee Chun-Hsien  (CIK 0002113739)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Lee Chun-Hsien",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 55,
         "price": 70.14,
         "acquired": true,
         "form": "4"
