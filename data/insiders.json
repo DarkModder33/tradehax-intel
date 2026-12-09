@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T21:18:21.009Z",
+    "asOf": "2026-12-09T21:48:23.617Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,23 @@
       }
     },
     {
+      "id": "0002146790-26-000037:wk-form4_1796851308.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Narayanadas Vivek  (CIK 0002146790)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Narayanadas Vivek",
+        "ticker": "OKLO",
+        "code": "S",
+        "shares": 224,
+        "price": 19.26,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002145573-26-000002:form4-12092026_091233.xml",
       "filed": "2026-12-09",
       "names": [
@@ -55,6 +72,23 @@
         "code": "P",
         "shares": 5480,
         "price": 9.12,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002139756-26-000007:wk-form4_1796851599.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Bhagwakar Ranjana N  (CIK 0002139756)",
+        "ESAB Corp  (ESAB)  (CIK 0001877322)"
+      ],
+      "trade": {
+        "owner": "Bhagwakar Ranjana N",
+        "ticker": "ESAB",
+        "code": "A",
+        "shares": 17000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -281,6 +315,23 @@
       }
     },
     {
+      "id": "0002099742-26-000005:wk-form4_1796851809.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Minero Stacy L.  (CIK 0002099742)",
+        "OUTFRONT Media Inc.  (OUT)  (CIK 0001579877)"
+      ],
+      "trade": {
+        "owner": "Minero Stacy L.",
+        "ticker": "OUT",
+        "code": "M",
+        "shares": 2148,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002071271-26-000025:primary_doc.xml",
       "filed": "2026-12-09",
       "names": [
@@ -378,57 +429,6 @@
         "code": "A",
         "shares": 23,
         "price": 58.24,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002051619-26-000026:wk-form4_1796846887.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "CARROLL PATRICK S  (CIK 0002051619)",
-        "TEREX CORP  (TEX)  (CIK 0000097216)"
-      ],
-      "trade": {
-        "owner": "CARROLL PATRICK S",
-        "ticker": "TEX",
-        "code": "A",
-        "shares": 41,
-        "price": 58.24,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002047774-26-000009:wk-form4_1796837887.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Thau Daniel Mark  (CIK 0002047774)",
-        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
-      ],
-      "trade": {
-        "owner": "Thau Daniel Mark",
-        "ticker": "BLBD",
-        "code": "P",
-        "shares": 501,
-        "price": 42.64,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002047489-26-000004:wk-form4_1796849567.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Chiprin Jeff  (CIK 0002047489)",
-        "IRADIMED CORP  (IRMD)  (CIK 0001325618)"
-      ],
-      "trade": {
-        "owner": "Chiprin Jeff",
-        "ticker": "IRMD",
-        "code": "M",
-        "shares": 383,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
