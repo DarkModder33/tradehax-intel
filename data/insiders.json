@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T15:17:55.491Z",
+    "asOf": "2026-12-09T15:48:18.738Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -123,6 +123,23 @@
         "code": "P",
         "shares": 2760,
         "price": 1.4765,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001978033-26-000004:form4-12092026_031225.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Stewart Pamela C  (CIK 0001978033)",
+        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
+      ],
+      "trade": {
+        "owner": "Stewart Pamela C",
+        "ticker": "BY",
+        "code": "P",
+        "shares": 1835,
+        "price": 35.515,
         "acquired": true,
         "form": "4"
       }
@@ -358,6 +375,23 @@
       }
     },
     {
+      "id": "0001193125-26-491640:ownership.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Kuendig Thomas Martin  (CIK 0002088590)",
+        "XBiotech Inc.  (XBIT)  (CIK 0001626878)"
+      ],
+      "trade": {
+        "owner": "Kuendig Thomas Martin",
+        "ticker": "XBIT",
+        "code": "P",
+        "shares": 12500,
+        "price": 2.2121,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-491593:ownership.xml",
       "filed": "2026-12-07",
       "names": [
@@ -387,40 +421,6 @@
         "code": "P",
         "shares": 615660,
         "price": 0.1206,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-491420:ownership.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Wang Yanjun  (CIK 0002113214)",
-        "Sea Ltd  (SE)  (CIK 0001703399)"
-      ],
-      "trade": {
-        "owner": "Wang Yanjun",
-        "ticker": "SE",
-        "code": "S",
-        "shares": 6,
-        "price": 69.26,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005600:ownership.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Nissan Yitzhak  (CIK 0001970576)",
-        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
-      ],
-      "trade": {
-        "owner": "Nissan Yitzhak",
-        "ticker": "ELTK",
-        "code": "P",
-        "shares": 542,
-        "price": 5.6,
         "acquired": true,
         "form": "4"
       }
