@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T19:17:52.756Z",
+    "asOf": "2026-12-09T19:47:56.014Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -55,6 +55,23 @@
         "code": "M",
         "shares": 400000,
         "price": 0.001,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002132891-26-000002:primarydocument.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Hollis Sally  (CIK 0002132891)",
+        "EQUITY BANCSHARES INC  (EQBK)  (CIK 0001227500)"
+      ],
+      "trade": {
+        "owner": "Hollis Sally",
+        "ticker": "EQBK",
+        "code": "A",
+        "shares": 443,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -315,6 +332,23 @@
       }
     },
     {
+      "id": "0001976329-26-000006:primarydocument.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Sems Richard M  (CIK 0001976329)",
+        "EQUITY BANCSHARES INC  (EQBK)  (CIK 0001227500)"
+      ],
+      "trade": {
+        "owner": "Sems Richard M",
+        "ticker": "EQBK",
+        "code": "P",
+        "shares": 110,
+        "price": 43.64,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001918146-26-000006:wk-form4_1796840079.xml",
       "filed": "2026-12-07",
       "names": [
@@ -391,40 +425,6 @@
       ],
       "trade": {
         "owner": "Scurlock Eva D.",
-        "ticker": "FRME",
-        "code": "A",
-        "shares": 2500,
-        "price": 36.04,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001736431-26-000008:wk-form4_1796839887.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Kupor Jeffrey H  (CIK 0001736431)",
-        "Invesco Ltd.  (IVZ)  (CIK 0000914208)"
-      ],
-      "trade": {
-        "owner": "Kupor Jeffrey H",
-        "ticker": "IVZ",
-        "code": "F",
-        "shares": 747,
-        "price": 29.27,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001724873-26-000007:wk-form4_1796839732.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Harris Steven C  (CIK 0001724873)",
-        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
-      ],
-      "trade": {
-        "owner": "Harris Steven C",
         "ticker": "FRME",
         "code": "A",
         "shares": 2500,
