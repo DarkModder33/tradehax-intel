@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T13:17:50.529Z",
+    "asOf": "2026-12-09T13:47:55.501Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,40 @@
         "code": "A",
         "shares": 1,
         "price": 185.39,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000049:section16.xml",
+      "filed": "2026-11-18",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "CRESUD INC  (CRESY)  (CIK 0001034957)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "CRESY",
+        "code": "P",
+        "shares": 5830,
+        "price": 8.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000047:section16.xml",
+      "filed": "2026-10-15",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "CRESUD INC  (CRESY)  (CIK 0001034957)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "CRESY",
+        "code": "P",
+        "shares": 8925,
+        "price": 11.18,
         "acquired": true,
         "form": "4"
       }
@@ -256,6 +290,23 @@
       }
     },
     {
+      "id": "0001235110-26-000068:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Hurt J. Christopher  (CIK 0001639218)",
+        "BUILD-A-BEAR WORKSHOP INC  (BBW)  (CIK 0001113809)"
+      ],
+      "trade": {
+        "owner": "Hurt J. Christopher",
+        "ticker": "BBW",
+        "code": "P",
+        "shares": 12000,
+        "price": 20.2807,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-491524:ownership.xml",
       "filed": "2026-12-07",
       "names": [
@@ -369,57 +420,6 @@
         "ticker": "TSM",
         "code": "P",
         "shares": 58,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000862:wk-form4_1796816273.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Mii Yuh-Jier  (CIK 0002113729)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Mii Yuh-Jier",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 74,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000861:wk-form4_1796816267.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Tien Bor-Zen  (CIK 0002114023)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Tien Bor-Zen",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 44,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000860:wk-form4_1796816261.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Wang Ying-Lang  (CIK 0002118010)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Wang Ying-Lang",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 57,
         "price": 70.14,
         "acquired": true,
         "form": "4"
