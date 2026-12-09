@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-09T00:38:55.220Z",
+    "asOf": "2026-12-09T07:10:31.602Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002161365-26-000014:wk-form4_1796783222.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Arntzen Steven W.  (CIK 0002161365)",
+        "Accel Entertainment, Inc.  (ACEL)  (CIK 0001698991)"
+      ],
+      "trade": {
+        "owner": "Arntzen Steven W.",
+        "ticker": "ACEL",
+        "code": "S",
+        "shares": 10000,
+        "price": 13.6426,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002150506-26-000007:wk-form4_1796731102.xml",
       "filed": "2026-12-07",
@@ -412,23 +429,6 @@
         "code": "M",
         "shares": 1384,
         "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002072270-26-000016:wk-form4_1796749500.xml",
-      "filed": "2026-12-04",
-      "names": [
-        "Fashinpaur Melissa A  (CIK 0002072270)",
-        "MATERION Corp  (MTRN)  (CIK 0001104657)"
-      ],
-      "trade": {
-        "owner": "Fashinpaur Melissa A",
-        "ticker": "MTRN",
-        "code": "A",
-        "shares": 1,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
