@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T14:48:19.043Z",
+    "asOf": "2026-12-10T15:17:53.255Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002012179-26-000006:wk-form4_1796915501.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Richer Tobin P  (CIK 0002012179)",
+        "OPENLANE, Inc.  (OPLN)  (CIK 0001395942)"
+      ],
+      "trade": {
+        "owner": "Richer Tobin P",
+        "ticker": "OPLN",
+        "code": "M",
+        "shares": 3459,
+        "price": 13.81,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002007349-26-000002:ownership.xml",
       "filed": "2026-12-09",
@@ -412,23 +429,6 @@
         "code": "A",
         "shares": 170,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002153313-26-000009:form4-12092026_091210.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Windrum Jill  (CIK 0002153313)",
-        "NEIGHBORHOOD INTELLIGENCE, INC.  (NXH)  (CIK 0001130713)"
-      ],
-      "trade": {
-        "owner": "Windrum Jill",
-        "ticker": "NXH",
-        "code": "A",
-        "shares": 85715,
-        "price": 0.001,
         "acquired": true,
         "form": "4"
       }
