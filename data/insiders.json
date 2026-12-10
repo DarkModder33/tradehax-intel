@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T22:17:53.689Z",
+    "asOf": "2026-12-10T22:47:54.516Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002166707-26-000001:wk-form4_1796942087.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Floering Bradley Robert  (CIK 0002166707)",
+        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
+      ],
+      "trade": {
+        "owner": "Floering Bradley Robert",
+        "ticker": "SNOW",
+        "code": "F",
+        "shares": 136,
+        "price": 282.53,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002165369-26-000006:ownership.xml",
       "filed": "2026-12-09",
@@ -77,6 +94,23 @@
       }
     },
     {
+      "id": "0002127025-26-000009:wk-form4_1796942015.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Beaulier Jonathan Mead  (CIK 0002127025)",
+        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
+      ],
+      "trade": {
+        "owner": "Beaulier Jonathan Mead",
+        "ticker": "SNOW",
+        "code": "F",
+        "shares": 175,
+        "price": 282.53,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002125804-26-000003:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -106,6 +140,23 @@
         "code": "S",
         "shares": 60000,
         "price": 71.914,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002111904-26-000004:wk-form4_1796942492.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Reed Timothy R.  (CIK 0002111904)",
+        "Callaway Golf Co  (CALY)  (CIK 0000837465)"
+      ],
+      "trade": {
+        "owner": "Reed Timothy R.",
+        "ticker": "CALY",
+        "code": "S",
+        "shares": 33850,
+        "price": 17.8187,
         "acquired": false,
         "form": "4"
       }
@@ -349,6 +400,23 @@
       }
     },
     {
+      "id": "0002038740-26-000013:wk-form4_1796942046.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Raghunathan Vivek  (CIK 0002038740)",
+        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
+      ],
+      "trade": {
+        "owner": "Raghunathan Vivek",
+        "ticker": "SNOW",
+        "code": "F",
+        "shares": 1301,
+        "price": 282.53,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002037890-26-000002:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -361,74 +429,6 @@
         "code": "A",
         "shares": 3.7703,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002030240-26-000009:wk-form4_1796938181.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Cairns Michael  (CIK 0002030240)",
-        "Live Oak Bancshares, Inc.  (LOB, LOB-PA, LOB-PB)  (CIK 0001462120)"
-      ],
-      "trade": {
-        "owner": "Cairns Michael",
-        "ticker": "LOB",
-        "code": "M",
-        "shares": 946,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029666-26-000003:wk-form4_1796936529.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Kosuth Michael A.  (CIK 0002029666)",
-        "Concentra Group Holdings Parent, Inc.  (CON)  (CIK 0002014596)"
-      ],
-      "trade": {
-        "owner": "Kosuth Michael A.",
-        "ticker": "CON",
-        "code": "S",
-        "shares": 8551,
-        "price": 44.0206,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002024395-26-000003:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Olsson Staffan  (CIK 0002024395)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Olsson Staffan",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 3.7703,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002013372-26-000018:wk-form4_1796936613.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Hay Laura J  (CIK 0002013372)",
-        "METLIFE INC  (MET, MET-PA, MET-PE, MET-PF)  (CIK 0001099219)"
-      ],
-      "trade": {
-        "owner": "Hay Laura J",
-        "ticker": "MET",
-        "code": "A",
-        "shares": 41,
-        "price": 99.56,
         "acquired": true,
         "form": "4"
       }
