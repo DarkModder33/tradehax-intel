@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T20:47:54.032Z",
+    "asOf": "2026-12-10T21:18:18.475Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -128,6 +128,40 @@
       }
     },
     {
+      "id": "0002071844-26-002016:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "ITEM SECOND IRR. TRUST FBO ANNE MARIE WESTPHAL u/a of JEFFREY R. WESTPHAL dated October 5, 2001  (CIK 0001818852)",
+        "Vertex, Inc.  (VERX)  (CIK 0001806837)"
+      ],
+      "trade": {
+        "owner": "ITEM SECOND IRR. TRUST FBO ANNE MARIE WESTPHAL u/a of JEFFREY R. WESTPHAL dated October 5, 2001",
+        "ticker": "VERX",
+        "code": "S",
+        "shares": 173073,
+        "price": 18.5337,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002066326-26-000017:wk-form4_1796936651.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Mumenthaler Christian Stephane  (CIK 0002066326)",
+        "METLIFE INC  (MET, MET-PA, MET-PE, MET-PF)  (CIK 0001099219)"
+      ],
+      "trade": {
+        "owner": "Mumenthaler Christian Stephane",
+        "ticker": "MET",
+        "code": "A",
+        "shares": 24,
+        "price": 99.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002037890-26-000002:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -145,6 +179,23 @@
       }
     },
     {
+      "id": "0002029666-26-000003:wk-form4_1796936529.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Kosuth Michael A.  (CIK 0002029666)",
+        "Concentra Group Holdings Parent, Inc.  (CON)  (CIK 0002014596)"
+      ],
+      "trade": {
+        "owner": "Kosuth Michael A.",
+        "ticker": "CON",
+        "code": "S",
+        "shares": 8551,
+        "price": 44.0206,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002024395-26-000003:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -157,6 +208,23 @@
         "code": "A",
         "shares": 3.7703,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002013372-26-000018:wk-form4_1796936613.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Hay Laura J  (CIK 0002013372)",
+        "METLIFE INC  (MET, MET-PA, MET-PE, MET-PF)  (CIK 0001099219)"
+      ],
+      "trade": {
+        "owner": "Hay Laura J",
+        "ticker": "MET",
+        "code": "A",
+        "shares": 41,
+        "price": 99.56,
         "acquired": true,
         "form": "4"
       }
@@ -264,6 +332,23 @@
       }
     },
     {
+      "id": "0001944295-26-000007:wk-form4_1796937284.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Schaub Sydney  (CIK 0001944295)",
+        "Genpact LTD  (G)  (CIK 0001398659)"
+      ],
+      "trade": {
+        "owner": "Schaub Sydney",
+        "ticker": "G",
+        "code": "F",
+        "shares": 9093,
+        "price": 46.29,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001944234-26-000002:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -298,6 +383,23 @@
       }
     },
     {
+      "id": "0001869206-26-000026:wk-form4_1796936709.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Ellenbogen Michael  (CIK 0001869206)",
+        "Evolv Technologies Holdings, Inc.  (EVLV)  (CIK 0001805385)"
+      ],
+      "trade": {
+        "owner": "Ellenbogen Michael",
+        "ticker": "EVLV",
+        "code": "M",
+        "shares": 26122,
+        "price": 0.24,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001830300-26-000003:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -327,108 +429,6 @@
         "code": "A",
         "shares": 2.9539,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001786895-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Swahn Christian  (CIK 0001786895)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Swahn Christian",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 8.7902,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001785851-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Jarlegren Magnus  (CIK 0001785851)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Jarlegren Magnus",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 11.8827,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001780074-26-000002:form4-12102026_061253.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "KENT STEVEN P.  (CIK 0001780074)",
-        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
-      ],
-      "trade": {
-        "owner": "KENT STEVEN P.",
-        "ticker": "BY",
-        "code": "P",
-        "shares": 1000,
-        "price": 35,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001775877-26-000011:wk-form4_1796916548.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Goins Melanie F  (CIK 0001775877)",
-        "1stdibs.com, Inc.  (DIBS)  (CIK 0001600641)"
-      ],
-      "trade": {
-        "owner": "Goins Melanie F",
-        "ticker": "DIBS",
-        "code": "M",
-        "shares": 8990,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001767838-26-000003:wk-form4_1796930354.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Schweitzer Pascal  (CIK 0001767838)",
-        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (WAB)  (CIK 0000943452)"
-      ],
-      "trade": {
-        "owner": "Schweitzer Pascal",
-        "ticker": "WAB",
-        "code": "S",
-        "shares": 1333,
-        "price": 293.385,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753926-26-002370:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Williams Gregg  (CIK 0001624919)",
-        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
-      ],
-      "trade": {
-        "owner": "Williams Gregg",
-        "ticker": "VANI",
-        "code": "P",
-        "shares": 488284,
-        "price": 1.45,
         "acquired": true,
         "form": "4"
       }
