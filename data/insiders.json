@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T12:17:56.984Z",
+    "asOf": "2026-12-10T12:48:02.378Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001976408-26-001044:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (SMWB)  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 187000,
+        "price": 2.71,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001540655-26-000043:wk-form4_1796906175.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Foran Joseph Wm  (CIK 0001540655)",
+        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+      ],
+      "trade": {
+        "owner": "Foran Joseph Wm",
+        "ticker": "MTDR",
+        "code": "P",
+        "shares": 2000,
+        "price": 47.74,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001493152-26-056099:ownership.xml",
       "filed": "2026-12-09",
@@ -21,6 +55,23 @@
         "code": "S",
         "shares": 4000,
         "price": 0.4794,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-039298:rdgdoc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "SMITH WILLIAM W JR  (CIK 0001251368)",
+        "SMITH MICRO SOFTWARE, INC.  (SMSI)  (CIK 0000948708)"
+      ],
+      "trade": {
+        "owner": "SMITH WILLIAM W JR",
+        "ticker": "SMSI",
+        "code": "S",
+        "shares": 600,
+        "price": 2.3,
         "acquired": false,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "P",
         "shares": 2760,
         "price": 1.4765,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002100449-26-000010:edgardoc.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Nichols Brian S.  (CIK 0002100449)",
-        "CORVEL CORP  (CRVL)  (CIK 0000874866)"
-      ],
-      "trade": {
-        "owner": "Nichols Brian S.",
-        "ticker": "CRVL",
-        "code": "M",
-        "shares": 357,
-        "price": 51.997,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002099742-26-000005:wk-form4_1796851809.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Minero Stacy L.  (CIK 0002099742)",
-        "OUTFRONT Media Inc.  (OUT)  (CIK 0001579877)"
-      ],
-      "trade": {
-        "owner": "Minero Stacy L.",
-        "ticker": "OUT",
-        "code": "M",
-        "shares": 2148,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002093489-26-000007:form4-12102026_121231.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Patel Ketan M  (CIK 0002093489)",
-        "HP INC  (HPQ)  (CIK 0000047217)"
-      ],
-      "trade": {
-        "owner": "Patel Ketan M",
-        "ticker": "HPQ",
-        "code": "M",
-        "shares": 58534,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
