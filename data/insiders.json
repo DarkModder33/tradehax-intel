@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T19:47:50.919Z",
+    "asOf": "2026-12-10T20:18:01.740Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,23 @@
         "code": "P",
         "shares": 4769627.0152,
         "price": 2.0966,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002086739-26-000003:primary_doc.xml",
+      "filed": "2026-11-20",
+      "names": [
+        "Josephs Glenn M.  (CIK 0002086739)",
+        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
+      ],
+      "trade": {
+        "owner": "Josephs Glenn M.",
+        "ticker": "ELWT",
+        "code": "P",
+        "shares": 3000,
+        "price": 3.04,
         "acquired": true,
         "form": "4"
       }
@@ -412,23 +429,6 @@
         "code": "A",
         "shares": 3248.012,
         "price": 51.57,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001733318-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Senko Thaddeus  (CIK 0001733318)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Senko Thaddeus",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 11.742,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
