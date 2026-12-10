@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T21:48:08.242Z",
+    "asOf": "2026-12-10T22:17:53.689Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -20,6 +20,23 @@
         "ticker": "ALV",
         "code": "A",
         "shares": 5.6357,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002152188-26-000009:wk-form4_1796940574.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Parker Nicholas P.  (CIK 0002152188)",
+        "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+      ],
+      "trade": {
+        "owner": "Parker Nicholas P.",
+        "ticker": "NVDA",
+        "code": "A",
+        "shares": 89977,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -213,6 +230,23 @@
       }
     },
     {
+      "id": "0002069613-26-000009:wk-form4_1796939582.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Ting Wayne Hsing-Yuan  (CIK 0002069613)",
+        "CIMPRESS plc  (CMPR)  (CIK 0001262976)"
+      ],
+      "trade": {
+        "owner": "Ting Wayne Hsing-Yuan",
+        "ticker": "CMPR",
+        "code": "A",
+        "shares": 3713,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002066890-26-000014:wk-form4_1796938200.xml",
       "filed": "2026-12-09",
       "names": [
@@ -242,6 +276,23 @@
         "code": "A",
         "shares": 24,
         "price": 99.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002060529-26-000002:wk-form4_1796940080.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Horowitz Bradley  (CIK 0002060529)",
+        "Circle Internet Group, Inc.  (CRCL)  (CIK 0001876042)"
+      ],
+      "trade": {
+        "owner": "Horowitz Bradley",
+        "ticker": "CRCL",
+        "code": "J",
+        "shares": 328,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "A",
         "shares": 41,
         "price": 99.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002012179-26-000006:wk-form4_1796915501.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Richer Tobin P  (CIK 0002012179)",
-        "OPENLANE, Inc.  (OPLN)  (CIK 0001395942)"
-      ],
-      "trade": {
-        "owner": "Richer Tobin P",
-        "ticker": "OPLN",
-        "code": "M",
-        "shares": 3459,
-        "price": 13.81,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002009236-26-000007:edgardoc.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Pitofsky Jason  (CIK 0002009236)",
-        "REGENERON PHARMACEUTICALS, INC.  (REGN)  (CIK 0000872589)"
-      ],
-      "trade": {
-        "owner": "Pitofsky Jason",
-        "ticker": "REGN",
-        "code": "A",
-        "shares": 1137,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002007349-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Schoch Charles  (CIK 0002007349)",
-        "Candel Therapeutics, Inc.  (CADL)  (CIK 0001841387)"
-      ],
-      "trade": {
-        "owner": "Schoch Charles",
-        "ticker": "CADL",
-        "code": "P",
-        "shares": 6000,
-        "price": 2.46,
         "acquired": true,
         "form": "4"
       }
