@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T21:18:18.475Z",
+    "asOf": "2026-12-10T21:48:08.242Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 5.6357,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002142172-26-000005:form4-12102026_091205.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Engelman Jeffrey  (CIK 0002142172)",
+        "TREELINE BIOSCIENCES, INC.  (LAB)  (CIK 0001162194)"
+      ],
+      "trade": {
+        "owner": "Engelman Jeffrey",
+        "ticker": "TRLN",
+        "code": "A",
+        "shares": 731733,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -77,6 +94,40 @@
       }
     },
     {
+      "id": "0002110401-26-000019:wk-form4_1796937530.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "ROATH LISA R  (CIK 0002110401)",
+        "TARGET CORP  (TGT)  (CIK 0000027419)"
+      ],
+      "trade": {
+        "owner": "ROATH LISA R",
+        "ticker": "TGT",
+        "code": "S",
+        "shares": 2501,
+        "price": 176.9129,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002090789-26-000019:wk-form4_1796937862.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Marquez Elena  (CIK 0002090789)",
+        "Anterix Inc.  (ATEX)  (CIK 0001304492)"
+      ],
+      "trade": {
+        "owner": "Marquez Elena",
+        "ticker": "ATEX",
+        "code": "A",
+        "shares": 6500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002089261-26-000009:primary_doc.xml",
       "filed": "2026-12-01",
       "names": [
@@ -106,6 +157,23 @@
         "code": "P",
         "shares": 400,
         "price": 3.12,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002087126-26-000022:wk-form4_1796939094.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "ten Bosch John Roderick  (CIK 0002087126)",
+        "BillionToOne, Inc.  (BLLN)  (CIK 0002070849)"
+      ],
+      "trade": {
+        "owner": "ten Bosch John Roderick",
+        "ticker": "BLLN",
+        "code": "M",
+        "shares": 18000,
+        "price": 0.56,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +213,23 @@
       }
     },
     {
+      "id": "0002066890-26-000014:wk-form4_1796938200.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Moroz Mark Michael  (CIK 0002066890)",
+        "Live Oak Bancshares, Inc.  (LOB, LOB-PA, LOB-PB)  (CIK 0001462120)"
+      ],
+      "trade": {
+        "owner": "Moroz Mark Michael",
+        "ticker": "LOB",
+        "code": "M",
+        "shares": 2829,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002066326-26-000017:wk-form4_1796936651.xml",
       "filed": "2026-12-08",
       "names": [
@@ -162,6 +247,57 @@
       }
     },
     {
+      "id": "0002060294-26-000004:wk-form4_1796937612.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Wauson Christopher J.  (CIK 0002060294)",
+        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
+      ],
+      "trade": {
+        "owner": "Wauson Christopher J.",
+        "ticker": "USAC",
+        "code": "A",
+        "shares": 33000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002059351-26-000004:wk-form4_1796937652.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "McEwen Julie A.  (CIK 0002059351)",
+        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
+      ],
+      "trade": {
+        "owner": "McEwen Julie A.",
+        "ticker": "USAC",
+        "code": "A",
+        "shares": 7350,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002040724-26-000004:wk-form4_1796937572.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Green Micah Clint  (CIK 0002040724)",
+        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
+      ],
+      "trade": {
+        "owner": "Green Micah Clint",
+        "ticker": "USAC",
+        "code": "A",
+        "shares": 102750,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002037890-26-000002:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -174,6 +310,23 @@
         "code": "A",
         "shares": 3.7703,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002030240-26-000009:wk-form4_1796938181.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Cairns Michael  (CIK 0002030240)",
+        "Live Oak Bancshares, Inc.  (LOB, LOB-PA, LOB-PB)  (CIK 0001462120)"
+      ],
+      "trade": {
+        "owner": "Cairns Michael",
+        "ticker": "LOB",
+        "code": "M",
+        "shares": 946,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -247,6 +400,23 @@
       }
     },
     {
+      "id": "0002009236-26-000007:edgardoc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Pitofsky Jason  (CIK 0002009236)",
+        "REGENERON PHARMACEUTICALS, INC.  (REGN)  (CIK 0000872589)"
+      ],
+      "trade": {
+        "owner": "Pitofsky Jason",
+        "ticker": "REGN",
+        "code": "A",
+        "shares": 1137,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002007349-26-000002:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -259,176 +429,6 @@
         "code": "P",
         "shares": 6000,
         "price": 2.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002000023-26-000004:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "ALBUSCHUS PETRA  (CIK 0002000023)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "ALBUSCHUS PETRA",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 8.7902,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001044:primary_doc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Offer Or  (CIK 0001910424)",
-        "SIMILARWEB LTD.  (SMWB)  (CIK 0001842731)"
-      ],
-      "trade": {
-        "owner": "Offer Or",
-        "ticker": "SMWB",
-        "code": "M",
-        "shares": 187000,
-        "price": 2.71,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001964493-26-000014:wk-form4_1796930405.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "McLaughlin Shawn Patrick  (CIK 0001964493)",
-        "Burke & Herbert Financial Services Corp.  (BHRB)  (CIK 0001964333)"
-      ],
-      "trade": {
-        "owner": "McLaughlin Shawn Patrick",
-        "ticker": "BHRB",
-        "code": "P",
-        "shares": 1000,
-        "price": 67.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001962469-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "JADEMYR PER JONAS  (CIK 0001962469)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "JADEMYR PER JONAS",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 8.7902,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001944295-26-000007:wk-form4_1796937284.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Schaub Sydney  (CIK 0001944295)",
-        "Genpact LTD  (G)  (CIK 0001398659)"
-      ],
-      "trade": {
-        "owner": "Schaub Sydney",
-        "ticker": "G",
-        "code": "F",
-        "shares": 9093,
-        "price": 46.29,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001944234-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "LUNDGREN GUSTAV  (CIK 0001944234)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "LUNDGREN GUSTAV",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 11.742,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001907980-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Yih Sng  (CIK 0001907980)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Yih Sng",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 11.8827,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001869206-26-000026:wk-form4_1796936709.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Ellenbogen Michael  (CIK 0001869206)",
-        "Evolv Technologies Holdings, Inc.  (EVLV)  (CIK 0001805385)"
-      ],
-      "trade": {
-        "owner": "Ellenbogen Michael",
-        "ticker": "EVLV",
-        "code": "M",
-        "shares": 26122,
-        "price": 0.24,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001830300-26-000003:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Naughton Colin  (CIK 0001830300)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Naughton Colin",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 11.8827,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001826563-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Hagstrom Mikael  (CIK 0001826563)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Hagstrom Mikael",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 2.9539,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T21:20:17.151Z",
+    "asOf": "2026-12-10T21:49:47.827Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -18,8 +18,8 @@
     {
       "symbol": "NIO",
       "price": 2.48,
-      "change": 7.359311,
-      "volume": 100102310,
+      "change": 7.35931,
+      "volume": 101259993,
       "name": "NIO Inc."
     },
     {
@@ -107,13 +107,6 @@
       "name": "IREN LIMITED"
     },
     {
-      "symbol": "AVGO",
-      "price": 322.66,
-      "change": 1.9881811,
-      "volume": 52578836,
-      "name": "Broadcom Inc."
-    },
-    {
       "symbol": "BAC",
       "price": 45.32,
       "change": -2.41171,
@@ -126,20 +119,6 @@
       "change": -4.45345,
       "volume": 49385733,
       "name": "Banco Bradesco Sa"
-    },
-    {
-      "symbol": "T",
-      "price": 22.47,
-      "change": 0.6269565,
-      "volume": 46963206,
-      "name": "AT&T Inc."
-    },
-    {
-      "symbol": "MU",
-      "price": 709.77,
-      "change": -3.9657407,
-      "volume": 45766306,
-      "name": "Micron Technology, Inc."
     },
     {
       "symbol": "STLA",
@@ -179,9 +158,30 @@
     {
       "symbol": "F",
       "price": 11.41,
-      "change": -0.9548664,
-      "volume": 41973045,
+      "change": -0.954866,
+      "volume": 43416123,
       "name": "Ford Motor Company"
+    },
+    {
+      "symbol": "AGNC",
+      "price": 7.94,
+      "change": 2.0565531,
+      "volume": 42462769,
+      "name": "AGNC Investment Corp."
+    },
+    {
+      "symbol": "CRWV",
+      "price": 43.93,
+      "change": -6.4124384,
+      "volume": 42276608,
+      "name": "CoreWeave, Inc."
+    },
+    {
+      "symbol": "WULF",
+      "price": 10.2,
+      "change": -8.847183,
+      "volume": 42105206,
+      "name": "TeraWulf Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
