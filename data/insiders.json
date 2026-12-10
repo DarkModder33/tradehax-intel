@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T18:48:20.075Z",
+    "asOf": "2026-12-10T19:17:56.419Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -56,6 +56,23 @@
         "shares": 3.7703,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117905-26-000062:primary_doc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "S",
+        "shares": 60000,
+        "price": 71.914,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -413,23 +430,6 @@
         "shares": 500,
         "price": 42,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078321:wk-form4_1796920342.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Pustake Sumant S  (CIK 0002165351)",
-        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
-      ],
-      "trade": {
-        "owner": "Pustake Sumant S",
-        "ticker": "BBT",
-        "code": "A",
-        "shares": 17744,
-        "price": 28.18,
-        "acquired": true,
         "form": "4"
       }
     }
