@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T17:48:02.064Z",
+    "asOf": "2026-12-10T18:18:17.357Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -281,6 +281,23 @@
       }
     },
     {
+      "id": "0001780074-26-000002:form4-12102026_061253.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "KENT STEVEN P.  (CIK 0001780074)",
+        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
+      ],
+      "trade": {
+        "owner": "KENT STEVEN P.",
+        "ticker": "BY",
+        "code": "P",
+        "shares": 1000,
+        "price": 35,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001775877-26-000011:wk-form4_1796916548.xml",
       "filed": "2026-12-08",
       "names": [
@@ -412,23 +429,6 @@
         "code": "M",
         "shares": 17500,
         "price": 49.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078289:wk-form4_1796907459.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Comora Adam  (CIK 0001933088)",
-        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
-      ],
-      "trade": {
-        "owner": "Comora Adam",
-        "ticker": "OPAL",
-        "code": "P",
-        "shares": 4644,
-        "price": 0.9,
         "acquired": true,
         "form": "4"
       }
