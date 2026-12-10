@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T13:17:46.197Z",
+    "asOf": "2026-12-10T13:47:52.063Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,108 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001493152-26-056099:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Chan Chun Sing  (CIK 0002121160)",
+        "Click Holdings Ltd.  (CLIK)  (CIK 0002020027)"
+      ],
+      "trade": {
+        "owner": "Chan Chun Sing",
+        "ticker": "CLIK",
+        "code": "S",
+        "shares": 4000,
+        "price": 0.4794,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-039298:rdgdoc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "SMITH WILLIAM W JR  (CIK 0001251368)",
+        "SMITH MICRO SOFTWARE, INC.  (SMSI)  (CIK 0000948708)"
+      ],
+      "trade": {
+        "owner": "SMITH WILLIAM W JR",
+        "ticker": "SMSI",
+        "code": "S",
+        "shares": 600,
+        "price": 2.3,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-492627:ownership.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Zhao Bin  (CIK 0001843236)",
+        "Agora, Inc.  (API)  (CIK 0001802883)"
+      ],
+      "trade": {
+        "owner": "Zhao Bin",
+        "ticker": "API",
+        "code": "P",
+        "shares": 38721,
+        "price": 3.2647,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-492567:ownership.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
+        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
+      ],
+      "trade": {
+        "owner": "HO LAWRENCE YAU LUNG",
+        "ticker": "MSC",
+        "code": "P",
+        "shares": 3140,
+        "price": 0.2746,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-136076:tm2631654-1_4seq1.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Qiu Wenbin  (CIK 0001975717)",
+        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Qiu Wenbin",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 6300,
+        "price": 3.16,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-136068:tm2631655-1_4seq1.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Shen Ziyu  (CIK 0001965904)",
+        "ECARX Holdings Inc.  (ECX, ECXWW)  (CIK 0001861974)"
+      ],
+      "trade": {
+        "owner": "Shen Ziyu",
+        "ticker": "ECX",
+        "code": "P",
+        "shares": 455000,
+        "price": 0.9098,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002153313-26-000009:form4-12092026_091210.xml",
       "filed": "2026-12-07",
@@ -326,108 +428,6 @@
         "ticker": "OUT",
         "code": "M",
         "shares": 2148,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002093489-26-000007:form4-12102026_121231.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Patel Ketan M  (CIK 0002093489)",
-        "HP INC  (HPQ)  (CIK 0000047217)"
-      ],
-      "trade": {
-        "owner": "Patel Ketan M",
-        "ticker": "HPQ",
-        "code": "M",
-        "shares": 58534,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089246-26-000003:primary_doc.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Barton Scott Winter  (CIK 0002089246)",
-        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
-      ],
-      "trade": {
-        "owner": "Barton Scott Winter",
-        "ticker": "ELWT",
-        "code": "P",
-        "shares": 500,
-        "price": 3.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071271-26-000025:primary_doc.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Foster` John  (CIK 0001573078)",
-        "WILSON BANK HOLDING CO  (WBHC)  (CIK 0000885275)"
-      ],
-      "trade": {
-        "owner": "Foster` John",
-        "ticker": "NONE",
-        "code": "M",
-        "shares": 1500,
-        "price": 62.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002061858-26-000009:primary_doc.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Wang Anquan  (CIK 0002061858)",
-        "Webull Corp  (BULL, BULLW)  (CIK 0001866364)"
-      ],
-      "trade": {
-        "owner": "Wang Anquan",
-        "ticker": "BULL",
-        "code": "P",
-        "shares": 200000,
-        "price": 3.8875,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060058-26-000004:form4.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Culloty Maeve C  (CIK 0002060058)",
-        "Hewlett Packard Enterprise Co  (HPE, HPE-PC)  (CIK 0001645590)"
-      ],
-      "trade": {
-        "owner": "Culloty Maeve C",
-        "ticker": "HPE",
-        "code": "M",
-        "shares": 6093,
-        "price": 43.97,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002059189-26-000008:wk-form4_1796851049.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Mukkamala Himagiri K  (CIK 0002059189)",
-        "Q2 Holdings, Inc.  (QTWO)  (CIK 0001410384)"
-      ],
-      "trade": {
-        "owner": "Mukkamala Himagiri K",
-        "ticker": "QTWO",
-        "code": "A",
-        "shares": 11683,
         "price": 0,
         "acquired": true,
         "form": "4"

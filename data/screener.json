@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T13:19:08.021Z",
+    "asOf": "2026-12-10T13:49:45.052Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -44,13 +44,6 @@
       "name": "The AES Corporation"
     },
     {
-      "symbol": "ANT",
-      "price": 118.47,
-      "change": 1.42979,
-      "volume": 73879320,
-      "name": "Anthropic, PBC"
-    },
-    {
       "symbol": "AAL",
       "price": 12.1,
       "change": 4.85269,
@@ -63,6 +56,13 @@
       "change": 1.91131,
       "volume": 70550856,
       "name": "SoFi Technologies, Inc."
+    },
+    {
+      "symbol": "ANT",
+      "price": 118.47,
+      "change": 1.42979,
+      "volume": 73879320,
+      "name": "Anthropic, PBC"
     },
     {
       "symbol": "INTC",
@@ -93,18 +93,18 @@
       "name": "Bank of America Corporation"
     },
     {
-      "symbol": "IREN",
-      "price": 14.29,
-      "change": 7.04119,
-      "volume": 60855488,
-      "name": "IREN LIMITED"
-    },
-    {
       "symbol": "STLA",
       "price": 3.27,
       "change": 0.925925,
       "volume": 56107742,
       "name": "Stellantis N.V."
+    },
+    {
+      "symbol": "IREN",
+      "price": 14.29,
+      "change": 7.04119,
+      "volume": 60855488,
+      "name": "IREN LIMITED"
     },
     {
       "symbol": "RIVN",
@@ -119,13 +119,6 @@
       "change": 14.7416,
       "volume": 60435524,
       "name": "Cipher Digital Inc."
-    },
-    {
-      "symbol": "SMDS",
-      "price": 9.75,
-      "change": 5.40541,
-      "volume": 55062790,
-      "name": "SMDS"
     },
     {
       "symbol": "BMNR",
@@ -182,6 +175,13 @@
       "change": 2.07532,
       "volume": 46474689,
       "name": "Hecla Mining Company"
+    },
+    {
+      "symbol": "MU",
+      "price": 739.08,
+      "change": 11.1307,
+      "volume": 49170619,
+      "name": "Micron Technology, Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
