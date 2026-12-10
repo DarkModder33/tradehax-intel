@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T14:18:26.388Z",
+    "asOf": "2026-12-10T14:48:19.043Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -315,6 +315,74 @@
       }
     },
     {
+      "id": "0000080424-26-000290:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Portman Robert Jones  (CIK 0001973769)",
+        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
+      ],
+      "trade": {
+        "owner": "Portman Robert Jones",
+        "ticker": "PG",
+        "code": "A",
+        "shares": 43,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000080424-26-000289:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "McEvoy Ashley  (CIK 0001745936)",
+        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
+      ],
+      "trade": {
+        "owner": "McEvoy Ashley",
+        "ticker": "PG",
+        "code": "A",
+        "shares": 170,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000080424-26-000288:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "McCarthy Christine M  (CIK 0001332169)",
+        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
+      ],
+      "trade": {
+        "owner": "McCarthy Christine M",
+        "ticker": "PG",
+        "code": "A",
+        "shares": 212,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000080424-26-000287:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Kempczinski Christopher J  (CIK 0001598115)",
+        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
+      ],
+      "trade": {
+        "owner": "Kempczinski Christopher J",
+        "ticker": "PG",
+        "code": "A",
+        "shares": 205,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0000080424-26-000286:form4.xml",
       "filed": "2026-12-08",
       "names": [
@@ -361,74 +429,6 @@
         "code": "A",
         "shares": 85715,
         "price": 0.001,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150506-26-000009:wk-form4_1796817609.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Yetimoglu John  (CIK 0002150506)",
-        "Biohaven Ltd.  (BHVN)  (CIK 0001935979)"
-      ],
-      "trade": {
-        "owner": "Yetimoglu John",
-        "ticker": "BHVN",
-        "code": "P",
-        "shares": 750000,
-        "price": 14.6235,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002146790-26-000037:wk-form4_1796851308.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Narayanadas Vivek  (CIK 0002146790)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Narayanadas Vivek",
-        "ticker": "OKLO",
-        "code": "S",
-        "shares": 224,
-        "price": 19.26,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002145573-26-000002:form4-12092026_091233.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Olender James  (CIK 0002145573)",
-        "ADI GLOBAL DISTRIBUTION INC.  (ADIG)  (CIK 0002105139)"
-      ],
-      "trade": {
-        "owner": "Olender James",
-        "ticker": "ADIG",
-        "code": "P",
-        "shares": 5480,
-        "price": 9.12,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002139756-26-000007:wk-form4_1796851599.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Bhagwakar Ranjana N  (CIK 0002139756)",
-        "ESAB Corp  (ESAB)  (CIK 0001877322)"
-      ],
-      "trade": {
-        "owner": "Bhagwakar Ranjana N",
-        "ticker": "ESAB",
-        "code": "A",
-        "shares": 17000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
