@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T15:17:53.255Z",
+    "asOf": "2026-12-10T15:47:53.164Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,74 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002165369-26-000006:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Rosenberg Joachim  (CIK 0002165369)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Rosenberg Joachim",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 5.6357,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002125804-26-000003:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Grama Monika  (CIK 0002125804)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Grama Monika",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 3.7703,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002037890-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Dumont Fabien  (CIK 0002037890)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Dumont Fabien",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 3.7703,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002024395-26-000003:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Olsson Staffan  (CIK 0002024395)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Olsson Staffan",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 3.7703,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002012179-26-000006:wk-form4_1796915501.xml",
       "filed": "2026-12-09",
@@ -43,6 +111,23 @@
       }
     },
     {
+      "id": "0002000023-26-000004:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "ALBUSCHUS PETRA  (CIK 0002000023)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "ALBUSCHUS PETRA",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 8.7902,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001044:primary_doc.xml",
       "filed": "2026-12-08",
       "names": [
@@ -55,6 +140,125 @@
         "code": "M",
         "shares": 187000,
         "price": 2.71,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001962469-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "JADEMYR PER JONAS  (CIK 0001962469)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "JADEMYR PER JONAS",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 8.7902,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001907980-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Yih Sng  (CIK 0001907980)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Yih Sng",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 11.8827,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001830300-26-000003:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Naughton Colin  (CIK 0001830300)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Naughton Colin",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 11.8827,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001826563-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Hagstrom Mikael  (CIK 0001826563)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Hagstrom Mikael",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 2.9539,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001786895-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Swahn Christian  (CIK 0001786895)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Swahn Christian",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 8.7902,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001785851-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Jarlegren Magnus  (CIK 0001785851)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Jarlegren Magnus",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 11.8827,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001775877-26-000011:wk-form4_1796916548.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Goins Melanie F  (CIK 0001775877)",
+        "1stdibs.com, Inc.  (DIBS)  (CIK 0001600641)"
+      ],
+      "trade": {
+        "owner": "Goins Melanie F",
+        "ticker": "DIBS",
+        "code": "M",
+        "shares": 8990,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -94,6 +298,23 @@
       }
     },
     {
+      "id": "0001673834-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Bratt Mikael  (CIK 0001673834)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Bratt Mikael",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 59.1805,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-078298:wk-form4_1796910599.xml",
       "filed": "2026-12-08",
       "names": [
@@ -128,6 +349,23 @@
       }
     },
     {
+      "id": "0001596026-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Nellis Anthony J  (CIK 0001596026)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Nellis Anthony J",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 16.6273,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001540655-26-000043:wk-form4_1796906175.xml",
       "filed": "2026-12-09",
       "names": [
@@ -140,6 +378,23 @@
         "code": "P",
         "shares": 2000,
         "price": 47.74,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001533996-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Liu Xiaozhi  (CIK 0001533996)",
+        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
+      ],
+      "trade": {
+        "owner": "Liu Xiaozhi",
+        "ticker": "ALV",
+        "code": "A",
+        "shares": 11.742,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -175,261 +430,6 @@
         "shares": 4000,
         "price": 0.4794,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-039298:rdgdoc.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "SMITH WILLIAM W JR  (CIK 0001251368)",
-        "SMITH MICRO SOFTWARE, INC.  (SMSI)  (CIK 0000948708)"
-      ],
-      "trade": {
-        "owner": "SMITH WILLIAM W JR",
-        "ticker": "SMSI",
-        "code": "S",
-        "shares": 600,
-        "price": 2.3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-128153:ownership.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Knoll Scott W.  (CIK 0002129435)",
-        "Elmet Group Co.  (ELMT)  (CIK 0002101698)"
-      ],
-      "trade": {
-        "owner": "Knoll Scott W.",
-        "ticker": "ELMT",
-        "code": "S",
-        "shares": 42922,
-        "price": 17.49,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-128150:marketforms-74532.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Totah Sami  (CIK 0002046196)",
-        "RADCOM LTD  (RDCM)  (CIK 0001016838)"
-      ],
-      "trade": {
-        "owner": "Totah Sami",
-        "ticker": "RDCM",
-        "code": "S",
-        "shares": 62,
-        "price": 11.4252,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-492736:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Soder Douglas L  (CIK 0001380201)",
-        "TTM TECHNOLOGIES INC  (TTMI)  (CIK 0001116942)"
-      ],
-      "trade": {
-        "owner": "Soder Douglas L",
-        "ticker": "TTMI",
-        "code": "A",
-        "shares": 3779,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-492627:ownership.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Zhao Bin  (CIK 0001843236)",
-        "Agora, Inc.  (API)  (CIK 0001802883)"
-      ],
-      "trade": {
-        "owner": "Zhao Bin",
-        "ticker": "API",
-        "code": "P",
-        "shares": 38721,
-        "price": 3.2647,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-492567:ownership.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
-        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
-      ],
-      "trade": {
-        "owner": "HO LAWRENCE YAU LUNG",
-        "ticker": "MSC",
-        "code": "P",
-        "shares": 3140,
-        "price": 0.2746,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005638:ownership.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Eizenman Liron  (CIK 0002110971)",
-        "SILICOM LTD.  (SILC)  (CIK 0000916793)"
-      ],
-      "trade": {
-        "owner": "Eizenman Liron",
-        "ticker": "SILC",
-        "code": "M",
-        "shares": 5800,
-        "price": 16.42,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-136076:tm2631654-1_4seq1.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Qiu Wenbin  (CIK 0001975717)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Qiu Wenbin",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 6300,
-        "price": 3.16,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-136068:tm2631655-1_4seq1.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Shen Ziyu  (CIK 0001965904)",
-        "ECARX Holdings Inc.  (ECX, ECXWW)  (CIK 0001861974)"
-      ],
-      "trade": {
-        "owner": "Shen Ziyu",
-        "ticker": "ECX",
-        "code": "P",
-        "shares": 455000,
-        "price": 0.9098,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000080424-26-000290:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Portman Robert Jones  (CIK 0001973769)",
-        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
-      ],
-      "trade": {
-        "owner": "Portman Robert Jones",
-        "ticker": "PG",
-        "code": "A",
-        "shares": 43,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000080424-26-000289:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "McEvoy Ashley  (CIK 0001745936)",
-        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
-      ],
-      "trade": {
-        "owner": "McEvoy Ashley",
-        "ticker": "PG",
-        "code": "A",
-        "shares": 170,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000080424-26-000288:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "McCarthy Christine M  (CIK 0001332169)",
-        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
-      ],
-      "trade": {
-        "owner": "McCarthy Christine M",
-        "ticker": "PG",
-        "code": "A",
-        "shares": 212,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000080424-26-000287:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Kempczinski Christopher J  (CIK 0001598115)",
-        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
-      ],
-      "trade": {
-        "owner": "Kempczinski Christopher J",
-        "ticker": "PG",
-        "code": "A",
-        "shares": 205,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000080424-26-000286:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "JIMENEZ JOSEPH  (CIK 0001199095)",
-        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
-      ],
-      "trade": {
-        "owner": "JIMENEZ JOSEPH",
-        "ticker": "PG",
-        "code": "A",
-        "shares": 269,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000080424-26-000285:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "ARNOLD CRAIG  (CIK 0001188578)",
-        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
-      ],
-      "trade": {
-        "owner": "ARNOLD CRAIG",
-        "ticker": "PG",
-        "code": "A",
-        "shares": 170,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
