@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T20:18:01.740Z",
+    "asOf": "2026-12-10T20:47:54.032Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,23 @@
         "code": "P",
         "shares": 4769627.0152,
         "price": 2.0966,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002087255-26-000003:primary_doc.xml",
+      "filed": "2026-11-19",
+      "names": [
+        "McDonough Daniel JR  (CIK 0002087255)",
+        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
+      ],
+      "trade": {
+        "owner": "McDonough Daniel JR",
+        "ticker": "ELWT",
+        "code": "P",
+        "shares": 400,
+        "price": 3.12,
         "acquired": true,
         "form": "4"
       }
@@ -412,23 +429,6 @@
         "code": "P",
         "shares": 488284,
         "price": 1.45,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001745417-26-000004:primarydocument.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Gates Cathy R.  (CIK 0001745417)",
-        "OGE ENERGY CORP.  (OGE)  (CIK 0001021635)"
-      ],
-      "trade": {
-        "owner": "Gates Cathy R.",
-        "ticker": "OGE",
-        "code": "A",
-        "shares": 3248.012,
-        "price": 51.57,
         "acquired": true,
         "form": "4"
       }
