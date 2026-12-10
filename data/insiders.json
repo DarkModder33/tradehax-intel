@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T18:18:17.357Z",
+    "asOf": "2026-12-10T18:48:20.075Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 5.6357,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141901-26-000009:edgardoc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Scott Sarah A.  (CIK 0002141901)",
+        "CORVEL CORP  (CRVL)  (CIK 0000874866)"
+      ],
+      "trade": {
+        "owner": "Scott Sarah A.",
+        "ticker": "CRVL",
+        "code": "M",
+        "shares": 1800,
+        "price": 51.997,
         "acquired": true,
         "form": "4"
       }
@@ -383,6 +400,23 @@
       }
     },
     {
+      "id": "0001628280-26-078344:wk-form4_1796927614.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Brass Lorin L.  (CIK 0001792626)",
+        "Bristow Group Inc.  (VTOL)  (CIK 0001525221)"
+      ],
+      "trade": {
+        "owner": "Brass Lorin L.",
+        "ticker": "VTOL",
+        "code": "S",
+        "shares": 500,
+        "price": 42,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-078321:wk-form4_1796920342.xml",
       "filed": "2026-12-09",
       "names": [
@@ -395,40 +429,6 @@
         "code": "A",
         "shares": 17744,
         "price": 28.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078318:wk-form4_1796919987.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Belliveau James R  (CIK 0002164637)",
-        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
-      ],
-      "trade": {
-        "owner": "Belliveau James R",
-        "ticker": "BBT",
-        "code": "A",
-        "shares": 3549,
-        "price": 28.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078298:wk-form4_1796910599.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "WEST ALFRED P JR  (CIK 0001059374)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "WEST ALFRED P JR",
-        "ticker": "SEIC",
-        "code": "M",
-        "shares": 17500,
-        "price": 49.63,
         "acquired": true,
         "form": "4"
       }

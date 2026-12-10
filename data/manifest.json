@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T18:20:13.057Z",
+  "generatedAt": "2026-12-10T18:50:15.807Z",
   "datasets": {
     "insiders": {
-      "asOf": "2026-12-10T18:18:17.357Z",
+      "asOf": "2026-12-10T18:48:20.075Z",
       "source": "SEC EDGAR Form 4",
       "rows": 25,
       "delay": "hours",
@@ -10,7 +10,7 @@
       "unavailable": false
     },
     "congress": {
-      "asOf": "2026-12-10T18:18:17.786Z",
+      "asOf": "2026-12-10T18:48:20.685Z",
       "source": "House Clerk periodic transaction reports",
       "rows": 1064,
       "delay": "daily",
@@ -18,7 +18,7 @@
       "unavailable": false
     },
     "institutions": {
-      "asOf": "2026-12-10T18:18:18.754Z",
+      "asOf": "2026-12-10T18:48:21.804Z",
       "source": "SEC 13F-HR index",
       "rows": 20,
       "delay": "quarterly",
@@ -26,7 +26,7 @@
       "unavailable": false
     },
     "oi-change": {
-      "asOf": "2026-12-10T18:18:49.138Z",
+      "asOf": "2026-12-10T18:48:51.168Z",
       "source": "Cboe delayed, Alpaca indicative open interest",
       "rows": 0,
       "delay": "daily",
@@ -35,7 +35,7 @@
       "coverage": 1
     },
     "iv": {
-      "asOf": "2026-12-10T18:19:28.037Z",
+      "asOf": "2026-12-10T18:49:29.022Z",
       "source": "Cboe iv30",
       "rows": 49,
       "delay": "about 15 min",
@@ -44,7 +44,7 @@
       "coverage": 0.9607843137254902
     },
     "shorts": {
-      "asOf": "2026-12-10T18:19:44.616Z",
+      "asOf": "2026-12-10T18:49:45.523Z",
       "source": "FINRA consolidated short interest",
       "rows": 51,
       "delay": "twice monthly",
@@ -53,7 +53,7 @@
       "coverage": 1
     },
     "ftd": {
-      "asOf": "2026-12-10T18:19:45.430Z",
+      "asOf": "2026-12-10T18:49:46.389Z",
       "source": "SEC fails-to-deliver",
       "rows": 344,
       "delay": "about 3 weeks",
@@ -62,7 +62,7 @@
       "coverage": 1
     },
     "ats": {
-      "asOf": "2026-12-10T18:20:08.617Z",
+      "asOf": "2026-12-10T18:50:10.863Z",
       "source": "FINRA ATS weekly",
       "rows": 100,
       "delay": "2 to 4 weeks",
@@ -71,9 +71,9 @@
       "coverage": 0.9803921568627451
     },
     "calendar": {
-      "asOf": "2026-12-10T18:20:08.728Z",
+      "asOf": "2026-12-10T18:50:11.042Z",
       "source": "Nasdaq calendars",
-      "rows": 72,
+      "rows": 73,
       "delay": "daily",
       "unavailable": false
     },
@@ -86,7 +86,7 @@
       "unavailable": false
     },
     "macro": {
-      "asOf": "2026-12-10T18:20:10.999Z",
+      "asOf": "2026-12-10T18:50:13.287Z",
       "source": "FRED public CSV",
       "rows": 13,
       "delay": "daily",
@@ -95,7 +95,7 @@
       "coverage": 1
     },
     "etf-flows": {
-      "asOf": "2026-12-10T18:20:11.194Z",
+      "asOf": "2026-12-10T18:50:13.479Z",
       "source": "SPDR NAV history",
       "rows": 20,
       "delay": "daily",
@@ -104,7 +104,7 @@
       "coverage": 0.08333333333333333
     },
     "screener": {
-      "asOf": "2026-12-10T18:20:11.460Z",
+      "asOf": "2026-12-10T18:50:13.690Z",
       "source": "Yahoo most actives",
       "rows": 25,
       "delay": "delayed",
@@ -112,7 +112,7 @@
       "unavailable": false
     },
     "universe": {
-      "asOf": "2026-12-10T18:20:11.545Z",
+      "asOf": "2026-12-10T18:50:13.969Z",
       "source": "Nasdaq screener",
       "rows": 3557,
       "delay": "daily",
@@ -121,7 +121,7 @@
       "coverage": 1
     },
     "seasonality": {
-      "asOf": "2026-12-10T18:20:12.350Z",
+      "asOf": "2026-12-10T18:50:14.718Z",
       "source": "Yahoo monthly closes",
       "rows": 144,
       "delay": "daily",
@@ -130,7 +130,7 @@
       "coverage": 1
     },
     "flow-history": {
-      "asOf": "2026-12-10T18:20:12.985Z",
+      "asOf": "2026-12-10T18:50:15.469Z",
       "source": "worker /v1/history",
       "rows": 2000,
       "delay": "about 15 min",
@@ -138,7 +138,7 @@
       "unavailable": false
     },
     "technicals": {
-      "asOf": "2026-12-10T18:20:13.057Z",
+      "asOf": "2026-12-10T18:50:15.806Z",
       "source": "Alpaca SIP daily bars via worker",
       "rows": 51,
       "delay": "daily",
