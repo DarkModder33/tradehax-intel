@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-10T16:49:18.517Z",
+    "asOf": "2026-12-10T17:19:37.066Z",
     "source": "Nasdaq calendars",
-    "rows": 72,
+    "rows": 73,
     "delay": "daily",
     "unavailable": false
   },
@@ -279,6 +279,19 @@
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.09",
       "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-10",
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.17)",
+      "time": "time-not-supplied",
+      "symbol": "MAYS",
+      "name": "J. W. Mays, Inc.",
+      "marketCap": "$82,526,032",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "2"
     },
     {
       "kind": "earnings",
@@ -866,15 +879,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-10T16:49:18.517Z",
+      "asOf": "2026-12-10T17:19:37.066Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 32,
+      "rows": 33,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-10T16:49:18.574Z",
+      "asOf": "2026-12-10T17:19:37.119Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
