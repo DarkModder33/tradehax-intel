@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T19:17:56.419Z",
+    "asOf": "2026-12-10T19:47:50.919Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -196,6 +196,23 @@
       }
     },
     {
+      "id": "0001964493-26-000014:wk-form4_1796930405.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "McLaughlin Shawn Patrick  (CIK 0001964493)",
+        "Burke & Herbert Financial Services Corp.  (BHRB)  (CIK 0001964333)"
+      ],
+      "trade": {
+        "owner": "McLaughlin Shawn Patrick",
+        "ticker": "BHRB",
+        "code": "P",
+        "shares": 1000,
+        "price": 67.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001962469-26-000002:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -349,6 +366,23 @@
       }
     },
     {
+      "id": "0001767838-26-000003:wk-form4_1796930354.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Schweitzer Pascal  (CIK 0001767838)",
+        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (WAB)  (CIK 0000943452)"
+      ],
+      "trade": {
+        "owner": "Schweitzer Pascal",
+        "ticker": "WAB",
+        "code": "S",
+        "shares": 1333,
+        "price": 293.385,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001753926-26-002370:form4.xml",
       "filed": "2026-12-08",
       "names": [
@@ -361,6 +395,23 @@
         "code": "P",
         "shares": 488284,
         "price": 1.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001745417-26-000004:primarydocument.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Gates Cathy R.  (CIK 0001745417)",
+        "OGE ENERGY CORP.  (OGE)  (CIK 0001021635)"
+      ],
+      "trade": {
+        "owner": "Gates Cathy R.",
+        "ticker": "OGE",
+        "code": "A",
+        "shares": 3248.012,
+        "price": 51.57,
         "acquired": true,
         "form": "4"
       }
@@ -379,57 +430,6 @@
         "shares": 11.742,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001697904-26-000009:wk-form4_1796910351.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Franklin Michael Andrew  (CIK 0001697904)",
-        "CEDAR REALTY TRUST, INC.  (CDR-PB, CDR-PC)  (CIK 0000761648)"
-      ],
-      "trade": {
-        "owner": "Franklin Michael Andrew",
-        "ticker": "CDR",
-        "code": "P",
-        "shares": 87,
-        "price": 17.06,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001673834-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Bratt Mikael  (CIK 0001673834)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Bratt Mikael",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 59.1805,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078344:wk-form4_1796927614.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Brass Lorin L.  (CIK 0001792626)",
-        "Bristow Group Inc.  (VTOL)  (CIK 0001525221)"
-      ],
-      "trade": {
-        "owner": "Brass Lorin L.",
-        "ticker": "VTOL",
-        "code": "S",
-        "shares": 500,
-        "price": 42,
-        "acquired": false,
         "form": "4"
       }
     }

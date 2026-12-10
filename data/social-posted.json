@@ -1636,9 +1636,17 @@
     "alert:sweep|IWM261218P00258000|2026-12-10T18:25:49.232418194Z": [
       "telegram",
       "discord"
+    ],
+    "COIN|mover|2026-12-10": [
+      "telegram",
+      "discord"
+    ],
+    "MSTR|mover|2026-12-10": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-10T19:19:27.223Z",
+  "updatedAt": "2026-12-10T19:49:41.493Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -3196,6 +3204,14 @@
     "alert:sweep|IWM261218P00258000|2026-12-10T18:25:49.232418194Z": {
       "telegram": "410",
       "discord": "1580665277970915339"
+    },
+    "COIN|mover|2026-12-10": {
+      "telegram": "411",
+      "discord": "1580672872597159997"
+    },
+    "MSTR|mover|2026-12-10": {
+      "telegram": "412",
+      "discord": "1580672876544135299"
     }
   },
   "alertDays": {
