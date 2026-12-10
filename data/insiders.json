@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T16:17:54.004Z",
+    "asOf": "2026-12-10T16:47:49.486Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "A",
         "shares": 3.7703,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002089261-26-000009:primary_doc.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Partners Group Finance (USD) AG  (CIK 0002089261)",
+        "Partners Group Growth, LLC  (CIK 0001991706)"
+      ],
+      "trade": {
+        "owner": "Partners Group Finance (USD) AG",
+        "ticker": "N/A",
+        "code": "P",
+        "shares": 4769627.0152,
+        "price": 2.0966,
         "acquired": true,
         "form": "4"
       }
@@ -349,6 +366,40 @@
       }
     },
     {
+      "id": "0001628280-26-078321:wk-form4_1796920342.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Pustake Sumant S  (CIK 0002165351)",
+        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
+      ],
+      "trade": {
+        "owner": "Pustake Sumant S",
+        "ticker": "BBT",
+        "code": "A",
+        "shares": 17744,
+        "price": 28.18,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078318:wk-form4_1796919987.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Belliveau James R  (CIK 0002164637)",
+        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
+      ],
+      "trade": {
+        "owner": "Belliveau James R",
+        "ticker": "BBT",
+        "code": "A",
+        "shares": 3549,
+        "price": 28.18,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-078298:wk-form4_1796910599.xml",
       "filed": "2026-12-08",
       "names": [
@@ -378,57 +429,6 @@
         "code": "P",
         "shares": 4644,
         "price": 0.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001619963-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Karaboutis Adriana  (CIK 0001619963)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Karaboutis Adriana",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 11.742,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001596026-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Nellis Anthony J  (CIK 0001596026)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Nellis Anthony J",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 16.6273,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001540655-26-000043:wk-form4_1796906175.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Foran Joseph Wm  (CIK 0001540655)",
-        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
-      ],
-      "trade": {
-        "owner": "Foran Joseph Wm",
-        "ticker": "MTDR",
-        "code": "P",
-        "shares": 2000,
-        "price": 47.74,
         "acquired": true,
         "form": "4"
       }
