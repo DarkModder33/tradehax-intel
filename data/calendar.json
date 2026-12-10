@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-10T13:49:43.280Z",
+    "asOf": "2026-12-10T14:20:17.257Z",
     "source": "Nasdaq calendars",
-    "rows": 74,
+    "rows": 73,
     "delay": "daily",
     "unavailable": false
   },
@@ -329,19 +329,6 @@
       "name": "BriaCell Therapeutics Corp.",
       "marketCap": "$25,025,548",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "",
-      "noOfEsts": "2"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-10",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.04)",
-      "time": "time-pre-market",
-      "symbol": "LIVE",
-      "name": "Live Ventures Incorporated",
-      "marketCap": "$19,965,764",
-      "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "2"
     },
@@ -892,15 +879,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-10T13:49:43.280Z",
+      "asOf": "2026-12-10T14:20:17.257Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 34,
+      "rows": 33,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-10T13:49:43.343Z",
+      "asOf": "2026-12-10T14:20:17.297Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",

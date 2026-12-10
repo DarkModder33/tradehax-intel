@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T13:47:52.063Z",
+    "asOf": "2026-12-10T14:18:26.388Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,142 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002007349-26-000002:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Schoch Charles  (CIK 0002007349)",
+        "Candel Therapeutics, Inc.  (CADL)  (CIK 0001841387)"
+      ],
+      "trade": {
+        "owner": "Schoch Charles",
+        "ticker": "CADL",
+        "code": "P",
+        "shares": 6000,
+        "price": 2.46,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001044:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (SMWB)  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 187000,
+        "price": 2.71,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001753926-26-002370:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Williams Gregg  (CIK 0001624919)",
+        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
+      ],
+      "trade": {
+        "owner": "Williams Gregg",
+        "ticker": "VANI",
+        "code": "P",
+        "shares": 488284,
+        "price": 1.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001697904-26-000009:wk-form4_1796910351.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Franklin Michael Andrew  (CIK 0001697904)",
+        "CEDAR REALTY TRUST, INC.  (CDR-PB, CDR-PC)  (CIK 0000761648)"
+      ],
+      "trade": {
+        "owner": "Franklin Michael Andrew",
+        "ticker": "CDR",
+        "code": "P",
+        "shares": 87,
+        "price": 17.06,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078298:wk-form4_1796910599.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "WEST ALFRED P JR  (CIK 0001059374)",
+        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
+      ],
+      "trade": {
+        "owner": "WEST ALFRED P JR",
+        "ticker": "SEIC",
+        "code": "M",
+        "shares": 17500,
+        "price": 49.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078289:wk-form4_1796907459.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Comora Adam  (CIK 0001933088)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Comora Adam",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 4644,
+        "price": 0.9,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001540655-26-000043:wk-form4_1796906175.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Foran Joseph Wm  (CIK 0001540655)",
+        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+      ],
+      "trade": {
+        "owner": "Foran Joseph Wm",
+        "ticker": "MTDR",
+        "code": "P",
+        "shares": 2000,
+        "price": 47.74,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056106:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 6798,
+        "price": 0.8013,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001493152-26-056099:ownership.xml",
       "filed": "2026-12-09",
@@ -39,6 +175,57 @@
         "shares": 600,
         "price": 2.3,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128153:ownership.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Knoll Scott W.  (CIK 0002129435)",
+        "Elmet Group Co.  (ELMT)  (CIK 0002101698)"
+      ],
+      "trade": {
+        "owner": "Knoll Scott W.",
+        "ticker": "ELMT",
+        "code": "S",
+        "shares": 42922,
+        "price": 17.49,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128150:marketforms-74532.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Totah Sami  (CIK 0002046196)",
+        "RADCOM LTD  (RDCM)  (CIK 0001016838)"
+      ],
+      "trade": {
+        "owner": "Totah Sami",
+        "ticker": "RDCM",
+        "code": "S",
+        "shares": 62,
+        "price": 11.4252,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-492736:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Soder Douglas L  (CIK 0001380201)",
+        "TTM TECHNOLOGIES INC  (TTMI)  (CIK 0001116942)"
+      ],
+      "trade": {
+        "owner": "Soder Douglas L",
+        "ticker": "TTMI",
+        "code": "A",
+        "shares": 3779,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -77,6 +264,23 @@
       }
     },
     {
+      "id": "0001178913-26-005638:ownership.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Eizenman Liron  (CIK 0002110971)",
+        "SILICOM LTD.  (SILC)  (CIK 0000916793)"
+      ],
+      "trade": {
+        "owner": "Eizenman Liron",
+        "ticker": "SILC",
+        "code": "M",
+        "shares": 5800,
+        "price": 16.42,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001104659-26-136076:tm2631654-1_4seq1.xml",
       "filed": "2026-12-08",
       "names": [
@@ -106,6 +310,40 @@
         "code": "P",
         "shares": 455000,
         "price": 0.9098,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000080424-26-000286:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "JIMENEZ JOSEPH  (CIK 0001199095)",
+        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
+      ],
+      "trade": {
+        "owner": "JIMENEZ JOSEPH",
+        "ticker": "PG",
+        "code": "A",
+        "shares": 269,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000080424-26-000285:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "ARNOLD CRAIG  (CIK 0001188578)",
+        "PROCTER & GAMBLE Co  (PG)  (CIK 0000080424)"
+      ],
+      "trade": {
+        "owner": "ARNOLD CRAIG",
+        "ticker": "PG",
+        "code": "A",
+        "shares": 170,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -190,244 +428,6 @@
         "ticker": "ESAB",
         "code": "A",
         "shares": 17000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002137182-26-000007:primary_doc.xml",
-      "filed": "2026-06-18",
-      "names": [
-        "Wright Michael G.  (CIK 0002137182)",
-        "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)"
-      ],
-      "trade": {
-        "owner": "Wright Michael G.",
-        "ticker": "CNXU",
-        "code": "I",
-        "shares": 250000,
-        "price": 0.001,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002137182-26-000006:primary_doc.xml",
-      "filed": "2026-05-26",
-      "names": [
-        "Wright Michael G.  (CIK 0002137182)",
-        "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)"
-      ],
-      "trade": {
-        "owner": "Wright Michael G.",
-        "ticker": "CNXU",
-        "code": "M",
-        "shares": 400000,
-        "price": 0.001,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002132891-26-000002:primarydocument.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Hollis Sally  (CIK 0002132891)",
-        "EQUITY BANCSHARES INC  (EQBK)  (CIK 0001227500)"
-      ],
-      "trade": {
-        "owner": "Hollis Sally",
-        "ticker": "EQBK",
-        "code": "A",
-        "shares": 443,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002129775-26-000009:wk-form4_1796850411.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Ferri Eric Anthony  (CIK 0002129775)",
-        "PATHWARD FINANCIAL, INC.  (CASH)  (CIK 0000907471)"
-      ],
-      "trade": {
-        "owner": "Ferri Eric Anthony",
-        "ticker": "CASH",
-        "code": "F",
-        "shares": 820,
-        "price": 69.65,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002122411-26-000004:primary_doc.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Sharma Mani  (CIK 0002122411)",
-        "ASTRAZENECA PLC  (AZN)  (CIK 0000901832)"
-      ],
-      "trade": {
-        "owner": "Sharma Mani",
-        "ticker": "AZN",
-        "code": "A",
-        "shares": 1,
-        "price": 185.39,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000049:section16.xml",
-      "filed": "2026-11-18",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "CRESUD INC  (CRESY)  (CIK 0001034957)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "CRESY",
-        "code": "P",
-        "shares": 5830,
-        "price": 8.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000047:section16.xml",
-      "filed": "2026-10-15",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "CRESUD INC  (CRESY)  (CIK 0001034957)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "CRESY",
-        "code": "P",
-        "shares": 8925,
-        "price": 11.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117905-26-000061:primary_doc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Sousa Mauad Bruno  (CIK 0002117905)",
-        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
-      ],
-      "trade": {
-        "owner": "Sousa Mauad Bruno",
-        "ticker": "AUGO",
-        "code": "S",
-        "shares": 438,
-        "price": 21.8844,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115263-26-000002:wk-form4_1796815710.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Zhang Kevin Xiaoqiang  (CIK 0002115263)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Zhang Kevin Xiaoqiang",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 64,
-        "price": 70.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114937-26-000009:form4-12092026_041228.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Fergusson David Alexander  (CIK 0002114937)",
-        "SEALSQ Corp  (LAES)  (CIK 0001951222)"
-      ],
-      "trade": {
-        "owner": "Fergusson David Alexander",
-        "ticker": "LAES",
-        "code": "A",
-        "shares": 69105,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114109-26-000007:form4-12092026_041223.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Pellaton Eric Adrien  (CIK 0002114109)",
-        "SEALSQ Corp  (LAES)  (CIK 0001951222)"
-      ],
-      "trade": {
-        "owner": "Pellaton Eric Adrien",
-        "ticker": "LAES",
-        "code": "A",
-        "shares": 11156,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109337-26-000025:primary_doc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "WANG CHUN KAI  (CIK 0002109337)",
-        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
-      ],
-      "trade": {
-        "owner": "WANG CHUN KAI",
-        "ticker": "OWLS",
-        "code": "P",
-        "shares": 2760,
-        "price": 1.4765,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002100449-26-000010:edgardoc.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Nichols Brian S.  (CIK 0002100449)",
-        "CORVEL CORP  (CRVL)  (CIK 0000874866)"
-      ],
-      "trade": {
-        "owner": "Nichols Brian S.",
-        "ticker": "CRVL",
-        "code": "M",
-        "shares": 357,
-        "price": 51.997,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002099742-26-000005:wk-form4_1796851809.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Minero Stacy L.  (CIK 0002099742)",
-        "OUTFRONT Media Inc.  (OUT)  (CIK 0001579877)"
-      ],
-      "trade": {
-        "owner": "Minero Stacy L.",
-        "ticker": "OUT",
-        "code": "M",
-        "shares": 2148,
         "price": 0,
         "acquired": true,
         "form": "4"
