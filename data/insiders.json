@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-10T22:47:54.516Z",
+    "asOf": "2026-12-11T05:48:29.827Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "A",
         "shares": 5.6357,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002153768-26-000005:form4-12102026_111207.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Clark Christopher William  (CIK 0002153768)",
+        "Electra Therapeutics, Inc.  (ETRA)  (CIK 0002088082)"
+      ],
+      "trade": {
+        "owner": "Clark Christopher William",
+        "ticker": "ETRA",
+        "code": "M",
+        "shares": 20199,
+        "price": 4.96,
         "acquired": true,
         "form": "4"
       }
@@ -140,6 +157,23 @@
         "code": "S",
         "shares": 60000,
         "price": 71.914,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002114343-26-000004:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Wang Yuhua  (CIK 0002114343)",
+        "Vipshop Holdings Ltd  (VIPS)  (CIK 0001529192)"
+      ],
+      "trade": {
+        "owner": "Wang Yuhua",
+        "ticker": "VIPS",
+        "code": "S",
+        "shares": 2586,
+        "price": 60.7725,
         "acquired": false,
         "form": "4"
       }
@@ -366,6 +400,23 @@
       }
     },
     {
+      "id": "0002060058-26-000006:form4.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Culloty Maeve C  (CIK 0002060058)",
+        "Hewlett Packard Enterprise Co  (HPE, HPE-PC)  (CIK 0001645590)"
+      ],
+      "trade": {
+        "owner": "Culloty Maeve C",
+        "ticker": "HPE",
+        "code": "M",
+        "shares": 19543,
+        "price": 47.18,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002059351-26-000004:wk-form4_1796937652.xml",
       "filed": "2026-12-08",
       "names": [
@@ -377,57 +428,6 @@
         "ticker": "USAC",
         "code": "A",
         "shares": 7350,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002040724-26-000004:wk-form4_1796937572.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Green Micah Clint  (CIK 0002040724)",
-        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
-      ],
-      "trade": {
-        "owner": "Green Micah Clint",
-        "ticker": "USAC",
-        "code": "A",
-        "shares": 102750,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002038740-26-000013:wk-form4_1796942046.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Raghunathan Vivek  (CIK 0002038740)",
-        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
-      ],
-      "trade": {
-        "owner": "Raghunathan Vivek",
-        "ticker": "SNOW",
-        "code": "F",
-        "shares": 1301,
-        "price": 282.53,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002037890-26-000002:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Dumont Fabien  (CIK 0002037890)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Dumont Fabien",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 3.7703,
         "price": 0,
         "acquired": true,
         "form": "4"
