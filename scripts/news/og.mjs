@@ -3,6 +3,7 @@
 // Also writes the site-wide default: src/app/opengraph-image.png (static export → /opengraph-image.png).
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import React from "react";
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
@@ -196,15 +197,8 @@ async function writeSiteOg(fonts, markUri) {
   console.log(`og: site default → ${appPath} + public/opengraph-image.png (${png.length} bytes)`);
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {
-  // fileURLToPath needs import — use simpler check for CLI entry
-}
-
-// CLI entry: run when executed directly (not imported).
 const isMain =
-  process.argv[1] &&
-  (import.meta.url.endsWith(process.argv[1].replace(/\\/g, "/")) ||
-    import.meta.url.includes("scripts/news/og.mjs"));
+  Boolean(process.argv[1]) && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
 
 if (isMain) {
   try {
