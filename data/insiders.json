@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-11T11:47:45.521Z",
+    "asOf": "2026-12-11T13:21:36.408Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,91 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001628280-26-078521:wk-form4_1796992589.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Comora Mark S  (CIK 0001827111)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Comora Mark S",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 14287,
+        "price": 0.97,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078518:wk-form4_1796992513.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Comora Adam  (CIK 0001933088)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Comora Adam",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 2700,
+        "price": 0.98,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078516:wk-form4_1796992438.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Nisar Nadeem  (CIK 0001827382)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Nisar Nadeem",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 25000,
+        "price": 1.07,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078511:wk-form4_1796991806.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Lada Ryan  (CIK 0002052605)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Lada Ryan",
+        "ticker": "JHX",
+        "code": "F",
+        "shares": 2763,
+        "price": 26.5,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078510:wk-form4_1796991780.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Hill David Lawrence  (CIK 0002127407)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Hill David Lawrence",
+        "ticker": "JHX",
+        "code": "F",
+        "shares": 730,
+        "price": 26.5,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0001628280-26-078506:wk-form4_1796988495.xml",
       "filed": "2026-12-08",
@@ -26,6 +111,23 @@
       }
     },
     {
+      "id": "0001493152-26-056295:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Shelton Larry  (CIK 0001370728)",
+        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
+      ],
+      "trade": {
+        "owner": "Shelton Larry",
+        "ticker": "PESI",
+        "code": "P",
+        "shares": 1000,
+        "price": 11.87,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-056286:ownership.xml",
       "filed": "2026-10-28",
       "names": [
@@ -38,6 +140,23 @@
         "code": "A",
         "shares": 78921,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001445826-26-000023:primary_doc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Epstein David R  (CIK 0001445826)",
+        "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)"
+      ],
+      "trade": {
+        "owner": "Epstein David R",
+        "ticker": "AGMB",
+        "code": "P",
+        "shares": 5000,
+        "price": 5.4,
         "acquired": true,
         "form": "4"
       }
@@ -128,6 +247,40 @@
       }
     },
     {
+      "id": "0001205247-26-000012:wk-form4_1796990665.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "CULP H LAWRENCE JR  (CIK 0001205247)",
+        "GENERAL ELECTRIC CO  (GE)  (CIK 0000040545)"
+      ],
+      "trade": {
+        "owner": "CULP H LAWRENCE JR",
+        "ticker": "GE",
+        "code": "S",
+        "shares": 10200,
+        "price": 345.03,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-493872:ownership.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "North David Chandler  (CIK 0002114889)",
+        "GBank Financial Holdings Inc.  (GBFH)  (CIK 0001791145)"
+      ],
+      "trade": {
+        "owner": "North David Chandler",
+        "ticker": "GBFH",
+        "code": "A",
+        "shares": 3662,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-493814:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -213,6 +366,23 @@
       }
     },
     {
+      "id": "0001133416-26-000067:form4.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "FREEMAN KEVIN D  (CIK 0001522478)",
+        "GALECTIN THERAPEUTICS INC  (GALT)  (CIK 0001133416)"
+      ],
+      "trade": {
+        "owner": "FREEMAN KEVIN D",
+        "ticker": "GALT",
+        "code": "M",
+        "shares": 22131,
+        "price": 0.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001104659-26-136384:tm2631746-1_4seq1.xml",
       "filed": "2026-12-10",
       "names": [
@@ -260,176 +430,6 @@
         "shares": 5.6357,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002153768-26-000005:form4-12102026_111207.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Clark Christopher William  (CIK 0002153768)",
-        "Electra Therapeutics, Inc.  (ETRA)  (CIK 0002088082)"
-      ],
-      "trade": {
-        "owner": "Clark Christopher William",
-        "ticker": "ETRA",
-        "code": "M",
-        "shares": 20199,
-        "price": 4.96,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002152188-26-000009:wk-form4_1796940574.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Parker Nicholas P.  (CIK 0002152188)",
-        "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
-      ],
-      "trade": {
-        "owner": "Parker Nicholas P.",
-        "ticker": "NVDA",
-        "code": "A",
-        "shares": 89977,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002142172-26-000005:form4-12102026_091205.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Engelman Jeffrey  (CIK 0002142172)",
-        "TREELINE BIOSCIENCES, INC.  (LAB)  (CIK 0001162194)"
-      ],
-      "trade": {
-        "owner": "Engelman Jeffrey",
-        "ticker": "TRLN",
-        "code": "A",
-        "shares": 731733,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141901-26-000009:edgardoc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Scott Sarah A.  (CIK 0002141901)",
-        "CORVEL CORP  (CRVL)  (CIK 0000874866)"
-      ],
-      "trade": {
-        "owner": "Scott Sarah A.",
-        "ticker": "CRVL",
-        "code": "M",
-        "shares": 1800,
-        "price": 51.997,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002127025-26-000009:wk-form4_1796942015.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Beaulier Jonathan Mead  (CIK 0002127025)",
-        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
-      ],
-      "trade": {
-        "owner": "Beaulier Jonathan Mead",
-        "ticker": "SNOW",
-        "code": "F",
-        "shares": 175,
-        "price": 282.53,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002125804-26-000003:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Grama Monika  (CIK 0002125804)",
-        "AUTOLIV INC  (ALV)  (CIK 0001034670)"
-      ],
-      "trade": {
-        "owner": "Grama Monika",
-        "ticker": "ALV",
-        "code": "A",
-        "shares": 3.7703,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117905-26-000062:primary_doc.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Sousa Mauad Bruno  (CIK 0002117905)",
-        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
-      ],
-      "trade": {
-        "owner": "Sousa Mauad Bruno",
-        "ticker": "AUGO",
-        "code": "S",
-        "shares": 60000,
-        "price": 71.914,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114343-26-000004:primary_doc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Wang Yuhua  (CIK 0002114343)",
-        "Vipshop Holdings Ltd  (VIPS)  (CIK 0001529192)"
-      ],
-      "trade": {
-        "owner": "Wang Yuhua",
-        "ticker": "VIPS",
-        "code": "S",
-        "shares": 2586,
-        "price": 60.7725,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111904-26-000004:wk-form4_1796942492.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Reed Timothy R.  (CIK 0002111904)",
-        "Callaway Golf Co  (CALY)  (CIK 0000837465)"
-      ],
-      "trade": {
-        "owner": "Reed Timothy R.",
-        "ticker": "CALY",
-        "code": "S",
-        "shares": 33850,
-        "price": 17.8187,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002110401-26-000019:wk-form4_1796937530.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "ROATH LISA R  (CIK 0002110401)",
-        "TARGET CORP  (TGT)  (CIK 0000027419)"
-      ],
-      "trade": {
-        "owner": "ROATH LISA R",
-        "ticker": "TGT",
-        "code": "S",
-        "shares": 2501,
-        "price": 176.9129,
-        "acquired": false,
         "form": "4"
       }
     }
