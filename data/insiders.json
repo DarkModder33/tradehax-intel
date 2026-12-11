@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-11T07:04:41.223Z",
+    "asOf": "2026-12-11T11:47:45.521Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,227 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001628280-26-078506:wk-form4_1796988495.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Norcross James F.  (CIK 0002154337)",
+        "CACI INTERNATIONAL INC /DE/  (CACI)  (CIK 0000016058)"
+      ],
+      "trade": {
+        "owner": "Norcross James F.",
+        "ticker": "CACI",
+        "code": "G",
+        "shares": 191,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056286:ownership.xml",
+      "filed": "2026-10-28",
+      "names": [
+        "Ogawa Richard  (CIK 0001568078)",
+        "Blue Laser Fusion, Inc.  (CIK 0001938570)"
+      ],
+      "trade": {
+        "owner": "Ogawa Richard",
+        "ticker": "NONE",
+        "code": "A",
+        "shares": 78921,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128640:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Romness Paul A.  (CIK 0001974517)",
+        "OS Therapies Inc  (OSTX)  (CIK 0001795091)"
+      ],
+      "trade": {
+        "owner": "Romness Paul A.",
+        "ticker": "OSTX",
+        "code": "P",
+        "shares": 50000,
+        "price": 0.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128639:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Clem Kerry M  (CIK 0001883938)",
+        "OS Therapies Inc  (OSTX)  (CIK 0001795091)"
+      ],
+      "trade": {
+        "owner": "Clem Kerry M",
+        "ticker": "OSTX",
+        "code": "P",
+        "shares": 30000,
+        "price": 0.88,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128638:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Francis Knuettel II  (CIK 0001433316)",
+        "OS Therapies Inc  (OSTX)  (CIK 0001795091)"
+      ],
+      "trade": {
+        "owner": "Francis Knuettel II",
+        "ticker": "OSTX",
+        "code": "P",
+        "shares": 20000,
+        "price": 0.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128627:ownership.xml",
+      "filed": "2026-11-02",
+      "names": [
+        "Tong Hairihan  (CIK 0002123774)",
+        "CTW  (CTW)  (CIK 0002047148)"
+      ],
+      "trade": {
+        "owner": "Tong Hairihan",
+        "ticker": "CTW",
+        "code": "A",
+        "shares": 100000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-128617:marketforms-74541.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Heshmatpour Amir F  (CIK 0001443035)",
+        "NEONC TECHNOLOGIES HOLDINGS, INC.  (NTHI)  (CIK 0001979414)"
+      ],
+      "trade": {
+        "owner": "Heshmatpour Amir F",
+        "ticker": "NTHI",
+        "code": "P",
+        "shares": 52000,
+        "price": 2.78,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-493814:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 615660,
+        "price": 0.1242,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-493804:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Shan Yigang  (CIK 0002113852)",
+        "KE Holdings Inc.  (BEKE)  (CIK 0001809587)"
+      ],
+      "trade": {
+        "owner": "Shan Yigang",
+        "ticker": "BEKE",
+        "code": "J",
+        "shares": 171944,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-493800:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Peng Yongdong  (CIK 0001890584)",
+        "KE Holdings Inc.  (BEKE)  (CIK 0001809587)"
+      ],
+      "trade": {
+        "owner": "Peng Yongdong",
+        "ticker": "BEKE",
+        "code": "J",
+        "shares": 396289,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-493731:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Wang Yanjun  (CIK 0002113214)",
+        "Sea Ltd  (SE)  (CIK 0001703399)"
+      ],
+      "trade": {
+        "owner": "Wang Yanjun",
+        "ticker": "SE",
+        "code": "S",
+        "shares": 356,
+        "price": 72.56,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005657:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Nissan Yitzhak  (CIK 0001970576)",
+        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
+      ],
+      "trade": {
+        "owner": "Nissan Yitzhak",
+        "ticker": "ELTK",
+        "code": "P",
+        "shares": 201,
+        "price": 5.555,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-136384:tm2631746-1_4seq1.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Shen Ziyu  (CIK 0001965904)",
+        "ECARX Holdings Inc.  (ECX, ECXWW)  (CIK 0001861974)"
+      ],
+      "trade": {
+        "owner": "Shen Ziyu",
+        "ticker": "ECX",
+        "code": "P",
+        "shares": 539900,
+        "price": 0.9592,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002166707-26-000001:wk-form4_1796942087.xml",
       "filed": "2026-12-08",
@@ -209,227 +430,6 @@
         "shares": 2501,
         "price": 176.9129,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002090789-26-000019:wk-form4_1796937862.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Marquez Elena  (CIK 0002090789)",
-        "Anterix Inc.  (ATEX)  (CIK 0001304492)"
-      ],
-      "trade": {
-        "owner": "Marquez Elena",
-        "ticker": "ATEX",
-        "code": "A",
-        "shares": 6500,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089261-26-000009:primary_doc.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Partners Group Finance (USD) AG  (CIK 0002089261)",
-        "Partners Group Growth, LLC  (CIK 0001991706)"
-      ],
-      "trade": {
-        "owner": "Partners Group Finance (USD) AG",
-        "ticker": "N/A",
-        "code": "P",
-        "shares": 4769627.0152,
-        "price": 2.0966,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002087255-26-000003:primary_doc.xml",
-      "filed": "2026-11-19",
-      "names": [
-        "McDonough Daniel JR  (CIK 0002087255)",
-        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
-      ],
-      "trade": {
-        "owner": "McDonough Daniel JR",
-        "ticker": "ELWT",
-        "code": "P",
-        "shares": 400,
-        "price": 3.12,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002087126-26-000022:wk-form4_1796939094.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "ten Bosch John Roderick  (CIK 0002087126)",
-        "BillionToOne, Inc.  (BLLN)  (CIK 0002070849)"
-      ],
-      "trade": {
-        "owner": "ten Bosch John Roderick",
-        "ticker": "BLLN",
-        "code": "M",
-        "shares": 18000,
-        "price": 0.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002086739-26-000003:primary_doc.xml",
-      "filed": "2026-11-20",
-      "names": [
-        "Josephs Glenn M.  (CIK 0002086739)",
-        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
-      ],
-      "trade": {
-        "owner": "Josephs Glenn M.",
-        "ticker": "ELWT",
-        "code": "P",
-        "shares": 3000,
-        "price": 3.04,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071844-26-002016:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "ITEM SECOND IRR. TRUST FBO ANNE MARIE WESTPHAL u/a of JEFFREY R. WESTPHAL dated October 5, 2001  (CIK 0001818852)",
-        "Vertex, Inc.  (VERX)  (CIK 0001806837)"
-      ],
-      "trade": {
-        "owner": "ITEM SECOND IRR. TRUST FBO ANNE MARIE WESTPHAL u/a of JEFFREY R. WESTPHAL dated October 5, 2001",
-        "ticker": "VERX",
-        "code": "S",
-        "shares": 173073,
-        "price": 18.5337,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002069613-26-000009:wk-form4_1796939582.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Ting Wayne Hsing-Yuan  (CIK 0002069613)",
-        "CIMPRESS plc  (CMPR)  (CIK 0001262976)"
-      ],
-      "trade": {
-        "owner": "Ting Wayne Hsing-Yuan",
-        "ticker": "CMPR",
-        "code": "A",
-        "shares": 3713,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002066890-26-000014:wk-form4_1796938200.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Moroz Mark Michael  (CIK 0002066890)",
-        "Live Oak Bancshares, Inc.  (LOB, LOB-PA, LOB-PB)  (CIK 0001462120)"
-      ],
-      "trade": {
-        "owner": "Moroz Mark Michael",
-        "ticker": "LOB",
-        "code": "M",
-        "shares": 2829,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002066326-26-000017:wk-form4_1796936651.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Mumenthaler Christian Stephane  (CIK 0002066326)",
-        "METLIFE INC  (MET, MET-PA, MET-PE, MET-PF)  (CIK 0001099219)"
-      ],
-      "trade": {
-        "owner": "Mumenthaler Christian Stephane",
-        "ticker": "MET",
-        "code": "A",
-        "shares": 24,
-        "price": 99.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060529-26-000002:wk-form4_1796940080.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Horowitz Bradley  (CIK 0002060529)",
-        "Circle Internet Group, Inc.  (CRCL)  (CIK 0001876042)"
-      ],
-      "trade": {
-        "owner": "Horowitz Bradley",
-        "ticker": "CRCL",
-        "code": "J",
-        "shares": 328,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060294-26-000004:wk-form4_1796937612.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Wauson Christopher J.  (CIK 0002060294)",
-        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
-      ],
-      "trade": {
-        "owner": "Wauson Christopher J.",
-        "ticker": "USAC",
-        "code": "A",
-        "shares": 33000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060058-26-000006:form4.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Culloty Maeve C  (CIK 0002060058)",
-        "Hewlett Packard Enterprise Co  (HPE, HPE-PC)  (CIK 0001645590)"
-      ],
-      "trade": {
-        "owner": "Culloty Maeve C",
-        "ticker": "HPE",
-        "code": "M",
-        "shares": 19543,
-        "price": 47.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002059351-26-000004:wk-form4_1796937652.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "McEwen Julie A.  (CIK 0002059351)",
-        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
-      ],
-      "trade": {
-        "owner": "McEwen Julie A.",
-        "ticker": "USAC",
-        "code": "A",
-        "shares": 7350,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
