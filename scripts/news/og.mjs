@@ -1,5 +1,6 @@
 // Per-article share cards (1200x630) with the TradeHax AI logo, headline, key numbers and a spark chart.
 // Discord embeds use these images, so the logo also rides along on every social post that links a story.
+// Also writes the site-wide default: src/app/opengraph-image.png (static export → /opengraph-image.png).
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import React from "react";
@@ -70,8 +71,104 @@ export function card(story, markUri) {
   );
 }
 
+/** Homepage / default share card — no ticker, stronger subcopy. */
+export function siteCard(markUri) {
+  return h(
+    "div",
+    {
+      style: {
+        width: "1200px",
+        height: "630px",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "space-between",
+        padding: "56px 64px",
+        fontFamily: "Liberation Sans",
+        color: "#F3F4F6",
+        background: "linear-gradient(135deg, #0B0D12 0%, #141824 55%, #1C1A12 100%)",
+      },
+    },
+    h(
+      "div",
+      { style: { display: "flex", alignItems: "center", gap: "16px" } },
+      h("img", { width: 56, height: 56, src: markUri }),
+      h(
+        "div",
+        { style: { display: "flex", fontSize: "34px", fontWeight: 700, letterSpacing: "-1px" } },
+        "TradeHax",
+        h("span", { style: { color: "#E6B84A", marginLeft: "10px" } }, "AI"),
+      ),
+    ),
+    h(
+      "div",
+      { style: { display: "flex", flexDirection: "column", gap: "20px", maxWidth: "980px" } },
+      h(
+        "div",
+        {
+          style: {
+            display: "flex",
+            fontSize: "52px",
+            fontWeight: 700,
+            lineHeight: 1.1,
+            letterSpacing: "-1.5px",
+          },
+        },
+        "Institutional market intelligence for retail traders",
+      ),
+      h(
+        "div",
+        { style: { display: "flex", fontSize: "26px", color: "#9CA3AF", lineHeight: 1.35 } },
+        "Free options flow · Dark pool · Gamma · Insiders · AI analysis",
+      ),
+      h(
+        "div",
+        { style: { display: "flex", gap: "12px", marginTop: "4px" } },
+        ...["Free to use", "Pro optional", "Delayed public data"].map((label) =>
+          h(
+            "div",
+            {
+              key: label,
+              style: {
+                display: "flex",
+                fontSize: "18px",
+                fontWeight: 600,
+                color: "#F5D27A",
+                background: "rgba(230,184,74,0.10)",
+                border: "1px solid rgba(230,184,74,0.35)",
+                borderRadius: "999px",
+                padding: "8px 16px",
+              },
+            },
+            label,
+          ),
+        ),
+      ),
+    ),
+    h(
+      "div",
+      {
+        style: {
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          borderTop: "1px solid rgba(255,255,255,0.10)",
+          paddingTop: "22px",
+          fontSize: "20px",
+        },
+      },
+      h("div", { style: { display: "flex", color: "#E6B84A", fontWeight: 650 } }, "tradehaxai.tech"),
+      h("div", { style: { display: "flex", color: "#6B7280" } }, "Not investment advice · Public data only"),
+    ),
+  );
+}
+
 export async function renderCard(story, fonts, markUri) {
   const svg = await satori(card(story, markUri), { width: 1200, height: 630, fonts });
+  return new Resvg(svg, { fitTo: { mode: "width", value: 1200 } }).render().asPng();
+}
+
+export async function renderSiteCard(fonts, markUri) {
+  const svg = await satori(siteCard(markUri), { width: 1200, height: 630, fonts });
   return new Resvg(svg, { fitTo: { mode: "width", value: 1200 } }).render().asPng();
 }
 
@@ -90,25 +187,50 @@ export async function loadAssets() {
   };
 }
 
-if (process.argv[1] && import.meta.url === `file://${path.resolve(process.argv[1])}`) {
+async function writeSiteOg(fonts, markUri) {
+  const png = await renderSiteCard(fonts, markUri);
+  const appPath = path.join(root, "src", "app", "opengraph-image.png");
+  const publicPath = path.join(root, "public", "opengraph-image.png");
+  await writeFile(appPath, png);
+  await writeFile(publicPath, png);
+  console.log(`og: site default → ${appPath} + public/opengraph-image.png (${png.length} bytes)`);
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {
+  // fileURLToPath needs import — use simpler check for CLI entry
+}
+
+// CLI entry: run when executed directly (not imported).
+const isMain =
+  process.argv[1] &&
+  (import.meta.url.endsWith(process.argv[1].replace(/\\/g, "/")) ||
+    import.meta.url.includes("scripts/news/og.mjs"));
+
+if (isMain) {
   try {
     const { fonts, markUri } = await loadAssets();
-    const payload = JSON.parse(await readFile(source, "utf8"));
-    await mkdir(outDir, { recursive: true });
+
+    // Always write the site-wide default first so homepage shares never 404.
+    await writeSiteOg(fonts, markUri);
+
     let written = 0;
-    for (const story of payload.stories ?? []) {
-      try {
-        await writeFile(path.join(outDir, `${story.slug}.png`), await renderCard(story, fonts, markUri));
-        written += 1;
-      } catch (error) {
-        console.error(`og: ${story.slug} skipped: ${error instanceof Error ? error.message : error}`);
+    try {
+      const payload = JSON.parse(await readFile(source, "utf8"));
+      await mkdir(outDir, { recursive: true });
+      for (const story of payload.stories ?? []) {
+        try {
+          await writeFile(path.join(outDir, `${story.slug}.png`), await renderCard(story, fonts, markUri));
+          written += 1;
+        } catch (error) {
+          console.error(`og: ${story.slug} skipped: ${error instanceof Error ? error.message : error}`);
+        }
       }
+    } catch (error) {
+      console.error(`og: stories skipped: ${error instanceof Error ? error.message : error}`);
     }
-    // Site-wide default share card.
-    const site = { type: "", publishedAt: new Date().toISOString(), headline: "Institutional market intelligence for retail traders", ticker: "", keyNumbers: [{ label: "Tickers tracked", value: "51" }, { label: "Data refresh", value: "~30 min" }, { label: "Price", value: "Free" }], spark: [] };
-    await writeFile(path.join(root, "src", "app", "opengraph-image.png"), await renderCard(site, fonts, markUri));
-    console.log(`og: ${written} images`);
+    console.log(`og: ${written} article images`);
   } catch (error) {
     console.error(`og: ${error instanceof Error ? error.message : error}`);
+    process.exitCode = 1;
   }
 }
