@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-11T13:24:03.258Z",
+    "asOf": "2026-12-12T05:50:38.355Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
@@ -11,7 +11,7 @@
   "rows": [
     {
       "id": "DGS3MO",
-      "value": 4.38
+      "value": 4.36
     },
     {
       "id": "DGS2",
@@ -23,27 +23,27 @@
     },
     {
       "id": "DGS10",
-      "value": 4.92
+      "value": 4.93
     },
     {
       "id": "DGS30",
-      "value": 5.31
+      "value": 5.3
     },
     {
       "id": "T10Y2Y",
-      "value": 0.15
+      "value": 0.14
     },
     {
       "id": "T10Y3M",
-      "value": 0.57
+      "value": 0.51
     },
     {
       "id": "BAMLH0A0HYM2",
-      "value": 3.65
+      "value": 3.76
     },
     {
       "id": "DFF",
-      "value": 3.89
+      "value": 4.14
     },
     {
       "id": "CPIAUCSL",
@@ -64,15 +64,15 @@
   ],
   "note": "VIX futures CSV is unverified and is left unavailable until a file answers.",
   "latest": {
-    "DGS3MO": 4.38,
+    "DGS3MO": 4.36,
     "DGS2": 4.78,
     "DGS5": 4.78,
-    "DGS10": 4.92,
-    "DGS30": 5.31,
-    "T10Y2Y": 0.15,
-    "T10Y3M": 0.57,
-    "BAMLH0A0HYM2": 3.65,
-    "DFF": 3.89,
+    "DGS10": 4.93,
+    "DGS30": 5.3,
+    "T10Y2Y": 0.14,
+    "T10Y3M": 0.51,
+    "BAMLH0A0HYM2": 3.76,
+    "DFF": 4.14,
     "CPIAUCSL": 337.196,
     "UNRATE": 4,
     "ICSA": 193000,
