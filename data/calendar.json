@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-12T07:03:30.606Z",
+    "asOf": "2026-12-12T12:01:26.962Z",
     "source": "Nasdaq calendars",
-    "rows": 53,
+    "rows": 55,
     "delay": "daily",
     "unavailable": false
   },
@@ -10,9 +10,9 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "eps": "($0.31)",
-      "surprise": "N/A",
-      "time": "time-pre-market",
+      "eps": "($1.24)",
+      "surprise": "-56.96",
+      "time": "time-not-supplied",
       "symbol": "JOUT",
       "name": "Johnson Outdoors Inc.",
       "marketCap": "$440,879,712",
@@ -31,7 +31,7 @@
       "marketCap": "$177,776,128",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -70,13 +70,13 @@
       "marketCap": "$92,307,376",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "eps": "$0.69",
-      "surprise": "N/A",
+      "eps": "$0.11",
+      "surprise": "-81.67",
       "time": "time-not-supplied",
       "symbol": "PFX",
       "name": "PhenixFIN Corporation ",
@@ -96,7 +96,7 @@
       "marketCap": "$62,700,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -148,7 +148,20 @@
       "marketCap": "$19,016,098",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-11",
+      "eps": "$0.23",
+      "surprise": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "OCCI",
+      "name": "OFS Credit Company, Inc.",
+      "marketCap": "$17,773,260",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -162,6 +175,19 @@
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-11",
+      "eps": "($0.47)",
+      "surprise": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "REBN",
+      "name": "Reborn Coffee, Inc.",
+      "marketCap": "$5,645,318",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -619,15 +645,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-12T07:03:30.606Z",
+      "asOf": "2026-12-12T12:01:26.962Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 13,
+      "rows": 15,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-12T07:03:38.666Z",
+      "asOf": "2026-12-12T12:01:36.055Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
