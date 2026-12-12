@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-12T05:50:11.344Z",
+    "asOf": "2026-12-12T06:44:31.719Z",
     "source": "Nasdaq calendars",
     "rows": 53,
     "delay": "daily",
@@ -10,8 +10,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "12/12/2025",
-      "lastYearEPS": "($0.31)",
+      "eps": "($0.31)",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "JOUT",
       "name": "Johnson Outdoors Inc.",
@@ -23,8 +23,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.21",
+      "eps": "$0.21",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "MSB",
       "name": "Mesabi Trust",
@@ -36,8 +36,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($0.07)",
+      "eps": "($0.07)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AREC",
       "name": "American Resources Corporation",
@@ -49,8 +49,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.22",
+      "eps": "$0.22",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AXR",
       "name": "AMREP Corporation",
@@ -62,8 +62,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.24)",
+      "eps": "($0.24)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SIDU",
       "name": "Sidus Space, Inc.",
@@ -75,8 +75,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "12/12/2025",
-      "lastYearEPS": "$0.69",
+      "eps": "$0.69",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "PFX",
       "name": "PhenixFIN Corporation ",
@@ -88,8 +88,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "PVL",
       "name": "Permianville Royalty Trust",
@@ -101,8 +101,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.30",
+      "eps": "$0.30",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "TOUR",
       "name": "Tuniu Corporation",
@@ -114,8 +114,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "12/12/2025",
-      "lastYearEPS": "($0.32)",
+      "eps": "($0.32)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "EDSA",
       "name": "Edesa Biotech, Inc.",
@@ -127,8 +127,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AAME",
       "name": "Atlantic American Corporation",
@@ -140,8 +140,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.88)",
+      "eps": "($0.88)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "CELU",
       "name": "Celularity Inc.",
@@ -153,8 +153,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($22.17)",
+      "eps": "($22.17)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SCLX",
       "name": "Scilex Holding Company",
@@ -166,8 +166,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-11",
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($21.59)",
+      "eps": "($21.59)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "ENLV",
       "name": "Enlivex Ltd.",
@@ -619,7 +619,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-12T05:50:11.344Z",
+      "asOf": "2026-12-12T06:44:31.719Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 13,
       "delay": "daily",
@@ -627,7 +627,7 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-12T05:50:19.370Z",
+      "asOf": "2026-12-12T06:44:41.760Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",

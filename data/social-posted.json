@@ -1684,9 +1684,17 @@
     "alert:mover|MSTR|2026-12-11": [
       "telegram",
       "discord"
+    ],
+    "alert:mover|META|2026-12-11": [
+      "telegram",
+      "discord"
+    ],
+    "alert:mover|CVX|2026-12-11": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-12T05:51:48.755Z",
+  "updatedAt": "2026-12-12T06:44:50.387Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -3292,6 +3300,14 @@
     "alert:mover|MSTR|2026-12-11": {
       "telegram": "422",
       "discord": "1581186817892417628"
+    },
+    "alert:mover|META|2026-12-11": {
+      "telegram": "423",
+      "discord": "1581200142445314122"
+    },
+    "alert:mover|CVX|2026-12-11": {
+      "telegram": "424",
+      "discord": "1581200145268084841"
     }
   },
   "alertDays": {
@@ -3300,7 +3316,7 @@
     "2026-12-09": 23,
     "2026-12-10": 30,
     "2026-12-11": 2,
-    "2026-12-12": 4
+    "2026-12-12": 6
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
