@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T15:17:55.689Z",
+    "asOf": "2026-12-14T15:48:03.988Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -247,6 +247,23 @@
       }
     },
     {
+      "id": "0001512301-26-000002:wk-form4_1797263242.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Drummond F Ford  (CIK 0001512301)",
+        "Virtus Convertible & Income Fund  (NCV, NCV-PA)  (CIK 0001214935)"
+      ],
+      "trade": {
+        "owner": "Drummond F Ford",
+        "ticker": "NCV",
+        "code": "P",
+        "shares": 366.499,
+        "price": 13.6426,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-056613:ownership.xml",
       "filed": "2026-12-10",
       "names": [
@@ -332,6 +349,74 @@
       }
     },
     {
+      "id": "0001437749-26-039588:rdgdoc.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Brown Celia  (CIK 0001540154)",
+        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
+      ],
+      "trade": {
+        "owner": "Brown Celia",
+        "ticker": "FLWS",
+        "code": "A",
+        "shares": 46093,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-039585:rdgdoc.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Hanft Adam  (CIK 0001481963)",
+        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
+      ],
+      "trade": {
+        "owner": "Hanft Adam",
+        "ticker": "FLWS",
+        "code": "A",
+        "shares": 46093,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-039583:rdgdoc.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Zarin Larry  (CIK 0001460292)",
+        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
+      ],
+      "trade": {
+        "owner": "Zarin Larry",
+        "ticker": "FLWS",
+        "code": "A",
+        "shares": 46093,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-039580:rdgdoc.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "MCCANN JAMES F  (CIK 0001205164)",
+        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
+      ],
+      "trade": {
+        "owner": "MCCANN JAMES F",
+        "ticker": "FLWS",
+        "code": "F",
+        "shares": 16057,
+        "price": 1.51,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001435109-26-000178:primary_doc.xml",
       "filed": "2026-12-11",
       "names": [
@@ -344,91 +429,6 @@
         "code": "P",
         "shares": 38.5913,
         "price": 10.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001435109-26-000177:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Starr Gayle P  (CIK 0001836839)",
-        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
-      ],
-      "trade": {
-        "owner": "Starr Gayle P",
-        "ticker": "NONE",
-        "code": "P",
-        "shares": 9.1579,
-        "price": 11.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001373604-26-000089:form4a.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Leonard Braden Michael  (CIK 0001373603)",
-        "LENZ Therapeutics, Inc.  (LENZ)  (CIK 0001815776)"
-      ],
-      "trade": {
-        "owner": "Leonard Braden Michael",
-        "ticker": "LENZ",
-        "code": "P",
-        "shares": 50000,
-        "price": 2.9038,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009652:doc4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Mulhern Mark F  (CIK 0001342425)",
-        "Barings BDC, Inc.  (BBDC)  (CIK 0001379785)"
-      ],
-      "trade": {
-        "owner": "Mulhern Mark F",
-        "ticker": "BBDC",
-        "code": "P",
-        "shares": 31606,
-        "price": 7.85,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009651:doc4.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Jordan Gregory B.  (CIK 0001589622)",
-        "MSA Safety Inc  (MSA, MNESP)  (CIK 0000066570)"
-      ],
-      "trade": {
-        "owner": "Jordan Gregory B.",
-        "ticker": "MSA",
-        "code": "A",
-        "shares": 19.805,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009649:doc4.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Savi Luca  (CIK 0001538081)",
-        "MSA Safety Inc  (MSA, MNESP)  (CIK 0000066570)"
-      ],
-      "trade": {
-        "owner": "Savi Luca",
-        "ticker": "MSA",
-        "code": "A",
-        "shares": 15.835,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
