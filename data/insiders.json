@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T20:47:49.918Z",
+    "asOf": "2026-12-14T21:17:54.993Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,23 @@
       }
     },
     {
+      "id": "0002114888-26-000023:form4-12142026_041207.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Enguent Jean-Pierre  (CIK 0002114888)",
+        "SEALSQ Corp  (LAES)  (CIK 0001951222)"
+      ],
+      "trade": {
+        "owner": "Enguent Jean-Pierre",
+        "ticker": "LAES",
+        "code": "S",
+        "shares": 30000,
+        "price": 3.3259,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002086855-26-000002:wk-form4_1797276267.xml",
       "filed": "2026-12-10",
       "names": [
@@ -60,6 +77,23 @@
       }
     },
     {
+      "id": "0002081802-26-000014:wk-form4_1797282498.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Sharp Richard Troy  (CIK 0002081802)",
+        "Dell Technologies Inc.  (DELL)  (CIK 0001571996)"
+      ],
+      "trade": {
+        "owner": "Sharp Richard Troy",
+        "ticker": "DELL",
+        "code": "S",
+        "shares": 1177,
+        "price": 301.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002069480-26-000016:wk-form4_1797252089.xml",
       "filed": "2026-12-10",
       "names": [
@@ -73,6 +107,91 @@
         "shares": 153,
         "price": 300.67,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002066930-26-000006:wk-form4_1797282273.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Kutsor George C  (CIK 0002066930)",
+        "Evolv Technologies Holdings, Inc.  (EVLV)  (CIK 0001805385)"
+      ],
+      "trade": {
+        "owner": "Kutsor George C",
+        "ticker": "EVLV",
+        "code": "P",
+        "shares": 4000,
+        "price": 5.12,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002060058-26-000010:form4.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Culloty Maeve C  (CIK 0002060058)",
+        "Hewlett Packard Enterprise Co  (HPE, HPE-PC)  (CIK 0001645590)"
+      ],
+      "trade": {
+        "owner": "Culloty Maeve C",
+        "ticker": "HPE",
+        "code": "S",
+        "shares": 11852,
+        "price": 46.61,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002052698-26-000010:form4-12142026_041220.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Lumpkin Alexandra  (CIK 0002052698)",
+        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
+      ],
+      "trade": {
+        "owner": "Lumpkin Alexandra",
+        "ticker": "REAX",
+        "code": "M",
+        "shares": 475,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002052363-26-000072:wk-form4_1797282337.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Truong Kristina  (CIK 0002052363)",
+        "Enovix Corp  (ENVX, ENVXW)  (CIK 0001828318)"
+      ],
+      "trade": {
+        "owner": "Truong Kristina",
+        "ticker": "ENVX",
+        "code": "F",
+        "shares": 253,
+        "price": 1.07,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002052142-26-000002:form4-12142026_041207.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Gohman Keri  (CIK 0002052142)",
+        "BILL Holdings, Inc.  (BILL)  (CIK 0001786352)"
+      ],
+      "trade": {
+        "owner": "Gohman Keri",
+        "ticker": "BILL",
+        "code": "M",
+        "shares": 3639,
+        "price": null,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -128,6 +247,142 @@
       }
     },
     {
+      "id": "0002033535-26-000006:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Eleftheriou Katerina  (CIK 0002116439)",
+        "Costamare Bulkers Holdings Ltd  (CMDB)  (CIK 0002033535)"
+      ],
+      "trade": {
+        "owner": "Eleftheriou Katerina",
+        "ticker": "CMDB",
+        "code": "P",
+        "shares": 85,
+        "price": 17.25,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002026961-26-000011:form4-12142026_041226.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Rozenblat Jenna  (CIK 0002026961)",
+        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
+      ],
+      "trade": {
+        "owner": "Rozenblat Jenna",
+        "ticker": "REAX",
+        "code": "M",
+        "shares": 810,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002021786-26-000027:wk-form4_1797282755.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Cochran Caroline  (CIK 0002021786)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Cochran Caroline",
+        "ticker": "OKLO",
+        "code": "J",
+        "shares": 316375,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002021433-26-000027:wk-form4_1797282874.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "DeWitte Jacob  (CIK 0002021433)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "DeWitte Jacob",
+        "ticker": "OKLO",
+        "code": "J",
+        "shares": 316375,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002018686-26-000016:form4-12142026_041228.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Raman Prakash  (CIK 0002018686)",
+        "Black Diamond Therapeutics, Inc.  (BDTX)  (CIK 0001701541)"
+      ],
+      "trade": {
+        "owner": "Raman Prakash",
+        "ticker": "BDTX",
+        "code": "A",
+        "shares": 9943,
+        "price": 1.32,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002014633-26-000026:wk-form4_1797282694.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Ganesan Satish  (CIK 0002014633)",
+        "SYNAPTICS Inc  (SYNA)  (CIK 0000817720)"
+      ],
+      "trade": {
+        "owner": "Ganesan Satish",
+        "ticker": "SYNA",
+        "code": "S",
+        "shares": 26009,
+        "price": 116.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002009371-26-000010:form4-12142026_041222.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Damani Pritesh  (CIK 0002009371)",
+        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
+      ],
+      "trade": {
+        "owner": "Damani Pritesh",
+        "ticker": "REAX",
+        "code": "M",
+        "shares": 884,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002005261-26-000025:wk-form4_1797282440.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Barbeau Michelle Marie  (CIK 0002005261)",
+        "eHealth, Inc.  (EHTH)  (CIK 0001333493)"
+      ],
+      "trade": {
+        "owner": "Barbeau Michelle Marie",
+        "ticker": "EHTH",
+        "code": "F",
+        "shares": 6224,
+        "price": 0.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001999703-26-000004:form4-12142026_081200.xml",
       "filed": "2026-12-10",
       "names": [
@@ -145,6 +400,23 @@
       }
     },
     {
+      "id": "0001994152-26-000022:wk-form4_1797282833.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Lin Mark  (CIK 0001994152)",
+        "SEMTECH CORP  (SMTC)  (CIK 0000088941)"
+      ],
+      "trade": {
+        "owner": "Lin Mark",
+        "ticker": "SMTC",
+        "code": "M",
+        "shares": 2348,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001987126-26-000012:wk-form4_1797252117.xml",
       "filed": "2026-12-10",
       "names": [
@@ -157,278 +429,6 @@
         "code": "F",
         "shares": 59,
         "price": 300.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001979674-26-000005:form4-12142026_081258.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Hindman Jahmy J  (CIK 0001979674)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Hindman Jahmy J",
-        "ticker": "DE",
-        "code": "F",
-        "shares": 237,
-        "price": 634.52,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001049:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Nahum Liat  (CIK 0002101666)",
-        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
-      ],
-      "trade": {
-        "owner": "Nahum Liat",
-        "ticker": "ALLT",
-        "code": "S",
-        "shares": 3000,
-        "price": 9.04,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001048:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Racanelli Marco  (CIK 0002127100)",
-        "TOWER SEMICONDUCTOR LTD  (TSEM)  (CIK 0000928876)"
-      ],
-      "trade": {
-        "owner": "Racanelli Marco",
-        "ticker": "TSEM",
-        "code": "S",
-        "shares": 1248,
-        "price": 119.04,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001975335-26-000002:wk-form4_1797278976.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Bexten Gregg A.  (CIK 0001975335)",
-        "HAWTHORN BANCSHARES, INC.  (HWBK)  (CIK 0000893847)"
-      ],
-      "trade": {
-        "owner": "Bexten Gregg A.",
-        "ticker": "HWBK",
-        "code": "I",
-        "shares": 9621.12,
-        "price": 39.87,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001962034-26-000006:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Snook Gregory I  (CIK 0001962034)",
-        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
-      ],
-      "trade": {
-        "owner": "Snook Gregory I",
-        "ticker": "FRAF",
-        "code": "A",
-        "shares": 100,
-        "price": 64.43,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001953147-26-000004:form4-12142026_081251.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Rose Justin Ryan  (CIK 0001953147)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Rose Justin Ryan",
-        "ticker": "DE",
-        "code": "F",
-        "shares": 296,
-        "price": 634.52,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001921253-26-000008:wk-form4_1797279235.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Stefanski Gavin B  (CIK 0001921253)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Stefanski Gavin B",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 15000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001921069-26-000007:wk-form4_1797275983.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Stefanski Bradley T  (CIK 0001921069)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Stefanski Bradley T",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 15000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001899371-26-000002:wk-form4_1797276344.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Mulhern Timothy W  (CIK 0001899371)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Mulhern Timothy W",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 2167,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001820740-26-000008:wk-form4_1797276143.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Rubino Andrew J  (CIK 0001820740)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Rubino Andrew J",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 9800,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001820738-26-000004:wk-form4_1797276111.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Miller Susanne N.  (CIK 0001820738)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Miller Susanne N.",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 6000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001805597-26-000005:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Craig Kevin W  (CIK 0001805597)",
-        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
-      ],
-      "trade": {
-        "owner": "Craig Kevin W",
-        "ticker": "FRAF",
-        "code": "A",
-        "shares": 168,
-        "price": 64.43,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001785665-26-000010:wk-form4_1797275504.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Kranich Charles E.  (CIK 0001785665)",
-        "Northwest Bancshares, Inc.  (NWBI)  (CIK 0001471265)"
-      ],
-      "trade": {
-        "owner": "Kranich Charles E.",
-        "ticker": "NWBI",
-        "code": "P",
-        "shares": 1500,
-        "price": 13.265,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001781319-26-000014:wk-form4_1797252094.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Li Jeffrey K  (CIK 0001781319)",
-        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "Li Jeffrey K",
-        "ticker": "KEYS",
-        "code": "F",
-        "shares": 743,
-        "price": 300.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001772874-26-000004:form4-12142026_081212.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Pryor Felecia J.  (CIK 0001772874)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Pryor Felecia J.",
-        "ticker": "DE",
-        "code": "F",
-        "shares": 231,
-        "price": 634.52,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001772144-26-000010:form4-12142026_081216.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "CAMPBELL RYAN D  (CIK 0001772144)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "CAMPBELL RYAN D",
-        "ticker": "DE",
-        "code": "F",
-        "shares": 310,
-        "price": 634.52,
         "acquired": false,
         "form": "4"
       }
