@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T22:17:58.983Z",
+    "asOf": "2026-12-14T22:47:56.881Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -247,6 +247,40 @@
       }
     },
     {
+      "id": "0002074298-26-000023:form4-12142026_101253.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Kirchhoff Benjamin Louis  (CIK 0002074298)",
+        "Samsara Inc.  (IOT)  (CIK 0001642896)"
+      ],
+      "trade": {
+        "owner": "Kirchhoff Benjamin Louis",
+        "ticker": "IOT",
+        "code": "F",
+        "shares": 4019,
+        "price": 41.72,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002070664-26-000008:wk-form4_1797287544.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Ball Robert Joseph  (CIK 0002070664)",
+        "SHOULDER INNOVATIONS, INC.  (SI)  (CIK 0001699350)"
+      ],
+      "trade": {
+        "owner": "Ball Robert Joseph",
+        "ticker": "SI",
+        "code": "S",
+        "shares": 5000,
+        "price": 23.9801,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002069480-26-000016:wk-form4_1797252089.xml",
       "filed": "2026-12-10",
       "names": [
@@ -391,40 +425,6 @@
       ],
       "trade": {
         "owner": "Laird Fiona",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000111:wk-form4_1797283741.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Gibbons Peter D  (CIK 0001441386)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Gibbons Peter D",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000110:wk-form4_1797283711.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Gautam Rajeev  (CIK 0001671688)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Gautam Rajeev",
         "ticker": "SOLS",
         "code": "A",
         "shares": 2,
