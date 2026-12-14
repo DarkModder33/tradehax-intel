@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T19:47:53.675Z",
+    "asOf": "2026-12-14T20:17:50.315Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002133005-26-000008:form4-12142026_081213.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Norwood Terry Brent  (CIK 0002133005)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Norwood Terry Brent",
+        "ticker": "DE",
+        "code": "F",
+        "shares": 59,
+        "price": 634.552,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002117905-26-000064:primary_doc.xml",
       "filed": "2026-12-11",
@@ -128,6 +145,23 @@
       }
     },
     {
+      "id": "0001979674-26-000005:form4-12142026_081258.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Hindman Jahmy J  (CIK 0001979674)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Hindman Jahmy J",
+        "ticker": "DE",
+        "code": "F",
+        "shares": 237,
+        "price": 634.52,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001049:primary_doc.xml",
       "filed": "2026-12-11",
       "names": [
@@ -162,6 +196,23 @@
       }
     },
     {
+      "id": "0001975335-26-000002:wk-form4_1797278976.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Bexten Gregg A.  (CIK 0001975335)",
+        "HAWTHORN BANCSHARES, INC.  (HWBK)  (CIK 0000893847)"
+      ],
+      "trade": {
+        "owner": "Bexten Gregg A.",
+        "ticker": "HWBK",
+        "code": "I",
+        "shares": 9621.12,
+        "price": 39.87,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001962034-26-000006:primary_doc.xml",
       "filed": "2026-12-14",
       "names": [
@@ -174,6 +225,23 @@
         "code": "A",
         "shares": 100,
         "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001921253-26-000008:wk-form4_1797279235.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Stefanski Gavin B  (CIK 0001921253)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Stefanski Gavin B",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 15000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -298,6 +366,40 @@
       }
     },
     {
+      "id": "0001772874-26-000004:form4-12142026_081212.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Pryor Felecia J.  (CIK 0001772874)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Pryor Felecia J.",
+        "ticker": "DE",
+        "code": "F",
+        "shares": 231,
+        "price": 634.52,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001772144-26-000010:form4-12142026_081216.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "CAMPBELL RYAN D  (CIK 0001772144)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "CAMPBELL RYAN D",
+        "ticker": "DE",
+        "code": "F",
+        "shares": 310,
+        "price": 634.52,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001753926-26-002406:form4.xml",
       "filed": "2026-12-10",
       "names": [
@@ -328,108 +430,6 @@
         "shares": 1845,
         "price": 24.455,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001638509-26-000011:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Duffey Gregory A  (CIK 0001638509)",
-        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
-      ],
-      "trade": {
-        "owner": "Duffey Gregory A",
-        "ticker": "FRAF",
-        "code": "A",
-        "shares": 49,
-        "price": 64.43,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078850:wk-form4_1797274520.xml",
-      "filed": "2025-05-09",
-      "names": [
-        "Lin Lawrence Y.  (CIK 0002045844)",
-        "Azenta, Inc.  (AZTA)  (CIK 0000933974)"
-      ],
-      "trade": {
-        "owner": "Lin Lawrence Y.",
-        "ticker": "AZTA",
-        "code": "P",
-        "shares": 1000,
-        "price": 27,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078846:wk-form4_1797274139.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "BARTLEIN ROBERT  (CIK 0001063730)",
-        "Community West Bancshares  (CWBC)  (CIK 0001127371)"
-      ],
-      "trade": {
-        "owner": "BARTLEIN ROBERT",
-        "ticker": "CWBC",
-        "code": "P",
-        "shares": 2000,
-        "price": 21.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078839:wk-form4_1797273055.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Hietala Kaisa  (CIK 0001868531)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Hietala Kaisa",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 53,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078837:wk-form4_1797273036.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Fairweather Carol  (CIK 0002029261)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Fairweather Carol",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 53,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078836:wk-form4_1797273018.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Brown Carole Lynnette  (CIK 0001820224)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Brown Carole Lynnette",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 53,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
