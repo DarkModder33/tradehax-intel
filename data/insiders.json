@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T20:17:50.315Z",
+    "asOf": "2026-12-14T20:47:49.918Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -128,6 +128,23 @@
       }
     },
     {
+      "id": "0001999703-26-000004:form4-12142026_081200.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "KOVAR DEANNA M  (CIK 0001999703)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "KOVAR DEANNA M",
+        "ticker": "DE",
+        "code": "F",
+        "shares": 287,
+        "price": 634.52,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001987126-26-000012:wk-form4_1797252117.xml",
       "filed": "2026-12-10",
       "names": [
@@ -226,6 +243,23 @@
         "shares": 100,
         "price": 64.43,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001953147-26-000004:form4-12142026_081251.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Rose Justin Ryan  (CIK 0001953147)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Rose Justin Ryan",
+        "ticker": "DE",
+        "code": "F",
+        "shares": 296,
+        "price": 634.52,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -395,40 +429,6 @@
         "code": "F",
         "shares": 310,
         "price": 634.52,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753926-26-002406:form4.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Williams Gregg  (CIK 0001624919)",
-        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
-      ],
-      "trade": {
-        "owner": "Williams Gregg",
-        "ticker": "VANI",
-        "code": "P",
-        "shares": 38893,
-        "price": 1.45,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753234-26-000009:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Reilly Carlonda R.  (CIK 0001753234)",
-        "KENNAMETAL INC  (KMT)  (CIK 0000055242)"
-      ],
-      "trade": {
-        "owner": "Reilly Carlonda R.",
-        "ticker": "KMT",
-        "code": "S",
-        "shares": 1845,
-        "price": 24.455,
         "acquired": false,
         "form": "4"
       }
