@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T21:17:54.993Z",
+    "asOf": "2026-12-14T21:47:48.487Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002141620-26-000012:form4-12142026_091224.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Scruggs Todd N.  (CIK 0002141620)",
+        "Helmerich & Payne, Inc.  (HP)  (CIK 0000046765)"
+      ],
+      "trade": {
+        "owner": "Scruggs Todd N.",
+        "ticker": "HP",
+        "code": "F",
+        "shares": 314,
+        "price": 31.61,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002133326-26-000009:form4-12142026_091235.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Hoppe Stephanie S.  (CIK 0002133326)",
+        "WINMARK CORP  (WINA)  (CIK 0000908315)"
+      ],
+      "trade": {
+        "owner": "Hoppe Stephanie S.",
+        "ticker": "WINA",
+        "code": "A",
+        "shares": 648,
+        "price": 241.01,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002133005-26-000008:form4-12142026_081213.xml",
       "filed": "2026-12-10",
@@ -22,6 +56,40 @@
         "shares": 59,
         "price": 634.552,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002129822-26-000006:wk-form4_1797283300.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "TAN HANG  (CIK 0002129822)",
+        "CDW Corp  (CDW)  (CIK 0001402057)"
+      ],
+      "trade": {
+        "owner": "TAN HANG",
+        "ticker": "CDW",
+        "code": "A",
+        "shares": 191.71,
+        "price": 171.6,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000053:section16.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 13431,
+        "price": 2.6942,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -60,6 +128,40 @@
       }
     },
     {
+      "id": "0002102513-26-000003:wk-form4_1797283413.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Pullins Matthew M  (CIK 0002102513)",
+        "FEDERAL AGRICULTURAL MORTGAGE CORP  (AGM, AGM-A, AGM-PD, AGM-PE, AGM-PF, AGM-PG, AGM-PH, AGM-PI)  (CIK 0000845877)"
+      ],
+      "trade": {
+        "owner": "Pullins Matthew M",
+        "ticker": "AGM",
+        "code": "F",
+        "shares": 241,
+        "price": 162.36,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002090932-26-000004:form4-12142026_091216.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Hake Lisa Schurke  (CIK 0002090932)",
+        "WINMARK CORP  (WINA)  (CIK 0000908315)"
+      ],
+      "trade": {
+        "owner": "Hake Lisa Schurke",
+        "ticker": "WINA",
+        "code": "A",
+        "shares": 3072,
+        "price": 241.01,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002086855-26-000002:wk-form4_1797276267.xml",
       "filed": "2026-12-10",
       "names": [
@@ -72,6 +174,23 @@
         "code": "M",
         "shares": 4000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082684-26-000004:form4-12142026_091258.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Credendino Keith  (CIK 0002082684)",
+        "WINMARK CORP  (WINA)  (CIK 0000908315)"
+      ],
+      "trade": {
+        "owner": "Credendino Keith",
+        "ticker": "WINA",
+        "code": "A",
+        "shares": 648,
+        "price": 241.01,
         "acquired": true,
         "form": "4"
       }
@@ -128,308 +247,189 @@
       }
     },
     {
-      "id": "0002060058-26-000010:form4.xml",
+      "id": "0002064953-26-000118:wk-form4_1797283983.xml",
       "filed": "2026-12-10",
       "names": [
-        "Culloty Maeve C  (CIK 0002060058)",
-        "Hewlett Packard Enterprise Co  (HPE, HPE-PC)  (CIK 0001645590)"
+        "Worrell Brian  (CIK 0001709183)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
       ],
       "trade": {
-        "owner": "Culloty Maeve C",
-        "ticker": "HPE",
-        "code": "S",
-        "shares": 11852,
-        "price": 46.61,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002052698-26-000010:form4-12142026_041220.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Lumpkin Alexandra  (CIK 0002052698)",
-        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
-      ],
-      "trade": {
-        "owner": "Lumpkin Alexandra",
-        "ticker": "REAX",
-        "code": "M",
-        "shares": 475,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002052363-26-000072:wk-form4_1797282337.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Truong Kristina  (CIK 0002052363)",
-        "Enovix Corp  (ENVX, ENVXW)  (CIK 0001828318)"
-      ],
-      "trade": {
-        "owner": "Truong Kristina",
-        "ticker": "ENVX",
-        "code": "F",
-        "shares": 253,
-        "price": 1.07,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002052142-26-000002:form4-12142026_041207.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Gohman Keri  (CIK 0002052142)",
-        "BILL Holdings, Inc.  (BILL)  (CIK 0001786352)"
-      ],
-      "trade": {
-        "owner": "Gohman Keri",
-        "ticker": "BILL",
-        "code": "M",
-        "shares": 3639,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002046568-26-000004:wk-form4_1797275829.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Long Sandra M  (CIK 0002046568)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Long Sandra M",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 8000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002042355-26-000010:wk-form4_1797252100.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "YOON SUNG  (CIK 0002042355)",
-        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "YOON SUNG",
-        "ticker": "KEYS",
-        "code": "F",
-        "shares": 197,
-        "price": 300.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002041962-26-000008:wk-form4_1797252122.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "KARY JASON ANDREW  (CIK 0002041962)",
-        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "KARY JASON ANDREW",
-        "ticker": "KEYS",
-        "code": "F",
-        "shares": 283,
-        "price": 300.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002033535-26-000006:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Eleftheriou Katerina  (CIK 0002116439)",
-        "Costamare Bulkers Holdings Ltd  (CMDB)  (CIK 0002033535)"
-      ],
-      "trade": {
-        "owner": "Eleftheriou Katerina",
-        "ticker": "CMDB",
-        "code": "P",
-        "shares": 85,
-        "price": 17.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002026961-26-000011:form4-12142026_041226.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Rozenblat Jenna  (CIK 0002026961)",
-        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
-      ],
-      "trade": {
-        "owner": "Rozenblat Jenna",
-        "ticker": "REAX",
-        "code": "M",
-        "shares": 810,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002021786-26-000027:wk-form4_1797282755.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Cochran Caroline  (CIK 0002021786)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Cochran Caroline",
-        "ticker": "OKLO",
-        "code": "J",
-        "shares": 316375,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002021433-26-000027:wk-form4_1797282874.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "DeWitte Jacob  (CIK 0002021433)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "DeWitte Jacob",
-        "ticker": "OKLO",
-        "code": "J",
-        "shares": 316375,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002018686-26-000016:form4-12142026_041228.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Raman Prakash  (CIK 0002018686)",
-        "Black Diamond Therapeutics, Inc.  (BDTX)  (CIK 0001701541)"
-      ],
-      "trade": {
-        "owner": "Raman Prakash",
-        "ticker": "BDTX",
+        "owner": "Worrell Brian",
+        "ticker": "SOLS",
         "code": "A",
-        "shares": 9943,
-        "price": 1.32,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002014633-26-000026:wk-form4_1797282694.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Ganesan Satish  (CIK 0002014633)",
-        "SYNAPTICS Inc  (SYNA)  (CIK 0000817720)"
-      ],
-      "trade": {
-        "owner": "Ganesan Satish",
-        "ticker": "SYNA",
-        "code": "S",
-        "shares": 26009,
-        "price": 116.35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002009371-26-000010:form4-12142026_041222.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Damani Pritesh  (CIK 0002009371)",
-        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
-      ],
-      "trade": {
-        "owner": "Damani Pritesh",
-        "ticker": "REAX",
-        "code": "M",
-        "shares": 884,
+        "shares": 2,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002005261-26-000025:wk-form4_1797282440.xml",
+      "id": "0002064953-26-000117:wk-form4_1797283956.xml",
       "filed": "2026-12-10",
       "names": [
-        "Barbeau Michelle Marie  (CIK 0002005261)",
-        "eHealth, Inc.  (EHTH)  (CIK 0001333493)"
+        "Ward Pat  (CIK 0001436125)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
       ],
       "trade": {
-        "owner": "Barbeau Michelle Marie",
-        "ticker": "EHTH",
-        "code": "F",
-        "shares": 6224,
-        "price": 0.31,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001999703-26-000004:form4-12142026_081200.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "KOVAR DEANNA M  (CIK 0001999703)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "KOVAR DEANNA M",
-        "ticker": "DE",
-        "code": "F",
-        "shares": 287,
-        "price": 634.52,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001994152-26-000022:wk-form4_1797282833.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Lin Mark  (CIK 0001994152)",
-        "SEMTECH CORP  (SMTC)  (CIK 0000088941)"
-      ],
-      "trade": {
-        "owner": "Lin Mark",
-        "ticker": "SMTC",
-        "code": "M",
-        "shares": 2348,
+        "owner": "Ward Pat",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001987126-26-000012:wk-form4_1797252117.xml",
+      "id": "0002064953-26-000116:wk-form4_1797283913.xml",
       "filed": "2026-12-10",
       "names": [
-        "POOLE LISA M.  (CIK 0001987126)",
-        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
+        "Trerotola Matthew L.  (CIK 0001625057)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
       ],
       "trade": {
-        "owner": "POOLE LISA M.",
-        "ticker": "KEYS",
-        "code": "F",
-        "shares": 59,
-        "price": 300.67,
-        "acquired": false,
+        "owner": "Trerotola Matthew L.",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000115:wk-form4_1797283880.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Somasundaram Sivasankaran  (CIK 0001424543)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Somasundaram Sivasankaran",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000114:wk-form4_1797283838.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Oplinger William F  (CIK 0001573449)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Oplinger William F",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000113:wk-form4_1797283812.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Lee Rose  (CIK 0001681150)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Lee Rose",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000112:wk-form4_1797283777.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Laird Fiona  (CIK 0001676220)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Laird Fiona",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000111:wk-form4_1797283741.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Gibbons Peter D  (CIK 0001441386)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Gibbons Peter D",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000110:wk-form4_1797283711.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Gautam Rajeev  (CIK 0001671688)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Gautam Rajeev",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000109:wk-form4_1797283656.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Rudick Brian Scott  (CIK 0002089073)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Rudick Brian Scott",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 21,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064953-26-000108:wk-form4_1797283595.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Pierce Tina  (CIK 0001887446)",
+        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
+      ],
+      "trade": {
+        "owner": "Pierce Tina",
+        "ticker": "SOLS",
+        "code": "A",
+        "shares": 32,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     }
