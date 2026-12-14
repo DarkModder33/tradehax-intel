@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T18:47:49.797Z",
+    "asOf": "2026-12-14T19:18:00.618Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -162,6 +162,23 @@
       }
     },
     {
+      "id": "0001785665-26-000010:wk-form4_1797275504.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Kranich Charles E.  (CIK 0001785665)",
+        "Northwest Bancshares, Inc.  (NWBI)  (CIK 0001471265)"
+      ],
+      "trade": {
+        "owner": "Kranich Charles E.",
+        "ticker": "NWBI",
+        "code": "P",
+        "shares": 1500,
+        "price": 13.265,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001781319-26-000014:wk-form4_1797252094.xml",
       "filed": "2026-12-10",
       "names": [
@@ -225,6 +242,40 @@
         "code": "A",
         "shares": 49,
         "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078850:wk-form4_1797274520.xml",
+      "filed": "2025-05-09",
+      "names": [
+        "Lin Lawrence Y.  (CIK 0002045844)",
+        "Azenta, Inc.  (AZTA)  (CIK 0000933974)"
+      ],
+      "trade": {
+        "owner": "Lin Lawrence Y.",
+        "ticker": "AZTA",
+        "code": "P",
+        "shares": 1000,
+        "price": 27,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078846:wk-form4_1797274139.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "BARTLEIN ROBERT  (CIK 0001063730)",
+        "Community West Bancshares  (CWBC)  (CIK 0001127371)"
+      ],
+      "trade": {
+        "owner": "BARTLEIN ROBERT",
+        "ticker": "CWBC",
+        "code": "P",
+        "shares": 2000,
+        "price": 21.9,
         "acquired": true,
         "form": "4"
       }
@@ -374,57 +425,6 @@
       ],
       "trade": {
         "owner": "BERNLOHR TIMOTHY J",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 53,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078827:wk-form4_1797272861.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Bowles Ken  (CIK 0002026939)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Bowles Ken",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 157,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078825:wk-form4_1797272831.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Henao Alvaro  (CIK 0002053658)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Henao Alvaro",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 40,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078823:wk-form4_1797272799.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "FergusonMchugh MaryLynn  (CIK 0001613133)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "FergusonMchugh MaryLynn",
         "ticker": "SW",
         "code": "A",
         "shares": 53,
