@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T13:17:52.203Z",
+    "asOf": "2026-12-14T13:47:55.109Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -247,6 +247,23 @@
       }
     },
     {
+      "id": "0001213900-26-129129:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "McGinnis Thomas Lynn  (CIK 0002104697)",
+        "Virtuix Holdings Inc.  (VTIX)  (CIK 0001606242)"
+      ],
+      "trade": {
+        "owner": "McGinnis Thomas Lynn",
+        "ticker": "VTIX",
+        "code": "P",
+        "shares": 20000,
+        "price": 0.3514,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-129083:marketforms-74548.xml",
       "filed": "2026-12-10",
       "names": [
@@ -412,23 +429,6 @@
         "code": "P",
         "shares": 9438,
         "price": 25.95,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141620-26-000010:form4-12112026_091218.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Scruggs Todd N.  (CIK 0002141620)",
-        "Helmerich & Payne, Inc.  (HP)  (CIK 0000046765)"
-      ],
-      "trade": {
-        "owner": "Scruggs Todd N.",
-        "ticker": "HP",
-        "code": "A",
-        "shares": 23644,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
