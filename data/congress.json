@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T17:17:51.486Z",
+    "asOf": "2026-12-14T17:48:21.151Z",
     "source": "House Clerk periodic transaction reports",
     "rows": 1035,
     "delay": "daily",
@@ -19674,18 +19674,14 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     }
   ],
-  "note": "1,035 trades parsed from 133 electronic House filings in the last 120 days. 27 scanned paper filings have no text and are linked, not parsed.",
+  "note": "1,035 trades parsed from 132 electronic House filings in the last 120 days. 27 scanned paper filings have no text and are linked, not parsed.",
   "counts": {
-    "filings": 160,
-    "parsed": 133,
+    "filings": 159,
+    "parsed": 132,
     "scanned": 27,
     "errors": 0
   },
   "docs": [
-    {
-      "docId": "20037991",
-      "status": "parsed"
-    },
     {
       "docId": "20038015",
       "status": "parsed"
@@ -20324,13 +20320,6 @@
     }
   ],
   "filings": [
-    {
-      "name": "Hon. Nancy Pelosi",
-      "state": "CA11",
-      "filed": "2026-12-11",
-      "docId": "20037991",
-      "year": 2026
-    },
     {
       "name": "Hon. David J. Taylor",
       "state": "OH02",

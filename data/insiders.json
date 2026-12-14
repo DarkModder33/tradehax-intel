@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T17:17:51.266Z",
+    "asOf": "2026-12-14T17:48:20.698Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,23 @@
         "code": "F",
         "shares": 59,
         "price": 300.67,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001049:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Nahum Liat  (CIK 0002101666)",
+        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
+      ],
+      "trade": {
+        "owner": "Nahum Liat",
+        "ticker": "ALLT",
+        "code": "S",
+        "shares": 3000,
+        "price": 9.04,
         "acquired": false,
         "form": "4"
       }
@@ -209,6 +226,23 @@
         "shares": 49,
         "price": 64.43,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078801:wk-form4_1797269757.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Silvestro Stephen L  (CIK 0001773461)",
+        "OptimizeRx Corp  (OPRX)  (CIK 0001448431)"
+      ],
+      "trade": {
+        "owner": "Silvestro Stephen L",
+        "ticker": "OPRX",
+        "code": "G",
+        "shares": 13300,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -395,40 +429,6 @@
         "code": "A",
         "shares": 76,
         "price": 64.43,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056613:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Equels Thomas K  (CIK 0001450324)",
-        "AIM ImmunoTech Inc.  (AIM)  (CIK 0000946644)"
-      ],
-      "trade": {
-        "owner": "Equels Thomas K",
-        "ticker": "AIM",
-        "code": "P",
-        "shares": 50000,
-        "price": 0.145,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056603:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Kelly Jared  (CIK 0002103581)",
-        "ONCOLYTICS BIOTECH INC  (ONCY)  (CIK 0001129928)"
-      ],
-      "trade": {
-        "owner": "Kelly Jared",
-        "ticker": "ONCY",
-        "code": "P",
-        "shares": 235000,
-        "price": 0.22,
         "acquired": true,
         "form": "4"
       }
