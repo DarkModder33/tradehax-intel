@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T19:18:00.618Z",
+    "asOf": "2026-12-14T19:47:53.675Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0002086855-26-000002:wk-form4_1797276267.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Carfagna Michael J  (CIK 0002086855)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Carfagna Michael J",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 4000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002069480-26-000016:wk-form4_1797252089.xml",
       "filed": "2026-12-10",
       "names": [
@@ -39,6 +56,23 @@
         "shares": 153,
         "price": 300.67,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002046568-26-000004:wk-form4_1797275829.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Long Sandra M  (CIK 0002046568)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Long Sandra M",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 8000,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -140,6 +174,74 @@
         "code": "A",
         "shares": 100,
         "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001921069-26-000007:wk-form4_1797275983.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Stefanski Bradley T  (CIK 0001921069)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Stefanski Bradley T",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 15000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001899371-26-000002:wk-form4_1797276344.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Mulhern Timothy W  (CIK 0001899371)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Mulhern Timothy W",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 2167,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001820740-26-000008:wk-form4_1797276143.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Rubino Andrew J  (CIK 0001820740)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Rubino Andrew J",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 9800,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001820738-26-000004:wk-form4_1797276111.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Miller Susanne N.  (CIK 0001820738)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Miller Susanne N.",
+        "ticker": "TFSL",
+        "code": "M",
+        "shares": 6000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -323,108 +425,6 @@
       ],
       "trade": {
         "owner": "Brown Carole Lynnette",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 53,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078835:wk-form4_1797272998.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Garren Ben  (CIK 0002030058)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Garren Ben",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 63,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078834:wk-form4_1797272979.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Sellier Laurent  (CIK 0002029274)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Sellier Laurent",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 157,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078832:wk-form4_1797272943.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "WILSON ALAN D  (CIK 0001216704)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "WILSON ALAN D",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 754.721,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078830:wk-form4_1797272922.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Page Irene  (CIK 0002029262)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "Page Irene",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 26,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078829:wk-form4_1797272883.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "SMURFIT ANTHONY P J  (CIK 0001133264)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "SMURFIT ANTHONY P J",
-        "ticker": "SW",
-        "code": "A",
-        "shares": 546,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-078828:wk-form4_1797272874.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "BERNLOHR TIMOTHY J  (CIK 0001286593)",
-        "Smurfit Westrock plc  (SW)  (CIK 0002005951)"
-      ],
-      "trade": {
-        "owner": "BERNLOHR TIMOTHY J",
         "ticker": "SW",
         "code": "A",
         "shares": 53,
