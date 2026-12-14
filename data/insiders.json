@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T13:47:55.109Z",
+    "asOf": "2026-12-14T14:17:53.580Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002117905-26-000064:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "S",
+        "shares": 56000,
+        "price": 22.006,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002069480-26-000016:wk-form4_1797252089.xml",
       "filed": "2026-12-10",
@@ -106,6 +123,23 @@
         "code": "P",
         "shares": 38893,
         "price": 1.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078744:wk-form4_1797256897.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Hess Michael Bernard  (CIK 0002077938)",
+        "TMC the metals Co Inc.  (TMC)  (CIK 0001798562)"
+      ],
+      "trade": {
+        "owner": "Hess Michael Bernard",
+        "ticker": "TMC",
+        "code": "A",
+        "shares": 2500000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -213,6 +247,40 @@
       }
     },
     {
+      "id": "0001493152-26-056603:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Kelly Jared  (CIK 0002103581)",
+        "ONCOLYTICS BIOTECH INC  (ONCY)  (CIK 0001129928)"
+      ],
+      "trade": {
+        "owner": "Kelly Jared",
+        "ticker": "ONCY",
+        "code": "P",
+        "shares": 235000,
+        "price": 0.22,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056601:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 2501,
+        "price": 0.7998,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-056587:ownership.xml",
       "filed": "2026-11-06",
       "names": [
@@ -243,6 +311,74 @@
         "shares": 593,
         "price": 4.96,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001435109-26-000177:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Starr Gayle P  (CIK 0001836839)",
+        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
+      ],
+      "trade": {
+        "owner": "Starr Gayle P",
+        "ticker": "NONE",
+        "code": "P",
+        "shares": 9.1579,
+        "price": 11.91,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009647:doc4.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Phillips Sandra L.  (CIK 0001721471)",
+        "MSA Safety Inc  (MSA, MNESP)  (CIK 0000066570)"
+      ],
+      "trade": {
+        "owner": "Phillips Sandra L.",
+        "ticker": "MSA",
+        "code": "A",
+        "shares": 10.345,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009645:doc4.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "PEARSE DIANE M  (CIK 0001283417)",
+        "MSA Safety Inc  (MSA, MNESP)  (CIK 0000066570)"
+      ],
+      "trade": {
+        "owner": "PEARSE DIANE M",
+        "ticker": "MSA",
+        "code": "A",
+        "shares": 19.804,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-129136:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Knoll Scott W.  (CIK 0002129435)",
+        "Elmet Group Co.  (ELMT)  (CIK 0002101698)"
+      ],
+      "trade": {
+        "owner": "Knoll Scott W.",
+        "ticker": "ELMT",
+        "code": "S",
+        "shares": 30000,
+        "price": 17.83,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -293,142 +429,6 @@
         "code": "P",
         "shares": 37842,
         "price": 0.97,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005687:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Eizenman Avinoam  (CIK 0002110910)",
-        "SILICOM LTD.  (SILC)  (CIK 0000916793)"
-      ],
-      "trade": {
-        "owner": "Eizenman Avinoam",
-        "ticker": "SILC",
-        "code": "S",
-        "shares": 25265,
-        "price": 46.41,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-136732:tm2631844-1_4seq1.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Shen Ziyu  (CIK 0001965904)",
-        "ECARX Holdings Inc.  (ECX, ECXWW)  (CIK 0001861974)"
-      ],
-      "trade": {
-        "owner": "Shen Ziyu",
-        "ticker": "ECX",
-        "code": "P",
-        "shares": 1019300,
-        "price": 0.9306,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-136711:tm2631843-5_4seq1.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Qiu Wenbin  (CIK 0001975717)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Qiu Wenbin",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 6100,
-        "price": 3.17,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002169554-26-000004:wk-form4_1797023183.xml",
-      "filed": "2026-12-02",
-      "names": [
-        "Graupmann Erin Elizabeth  (CIK 0002169554)",
-        "Sprout Social, Inc.  (SPT)  (CIK 0001517375)"
-      ],
-      "trade": {
-        "owner": "Graupmann Erin Elizabeth",
-        "ticker": "SPT",
-        "code": "S",
-        "shares": 549,
-        "price": 11.03,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002152188-26-000012:wk-form4_1797026626.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Parker Nicholas P.  (CIK 0002152188)",
-        "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
-      ],
-      "trade": {
-        "owner": "Parker Nicholas P.",
-        "ticker": "NVDA",
-        "code": "F",
-        "shares": 7954,
-        "price": 129.86,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002146790-26-000039:wk-form4_1797023830.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Narayanadas Vivek  (CIK 0002146790)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Narayanadas Vivek",
-        "ticker": "OKLO",
-        "code": "S",
-        "shares": 348,
-        "price": 20.0278,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002142321-26-000006:wk-form4_1797026051.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Roberts Richard J. Jr.  (CIK 0002142321)",
-        "CVR ENERGY INC  (CVI)  (CIK 0001376139)"
-      ],
-      "trade": {
-        "owner": "Roberts Richard J. Jr.",
-        "ticker": "CVI",
-        "code": "M",
-        "shares": 1412,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141866-26-000010:wk-form4_1797006936.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Roeder Clinton William  (CIK 0002141866)",
-        "TEAM INC  (TISI)  (CIK 0000318833)"
-      ],
-      "trade": {
-        "owner": "Roeder Clinton William",
-        "ticker": "TISI",
-        "code": "P",
-        "shares": 9438,
-        "price": 25.95,
         "acquired": true,
         "form": "4"
       }
