@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T21:47:48.487Z",
+    "asOf": "2026-12-14T22:17:58.983Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002169350-26-000004:form4-12142026_101209.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Guttentag Steven  (CIK 0002169350)",
+        "Stride, Inc.  (LRN)  (CIK 0001157408)"
+      ],
+      "trade": {
+        "owner": "Guttentag Steven",
+        "ticker": "LRN",
+        "code": "A",
+        "shares": 3248,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002169292-26-000002:wk-form4_1797285885.xml",
+      "filed": "2026-11-13",
+      "names": [
+        "Teuscher Brett Thomas  (CIK 0002169292)",
+        "COMPASS MINERALS INTERNATIONAL INC  (CMP)  (CIK 0001227654)"
+      ],
+      "trade": {
+        "owner": "Teuscher Brett Thomas",
+        "ticker": "CMP",
+        "code": "A",
+        "shares": 5105,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002141620-26-000012:form4-12142026_091224.xml",
       "filed": "2026-12-11",
@@ -394,40 +428,6 @@
         "ticker": "SOLS",
         "code": "A",
         "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000109:wk-form4_1797283656.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Rudick Brian Scott  (CIK 0002089073)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Rudick Brian Scott",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 21,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000108:wk-form4_1797283595.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Pierce Tina  (CIK 0001887446)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Pierce Tina",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 32,
         "price": 0,
         "acquired": true,
         "form": "4"
