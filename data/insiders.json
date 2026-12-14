@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-13T22:47:53.008Z",
+    "asOf": "2026-12-14T12:17:52.720Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,91 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001445826-26-000024:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Epstein David R  (CIK 0001445826)",
+        "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)"
+      ],
+      "trade": {
+        "owner": "Epstein David R",
+        "ticker": "AGMB",
+        "code": "P",
+        "shares": 593,
+        "price": 4.96,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-129083:marketforms-74548.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Heshmatpour Amir F  (CIK 0001443035)",
+        "NEONC TECHNOLOGIES HOLDINGS, INC.  (NTHI)  (CIK 0001979414)"
+      ],
+      "trade": {
+        "owner": "Heshmatpour Amir F",
+        "ticker": "NTHI",
+        "code": "P",
+        "shares": 22430,
+        "price": 1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005687:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Eizenman Avinoam  (CIK 0002110910)",
+        "SILICOM LTD.  (SILC)  (CIK 0000916793)"
+      ],
+      "trade": {
+        "owner": "Eizenman Avinoam",
+        "ticker": "SILC",
+        "code": "S",
+        "shares": 25265,
+        "price": 46.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-136732:tm2631844-1_4seq1.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Shen Ziyu  (CIK 0001965904)",
+        "ECARX Holdings Inc.  (ECX, ECXWW)  (CIK 0001861974)"
+      ],
+      "trade": {
+        "owner": "Shen Ziyu",
+        "ticker": "ECX",
+        "code": "P",
+        "shares": 1019300,
+        "price": 0.9306,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-136711:tm2631843-5_4seq1.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Qiu Wenbin  (CIK 0001975717)",
+        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Qiu Wenbin",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 6100,
+        "price": 3.17,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002169554-26-000004:wk-form4_1797023183.xml",
       "filed": "2026-12-02",
@@ -343,91 +428,6 @@
         "ticker": "SBSI",
         "code": "A",
         "shares": 15,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002092017-26-000011:primarydocument.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Patel Jeegar Pravinkumar  (CIK 0002092017)",
-        "Evommune, Inc.  (EVMN)  (CIK 0002044725)"
-      ],
-      "trade": {
-        "owner": "Patel Jeegar Pravinkumar",
-        "ticker": "EVMN",
-        "code": "F",
-        "shares": 6969,
-        "price": 8.76,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002091997-26-000005:wk-form4_1797024168.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Wedemeier Rodney  (CIK 0002091997)",
-        "Vestis Corp  (VSTS)  (CIK 0001967649)"
-      ],
-      "trade": {
-        "owner": "Wedemeier Rodney",
-        "ticker": "VSTS",
-        "code": "F",
-        "shares": 2058,
-        "price": 16.24,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002091053-26-000009:primarydocument.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Drew Janice Suzann  (CIK 0002091053)",
-        "Evommune, Inc.  (EVMN)  (CIK 0002044725)"
-      ],
-      "trade": {
-        "owner": "Drew Janice Suzann",
-        "ticker": "EVMN",
-        "code": "F",
-        "shares": 5084,
-        "price": 8.76,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002088549-26-000022:wk-form4_1797037995.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Atay Oguzhan  (CIK 0002088549)",
-        "BillionToOne, Inc.  (BLLN)  (CIK 0002070849)"
-      ],
-      "trade": {
-        "owner": "Atay Oguzhan",
-        "ticker": "BLLN",
-        "code": "C",
-        "shares": 20000,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002087127-26-000020:wk-form4_1797038003.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Tsao David  (CIK 0002087127)",
-        "BillionToOne, Inc.  (BLLN)  (CIK 0002070849)"
-      ],
-      "trade": {
-        "owner": "Tsao David",
-        "ticker": "BLLN",
-        "code": "C",
-        "shares": 10000,
         "price": 0,
         "acquired": true,
         "form": "4"
