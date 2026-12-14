@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T15:48:03.988Z",
+    "asOf": "2026-12-14T16:17:48.276Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -94,6 +94,40 @@
       }
     },
     {
+      "id": "0001962034-26-000006:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Snook Gregory I  (CIK 0001962034)",
+        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
+      ],
+      "trade": {
+        "owner": "Snook Gregory I",
+        "ticker": "FRAF",
+        "code": "A",
+        "shares": 100,
+        "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001805597-26-000005:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Craig Kevin W  (CIK 0001805597)",
+        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
+      ],
+      "trade": {
+        "owner": "Craig Kevin W",
+        "ticker": "FRAF",
+        "code": "A",
+        "shares": 168,
+        "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001781319-26-000014:wk-form4_1797252094.xml",
       "filed": "2026-12-10",
       "names": [
@@ -123,6 +157,57 @@
         "code": "P",
         "shares": 38893,
         "price": 1.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001638509-26-000011:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Duffey Gregory A  (CIK 0001638509)",
+        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
+      ],
+      "trade": {
+        "owner": "Duffey Gregory A",
+        "ticker": "FRAF",
+        "code": "A",
+        "shares": 49,
+        "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078783:wk-form4_1797264285.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Riley Philip A  (CIK 0001755918)",
+        "Riley Exploration Permian, Inc.  (REPX)  (CIK 0001001614)"
+      ],
+      "trade": {
+        "owner": "Riley Philip A",
+        "ticker": "REPX",
+        "code": "G",
+        "shares": 300,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078761:wk-form4a_1797263455.xml",
+      "filed": "2026-05-18",
+      "names": [
+        "Perry Griffin  (CIK 0001950683)",
+        "Granite Ridge Resources, Inc.  (GRNT)  (CIK 0001928446)"
+      ],
+      "trade": {
+        "owner": "Perry Griffin",
+        "ticker": "GRNT",
+        "code": "P",
+        "shares": 100000,
+        "price": 5.49,
         "acquired": true,
         "form": "4"
       }
@@ -264,6 +349,23 @@
       }
     },
     {
+      "id": "0001499076-26-000005:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Fisher Daniel J  (CIK 0001499076)",
+        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
+      ],
+      "trade": {
+        "owner": "Fisher Daniel J",
+        "ticker": "FRAF",
+        "code": "A",
+        "shares": 76,
+        "price": 64.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-056613:ownership.xml",
       "filed": "2026-12-10",
       "names": [
@@ -327,108 +429,6 @@
         "code": "A",
         "shares": 4000,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001445826-26-000024:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Epstein David R  (CIK 0001445826)",
-        "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)"
-      ],
-      "trade": {
-        "owner": "Epstein David R",
-        "ticker": "AGMB",
-        "code": "P",
-        "shares": 593,
-        "price": 4.96,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-039588:rdgdoc.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Brown Celia  (CIK 0001540154)",
-        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
-      ],
-      "trade": {
-        "owner": "Brown Celia",
-        "ticker": "FLWS",
-        "code": "A",
-        "shares": 46093,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-039585:rdgdoc.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Hanft Adam  (CIK 0001481963)",
-        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
-      ],
-      "trade": {
-        "owner": "Hanft Adam",
-        "ticker": "FLWS",
-        "code": "A",
-        "shares": 46093,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-039583:rdgdoc.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Zarin Larry  (CIK 0001460292)",
-        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
-      ],
-      "trade": {
-        "owner": "Zarin Larry",
-        "ticker": "FLWS",
-        "code": "A",
-        "shares": 46093,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-039580:rdgdoc.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "MCCANN JAMES F  (CIK 0001205164)",
-        "1 800 FLOWERS COM INC  (FLWS)  (CIK 0001084869)"
-      ],
-      "trade": {
-        "owner": "MCCANN JAMES F",
-        "ticker": "FLWS",
-        "code": "F",
-        "shares": 16057,
-        "price": 1.51,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001435109-26-000178:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Starr Gayle P  (CIK 0001836839)",
-        "Fundrise Income Real Estate Fund, LLC  (CIK 0001885551)"
-      ],
-      "trade": {
-        "owner": "Starr Gayle P",
-        "ticker": "NONE",
-        "code": "P",
-        "shares": 38.5913,
-        "price": 10.13,
         "acquired": true,
         "form": "4"
       }
