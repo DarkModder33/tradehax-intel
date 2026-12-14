@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T12:47:53.129Z",
+    "asOf": "2026-12-14T13:17:52.203Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -94,6 +94,23 @@
       }
     },
     {
+      "id": "0001753926-26-002406:form4.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Williams Gregg  (CIK 0001624919)",
+        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
+      ],
+      "trade": {
+        "owner": "Williams Gregg",
+        "ticker": "VANI",
+        "code": "P",
+        "shares": 38893,
+        "price": 1.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-078719:wk-form4_1797250924.xml",
       "filed": "2026-12-10",
       "names": [
@@ -162,6 +179,23 @@
       }
     },
     {
+      "id": "0001581001-26-000014:form4-12142026_011202.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Segal Jonathan  (CIK 0001581001)",
+        "ONE Group Hospitality, Inc.  (STKS)  (CIK 0001399520)"
+      ],
+      "trade": {
+        "owner": "Segal Jonathan",
+        "ticker": "STKS",
+        "code": "P",
+        "shares": 10000,
+        "price": 0.95,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001540655-26-000045:wk-form4_1797252335.xml",
       "filed": "2026-12-10",
       "names": [
@@ -225,6 +259,23 @@
         "code": "P",
         "shares": 22430,
         "price": 1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-495264:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Kummeth Charles R.  (CIK 0001534980)",
+        "Quantum-Si Inc  (QSI)  (CIK 0001816431)"
+      ],
+      "trade": {
+        "owner": "Kummeth Charles R.",
+        "ticker": "QSI",
+        "code": "P",
+        "shares": 37842,
+        "price": 0.97,
         "acquired": true,
         "form": "4"
       }
@@ -377,57 +428,6 @@
         "ticker": "HP",
         "code": "A",
         "shares": 23644,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002136935-26-000008:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Shechter Guy  (CIK 0002136935)",
-        "AMTECH SYSTEMS INC  (ASYS)  (CIK 0000720500)"
-      ],
-      "trade": {
-        "owner": "Shechter Guy",
-        "ticker": "ASYS",
-        "code": "A",
-        "shares": 1899,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002136935-26-000007:ownership.xml",
-      "filed": "2026-08-24",
-      "names": [
-        "Shechter Guy  (CIK 0002136935)",
-        "AMTECH SYSTEMS INC  (ASYS)  (CIK 0000720500)"
-      ],
-      "trade": {
-        "owner": "Shechter Guy",
-        "ticker": "ASYS",
-        "code": "P",
-        "shares": 3450,
-        "price": 14.335,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002133005-26-000006:form4-12112026_091215.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Norwood Terry Brent  (CIK 0002133005)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Norwood Terry Brent",
-        "ticker": "DE",
-        "code": "A",
-        "shares": 1559,
         "price": 0,
         "acquired": true,
         "form": "4"
