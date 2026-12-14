@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T17:48:20.698Z",
+    "asOf": "2026-12-14T18:17:54.274Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -230,6 +230,91 @@
       }
     },
     {
+      "id": "0001628280-26-078814:wk-form4_1797271564.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "NOWAK BOGDAN  (CIK 0001203192)",
+        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
+      ],
+      "trade": {
+        "owner": "NOWAK BOGDAN",
+        "ticker": "BBT",
+        "code": "P",
+        "shares": 1000,
+        "price": 27.55,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078813:wk-form4_1797271471.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Merrell Brendan W.  (CIK 0002090383)",
+        "OptimizeRx Corp  (OPRX)  (CIK 0001448431)"
+      ],
+      "trade": {
+        "owner": "Merrell Brendan W.",
+        "ticker": "OPRX",
+        "code": "F",
+        "shares": 712,
+        "price": 7.17,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078811:wk-form4_1797271422.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "D'Silva Andrew J.  (CIK 0002083717)",
+        "OptimizeRx Corp  (OPRX)  (CIK 0001448431)"
+      ],
+      "trade": {
+        "owner": "D'Silva Andrew J.",
+        "ticker": "OPRX",
+        "code": "F",
+        "shares": 868,
+        "price": 7.17,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078810:wk-form4_1797271048.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Atkins Howard I  (CIK 0001201221)",
+        "DAKTRONICS INC /SD/  (DAKT)  (CIK 0000915779)"
+      ],
+      "trade": {
+        "owner": "Atkins Howard I",
+        "ticker": "DAKT",
+        "code": "F",
+        "shares": 5955,
+        "price": 14.6,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-078808:wk-form4_1797270954.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Miller Matthew Reade  (CIK 0001951282)",
+        "Granite Ridge Resources, Inc.  (GRNT)  (CIK 0001928446)"
+      ],
+      "trade": {
+        "owner": "Miller Matthew Reade",
+        "ticker": "GRNT",
+        "code": "P",
+        "shares": 10358,
+        "price": 4.73,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-078801:wk-form4_1797269757.xml",
       "filed": "2026-12-10",
       "names": [
@@ -345,91 +430,6 @@
         "shares": 147,
         "price": 300.67,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001621346-26-000018:wk-form4_1797252106.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Estrada Ingrid A  (CIK 0001621346)",
-        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "Estrada Ingrid A",
-        "ticker": "KEYS",
-        "code": "F",
-        "shares": 254,
-        "price": 300.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001581001-26-000014:form4-12142026_011202.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Segal Jonathan  (CIK 0001581001)",
-        "ONE Group Hospitality, Inc.  (STKS)  (CIK 0001399520)"
-      ],
-      "trade": {
-        "owner": "Segal Jonathan",
-        "ticker": "STKS",
-        "code": "P",
-        "shares": 10000,
-        "price": 0.95,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001540655-26-000045:wk-form4_1797252335.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Foran Joseph Wm  (CIK 0001540655)",
-        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
-      ],
-      "trade": {
-        "owner": "Foran Joseph Wm",
-        "ticker": "MTDR",
-        "code": "P",
-        "shares": 2500,
-        "price": 47.28,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001512301-26-000002:wk-form4_1797263242.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Drummond F Ford  (CIK 0001512301)",
-        "Virtus Convertible & Income Fund  (NCV, NCV-PA)  (CIK 0001214935)"
-      ],
-      "trade": {
-        "owner": "Drummond F Ford",
-        "ticker": "NCV",
-        "code": "P",
-        "shares": 366.499,
-        "price": 13.6426,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001499076-26-000005:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Fisher Daniel J  (CIK 0001499076)",
-        "FRANKLIN FINANCIAL SERVICES CORP /PA/  (FRAF)  (CIK 0000723646)"
-      ],
-      "trade": {
-        "owner": "Fisher Daniel J",
-        "ticker": "FRAF",
-        "code": "A",
-        "shares": 76,
-        "price": 64.43,
-        "acquired": true,
         "form": "4"
       }
     }
