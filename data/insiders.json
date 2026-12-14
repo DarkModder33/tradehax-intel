@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T14:47:55.636Z",
+    "asOf": "2026-12-14T15:17:55.689Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -247,6 +247,23 @@
       }
     },
     {
+      "id": "0001493152-26-056613:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Equels Thomas K  (CIK 0001450324)",
+        "AIM ImmunoTech Inc.  (AIM)  (CIK 0000946644)"
+      ],
+      "trade": {
+        "owner": "Equels Thomas K",
+        "ticker": "AIM",
+        "code": "P",
+        "shares": 50000,
+        "price": 0.145,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-056603:ownership.xml",
       "filed": "2026-12-11",
       "names": [
@@ -349,6 +366,40 @@
       }
     },
     {
+      "id": "0001373604-26-000089:form4a.xml",
+      "filed": "2026-11-24",
+      "names": [
+        "Leonard Braden Michael  (CIK 0001373603)",
+        "LENZ Therapeutics, Inc.  (LENZ)  (CIK 0001815776)"
+      ],
+      "trade": {
+        "owner": "Leonard Braden Michael",
+        "ticker": "LENZ",
+        "code": "P",
+        "shares": 50000,
+        "price": 2.9038,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009652:doc4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Mulhern Mark F  (CIK 0001342425)",
+        "Barings BDC, Inc.  (BBDC)  (CIK 0001379785)"
+      ],
+      "trade": {
+        "owner": "Mulhern Mark F",
+        "ticker": "BBDC",
+        "code": "P",
+        "shares": 31606,
+        "price": 7.85,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001225208-26-009651:doc4.xml",
       "filed": "2026-12-10",
       "names": [
@@ -379,57 +430,6 @@
         "shares": 15.835,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009647:doc4.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Phillips Sandra L.  (CIK 0001721471)",
-        "MSA Safety Inc  (MSA, MNESP)  (CIK 0000066570)"
-      ],
-      "trade": {
-        "owner": "Phillips Sandra L.",
-        "ticker": "MSA",
-        "code": "A",
-        "shares": 10.345,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009645:doc4.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "PEARSE DIANE M  (CIK 0001283417)",
-        "MSA Safety Inc  (MSA, MNESP)  (CIK 0000066570)"
-      ],
-      "trade": {
-        "owner": "PEARSE DIANE M",
-        "ticker": "MSA",
-        "code": "A",
-        "shares": 19.804,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-129136:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Knoll Scott W.  (CIK 0002129435)",
-        "Elmet Group Co.  (ELMT)  (CIK 0002101698)"
-      ],
-      "trade": {
-        "owner": "Knoll Scott W.",
-        "ticker": "ELMT",
-        "code": "S",
-        "shares": 30000,
-        "price": 17.83,
-        "acquired": false,
         "form": "4"
       }
     }

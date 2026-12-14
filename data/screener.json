@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-14T14:49:34.457Z",
+    "asOf": "2026-12-14T15:20:03.228Z",
     "source": "Yahoo most actives",
-    "rows": 19,
+    "rows": 25,
     "delay": "delayed",
     "stale": false,
     "unavailable": false
@@ -10,136 +10,178 @@
   "rows": [
     {
       "symbol": "NVDA",
-      "price": 129.02,
-      "change": 1.1683569,
-      "volume": 32518691,
+      "price": 127.94,
+      "change": 0.32149586,
+      "volume": 53444652,
       "name": "NVIDIA Corporation"
     },
     {
       "symbol": "ANT",
-      "price": 125.365,
-      "change": 3.0623138,
-      "volume": 23159651,
+      "price": 127.33,
+      "change": 4.6777396,
+      "volume": 40621840,
       "name": "Anthropic, PBC"
     },
     {
       "symbol": "SNDK",
-      "price": 92.615,
-      "change": 8.207736,
-      "volume": 20525600,
+      "price": 92.68,
+      "change": 8.282715,
+      "volume": 33937665,
       "name": "Sandisk Corporation"
     },
     {
       "symbol": "SPCX",
-      "price": 147.865,
-      "change": 2.1449373,
-      "volume": 19947696,
+      "price": 147.4437,
+      "change": 1.8538966,
+      "volume": 31751055,
       "name": "Space Exploration Technologies "
     },
     {
-      "symbol": "USAR",
-      "price": 5.6821,
-      "change": -10.938876,
-      "volume": 13289294,
-      "name": "USA Rare Earth, Inc."
-    },
-    {
       "symbol": "IREN",
-      "price": 12.445,
-      "change": 3.1923654,
-      "volume": 13367065,
+      "price": 12.1199,
+      "change": 0.49667767,
+      "volume": 22838404,
       "name": "IREN LIMITED"
     },
     {
-      "symbol": "STLA",
-      "price": 3.245,
-      "change": -2.8443122,
-      "volume": 13399135,
-      "name": "Stellantis N.V."
-    },
-    {
       "symbol": "NIO",
-      "price": 2.845,
-      "change": 8.174902,
-      "volume": 12644123,
+      "price": 2.835,
+      "change": 7.7946734,
+      "volume": 24080367,
       "name": "NIO Inc."
     },
     {
-      "symbol": "TSLA",
-      "price": 368.835,
-      "change": 5.631759,
-      "volume": 10233946,
-      "name": "Tesla, Inc."
+      "symbol": "USAR",
+      "price": 5.4782,
+      "change": -14.13635,
+      "volume": 19946410,
+      "name": "USA Rare Earth, Inc."
+    },
+    {
+      "symbol": "STLA",
+      "price": 3.205,
+      "change": -4.041916,
+      "volume": 19029178,
+      "name": "Stellantis N.V."
     },
     {
       "symbol": "INTC",
-      "price": 55.2263,
-      "change": 1.0546463,
-      "volume": 10282935,
+      "price": 54.57,
+      "change": -0.14638944,
+      "volume": 18135383,
       "name": "Intel Corporation"
     },
     {
       "symbol": "CRWV",
-      "price": 43.8801,
-      "change": 7.681227,
-      "volume": 10185599,
+      "price": 42.905,
+      "change": 5.2883406,
+      "volume": 16462812,
       "name": "CoreWeave, Inc."
     },
     {
+      "symbol": "TSLA",
+      "price": 364.89,
+      "change": 4.502041,
+      "volume": 14860442,
+      "name": "Tesla, Inc."
+    },
+    {
+      "symbol": "GRAB",
+      "price": 2.8699,
+      "change": 2.8636978,
+      "volume": 14748218,
+      "name": "Grab Holdings Limited"
+    },
+    {
       "symbol": "BMY",
-      "price": 54.4003,
-      "change": -9.19663,
-      "volume": 8710584,
+      "price": 55.245,
+      "change": -7.7712893,
+      "volume": 13606291,
       "name": "Bristol-Myers Squibb Company"
     },
     {
       "symbol": "MU",
-      "price": 798.1555,
-      "change": 5.4727087,
-      "volume": 8221408,
+      "price": 798.71,
+      "change": 5.5441065,
+      "volume": 12600937,
       "name": "Micron Technology, Inc."
     },
     {
-      "symbol": "NOK",
-      "price": 7.7801,
-      "change": 4.145834,
-      "volume": 7918553,
-      "name": "Nokia Corporation Sponsored"
-    },
-    {
       "symbol": "ORCL",
-      "price": 103.26,
-      "change": 6.256433,
-      "volume": 7846264,
+      "price": 102.94,
+      "change": 5.927148,
+      "volume": 11662663,
       "name": "Oracle Corporation"
     },
     {
-      "symbol": "WULF",
-      "price": 9.5501,
-      "change": 3.3524747,
-      "volume": 5875531,
-      "name": "TeraWulf Inc."
-    },
-    {
-      "symbol": "AVGO",
-      "price": 365.27,
-      "change": 4.124858,
-      "volume": 5503125,
-      "name": "Broadcom Inc."
-    },
-    {
-      "symbol": "GRAB",
-      "price": 2.8701,
-      "change": 2.87097,
-      "volume": 5468751,
-      "name": "Grab Holdings Limited"
+      "symbol": "NOK",
+      "price": 7.755,
+      "change": 3.8169005,
+      "volume": 11704119,
+      "name": "Nokia Corporation Sponsored"
     },
     {
       "symbol": "NFLX",
-      "price": 60.795,
-      "change": -1.7692701,
-      "volume": 5448546,
+      "price": 59.98,
+      "change": -3.0861204,
+      "volume": 10666731,
       "name": "Netflix, Inc."
+    },
+    {
+      "symbol": "CIFR",
+      "price": 6.745,
+      "change": 1.8882176,
+      "volume": 10058624,
+      "name": "Cipher Digital Inc."
+    },
+    {
+      "symbol": "WULF",
+      "price": 9.445,
+      "change": 2.2186139,
+      "volume": 9569388,
+      "name": "TeraWulf Inc."
+    },
+    {
+      "symbol": "HBAN",
+      "price": 13.14,
+      "change": 3.9572616,
+      "volume": 9001992,
+      "name": "Huntington Bancshares Incorpora"
+    },
+    {
+      "symbol": "BMNR",
+      "price": 11.8088,
+      "change": 4.41025,
+      "volume": 8440568,
+      "name": "BitMine Immersion Technologies,"
+    },
+    {
+      "symbol": "AVGO",
+      "price": 361.89,
+      "change": 3.1620746,
+      "volume": 8478821,
+      "name": "Broadcom Inc."
+    },
+    {
+      "symbol": "LYG",
+      "price": 4.725,
+      "change": 0.9615401,
+      "volume": 7707528,
+      "name": "Lloyds Banking Group Plc"
+    },
+    {
+      "symbol": "BAC",
+      "price": 45.275,
+      "change": -0.12133312,
+      "volume": 7705982,
+      "name": "Bank of America Corporation"
+    },
+    {
+      "symbol": "AMZN",
+      "price": 255.35,
+      "change": 1.1727908,
+      "volume": 7608812,
+      "name": "Amazon.com, Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
