@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T16:48:05.871Z",
+    "asOf": "2026-12-14T17:17:51.266Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -94,6 +94,23 @@
       }
     },
     {
+      "id": "0001976408-26-001048:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Racanelli Marco  (CIK 0002127100)",
+        "TOWER SEMICONDUCTOR LTD  (TSEM)  (CIK 0000928876)"
+      ],
+      "trade": {
+        "owner": "Racanelli Marco",
+        "ticker": "TSEM",
+        "code": "S",
+        "shares": 1248,
+        "price": 119.04,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001962034-26-000006:primary_doc.xml",
       "filed": "2026-12-14",
       "names": [
@@ -158,6 +175,23 @@
         "shares": 38893,
         "price": 1.45,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001753234-26-000009:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Reilly Carlonda R.  (CIK 0001753234)",
+        "KENNAMETAL INC  (KMT)  (CIK 0000055242)"
+      ],
+      "trade": {
+        "owner": "Reilly Carlonda R.",
+        "ticker": "KMT",
+        "code": "S",
+        "shares": 1845,
+        "price": 24.455,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -395,40 +429,6 @@
         "code": "P",
         "shares": 235000,
         "price": 0.22,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056601:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 2501,
-        "price": 0.7998,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056587:ownership.xml",
-      "filed": "2026-11-06",
-      "names": [
-        "Cheah Karen Yee Lynn  (CIK 0001949740)",
-        "CBL International Ltd  (BANL)  (CIK 0001914805)"
-      ],
-      "trade": {
-        "owner": "Cheah Karen Yee Lynn",
-        "ticker": "BANL",
-        "code": "A",
-        "shares": 4000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
