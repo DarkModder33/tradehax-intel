@@ -1,0 +1,6 @@
+# tradehax-signal: walk-forward factor desk for tradehaxai.tech.
+# Deployed through the Cloudflare API; `npx wrangler deploy` from this folder works too.
+name = "tradehax-signal"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
