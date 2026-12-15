@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T12:47:48.091Z",
+    "asOf": "2026-12-15T13:17:53.291Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,23 @@
         "shares": 23791,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002034071-26-000005:f4_a1eus00000adz5tmab-live.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Russell Laura  (CIK 0002034071)",
+        "ROGERS CORP  (ROG)  (CIK 0000084748)"
+      ],
+      "trade": {
+        "owner": "Russell Laura",
+        "ticker": "ROG",
+        "code": "F",
+        "shares": 399,
+        "price": 114.74,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -106,6 +123,23 @@
         "code": "M",
         "shares": 2500,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-129473:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Elkayam Oren  (CIK 0002087540)",
+        "Mobilicom Ltd  (MOB, MOBBW)  (CIK 0001898643)"
+      ],
+      "trade": {
+        "owner": "Elkayam Oren",
+        "ticker": "MOB",
+        "code": "P",
+        "shares": 6300,
+        "price": 1.13,
         "acquired": true,
         "form": "4"
       }
@@ -395,40 +429,6 @@
         "code": "A",
         "shares": 191.71,
         "price": 171.6,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002121644-26-000003:wk-form4_1797291083.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Garcia Victor Hugo  (CIK 0002121644)",
-        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
-      ],
-      "trade": {
-        "owner": "Garcia Victor Hugo",
-        "ticker": "VREX",
-        "code": "M",
-        "shares": 4970,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000053:section16.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 13431,
-        "price": 2.6942,
         "acquired": true,
         "form": "4"
       }
