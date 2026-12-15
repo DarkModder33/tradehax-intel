@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-14T22:47:56.881Z",
+    "asOf": "2026-12-15T09:59:48.775Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -39,6 +39,23 @@
         "shares": 5105,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002156811-26-000003:primary_doc.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "LHT I, LLC  (CIK 0002156811)",
+        "CID Holdco, Inc.  (DAIC, DAICW)  (CIK 0002033770)"
+      ],
+      "trade": {
+        "owner": "LHT I, LLC",
+        "ticker": "DAIC",
+        "code": "S",
+        "shares": 400000,
+        "price": 0.5526,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -94,6 +111,23 @@
       }
     },
     {
+      "id": "0002130310-26-000009:wk-form4_1797295475.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Russell Amber  (CIK 0002130310)",
+        "Delek US Holdings, Inc.  (DK)  (CIK 0001694426)"
+      ],
+      "trade": {
+        "owner": "Russell Amber",
+        "ticker": "DK",
+        "code": "F",
+        "shares": 1628,
+        "price": 56.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002129822-26-000006:wk-form4_1797283300.xml",
       "filed": "2026-12-10",
       "names": [
@@ -106,6 +140,23 @@
         "code": "A",
         "shares": 191.71,
         "price": 171.6,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002121644-26-000003:wk-form4_1797291083.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Garcia Victor Hugo  (CIK 0002121644)",
+        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
+      ],
+      "trade": {
+        "owner": "Garcia Victor Hugo",
+        "ticker": "VREX",
+        "code": "M",
+        "shares": 4970,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +196,23 @@
       }
     },
     {
+      "id": "0002115578-26-000003:wk-form4_1797291066.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Merkley Jesse Don  (CIK 0002115578)",
+        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
+      ],
+      "trade": {
+        "owner": "Merkley Jesse Don",
+        "ticker": "VREX",
+        "code": "M",
+        "shares": 1988,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002114888-26-000023:form4-12142026_041207.xml",
       "filed": "2026-12-11",
       "names": [
@@ -175,6 +243,23 @@
         "shares": 241,
         "price": 162.36,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002092269-26-000002:wk-form4_1797291094.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Martinez Matthew Aaron  (CIK 0002092269)",
+        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
+      ],
+      "trade": {
+        "owner": "Martinez Matthew Aaron",
+        "ticker": "VREX",
+        "code": "A",
+        "shares": 15556,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -247,6 +332,23 @@
       }
     },
     {
+      "id": "0002078561-26-000007:wk-form4_1797298589.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Galda April Joyce  (CIK 0002078561)",
+        "Essent Group Ltd.  (ESNT)  (CIK 0001448893)"
+      ],
+      "trade": {
+        "owner": "Galda April Joyce",
+        "ticker": "ESNT",
+        "code": "A",
+        "shares": 14,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002074298-26-000023:form4-12142026_101253.xml",
       "filed": "2026-12-10",
       "names": [
@@ -260,6 +362,23 @@
         "shares": 4019,
         "price": 41.72,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002070849-26-000092:wk-form4_1797298740.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Lynch Thomas P.  (CIK 0001659824)",
+        "BillionToOne, Inc.  (BLLN)  (CIK 0002070849)"
+      ],
+      "trade": {
+        "owner": "Lynch Thomas P.",
+        "ticker": "BLLN",
+        "code": "M",
+        "shares": 1111,
+        "price": 8.65,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -310,125 +429,6 @@
         "code": "P",
         "shares": 4000,
         "price": 5.12,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000118:wk-form4_1797283983.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Worrell Brian  (CIK 0001709183)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Worrell Brian",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000117:wk-form4_1797283956.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Ward Pat  (CIK 0001436125)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Ward Pat",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000116:wk-form4_1797283913.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Trerotola Matthew L.  (CIK 0001625057)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Trerotola Matthew L.",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000115:wk-form4_1797283880.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Somasundaram Sivasankaran  (CIK 0001424543)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Somasundaram Sivasankaran",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000114:wk-form4_1797283838.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Oplinger William F  (CIK 0001573449)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Oplinger William F",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000113:wk-form4_1797283812.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Lee Rose  (CIK 0001681150)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Lee Rose",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064953-26-000112:wk-form4_1797283777.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Laird Fiona  (CIK 0001676220)",
-        "Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953)"
-      ],
-      "trade": {
-        "owner": "Laird Fiona",
-        "ticker": "SOLS",
-        "code": "A",
-        "shares": 2,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
