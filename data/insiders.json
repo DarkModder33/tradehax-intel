@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T18:18:22.908Z",
+    "asOf": "2026-12-15T18:48:01.586Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,23 @@
         "code": "P",
         "shares": 500,
         "price": 39.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002045927-26-000002:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Stefanov Brandi  (CIK 0002045927)",
+        "Embassy Bancorp, Inc.  (EMYB)  (CIK 0001449794)"
+      ],
+      "trade": {
+        "owner": "Stefanov Brandi",
+        "ticker": "EMYB",
+        "code": "P",
+        "shares": 50,
+        "price": 20.26,
         "acquired": true,
         "form": "4"
       }
@@ -298,6 +315,23 @@
       }
     },
     {
+      "id": "0001667682-26-000002:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Smith Patti Gates  (CIK 0001667682)",
+        "Embassy Bancorp, Inc.  (EMYB)  (CIK 0001449794)"
+      ],
+      "trade": {
+        "owner": "Smith Patti Gates",
+        "ticker": "EMYB",
+        "code": "S",
+        "shares": 3000,
+        "price": 20.26,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001663577-26-000408:ownership.xml",
       "filed": "2026-12-14",
       "names": [
@@ -349,6 +383,23 @@
       }
     },
     {
+      "id": "0001654954-26-010558:section16.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Bruner James Russell  (CIK 0001762252)",
+        "SMITH MIDLAND CORP  (SMID)  (CIK 0000924719)"
+      ],
+      "trade": {
+        "owner": "Bruner James Russell",
+        "ticker": "SMID",
+        "code": "P",
+        "shares": 1100,
+        "price": 22.52,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001654954-26-010547:form4.xml",
       "filed": "2026-12-11",
       "names": [
@@ -379,57 +430,6 @@
         "shares": 2000,
         "price": 51,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001649904-26-000036:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Shulman Joseph  (CIK 0001909855)",
-        "RHYTHM PHARMACEUTICALS, INC.  (RYTM)  (CIK 0001649904)"
-      ],
-      "trade": {
-        "owner": "Shulman Joseph",
-        "ticker": "RYTM",
-        "code": "M",
-        "shares": 8878,
-        "price": 49.23,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079137:wk-form4_1797354753.xml",
-      "filed": "2026-07-01",
-      "names": [
-        "Domingo Soriano Carlos Francisco  (CIK 0002117346)",
-        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
-      ],
-      "trade": {
-        "owner": "Domingo Soriano Carlos Francisco",
-        "ticker": "SECZ",
-        "code": "M",
-        "shares": 46000,
-        "price": 0.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079132:wk-form4_1797354132.xml",
-      "filed": "2026-12-12",
-      "names": [
-        "Peterson Michael  (CIK 0001745371)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Peterson Michael",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 1092,
-        "price": 101.58,
-        "acquired": false,
         "form": "4"
       }
     }
