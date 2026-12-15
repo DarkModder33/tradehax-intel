@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T22:17:51.973Z",
+    "asOf": "2026-12-15T22:47:49.542Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002170123-26-000009:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Lo John Hsing-Chien  (CIK 0002170123)",
+        "Erasca, Inc.  (ERAS)  (CIK 0001761918)"
+      ],
+      "trade": {
+        "owner": "Lo John Hsing-Chien",
+        "ticker": "ERAS",
+        "code": "A",
+        "shares": 63729,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002167265-26-000002:primarydocument.xml",
       "filed": "2026-12-14",
@@ -230,6 +247,57 @@
       }
     },
     {
+      "id": "0002096815-26-000004:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Sirmans Dalton Talley  (CIK 0002096815)",
+        "Customers Bancorp, Inc.  (CUBB, CUBI)  (CIK 0001488813)"
+      ],
+      "trade": {
+        "owner": "Sirmans Dalton Talley",
+        "ticker": "CUBI",
+        "code": "A",
+        "shares": 753,
+        "price": 68.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002096423-26-000004:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Krasne Robert Morris  (CIK 0002096423)",
+        "Customers Bancorp, Inc.  (CUBB, CUBI)  (CIK 0001488813)"
+      ],
+      "trade": {
+        "owner": "Krasne Robert Morris",
+        "ticker": "CUBI",
+        "code": "A",
+        "shares": 880,
+        "price": 68.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002096414-26-000004:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Looney Susan Dianne  (CIK 0002096414)",
+        "Customers Bancorp, Inc.  (CUBB, CUBI)  (CIK 0001488813)"
+      ],
+      "trade": {
+        "owner": "Looney Susan Dianne",
+        "ticker": "CUBI",
+        "code": "A",
+        "shares": 625,
+        "price": 68.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002090366-26-000004:wk-form4_1797337437.xml",
       "filed": "2026-12-11",
       "names": [
@@ -299,6 +367,40 @@
       }
     },
     {
+      "id": "0002076000-26-000018:form4-12152026_051209.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Langan Brian  (CIK 0002076000)",
+        "CRA INTERNATIONAL, INC.  (CRAI)  (CIK 0001053706)"
+      ],
+      "trade": {
+        "owner": "Langan Brian",
+        "ticker": "CRAI",
+        "code": "A",
+        "shares": 1.6102,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002074844-26-000018:form4-12152026_051212.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Nierenberg Eric  (CIK 0002074844)",
+        "CRA INTERNATIONAL, INC.  (CRAI)  (CIK 0001053706)"
+      ],
+      "trade": {
+        "owner": "Nierenberg Eric",
+        "ticker": "CRAI",
+        "code": "A",
+        "shares": 1.6102,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002074755-26-000010:wk-form4_1797370682.xml",
       "filed": "2026-12-11",
       "names": [
@@ -329,108 +431,6 @@
         "shares": 108,
         "price": 401.56,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002068039-26-000004:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Colwell James Christopher  (CIK 0002068039)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Colwell James Christopher",
-        "ticker": "VMI",
-        "code": "F",
-        "shares": 224,
-        "price": 401.56,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002063236-26-000016:form4-12152026_041201.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Perez Daniel Antonio  (CIK 0002063236)",
-        "Hinge Health, Inc.  (HNGE)  (CIK 0001673743)"
-      ],
-      "trade": {
-        "owner": "Perez Daniel Antonio",
-        "ticker": "HNGE",
-        "code": "C",
-        "shares": 4030,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002061361-26-000021:wk-form4_1797372978.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Asmerom Amine  (CIK 0002061361)",
-        "Chime Financial, Inc.  (CHYM)  (CIK 0001795586)"
-      ],
-      "trade": {
-        "owner": "Asmerom Amine",
-        "ticker": "CHYM",
-        "code": "M",
-        "shares": 8750,
-        "price": 13.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002058772-26-000002:wk-form4_1797370419.xml",
-      "filed": "2026-12-12",
-      "names": [
-        "Weber David F  (CIK 0002058772)",
-        "HORMEL FOODS CORP /DE/  (HRL)  (CIK 0000048465)"
-      ],
-      "trade": {
-        "owner": "Weber David F",
-        "ticker": "HRL",
-        "code": "F",
-        "shares": 864,
-        "price": 18.62,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002055903-26-000004:wk-form4_1797347068.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Wyskiel John  (CIK 0002055903)",
-        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
-      ],
-      "trade": {
-        "owner": "Wyskiel John",
-        "ticker": "BLBD",
-        "code": "P",
-        "shares": 500,
-        "price": 39.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002052698-26-000012:form4-12152026_041210.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "Lumpkin Alexandra  (CIK 0002052698)",
-        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
-      ],
-      "trade": {
-        "owner": "Lumpkin Alexandra",
-        "ticker": "REAX",
-        "code": "M",
-        "shares": 242,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
