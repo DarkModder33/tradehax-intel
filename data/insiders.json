@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T10:57:11.054Z",
+    "asOf": "2026-12-15T11:21:17.522Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,91 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001493152-26-056754:ownership.xml",
+      "filed": "2026-11-30",
+      "names": [
+        "In Weiyee  (CIK 0002125808)",
+        "TechCreate Group Ltd.  (TCGLF)  (CIK 0002047190)"
+      ],
+      "trade": {
+        "owner": "In Weiyee",
+        "ticker": "TCGLF",
+        "code": "M",
+        "shares": 2500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-496653:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 615660,
+        "price": 0.1273,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-496586:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Wang Yanjun  (CIK 0002113214)",
+        "Sea Ltd  (SE)  (CIK 0001703399)"
+      ],
+      "trade": {
+        "owner": "Wang Yanjun",
+        "ticker": "SE",
+        "code": "S",
+        "shares": 21,
+        "price": 70.33,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-137109:tm2631881-2_4seq1.xml",
+      "filed": "2026-12-08",
+      "names": [
+        "Henderson Lisa Kimberly  (CIK 0002169747)",
+        "PLUG POWER INC  (PLUG)  (CIK 0001093691)"
+      ],
+      "trade": {
+        "owner": "Henderson Lisa Kimberly",
+        "ticker": "PLUG",
+        "code": "A",
+        "shares": 280465,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000950103-26-019241:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Ngan Edith Manling  (CIK 0002120004)",
+        "Tencent Music Entertainment Group  (TME, TCMEF)  (CIK 0001744676)"
+      ],
+      "trade": {
+        "owner": "Ngan Edith Manling",
+        "ticker": "TME",
+        "code": "M",
+        "shares": 4076,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002169350-26-000004:form4-12142026_101209.xml",
       "filed": "2026-12-10",
@@ -344,91 +429,6 @@
         "code": "A",
         "shares": 14,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002074298-26-000023:form4-12142026_101253.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Kirchhoff Benjamin Louis  (CIK 0002074298)",
-        "Samsara Inc.  (IOT)  (CIK 0001642896)"
-      ],
-      "trade": {
-        "owner": "Kirchhoff Benjamin Louis",
-        "ticker": "IOT",
-        "code": "F",
-        "shares": 4019,
-        "price": 41.72,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070849-26-000092:wk-form4_1797298740.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Lynch Thomas P.  (CIK 0001659824)",
-        "BillionToOne, Inc.  (BLLN)  (CIK 0002070849)"
-      ],
-      "trade": {
-        "owner": "Lynch Thomas P.",
-        "ticker": "BLLN",
-        "code": "M",
-        "shares": 1111,
-        "price": 8.65,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070664-26-000008:wk-form4_1797287544.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Ball Robert Joseph  (CIK 0002070664)",
-        "SHOULDER INNOVATIONS, INC.  (SI)  (CIK 0001699350)"
-      ],
-      "trade": {
-        "owner": "Ball Robert Joseph",
-        "ticker": "SI",
-        "code": "S",
-        "shares": 5000,
-        "price": 23.9801,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002069480-26-000016:wk-form4_1797252089.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "JUSKIE JO ANN  (CIK 0002069480)",
-        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
-      ],
-      "trade": {
-        "owner": "JUSKIE JO ANN",
-        "ticker": "KEYS",
-        "code": "F",
-        "shares": 153,
-        "price": 300.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002066930-26-000006:wk-form4_1797282273.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Kutsor George C  (CIK 0002066930)",
-        "Evolv Technologies Holdings, Inc.  (EVLV)  (CIK 0001805385)"
-      ],
-      "trade": {
-        "owner": "Kutsor George C",
-        "ticker": "EVLV",
-        "code": "P",
-        "shares": 4000,
-        "price": 5.12,
         "acquired": true,
         "form": "4"
       }
