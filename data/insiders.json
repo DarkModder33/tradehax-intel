@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T20:47:50.020Z",
+    "asOf": "2026-12-15T21:18:10.737Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002167265-26-000002:primarydocument.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Delehant Michael J.  (CIK 0002167265)",
+        "Frontier Group Holdings, Inc.  (ULCC)  (CIK 0001670076)"
+      ],
+      "trade": {
+        "owner": "Delehant Michael J.",
+        "ticker": "ULCC",
+        "code": "A",
+        "shares": 115607,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002141866-26-000012:wk-form4_1797352494.xml",
       "filed": "2026-12-11",
@@ -21,6 +38,23 @@
         "code": "P",
         "shares": 3578,
         "price": 26.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002140696-26-000006:wk-form4_1797368709.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hood Rodney E.  (CIK 0002140696)",
+        "NORTHPOINTE BANCSHARES INC  (NPB)  (CIK 0001336706)"
+      ],
+      "trade": {
+        "owner": "Hood Rodney E.",
+        "ticker": "NPB",
+        "code": "P",
+        "shares": 1250,
+        "price": 13.37,
         "acquired": true,
         "form": "4"
       }
@@ -112,6 +146,23 @@
       }
     },
     {
+      "id": "0002063236-26-000016:form4-12152026_041201.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Perez Daniel Antonio  (CIK 0002063236)",
+        "Hinge Health, Inc.  (HNGE)  (CIK 0001673743)"
+      ],
+      "trade": {
+        "owner": "Perez Daniel Antonio",
+        "ticker": "HNGE",
+        "code": "C",
+        "shares": 4030,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002055903-26-000004:wk-form4_1797347068.xml",
       "filed": "2026-12-11",
       "names": [
@@ -124,6 +175,40 @@
         "code": "P",
         "shares": 500,
         "price": 39.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002052698-26-000012:form4-12152026_041210.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Lumpkin Alexandra  (CIK 0002052698)",
+        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
+      ],
+      "trade": {
+        "owner": "Lumpkin Alexandra",
+        "ticker": "REAX",
+        "code": "M",
+        "shares": 242,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002049633-26-000017:wk-form4_1797369396.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Blanchette Brian D.  (CIK 0002049633)",
+        "HUNTINGTON INGALLS INDUSTRIES, INC.  (HII)  (CIK 0001501585)"
+      ],
+      "trade": {
+        "owner": "Blanchette Brian D.",
+        "ticker": "HII",
+        "code": "A",
+        "shares": 13.631,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -197,6 +282,23 @@
       }
     },
     {
+      "id": "0002026961-26-000013:form4-12152026_041219.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Rozenblat Jenna  (CIK 0002026961)",
+        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
+      ],
+      "trade": {
+        "owner": "Rozenblat Jenna",
+        "ticker": "REAX",
+        "code": "M",
+        "shares": 847,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002020289-26-000011:wk-form4_1797338155.xml",
       "filed": "2026-12-11",
       "names": [
@@ -209,6 +311,74 @@
         "code": "P",
         "shares": 750,
         "price": 43.22,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002016845-26-000009:wk-form4_1797369455.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Bron Olivier  (CIK 0002016845)",
+        "Macy's, Inc.  (M)  (CIK 0000794367)"
+      ],
+      "trade": {
+        "owner": "Bron Olivier",
+        "ticker": "M",
+        "code": "S",
+        "shares": 9000,
+        "price": 18.3789,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002009371-26-000012:form4-12152026_041217.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Damani Pritesh  (CIK 0002009371)",
+        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
+      ],
+      "trade": {
+        "owner": "Damani Pritesh",
+        "ticker": "REAX",
+        "code": "M",
+        "shares": 1285,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002001162-26-000024:form4-12152026_041201.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Pfeiffenberger Brent  (CIK 0002001162)",
+        "Century Therapeutics, Inc.  (IPSC)  (CIK 0001850119)"
+      ],
+      "trade": {
+        "owner": "Pfeiffenberger Brent",
+        "ticker": "IPSC",
+        "code": "F",
+        "shares": 13850,
+        "price": 1.79,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001996124-26-000019:wk-form4_1797369401.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Faller Craig S.  (CIK 0001996124)",
+        "HUNTINGTON INGALLS INDUSTRIES, INC.  (HII)  (CIK 0001501585)"
+      ],
+      "trade": {
+        "owner": "Faller Craig S.",
+        "ticker": "HII",
+        "code": "A",
+        "shares": 10.207,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -231,6 +401,23 @@
       }
     },
     {
+      "id": "0001964855-26-000019:wk-form4_1797369407.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Chewning Eric D.  (CIK 0001964855)",
+        "HUNTINGTON INGALLS INDUSTRIES, INC.  (HII)  (CIK 0001501585)"
+      ],
+      "trade": {
+        "owner": "Chewning Eric D.",
+        "ticker": "HII",
+        "code": "A",
+        "shares": 10.207,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001964243-26-000002:wk-form4_1797364068.xml",
       "filed": "2026-12-11",
       "names": [
@@ -243,193 +430,6 @@
         "code": "P",
         "shares": 320,
         "price": 15.603,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001937796-26-000013:wk-form4_1797342996.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Johnson Kevin D  (CIK 0001937796)",
-        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
-      ],
-      "trade": {
-        "owner": "Johnson Kevin D",
-        "ticker": "FRME",
-        "code": "S",
-        "shares": 1201,
-        "price": 34.485,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001883925-26-000010:wk-form4_1797356182.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Rhodes Coolidge E JR  (CIK 0001883925)",
-        "CULLEN/FROST BANKERS, INC.  (CFR, CFR-PB)  (CIK 0000039263)"
-      ],
-      "trade": {
-        "owner": "Rhodes Coolidge E JR",
-        "ticker": "CFR",
-        "code": "G",
-        "shares": 510,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001861118-26-000010:form4-12152026_011201.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Perez Alexandre  (CIK 0001861118)",
-        "On Holding AG  (ONON)  (CIK 0001858985)"
-      ],
-      "trade": {
-        "owner": "Perez Alexandre",
-        "ticker": "ONON",
-        "code": "A",
-        "shares": 2563,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001860008-26-000005:wk-form4_1797341885.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Telman Deborah H  (CIK 0001860008)",
-        "AtriCure, Inc.  (ATRC)  (CIK 0001323885)"
-      ],
-      "trade": {
-        "owner": "Telman Deborah H",
-        "ticker": "ATRC",
-        "code": "S",
-        "shares": 5800,
-        "price": 60,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001841761-26-000137:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Karp Jason H.  (CIK 0001832413)",
-        "Grove Collaborative Holdings, Inc.  (GROV, GROVW)  (CIK 0001841761)"
-      ],
-      "trade": {
-        "owner": "Karp Jason H.",
-        "ticker": "GROV",
-        "code": "P",
-        "shares": 50000,
-        "price": 0.3995,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001803365-26-000011:wk-form4_1797351755.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Wininger Shai  (CIK 0001803365)",
-        "Lemonade, Inc.  (LMND)  (CIK 0001691421)"
-      ],
-      "trade": {
-        "owner": "Wininger Shai",
-        "ticker": "LMND",
-        "code": "P",
-        "shares": 28000,
-        "price": 36.08,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001796092-26-000006:wk-form4_1797365838.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Libner Paul  (CIK 0001796092)",
-        "ROYAL GOLD INC  (RGLD)  (CIK 0000085535)"
-      ],
-      "trade": {
-        "owner": "Libner Paul",
-        "ticker": "RGLD",
-        "code": "G",
-        "shares": 197,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001772874-26-000006:form4-12152026_061249.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Pryor Felecia J.  (CIK 0001772874)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Pryor Felecia J.",
-        "ticker": "DE",
-        "code": "S",
-        "shares": 137,
-        "price": 636.06,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001761460-26-000003:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Skumin Jeffrey C.  (CIK 0001761460)",
-        "Embassy Bancorp, Inc.  (EMYB)  (CIK 0001449794)"
-      ],
-      "trade": {
-        "owner": "Skumin Jeffrey C.",
-        "ticker": "EMYB",
-        "code": "P",
-        "shares": 250,
-        "price": 20.26,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001737362-26-000010:wk-form4_1797346025.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "Mills Drake  (CIK 0001737362)",
-        "Origin Bancorp, Inc.  (OBK)  (CIK 0001516912)"
-      ],
-      "trade": {
-        "owner": "Mills Drake",
-        "ticker": "OBK",
-        "code": "M",
-        "shares": 25947,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001732485-26-000006:wk-form4_1797364969.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "STREETER JEFFREY B  (CIK 0001732485)",
-        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
-      ],
-      "trade": {
-        "owner": "STREETER JEFFREY B",
-        "ticker": "CHMG",
-        "code": "P",
-        "shares": 914,
-        "price": 69.9952,
         "acquired": true,
         "form": "4"
       }
