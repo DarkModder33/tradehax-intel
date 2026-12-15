@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T13:48:13.884Z",
+    "asOf": "2026-12-15T14:17:54.703Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0001937796-26-000013:wk-form4_1797342996.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Johnson Kevin D  (CIK 0001937796)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
+      ],
+      "trade": {
+        "owner": "Johnson Kevin D",
+        "ticker": "FRME",
+        "code": "S",
+        "shares": 1201,
+        "price": 34.485,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001861118-26-000010:form4-12152026_011201.xml",
       "filed": "2026-12-14",
       "names": [
@@ -123,6 +140,23 @@
         "code": "A",
         "shares": 2611,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001654954-26-010547:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "McKnight Stephen H.  (CIK 0002114378)",
+        "374Water Inc.  (SCWO)  (CIK 0000933972)"
+      ],
+      "trade": {
+        "owner": "McKnight Stephen H.",
+        "ticker": "SCWO",
+        "code": "P",
+        "shares": 4750,
+        "price": 1.58,
         "acquired": true,
         "form": "4"
       }
@@ -230,6 +264,23 @@
       }
     },
     {
+      "id": "0001593260-26-000014:wk-form4_1797342972.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Halderman Howard  (CIK 0001593260)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
+      ],
+      "trade": {
+        "owner": "Halderman Howard",
+        "ticker": "FRME",
+        "code": "P",
+        "shares": 725,
+        "price": 34.525,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001550029-26-000011:form4-12152026_011239.xml",
       "filed": "2026-12-14",
       "names": [
@@ -264,6 +315,57 @@
       }
     },
     {
+      "id": "0001493152-26-056792:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Pershing Edward  (CIK 0001689739)",
+        "PROVECTUS BIOPHARMACEUTICALS, INC.  (PVCT)  (CIK 0000315545)"
+      ],
+      "trade": {
+        "owner": "Pershing Edward",
+        "ticker": "PVCT",
+        "code": "M",
+        "shares": 16992,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056790:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Wang Jiawei  (CIK 0001872661)",
+        "FF EAI Robotics Ecosystem Inc.  (FFR)  (CIK 0001460702)"
+      ],
+      "trade": {
+        "owner": "Wang Jiawei",
+        "ticker": "FFR",
+        "code": "A",
+        "shares": 250000,
+        "price": 0.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056789:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "REEDER JOE  (CIK 0001256444)",
+        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
+      ],
+      "trade": {
+        "owner": "REEDER JOE",
+        "ticker": "PESI",
+        "code": "G",
+        "shares": 865,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-056754:ownership.xml",
       "filed": "2026-11-30",
       "names": [
@@ -281,154 +383,52 @@
       }
     },
     {
-      "id": "0001213900-26-129473:ownership.xml",
-      "filed": "2026-12-14",
+      "id": "0001213900-26-129505:ownership.xml",
+      "filed": "2026-09-08",
       "names": [
-        "Elkayam Oren  (CIK 0002087540)",
-        "Mobilicom Ltd  (MOB, MOBBW)  (CIK 0001898643)"
+        "Malhotra Vineet  (CIK 0002121638)",
+        "Hub Cyber Security Ltd.  (HUBC, HUBCW, HUBCZ)  (CIK 0001905660)"
       ],
       "trade": {
-        "owner": "Elkayam Oren",
-        "ticker": "MOB",
-        "code": "P",
-        "shares": 6300,
-        "price": 1.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-496700:ownership.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "DE VENECIA-FABUL JOAN ALVAREZ  (CIK 0002120264)",
-        "PLDT Inc.  (PHI, PHTCF)  (CIK 0000078150)"
-      ],
-      "trade": {
-        "owner": "DE VENECIA-FABUL JOAN ALVAREZ",
-        "ticker": "PHI",
-        "code": "S",
-        "shares": 30,
-        "price": 14.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-496653:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 615660,
-        "price": 0.1273,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-496586:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Wang Yanjun  (CIK 0002113214)",
-        "Sea Ltd  (SE)  (CIK 0001703399)"
-      ],
-      "trade": {
-        "owner": "Wang Yanjun",
-        "ticker": "SE",
-        "code": "S",
-        "shares": 21,
-        "price": 70.33,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001186836-26-000013:wk-form4_1797341704.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "TISSUE ROBERT S  (CIK 0001186836)",
-        "Burke & Herbert Financial Services Corp.  (BHRB)  (CIK 0001964333)"
-      ],
-      "trade": {
-        "owner": "TISSUE ROBERT S",
-        "ticker": "BHRB",
-        "code": "G",
-        "shares": 560,
+        "owner": "Malhotra Vineet",
+        "ticker": "HUBC",
+        "code": "A",
+        "shares": 1151,
         "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001140361-26-048100:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "McConnell Gregory A  (CIK 0001788991)",
-        "CHOICEONE FINANCIAL SERVICES INC  (COFS)  (CIK 0000803164)"
-      ],
-      "trade": {
-        "owner": "McConnell Gregory A",
-        "ticker": "COFS",
-        "code": "P",
-        "shares": 1000,
-        "price": 32.2,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001140361-26-048098:form4.xml",
-      "filed": "2026-12-11",
+      "id": "0001213900-26-129504:ownership.xml",
+      "filed": "2026-09-08",
       "names": [
-        "Burke Michael J. Jr.  (CIK 0001789012)",
-        "CHOICEONE FINANCIAL SERVICES INC  (COFS)  (CIK 0000803164)"
+        "Persofsky Renah  (CIK 0001835209)",
+        "Hub Cyber Security Ltd.  (HUBC, HUBCW, HUBCZ)  (CIK 0001905660)"
       ],
       "trade": {
-        "owner": "Burke Michael J. Jr.",
-        "ticker": "COFS",
-        "code": "P",
-        "shares": 150,
-        "price": 32.1,
+        "owner": "Persofsky Renah",
+        "ticker": "HUBC",
+        "code": "A",
+        "shares": 1969,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001104659-26-137180:tm2630929-10_4seq1.xml",
-      "filed": "2026-12-11",
+      "id": "0001213900-26-129503:ownership.xml",
+      "filed": "2026-09-08",
       "names": [
-        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
-        "AFLAC INC  (AFL)  (CIK 0000004977)"
+        "Moskovich Uzi  (CIK 0002122686)",
+        "Hub Cyber Security Ltd.  (HUBC, HUBCW, HUBCZ)  (CIK 0001905660)"
       ],
       "trade": {
-        "owner": "Japan Post Holdings Co., Ltd.",
-        "ticker": "AFL",
-        "code": "S",
-        "shares": 6700,
-        "price": 117.21,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-137155:tm2631954-2_4seq1.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "TAI KENNETH  (CIK 0001106323)",
-        "VNET Group, Inc.  (VNET)  (CIK 0001508475)"
-      ],
-      "trade": {
-        "owner": "TAI KENNETH",
-        "ticker": "VNET",
-        "code": "M",
-        "shares": 81252,
-        "price": null,
+        "owner": "Moskovich Uzi",
+        "ticker": "HUBC",
+        "code": "A",
+        "shares": 393,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
