@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T21:18:10.737Z",
+    "asOf": "2026-12-15T21:48:20.840Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,57 @@
         "code": "A",
         "shares": 115607,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002147680-26-000026:wk-form4_1797370685.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Renner Alexandra  (CIK 0002147680)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Renner Alexandra",
+        "ticker": "OKLO",
+        "code": "M",
+        "shares": 1202,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002147680-26-000024:wk-form4_1797369904.xml",
+      "filed": "2026-11-09",
+      "names": [
+        "Renner Alexandra  (CIK 0002147680)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Renner Alexandra",
+        "ticker": "OKLO",
+        "code": "A",
+        "shares": 3633,
+        "price": null,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002146828-26-000018:wk-form4_1797370370.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Hanson John  (CIK 0002146828)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Hanson John",
+        "ticker": "OKLO",
+        "code": "M",
+        "shares": 961,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -72,6 +123,57 @@
         "code": "P",
         "shares": 4350,
         "price": 44,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002132073-26-000006:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "PANGBURN BRIAN JAMES  (CIK 0002132073)",
+        "DOMINOS PIZZA INC  (DPZ)  (CIK 0001286681)"
+      ],
+      "trade": {
+        "owner": "PANGBURN BRIAN JAMES",
+        "ticker": "DPZ",
+        "code": "F",
+        "shares": 6,
+        "price": 366.1,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000055:section16.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 3302,
+        "price": 2.6483,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002112902-26-000008:wk-form4_1797369455.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Sawicki Lisa P  (CIK 0002112902)",
+        "MOODYS CORP /DE/  (MCO)  (CIK 0001059556)"
+      ],
+      "trade": {
+        "owner": "Sawicki Lisa P",
+        "ticker": "MCO",
+        "code": "A",
+        "shares": 1.144,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -146,6 +248,23 @@
       }
     },
     {
+      "id": "0002074755-26-000010:wk-form4_1797370682.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Colodney Benjamin T  (CIK 0002074755)",
+        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+      ],
+      "trade": {
+        "owner": "Colodney Benjamin T",
+        "ticker": "MTDR",
+        "code": "P",
+        "shares": 250,
+        "price": 42.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002063236-26-000016:form4-12152026_041201.xml",
       "filed": "2026-12-14",
       "names": [
@@ -159,6 +278,23 @@
         "shares": 4030,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002058772-26-000002:wk-form4_1797370419.xml",
+      "filed": "2026-12-12",
+      "names": [
+        "Weber David F  (CIK 0002058772)",
+        "HORMEL FOODS CORP /DE/  (HRL)  (CIK 0000048465)"
+      ],
+      "trade": {
+        "owner": "Weber David F",
+        "ticker": "HRL",
+        "code": "F",
+        "shares": 864,
+        "price": 18.62,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -192,6 +328,23 @@
         "code": "M",
         "shares": 242,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002051327-26-000026:form4-12152026_091248.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Canup Edward G  (CIK 0002051327)",
+        "COLONY BANKCORP INC  (CBAN)  (CIK 0000711669)"
+      ],
+      "trade": {
+        "owner": "Canup Edward G",
+        "ticker": "CBAN",
+        "code": "P",
+        "shares": 500,
+        "price": 17.4,
         "acquired": true,
         "form": "4"
       }
@@ -248,188 +401,35 @@
       }
     },
     {
-      "id": "0002034071-26-000005:f4_a1eus00000adz5tmab-live.xml",
-      "filed": "2026-12-10",
+      "id": "0002036380-26-000006:form4-12152026_091232.xml",
+      "filed": "2026-12-11",
       "names": [
-        "Russell Laura  (CIK 0002034071)",
-        "ROGERS CORP  (ROG)  (CIK 0000084748)"
+        "Heller Gregory John  (CIK 0002036380)",
+        "Atlanta Braves Holdings, Inc.  (BATRA, BATRB, BATRK)  (CIK 0001958140)"
       ],
       "trade": {
-        "owner": "Russell Laura",
-        "ticker": "ROG",
-        "code": "F",
-        "shares": 399,
-        "price": 114.74,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002026965-26-000004:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Sweet Alan Jeffrey  (CIK 0002026965)",
-        "NATIONAL BANKSHARES INC  (NKSH)  (CIK 0000796534)"
-      ],
-      "trade": {
-        "owner": "Sweet Alan Jeffrey",
-        "ticker": "NKSH",
-        "code": "P",
-        "shares": 200,
-        "price": 32.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002026961-26-000013:form4-12152026_041219.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "Rozenblat Jenna  (CIK 0002026961)",
-        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
-      ],
-      "trade": {
-        "owner": "Rozenblat Jenna",
-        "ticker": "REAX",
+        "owner": "Heller Gregory John",
+        "ticker": "BATRK",
         "code": "M",
-        "shares": 847,
+        "shares": 7661,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002020289-26-000011:wk-form4_1797338155.xml",
+      "id": "0002036190-26-000010:form4-12152026_091223.xml",
       "filed": "2026-12-11",
       "names": [
-        "Stetson Glenn W  (CIK 0002020289)",
-        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+        "Plant Michael P.  (CIK 0002036190)",
+        "Atlanta Braves Holdings, Inc.  (BATRA, BATRB, BATRK)  (CIK 0001958140)"
       ],
       "trade": {
-        "owner": "Stetson Glenn W",
-        "ticker": "MTDR",
-        "code": "P",
-        "shares": 750,
-        "price": 43.22,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002016845-26-000009:wk-form4_1797369455.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Bron Olivier  (CIK 0002016845)",
-        "Macy's, Inc.  (M)  (CIK 0000794367)"
-      ],
-      "trade": {
-        "owner": "Bron Olivier",
-        "ticker": "M",
-        "code": "S",
-        "shares": 9000,
-        "price": 18.3789,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002009371-26-000012:form4-12152026_041217.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "Damani Pritesh  (CIK 0002009371)",
-        "Real REMAX Group Inc.  (REAX)  (CIK 0002136387)"
-      ],
-      "trade": {
-        "owner": "Damani Pritesh",
-        "ticker": "REAX",
+        "owner": "Plant Michael P.",
+        "ticker": "BATRK",
         "code": "M",
-        "shares": 1285,
+        "shares": 11142,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002001162-26-000024:form4-12152026_041201.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Pfeiffenberger Brent  (CIK 0002001162)",
-        "Century Therapeutics, Inc.  (IPSC)  (CIK 0001850119)"
-      ],
-      "trade": {
-        "owner": "Pfeiffenberger Brent",
-        "ticker": "IPSC",
-        "code": "F",
-        "shares": 13850,
-        "price": 1.79,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001996124-26-000019:wk-form4_1797369401.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Faller Craig S.  (CIK 0001996124)",
-        "HUNTINGTON INGALLS INDUSTRIES, INC.  (HII)  (CIK 0001501585)"
-      ],
-      "trade": {
-        "owner": "Faller Craig S.",
-        "ticker": "HII",
-        "code": "A",
-        "shares": 10.207,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001052:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Furman Carly Lisanne  (CIK 0002081572)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Furman Carly Lisanne",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 3226,
-        "price": 49.0646,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001964855-26-000019:wk-form4_1797369407.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Chewning Eric D.  (CIK 0001964855)",
-        "HUNTINGTON INGALLS INDUSTRIES, INC.  (HII)  (CIK 0001501585)"
-      ],
-      "trade": {
-        "owner": "Chewning Eric D.",
-        "ticker": "HII",
-        "code": "A",
-        "shares": 10.207,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001964243-26-000002:wk-form4_1797364068.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Kelso Thomas E  (CIK 0001964243)",
-        "CrossAmerica Partners LP  (CAPL)  (CIK 0001538849)"
-      ],
-      "trade": {
-        "owner": "Kelso Thomas E",
-        "ticker": "CAPL",
-        "code": "P",
-        "shares": 320,
-        "price": 15.603,
         "acquired": true,
         "form": "4"
       }
