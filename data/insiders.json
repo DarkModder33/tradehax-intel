@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T17:17:53.827Z",
+    "asOf": "2026-12-15T17:47:52.781Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -179,6 +179,23 @@
       }
     },
     {
+      "id": "0001883925-26-000010:wk-form4_1797356182.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Rhodes Coolidge E JR  (CIK 0001883925)",
+        "CULLEN/FROST BANKERS, INC.  (CFR, CFR-PB)  (CIK 0000039263)"
+      ],
+      "trade": {
+        "owner": "Rhodes Coolidge E JR",
+        "ticker": "CFR",
+        "code": "G",
+        "shares": 510,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001861118-26-000010:form4-12152026_011201.xml",
       "filed": "2026-12-14",
       "names": [
@@ -349,6 +366,23 @@
       }
     },
     {
+      "id": "0001653242-26-000189:wk-form4_1797355374.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Lynch Mark T  (CIK 0001829065)",
+        "Bank of N.T. Butterfield & Son Ltd  (NTB)  (CIK 0001653242)"
+      ],
+      "trade": {
+        "owner": "Lynch Mark T",
+        "ticker": "NTB",
+        "code": "P",
+        "shares": 2000,
+        "price": 51,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001649904-26-000036:form4.xml",
       "filed": "2026-12-11",
       "names": [
@@ -394,40 +428,6 @@
         "ticker": "SEIC",
         "code": "F",
         "shares": 1092,
-        "price": 101.58,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079130:wk-form4_1797354100.xml",
-      "filed": "2026-12-12",
-      "names": [
-        "Hicke Ryan  (CIK 0001799975)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Hicke Ryan",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 3755,
-        "price": 101.58,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079128:wk-form4_1797354064.xml",
-      "filed": "2026-12-12",
-      "names": [
-        "MCCARTHY KATHRYN  (CIK 0001101310)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "MCCARTHY KATHRYN",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 24,
         "price": 101.58,
         "acquired": false,
         "form": "4"
