@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T20:18:28.705Z",
+    "asOf": "2026-12-15T20:47:50.020Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -124,6 +124,23 @@
         "code": "P",
         "shares": 500,
         "price": 39.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002047489-26-000006:wk-form4_1797366872.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Chiprin Jeff  (CIK 0002047489)",
+        "IRADIMED CORP  (IRMD)  (CIK 0001325618)"
+      ],
+      "trade": {
+        "owner": "Chiprin Jeff",
+        "ticker": "IRMD",
+        "code": "M",
+        "shares": 997,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -413,23 +430,6 @@
         "code": "P",
         "shares": 914,
         "price": 69.9952,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001732485-26-000004:wk-form4_1797352750.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "STREETER JEFFREY B  (CIK 0001732485)",
-        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
-      ],
-      "trade": {
-        "owner": "STREETER JEFFREY B",
-        "ticker": "CHMG",
-        "code": "P",
-        "shares": 5948,
-        "price": 71.1386,
         "acquired": true,
         "form": "4"
       }
