@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T12:17:55.625Z",
+    "asOf": "2026-12-15T12:47:48.091Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,91 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002090366-26-000004:wk-form4_1797337437.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Kallinikos Gregory  (CIK 0002090366)",
+        "StoneX Group Inc.  (SNEX)  (CIK 0000913760)"
+      ],
+      "trade": {
+        "owner": "Kallinikos Gregory",
+        "ticker": "SNEX",
+        "code": "A",
+        "shares": 23791,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002020289-26-000011:wk-form4_1797338155.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Stetson Glenn W  (CIK 0002020289)",
+        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+      ],
+      "trade": {
+        "owner": "Stetson Glenn W",
+        "ticker": "MTDR",
+        "code": "P",
+        "shares": 750,
+        "price": 43.22,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079074:wk-form4_1797337484.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Comora Mark S  (CIK 0001827111)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Comora Mark S",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 25000,
+        "price": 0.91,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079072:wk-form4_1797337373.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Birck Darrell  (CIK 0002047903)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Birck Darrell",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 5000,
+        "price": 0.89,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079070:wk-form4_1797337184.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Unger David C  (CIK 0001932698)",
+        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
+      ],
+      "trade": {
+        "owner": "Unger David C",
+        "ticker": "OPAL",
+        "code": "P",
+        "shares": 100000,
+        "price": 0.94,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001493152-26-056754:ownership.xml",
       "filed": "2026-11-30",
@@ -140,6 +225,40 @@
         "code": "M",
         "shares": 4076,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000912282-26-001669:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "MACRAE CALUM ARCHIBALD  (CIK 0002022867)",
+        "LifeMD, Inc.  (LFMD, LFMDP)  (CIK 0000948320)"
+      ],
+      "trade": {
+        "owner": "MACRAE CALUM ARCHIBALD",
+        "ticker": "LFMD",
+        "code": "P",
+        "shares": 10000,
+        "price": 1.46,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000912282-26-001667:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "DiTrolio Joseph  (CIK 0001721836)",
+        "LifeMD, Inc.  (LFMD, LFMDP)  (CIK 0000948320)"
+      ],
+      "trade": {
+        "owner": "DiTrolio Joseph",
+        "ticker": "LFMD",
+        "code": "P",
+        "shares": 25000,
+        "price": 1.4,
         "acquired": true,
         "form": "4"
       }
@@ -310,125 +429,6 @@
         "code": "P",
         "shares": 13431,
         "price": 2.6942,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117905-26-000064:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Sousa Mauad Bruno  (CIK 0002117905)",
-        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
-      ],
-      "trade": {
-        "owner": "Sousa Mauad Bruno",
-        "ticker": "AUGO",
-        "code": "S",
-        "shares": 56000,
-        "price": 22.006,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115578-26-000003:wk-form4_1797291066.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Merkley Jesse Don  (CIK 0002115578)",
-        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
-      ],
-      "trade": {
-        "owner": "Merkley Jesse Don",
-        "ticker": "VREX",
-        "code": "M",
-        "shares": 1988,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114888-26-000023:form4-12142026_041207.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Enguent Jean-Pierre  (CIK 0002114888)",
-        "SEALSQ Corp  (LAES)  (CIK 0001951222)"
-      ],
-      "trade": {
-        "owner": "Enguent Jean-Pierre",
-        "ticker": "LAES",
-        "code": "S",
-        "shares": 30000,
-        "price": 3.3259,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002102513-26-000003:wk-form4_1797283413.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Pullins Matthew M  (CIK 0002102513)",
-        "FEDERAL AGRICULTURAL MORTGAGE CORP  (AGM, AGM-A, AGM-PD, AGM-PE, AGM-PF, AGM-PG, AGM-PH, AGM-PI)  (CIK 0000845877)"
-      ],
-      "trade": {
-        "owner": "Pullins Matthew M",
-        "ticker": "AGM",
-        "code": "F",
-        "shares": 241,
-        "price": 162.36,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002092269-26-000002:wk-form4_1797291094.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Martinez Matthew Aaron  (CIK 0002092269)",
-        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
-      ],
-      "trade": {
-        "owner": "Martinez Matthew Aaron",
-        "ticker": "VREX",
-        "code": "A",
-        "shares": 15556,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002090932-26-000004:form4-12142026_091216.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Hake Lisa Schurke  (CIK 0002090932)",
-        "WINMARK CORP  (WINA)  (CIK 0000908315)"
-      ],
-      "trade": {
-        "owner": "Hake Lisa Schurke",
-        "ticker": "WINA",
-        "code": "A",
-        "shares": 3072,
-        "price": 241.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002086855-26-000002:wk-form4_1797276267.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Carfagna Michael J  (CIK 0002086855)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Carfagna Michael J",
-        "ticker": "TFSL",
-        "code": "M",
-        "shares": 4000,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
