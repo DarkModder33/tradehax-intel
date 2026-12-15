@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T16:15:51.530Z",
+    "asOf": "2026-12-15T16:48:23.878Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002141866-26-000012:wk-form4_1797352494.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Roeder Clinton William  (CIK 0002141866)",
+        "TEAM INC  (TISI)  (CIK 0000318833)"
+      ],
+      "trade": {
+        "owner": "Roeder Clinton William",
+        "ticker": "TISI",
+        "code": "P",
+        "shares": 3578,
+        "price": 26.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002133572-26-000005:primarydocument.xml",
       "filed": "2026-12-15",
@@ -94,6 +111,23 @@
       }
     },
     {
+      "id": "0002026965-26-000004:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Sweet Alan Jeffrey  (CIK 0002026965)",
+        "NATIONAL BANKSHARES INC  (NKSH)  (CIK 0000796534)"
+      ],
+      "trade": {
+        "owner": "Sweet Alan Jeffrey",
+        "ticker": "NKSH",
+        "code": "P",
+        "shares": 200,
+        "price": 32.9,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002020289-26-000011:wk-form4_1797338155.xml",
       "filed": "2026-12-11",
       "names": [
@@ -107,6 +141,23 @@
         "shares": 750,
         "price": 43.22,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001052:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Furman Carly Lisanne  (CIK 0002081572)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Furman Carly Lisanne",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 3226,
+        "price": 49.0646,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -162,6 +213,23 @@
       }
     },
     {
+      "id": "0001803365-26-000011:wk-form4_1797351755.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Wininger Shai  (CIK 0001803365)",
+        "Lemonade, Inc.  (LMND)  (CIK 0001691421)"
+      ],
+      "trade": {
+        "owner": "Wininger Shai",
+        "ticker": "LMND",
+        "code": "P",
+        "shares": 28000,
+        "price": 36.08,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001737362-26-000010:wk-form4_1797346025.xml",
       "filed": "2026-12-13",
       "names": [
@@ -174,6 +242,23 @@
         "code": "M",
         "shares": 25947,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001732485-26-000004:wk-form4_1797352750.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "STREETER JEFFREY B  (CIK 0001732485)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
+      ],
+      "trade": {
+        "owner": "STREETER JEFFREY B",
+        "ticker": "CHMG",
+        "code": "P",
+        "shares": 5948,
+        "price": 71.1386,
         "acquired": true,
         "form": "4"
       }
@@ -344,91 +429,6 @@
         "code": "P",
         "shares": 5000,
         "price": 1.035,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079082:wk-form4_1797341414.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Levandov Richard  (CIK 0001852667)",
-        "KALTURA INC  (KLTR)  (CIK 0001432133)"
-      ],
-      "trade": {
-        "owner": "Levandov Richard",
-        "ticker": "KLTR",
-        "code": "P",
-        "shares": 10000,
-        "price": 1.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079074:wk-form4_1797337484.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Comora Mark S  (CIK 0001827111)",
-        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
-      ],
-      "trade": {
-        "owner": "Comora Mark S",
-        "ticker": "OPAL",
-        "code": "P",
-        "shares": 25000,
-        "price": 0.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079072:wk-form4_1797337373.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Birck Darrell  (CIK 0002047903)",
-        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
-      ],
-      "trade": {
-        "owner": "Birck Darrell",
-        "ticker": "OPAL",
-        "code": "P",
-        "shares": 5000,
-        "price": 0.89,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079070:wk-form4_1797337184.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Unger David C  (CIK 0001932698)",
-        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
-      ],
-      "trade": {
-        "owner": "Unger David C",
-        "ticker": "OPAL",
-        "code": "P",
-        "shares": 100000,
-        "price": 0.94,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001626076-26-000007:wk-form4_1797347131.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Penn Kevin S.  (CIK 0001626076)",
-        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
-      ],
-      "trade": {
-        "owner": "Penn Kevin S.",
-        "ticker": "BLBD",
-        "code": "P",
-        "shares": 2500,
-        "price": 38.11,
         "acquired": true,
         "form": "4"
       }
