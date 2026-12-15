@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T19:17:54.170Z",
+    "asOf": "2026-12-15T19:47:54.727Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -73,6 +73,41 @@
         "shares": 23791,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082296-26-000013:form4-12152026_071240.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Vahaviolos Aspasia Felice  (CIK 0002082296)",
+        "Mistras Group, Inc.  (MG)  (CIK 0001436126)"
+      ],
+      "trade": {
+        "owner": "Vahaviolos Aspasia Felice",
+        "ticker": "MG",
+        "code": "G",
+        "shares": 374063,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082289-26-000017:form4-12152026_071221.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Foglia Stephanie Athena  (CIK 0002082289)",
+        "2025 Irrevocable Two-Year Grantor Retained Annuity Trust of Aspasia F. Vahaviolos  (CIK 0002102046)",
+        "Mistras Group, Inc.  (MG)  (CIK 0001436126)"
+      ],
+      "trade": {
+        "owner": "Foglia Stephanie Athena",
+        "ticker": "MG",
+        "code": "G",
+        "shares": 374063,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -281,6 +316,23 @@
       }
     },
     {
+      "id": "0001761460-26-000003:primary_doc.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Skumin Jeffrey C.  (CIK 0001761460)",
+        "Embassy Bancorp, Inc.  (EMYB)  (CIK 0001449794)"
+      ],
+      "trade": {
+        "owner": "Skumin Jeffrey C.",
+        "ticker": "EMYB",
+        "code": "P",
+        "shares": 250,
+        "price": 20.26,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001737362-26-000010:wk-form4_1797346025.xml",
       "filed": "2026-12-13",
       "names": [
@@ -378,57 +430,6 @@
         "code": "A",
         "shares": 30568,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001663577-26-000404:ownership.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Barsoum Wael Kamal  (CIK 0002149408)",
-        "Stewards, Inc.  (SWRD)  (CIK 0001795851)"
-      ],
-      "trade": {
-        "owner": "Barsoum Wael Kamal",
-        "ticker": "SWRD",
-        "code": "A",
-        "shares": 44079,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001654954-26-010558:section16.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Bruner James Russell  (CIK 0001762252)",
-        "SMITH MIDLAND CORP  (SMID)  (CIK 0000924719)"
-      ],
-      "trade": {
-        "owner": "Bruner James Russell",
-        "ticker": "SMID",
-        "code": "P",
-        "shares": 1100,
-        "price": 22.52,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001654954-26-010547:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "McKnight Stephen H.  (CIK 0002114378)",
-        "374Water Inc.  (SCWO)  (CIK 0000933972)"
-      ],
-      "trade": {
-        "owner": "McKnight Stephen H.",
-        "ticker": "SCWO",
-        "code": "P",
-        "shares": 4750,
-        "price": 1.58,
         "acquired": true,
         "form": "4"
       }
