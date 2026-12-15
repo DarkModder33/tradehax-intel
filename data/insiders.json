@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T15:17:55.331Z",
+    "asOf": "2026-12-15T15:48:21.700Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -179,6 +179,57 @@
       }
     },
     {
+      "id": "0001663577-26-000408:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Graeve Zachary Saul  (CIK 0002149553)",
+        "Stewards, Inc.  (SWRD)  (CIK 0001795851)"
+      ],
+      "trade": {
+        "owner": "Graeve Zachary Saul",
+        "ticker": "SWRD",
+        "code": "A",
+        "shares": 43741,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001663577-26-000406:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Bode John B  (CIK 0001612084)",
+        "Stewards, Inc.  (SWRD)  (CIK 0001795851)"
+      ],
+      "trade": {
+        "owner": "Bode John B",
+        "ticker": "SWRD",
+        "code": "A",
+        "shares": 30568,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001663577-26-000404:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Barsoum Wael Kamal  (CIK 0002149408)",
+        "Stewards, Inc.  (SWRD)  (CIK 0001795851)"
+      ],
+      "trade": {
+        "owner": "Barsoum Wael Kamal",
+        "ticker": "SWRD",
+        "code": "A",
+        "shares": 44079,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001654954-26-010547:form4.xml",
       "filed": "2026-12-11",
       "names": [
@@ -208,6 +259,40 @@
         "code": "M",
         "shares": 8878,
         "price": 49.23,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079098:wk-form4_1797348326.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Jayaraman Ramesh  (CIK 0002100961)",
+        "DAKTRONICS INC /SD/  (DAKT)  (CIK 0000915779)"
+      ],
+      "trade": {
+        "owner": "Jayaraman Ramesh",
+        "ticker": "DAKT",
+        "code": "P",
+        "shares": 1000,
+        "price": 14.605,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079097:wk-form4_1797348273.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Sriram Vandana  (CIK 0001908223)",
+        "DAKTRONICS INC /SD/  (DAKT)  (CIK 0000915779)"
+      ],
+      "trade": {
+        "owner": "Sriram Vandana",
+        "ticker": "DAKT",
+        "code": "P",
+        "shares": 1400,
+        "price": 14.55,
         "acquired": true,
         "form": "4"
       }
@@ -345,91 +430,6 @@
         "shares": 725,
         "price": 34.525,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001550029-26-000011:form4-12152026_011239.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Banse Amy  (CIK 0001550029)",
-        "On Holding AG  (ONON)  (CIK 0001858985)"
-      ],
-      "trade": {
-        "owner": "Banse Amy",
-        "ticker": "ONON",
-        "code": "A",
-        "shares": 2156,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001543789-26-000014:form4-12152026_011232.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Durkin Dennis M  (CIK 0001543789)",
-        "On Holding AG  (ONON)  (CIK 0001858985)"
-      ],
-      "trade": {
-        "owner": "Durkin Dennis M",
-        "ticker": "ONON",
-        "code": "A",
-        "shares": 2563,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056792:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Pershing Edward  (CIK 0001689739)",
-        "PROVECTUS BIOPHARMACEUTICALS, INC.  (PVCT)  (CIK 0000315545)"
-      ],
-      "trade": {
-        "owner": "Pershing Edward",
-        "ticker": "PVCT",
-        "code": "M",
-        "shares": 16992,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056790:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Wang Jiawei  (CIK 0001872661)",
-        "FF EAI Robotics Ecosystem Inc.  (FFR)  (CIK 0001460702)"
-      ],
-      "trade": {
-        "owner": "Wang Jiawei",
-        "ticker": "FFR",
-        "code": "A",
-        "shares": 250000,
-        "price": 0.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-056789:ownership.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "REEDER JOE  (CIK 0001256444)",
-        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
-      ],
-      "trade": {
-        "owner": "REEDER JOE",
-        "ticker": "PESI",
-        "code": "G",
-        "shares": 865,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
