@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T14:48:27.244Z",
+    "asOf": "2026-12-15T15:17:55.331Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002112397-26-000014:form4-12152026_011239.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Helmersson Helena  (CIK 0002112397)",
+        "On Holding AG  (ONON)  (CIK 0001858985)"
+      ],
+      "trade": {
+        "owner": "Helmersson Helena",
+        "ticker": "ONON",
+        "code": "A",
+        "shares": 2156,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002090366-26-000004:wk-form4_1797337437.xml",
       "filed": "2026-12-11",
@@ -26,6 +43,40 @@
       }
     },
     {
+      "id": "0002055903-26-000004:wk-form4_1797347068.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Wyskiel John  (CIK 0002055903)",
+        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
+      ],
+      "trade": {
+        "owner": "Wyskiel John",
+        "ticker": "BLBD",
+        "code": "P",
+        "shares": 500,
+        "price": 39.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002034071-26-000005:f4_a1eus00000adz5tmab-live.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Russell Laura  (CIK 0002034071)",
+        "ROGERS CORP  (ROG)  (CIK 0000084748)"
+      ],
+      "trade": {
+        "owner": "Russell Laura",
+        "ticker": "ROG",
+        "code": "F",
+        "shares": 399,
+        "price": 114.74,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002020289-26-000011:wk-form4_1797338155.xml",
       "filed": "2026-12-11",
       "names": [
@@ -38,6 +89,176 @@
         "code": "P",
         "shares": 750,
         "price": 43.22,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001937796-26-000013:wk-form4_1797342996.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Johnson Kevin D  (CIK 0001937796)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
+      ],
+      "trade": {
+        "owner": "Johnson Kevin D",
+        "ticker": "FRME",
+        "code": "S",
+        "shares": 1201,
+        "price": 34.485,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001861118-26-000010:form4-12152026_011201.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Perez Alexandre  (CIK 0001861118)",
+        "On Holding AG  (ONON)  (CIK 0001858985)"
+      ],
+      "trade": {
+        "owner": "Perez Alexandre",
+        "ticker": "ONON",
+        "code": "A",
+        "shares": 2563,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001860008-26-000005:wk-form4_1797341885.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Telman Deborah H  (CIK 0001860008)",
+        "AtriCure, Inc.  (ATRC)  (CIK 0001323885)"
+      ],
+      "trade": {
+        "owner": "Telman Deborah H",
+        "ticker": "ATRC",
+        "code": "S",
+        "shares": 5800,
+        "price": 60,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001737362-26-000010:wk-form4_1797346025.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "Mills Drake  (CIK 0001737362)",
+        "Origin Bancorp, Inc.  (OBK)  (CIK 0001516912)"
+      ],
+      "trade": {
+        "owner": "Mills Drake",
+        "ticker": "OBK",
+        "code": "M",
+        "shares": 25947,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001670477-26-000015:form4-12152026_011231.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Miele Laura  (CIK 0001670477)",
+        "On Holding AG  (ONON)  (CIK 0001858985)"
+      ],
+      "trade": {
+        "owner": "Miele Laura",
+        "ticker": "ONON",
+        "code": "A",
+        "shares": 2611,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001654954-26-010547:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "McKnight Stephen H.  (CIK 0002114378)",
+        "374Water Inc.  (SCWO)  (CIK 0000933972)"
+      ],
+      "trade": {
+        "owner": "McKnight Stephen H.",
+        "ticker": "SCWO",
+        "code": "P",
+        "shares": 4750,
+        "price": 1.58,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001649904-26-000036:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Shulman Joseph  (CIK 0001909855)",
+        "RHYTHM PHARMACEUTICALS, INC.  (RYTM)  (CIK 0001649904)"
+      ],
+      "trade": {
+        "owner": "Shulman Joseph",
+        "ticker": "RYTM",
+        "code": "M",
+        "shares": 8878,
+        "price": 49.23,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079093:wk-form4_1797345368.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Nash Elisabeth G.  (CIK 0001300936)",
+        "SERVICE CORP INTERNATIONAL  (SCI)  (CIK 0000089089)"
+      ],
+      "trade": {
+        "owner": "Nash Elisabeth G.",
+        "ticker": "SCI",
+        "code": "S",
+        "shares": 6850,
+        "price": 73.6513,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079086:wk-form4_1797342211.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Dracon Gregory C.  (CIK 0002124527)",
+        "KALTURA INC  (KLTR)  (CIK 0001432133)"
+      ],
+      "trade": {
+        "owner": "Dracon Gregory C.",
+        "ticker": "KLTR",
+        "code": "P",
+        "shares": 5000,
+        "price": 1.035,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079082:wk-form4_1797341414.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Levandov Richard  (CIK 0001852667)",
+        "KALTURA INC  (KLTR)  (CIK 0001432133)"
+      ],
+      "trade": {
+        "owner": "Levandov Richard",
+        "ticker": "KLTR",
+        "code": "P",
+        "shares": 10000,
+        "price": 1.1,
         "acquired": true,
         "form": "4"
       }
@@ -94,342 +315,121 @@
       }
     },
     {
-      "id": "0001493152-26-056754:ownership.xml",
-      "filed": "2026-11-30",
+      "id": "0001626076-26-000007:wk-form4_1797347131.xml",
+      "filed": "2026-12-14",
       "names": [
-        "In Weiyee  (CIK 0002125808)",
-        "TechCreate Group Ltd.  (TCGLF)  (CIK 0002047190)"
+        "Penn Kevin S.  (CIK 0001626076)",
+        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
       ],
       "trade": {
-        "owner": "In Weiyee",
-        "ticker": "TCGLF",
-        "code": "M",
+        "owner": "Penn Kevin S.",
+        "ticker": "BLBD",
+        "code": "P",
         "shares": 2500,
-        "price": 0,
+        "price": 38.11,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001193125-26-496700:ownership.xml",
+      "id": "0001593260-26-000014:wk-form4_1797342972.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Halderman Howard  (CIK 0001593260)",
+        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
+      ],
+      "trade": {
+        "owner": "Halderman Howard",
+        "ticker": "FRME",
+        "code": "P",
+        "shares": 725,
+        "price": 34.525,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001550029-26-000011:form4-12152026_011239.xml",
       "filed": "2026-12-14",
       "names": [
-        "DE VENECIA-FABUL JOAN ALVAREZ  (CIK 0002120264)",
-        "PLDT Inc.  (PHI, PHTCF)  (CIK 0000078150)"
+        "Banse Amy  (CIK 0001550029)",
+        "On Holding AG  (ONON)  (CIK 0001858985)"
       ],
       "trade": {
-        "owner": "DE VENECIA-FABUL JOAN ALVAREZ",
-        "ticker": "PHI",
-        "code": "S",
-        "shares": 30,
-        "price": 14.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-496653:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 615660,
-        "price": 0.1273,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-496586:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Wang Yanjun  (CIK 0002113214)",
-        "Sea Ltd  (SE)  (CIK 0001703399)"
-      ],
-      "trade": {
-        "owner": "Wang Yanjun",
-        "ticker": "SE",
-        "code": "S",
-        "shares": 21,
-        "price": 70.33,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-137155:tm2631954-2_4seq1.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "TAI KENNETH  (CIK 0001106323)",
-        "VNET Group, Inc.  (VNET)  (CIK 0001508475)"
-      ],
-      "trade": {
-        "owner": "TAI KENNETH",
-        "ticker": "VNET",
-        "code": "M",
-        "shares": 81252,
+        "owner": "Banse Amy",
+        "ticker": "ONON",
+        "code": "A",
+        "shares": 2156,
         "price": null,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001104659-26-137152:tm2631954-1_4seq1.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "UENO Yoshihisa  (CIK 0001542281)",
-        "VNET Group, Inc.  (VNET)  (CIK 0001508475)"
-      ],
-      "trade": {
-        "owner": "UENO Yoshihisa",
-        "ticker": "VNET",
-        "code": "M",
-        "shares": 243768,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-137109:tm2631881-2_4seq1.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "Henderson Lisa Kimberly  (CIK 0002169747)",
-        "PLUG POWER INC  (PLUG)  (CIK 0001093691)"
-      ],
-      "trade": {
-        "owner": "Henderson Lisa Kimberly",
-        "ticker": "PLUG",
-        "code": "A",
-        "shares": 280465,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000950103-26-019241:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Ngan Edith Manling  (CIK 0002120004)",
-        "Tencent Music Entertainment Group  (TME, TCMEF)  (CIK 0001744676)"
-      ],
-      "trade": {
-        "owner": "Ngan Edith Manling",
-        "ticker": "TME",
-        "code": "M",
-        "shares": 4076,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000912282-26-001669:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "MACRAE CALUM ARCHIBALD  (CIK 0002022867)",
-        "LifeMD, Inc.  (LFMD, LFMDP)  (CIK 0000948320)"
-      ],
-      "trade": {
-        "owner": "MACRAE CALUM ARCHIBALD",
-        "ticker": "LFMD",
-        "code": "P",
-        "shares": 10000,
-        "price": 1.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000912282-26-001667:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "DiTrolio Joseph  (CIK 0001721836)",
-        "LifeMD, Inc.  (LFMD, LFMDP)  (CIK 0000948320)"
-      ],
-      "trade": {
-        "owner": "DiTrolio Joseph",
-        "ticker": "LFMD",
-        "code": "P",
-        "shares": 25000,
-        "price": 1.4,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002169350-26-000004:form4-12142026_101209.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Guttentag Steven  (CIK 0002169350)",
-        "Stride, Inc.  (LRN)  (CIK 0001157408)"
-      ],
-      "trade": {
-        "owner": "Guttentag Steven",
-        "ticker": "LRN",
-        "code": "A",
-        "shares": 3248,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002169292-26-000002:wk-form4_1797285885.xml",
-      "filed": "2026-11-13",
-      "names": [
-        "Teuscher Brett Thomas  (CIK 0002169292)",
-        "COMPASS MINERALS INTERNATIONAL INC  (CMP)  (CIK 0001227654)"
-      ],
-      "trade": {
-        "owner": "Teuscher Brett Thomas",
-        "ticker": "CMP",
-        "code": "A",
-        "shares": 5105,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002156811-26-000003:primary_doc.xml",
-      "filed": "2026-12-08",
-      "names": [
-        "LHT I, LLC  (CIK 0002156811)",
-        "CID Holdco, Inc.  (DAIC, DAICW)  (CIK 0002033770)"
-      ],
-      "trade": {
-        "owner": "LHT I, LLC",
-        "ticker": "DAIC",
-        "code": "S",
-        "shares": 400000,
-        "price": 0.5526,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141620-26-000012:form4-12142026_091224.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Scruggs Todd N.  (CIK 0002141620)",
-        "Helmerich & Payne, Inc.  (HP)  (CIK 0000046765)"
-      ],
-      "trade": {
-        "owner": "Scruggs Todd N.",
-        "ticker": "HP",
-        "code": "F",
-        "shares": 314,
-        "price": 31.61,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002133326-26-000009:form4-12142026_091235.xml",
+      "id": "0001543789-26-000014:form4-12152026_011232.xml",
       "filed": "2026-12-14",
       "names": [
-        "Hoppe Stephanie S.  (CIK 0002133326)",
-        "WINMARK CORP  (WINA)  (CIK 0000908315)"
+        "Durkin Dennis M  (CIK 0001543789)",
+        "On Holding AG  (ONON)  (CIK 0001858985)"
       ],
       "trade": {
-        "owner": "Hoppe Stephanie S.",
-        "ticker": "WINA",
+        "owner": "Durkin Dennis M",
+        "ticker": "ONON",
         "code": "A",
-        "shares": 648,
-        "price": 241.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002133005-26-000008:form4-12142026_081213.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Norwood Terry Brent  (CIK 0002133005)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Norwood Terry Brent",
-        "ticker": "DE",
-        "code": "F",
-        "shares": 59,
-        "price": 634.552,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002130310-26-000009:wk-form4_1797295475.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Russell Amber  (CIK 0002130310)",
-        "Delek US Holdings, Inc.  (DK)  (CIK 0001694426)"
-      ],
-      "trade": {
-        "owner": "Russell Amber",
-        "ticker": "DK",
-        "code": "F",
-        "shares": 1628,
-        "price": 56.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002129822-26-000006:wk-form4_1797283300.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "TAN HANG  (CIK 0002129822)",
-        "CDW Corp  (CDW)  (CIK 0001402057)"
-      ],
-      "trade": {
-        "owner": "TAN HANG",
-        "ticker": "CDW",
-        "code": "A",
-        "shares": 191.71,
-        "price": 171.6,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002121644-26-000003:wk-form4_1797291083.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Garcia Victor Hugo  (CIK 0002121644)",
-        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
-      ],
-      "trade": {
-        "owner": "Garcia Victor Hugo",
-        "ticker": "VREX",
-        "code": "M",
-        "shares": 4970,
+        "shares": 2563,
         "price": null,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002119764-26-000053:section16.xml",
-      "filed": "2026-12-14",
+      "id": "0001493152-26-056792:ownership.xml",
+      "filed": "2026-12-11",
       "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+        "Pershing Edward  (CIK 0001689739)",
+        "PROVECTUS BIOPHARMACEUTICALS, INC.  (PVCT)  (CIK 0000315545)"
       ],
       "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 13431,
-        "price": 2.6942,
+        "owner": "Pershing Edward",
+        "ticker": "PVCT",
+        "code": "M",
+        "shares": 16992,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056790:ownership.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Wang Jiawei  (CIK 0001872661)",
+        "FF EAI Robotics Ecosystem Inc.  (FFR)  (CIK 0001460702)"
+      ],
+      "trade": {
+        "owner": "Wang Jiawei",
+        "ticker": "FFR",
+        "code": "A",
+        "shares": 250000,
+        "price": 0.5,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056789:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "REEDER JOE  (CIK 0001256444)",
+        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
+      ],
+      "trade": {
+        "owner": "REEDER JOE",
+        "ticker": "PESI",
+        "code": "G",
+        "shares": 865,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     }
