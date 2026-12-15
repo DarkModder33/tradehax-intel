@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T11:21:17.522Z",
+    "asOf": "2026-12-15T12:17:55.625Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "M",
         "shares": 2500,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-496700:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "DE VENECIA-FABUL JOAN ALVAREZ  (CIK 0002120264)",
+        "PLDT Inc.  (PHI, PHTCF)  (CIK 0000078150)"
+      ],
+      "trade": {
+        "owner": "DE VENECIA-FABUL JOAN ALVAREZ",
+        "ticker": "PHI",
+        "code": "S",
+        "shares": 30,
+        "price": 14.46,
         "acquired": true,
         "form": "4"
       }
@@ -56,6 +73,40 @@
         "shares": 21,
         "price": 70.33,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-137155:tm2631954-2_4seq1.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "TAI KENNETH  (CIK 0001106323)",
+        "VNET Group, Inc.  (VNET)  (CIK 0001508475)"
+      ],
+      "trade": {
+        "owner": "TAI KENNETH",
+        "ticker": "VNET",
+        "code": "M",
+        "shares": 81252,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-137152:tm2631954-1_4seq1.xml",
+      "filed": "2026-12-13",
+      "names": [
+        "UENO Yoshihisa  (CIK 0001542281)",
+        "VNET Group, Inc.  (VNET)  (CIK 0001508475)"
+      ],
+      "trade": {
+        "owner": "UENO Yoshihisa",
+        "ticker": "VNET",
+        "code": "M",
+        "shares": 243768,
+        "price": null,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -377,57 +428,6 @@
         "ticker": "TFSL",
         "code": "M",
         "shares": 4000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002082684-26-000004:form4-12142026_091258.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Credendino Keith  (CIK 0002082684)",
-        "WINMARK CORP  (WINA)  (CIK 0000908315)"
-      ],
-      "trade": {
-        "owner": "Credendino Keith",
-        "ticker": "WINA",
-        "code": "A",
-        "shares": 648,
-        "price": 241.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002081802-26-000014:wk-form4_1797282498.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Sharp Richard Troy  (CIK 0002081802)",
-        "Dell Technologies Inc.  (DELL)  (CIK 0001571996)"
-      ],
-      "trade": {
-        "owner": "Sharp Richard Troy",
-        "ticker": "DELL",
-        "code": "S",
-        "shares": 1177,
-        "price": 301.35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002078561-26-000007:wk-form4_1797298589.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Galda April Joyce  (CIK 0002078561)",
-        "Essent Group Ltd.  (ESNT)  (CIK 0001448893)"
-      ],
-      "trade": {
-        "owner": "Galda April Joyce",
-        "ticker": "ESNT",
-        "code": "A",
-        "shares": 14,
         "price": 0,
         "acquired": true,
         "form": "4"
