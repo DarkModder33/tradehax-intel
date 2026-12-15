@@ -1884,9 +1884,25 @@
     "alert:sweep|SPY261231P00670000|2026-12-15T15:23:30.150679624Z": [
       "telegram",
       "discord"
+    ],
+    "ORCL|earnings|2026-12-14": [
+      "telegram",
+      "discord"
+    ],
+    "alert:earnings|ORCL|2026-12-14": [
+      "telegram",
+      "discord"
+    ],
+    "alert:block|SPY270219C00400000|2026-12-15T15:47:43.227214396Z": [
+      "telegram",
+      "discord"
+    ],
+    "alert:block|AVGO270115C00125000|2026-12-15T15:27:20.75852958Z": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-15T15:51:01.678Z",
+  "updatedAt": "2026-12-15T16:18:39.983Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -3692,6 +3708,22 @@
     "alert:sweep|SPY261231P00670000|2026-12-15T15:23:30.150679624Z": {
       "telegram": "472",
       "discord": "1582424769008115815"
+    },
+    "ORCL|earnings|2026-12-14": {
+      "telegram": "473",
+      "discord": "1582431708878348341"
+    },
+    "alert:earnings|ORCL|2026-12-14": {
+      "telegram": "474",
+      "discord": "1582431713135562785"
+    },
+    "alert:block|SPY270219C00400000|2026-12-15T15:47:43.227214396Z": {
+      "telegram": "475",
+      "discord": "1582431714884722821"
+    },
+    "alert:block|AVGO270115C00125000|2026-12-15T15:27:20.75852958Z": {
+      "telegram": "476",
+      "discord": "1582431716424028196"
     }
   },
   "alertDays": {
@@ -3701,7 +3733,7 @@
     "2026-12-11": 2,
     "2026-12-12": 8,
     "2026-12-14": 30,
-    "2026-12-15": 10
+    "2026-12-15": 13
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {

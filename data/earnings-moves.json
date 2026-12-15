@@ -1,13 +1,27 @@
 {
   "meta": {
-    "asOf": "2026-12-15T10:01:52.571Z",
+    "asOf": "2026-12-15T16:17:33.881Z",
     "source": "Nasdaq report dates, Alpaca SIP closes, Cboe/Alpaca straddles",
-    "rows": 131,
+    "rows": 132,
     "delay": "daily",
     "stale": false,
     "unavailable": false
   },
   "rows": [
+    {
+      "sym": "ORCL",
+      "reportDate": "2026-12-14",
+      "fiscalQuarter": "Nov 2026",
+      "surprisePct": 7.69,
+      "beforeDate": "2026-12-11",
+      "afterDate": "2026-12-15",
+      "closeBefore": 97.18,
+      "closeAfter": 107.675,
+      "realized": 0.1079954723194072,
+      "implied": 0.1466395112016293,
+      "impliedSource": "Cboe straddle captured before the report",
+      "impliedExpiry": "2026-12-18"
+    },
     {
       "sym": "COST",
       "reportDate": "2026-12-10",
@@ -1843,7 +1857,7 @@
       "impliedExpiry": "2025-12-05"
     }
   ],
-  "note": "131 reports across 32 names. 131 have a pre-report straddle (0 filled from Alpaca option bars this run); the rest show the actual move only. Actual move is the close before the report date to the first close after it.",
+  "note": "132 reports across 32 names. 132 have a pre-report straddle (0 filled from Alpaca option bars this run); the rest show the actual move only. Actual move is the close before the report date to the first close after it.",
   "upcoming": [
     {
       "sym": "JPM",
@@ -1853,7 +1867,7 @@
       "spot": null,
       "avgMove": 0.028966046547422075,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:42.186Z"
+      "capturedAt": "2026-12-15T16:17:25.006Z"
     },
     {
       "sym": "BAC",
@@ -1863,17 +1877,7 @@
       "spot": null,
       "avgMove": 0.028940391193794185,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:46.717Z"
-    },
-    {
-      "sym": "NFLX",
-      "reportDate": "2027-01-19",
-      "implied": null,
-      "impliedExpiry": null,
-      "spot": null,
-      "avgMove": 0.06490348455041686,
-      "samples": 4,
-      "capturedAt": "2026-12-15T10:01:47.614Z"
+      "capturedAt": "2026-12-15T16:17:29.000Z"
     },
     {
       "sym": "JNJ",
@@ -1883,7 +1887,17 @@
       "spot": null,
       "avgMove": 0.01419663255708406,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:46.053Z"
+      "capturedAt": "2026-12-15T16:17:28.671Z"
+    },
+    {
+      "sym": "NFLX",
+      "reportDate": "2027-01-21",
+      "implied": null,
+      "impliedExpiry": null,
+      "spot": null,
+      "avgMove": 0.06490348455041686,
+      "samples": 4,
+      "capturedAt": "2026-12-15T16:17:29.790Z"
     },
     {
       "sym": "UNH",
@@ -1893,7 +1907,7 @@
       "spot": null,
       "avgMove": 0.07999733845996382,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:43.086Z"
+      "capturedAt": "2026-12-15T16:17:25.874Z"
     },
     {
       "sym": "BA",
@@ -1903,7 +1917,7 @@
       "spot": null,
       "avgMove": 0.05505476116365823,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:52.320Z"
+      "capturedAt": "2026-12-15T16:17:33.629Z"
     },
     {
       "sym": "MSFT",
@@ -1913,17 +1927,7 @@
       "spot": null,
       "avgMove": 0.07425947674144004,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:38.474Z"
-    },
-    {
-      "sym": "META",
-      "reportDate": "2027-01-27",
-      "implied": null,
-      "impliedExpiry": null,
-      "spot": null,
-      "avgMove": 0.08566264838305773,
-      "samples": 4,
-      "capturedAt": "2026-12-15T10:01:40.401Z"
+      "capturedAt": "2026-12-15T16:17:17.297Z"
     },
     {
       "sym": "TSLA",
@@ -1933,7 +1937,7 @@
       "spot": null,
       "avgMove": 0.056201982069791184,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:40.851Z"
+      "capturedAt": "2026-12-15T16:17:18.945Z"
     },
     {
       "sym": "PG",
@@ -1943,7 +1947,7 @@
       "spot": null,
       "avgMove": 0.026540407920472603,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:45.679Z"
+      "capturedAt": "2026-12-15T16:17:28.325Z"
     },
     {
       "sym": "XOM",
@@ -1953,7 +1957,7 @@
       "spot": null,
       "avgMove": 0.012770433884990884,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:43.540Z"
+      "capturedAt": "2026-12-15T16:17:26.273Z"
     },
     {
       "sym": "CVX",
@@ -1963,7 +1967,7 @@
       "spot": null,
       "avgMove": 0.010596052124913463,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:49.911Z"
+      "capturedAt": "2026-12-15T16:17:31.668Z"
     },
     {
       "sym": "PLTR",
@@ -1973,7 +1977,7 @@
       "spot": null,
       "avgMove": 0.12568989662930086,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:51.191Z"
+      "capturedAt": "2026-12-15T16:17:32.665Z"
     },
     {
       "sym": "AMD",
@@ -1983,7 +1987,7 @@
       "spot": null,
       "avgMove": 0.11831167533142783,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:47.166Z"
+      "capturedAt": "2026-12-15T16:17:29.378Z"
     },
     {
       "sym": "MRK",
@@ -1993,7 +1997,7 @@
       "spot": null,
       "avgMove": 0.029997871499215956,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:50.366Z"
+      "capturedAt": "2026-12-15T16:17:31.996Z"
     },
     {
       "sym": "GOOGL",
@@ -2003,7 +2007,7 @@
       "spot": null,
       "avgMove": 0.08113832171752663,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:39.950Z"
+      "capturedAt": "2026-12-15T16:17:18.239Z"
     },
     {
       "sym": "LLY",
@@ -2013,7 +2017,7 @@
       "spot": null,
       "avgMove": 0.07942740787832969,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:43.989Z"
+      "capturedAt": "2026-12-15T16:17:26.606Z"
     },
     {
       "sym": "ABBV",
@@ -2023,7 +2027,7 @@
       "spot": null,
       "avgMove": 0.038224884653628666,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:50.743Z"
+      "capturedAt": "2026-12-15T16:17:32.324Z"
     },
     {
       "sym": "AAPL",
@@ -2033,7 +2037,7 @@
       "spot": null,
       "avgMove": 0.04306850796241224,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:38.010Z"
+      "capturedAt": "2026-12-15T16:17:16.965Z"
     },
     {
       "sym": "AMZN",
@@ -2043,7 +2047,7 @@
       "spot": null,
       "avgMove": 0.09303620649951902,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:39.498Z"
+      "capturedAt": "2026-12-15T16:17:17.903Z"
     },
     {
       "sym": "V",
@@ -2053,7 +2057,7 @@
       "spot": null,
       "avgMove": 0.03076878117052187,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:42.634Z"
+      "capturedAt": "2026-12-15T16:17:25.487Z"
     },
     {
       "sym": "MA",
@@ -2063,7 +2067,7 @@
       "spot": null,
       "avgMove": 0.038210007830892734,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:44.451Z"
+      "capturedAt": "2026-12-15T16:17:27.280Z"
     },
     {
       "sym": "MSTR",
@@ -2073,7 +2077,7 @@
       "spot": null,
       "avgMove": 0.04078237777520363,
       "samples": 4,
-      "capturedAt": "2026-12-15T10:01:51.949Z"
+      "capturedAt": "2026-12-15T16:17:33.294Z"
     }
   ],
   "captures": {

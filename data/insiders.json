@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T15:48:21.700Z",
+    "asOf": "2026-12-15T16:15:51.530Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002133572-26-000005:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Schlehuber Lisa Ann  (CIK 0002133572)",
+        "EQUITY BANCSHARES INC  (EQBK)  (CIK 0001227500)"
+      ],
+      "trade": {
+        "owner": "Schlehuber Lisa Ann",
+        "ticker": "EQBK",
+        "code": "P",
+        "shares": 4350,
+        "price": 44,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002112397-26-000014:form4-12152026_011239.xml",
       "filed": "2026-12-14",
@@ -412,23 +429,6 @@
         "code": "P",
         "shares": 2500,
         "price": 38.11,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001593260-26-000014:wk-form4_1797342972.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Halderman Howard  (CIK 0001593260)",
-        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
-      ],
-      "trade": {
-        "owner": "Halderman Howard",
-        "ticker": "FRME",
-        "code": "P",
-        "shares": 725,
-        "price": 34.525,
         "acquired": true,
         "form": "4"
       }
