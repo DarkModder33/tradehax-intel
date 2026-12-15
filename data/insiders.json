@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T18:48:01.586Z",
+    "asOf": "2026-12-15T19:17:54.170Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -264,6 +264,23 @@
       }
     },
     {
+      "id": "0001772874-26-000006:form4-12152026_061249.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Pryor Felecia J.  (CIK 0001772874)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Pryor Felecia J.",
+        "ticker": "DE",
+        "code": "S",
+        "shares": 137,
+        "price": 636.06,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001737362-26-000010:wk-form4_1797346025.xml",
       "filed": "2026-12-13",
       "names": [
@@ -412,23 +429,6 @@
         "code": "P",
         "shares": 4750,
         "price": 1.58,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001653242-26-000189:wk-form4_1797355374.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Lynch Mark T  (CIK 0001829065)",
-        "Bank of N.T. Butterfield & Son Ltd  (NTB)  (CIK 0001653242)"
-      ],
-      "trade": {
-        "owner": "Lynch Mark T",
-        "ticker": "NTB",
-        "code": "P",
-        "shares": 2000,
-        "price": 51,
         "acquired": true,
         "form": "4"
       }
