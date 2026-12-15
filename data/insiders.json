@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T21:48:20.840Z",
+    "asOf": "2026-12-15T22:17:51.973Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -145,6 +145,40 @@
       }
     },
     {
+      "id": "0002131029-26-000004:wk-form4_1797371848.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Mandel Mark D.  (CIK 0002131029)",
+        "Callaway Golf Co  (CALY)  (CIK 0000837465)"
+      ],
+      "trade": {
+        "owner": "Mandel Mark D.",
+        "ticker": "CALY",
+        "code": "A",
+        "shares": 1465,
+        "price": 17.07,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002129863-26-000013:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Schwietz John L  (CIK 0002129863)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Schwietz John L",
+        "ticker": "VMI",
+        "code": "F",
+        "shares": 78,
+        "price": 401.56,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002119764-26-000055:section16.xml",
       "filed": "2026-12-15",
       "names": [
@@ -213,6 +247,23 @@
       }
     },
     {
+      "id": "0002089246-26-000005:primary_doc.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Barton Scott Winter  (CIK 0002089246)",
+        "Elauwit Connection, Inc.  (ELWT)  (CIK 0002063863)"
+      ],
+      "trade": {
+        "owner": "Barton Scott Winter",
+        "ticker": "ELWT",
+        "code": "P",
+        "shares": 500,
+        "price": 3.1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002082296-26-000013:form4-12152026_071240.xml",
       "filed": "2026-12-10",
       "names": [
@@ -265,6 +316,40 @@
       }
     },
     {
+      "id": "0002071371-26-000004:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Turi Gregory Richard  (CIK 0002071371)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Turi Gregory Richard",
+        "ticker": "VMI",
+        "code": "F",
+        "shares": 108,
+        "price": 401.56,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002068039-26-000004:form4.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Colwell James Christopher  (CIK 0002068039)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Colwell James Christopher",
+        "ticker": "VMI",
+        "code": "F",
+        "shares": 224,
+        "price": 401.56,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002063236-26-000016:form4-12152026_041201.xml",
       "filed": "2026-12-14",
       "names": [
@@ -277,6 +362,23 @@
         "code": "C",
         "shares": 4030,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002061361-26-000021:wk-form4_1797372978.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Asmerom Amine  (CIK 0002061361)",
+        "Chime Financial, Inc.  (CHYM)  (CIK 0001795586)"
+      ],
+      "trade": {
+        "owner": "Asmerom Amine",
+        "ticker": "CHYM",
+        "code": "M",
+        "shares": 8750,
+        "price": 13.89,
         "acquired": true,
         "form": "4"
       }
@@ -327,108 +429,6 @@
         "ticker": "REAX",
         "code": "M",
         "shares": 242,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002051327-26-000026:form4-12152026_091248.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Canup Edward G  (CIK 0002051327)",
-        "COLONY BANKCORP INC  (CBAN)  (CIK 0000711669)"
-      ],
-      "trade": {
-        "owner": "Canup Edward G",
-        "ticker": "CBAN",
-        "code": "P",
-        "shares": 500,
-        "price": 17.4,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002049633-26-000017:wk-form4_1797369396.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Blanchette Brian D.  (CIK 0002049633)",
-        "HUNTINGTON INGALLS INDUSTRIES, INC.  (HII)  (CIK 0001501585)"
-      ],
-      "trade": {
-        "owner": "Blanchette Brian D.",
-        "ticker": "HII",
-        "code": "A",
-        "shares": 13.631,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002047489-26-000006:wk-form4_1797366872.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Chiprin Jeff  (CIK 0002047489)",
-        "IRADIMED CORP  (IRMD)  (CIK 0001325618)"
-      ],
-      "trade": {
-        "owner": "Chiprin Jeff",
-        "ticker": "IRMD",
-        "code": "M",
-        "shares": 997,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002045927-26-000002:primary_doc.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Stefanov Brandi  (CIK 0002045927)",
-        "Embassy Bancorp, Inc.  (EMYB)  (CIK 0001449794)"
-      ],
-      "trade": {
-        "owner": "Stefanov Brandi",
-        "ticker": "EMYB",
-        "code": "P",
-        "shares": 50,
-        "price": 20.26,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002036380-26-000006:form4-12152026_091232.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Heller Gregory John  (CIK 0002036380)",
-        "Atlanta Braves Holdings, Inc.  (BATRA, BATRB, BATRK)  (CIK 0001958140)"
-      ],
-      "trade": {
-        "owner": "Heller Gregory John",
-        "ticker": "BATRK",
-        "code": "M",
-        "shares": 7661,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002036190-26-000010:form4-12152026_091223.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Plant Michael P.  (CIK 0002036190)",
-        "Atlanta Braves Holdings, Inc.  (BATRA, BATRB, BATRK)  (CIK 0001958140)"
-      ],
-      "trade": {
-        "owner": "Plant Michael P.",
-        "ticker": "BATRK",
-        "code": "M",
-        "shares": 11142,
         "price": 0,
         "acquired": true,
         "form": "4"
