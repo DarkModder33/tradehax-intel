@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T18:17:51.120Z",
+    "asOf": "2026-12-16T18:47:55.136Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -141,6 +141,23 @@
         "shares": 15644,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001893058-26-000002:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Hobson Louis  (CIK 0001893058)",
+        "Knight-Swift Transportation Holdings Inc.  (KNX)  (CIK 0001492691)"
+      ],
+      "trade": {
+        "owner": "Hobson Louis",
+        "ticker": "KNX",
+        "code": "G",
+        "shares": 800,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -413,23 +430,6 @@
         "shares": 418,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079454:wk-form4_1797423204.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Comora Mark S  (CIK 0001827111)",
-        "OPAL Fuels Inc.  (OPAL)  (CIK 0001842279)"
-      ],
-      "trade": {
-        "owner": "Comora Mark S",
-        "ticker": "OPAL",
-        "code": "P",
-        "shares": 28281,
-        "price": 0.69,
-        "acquired": true,
         "form": "4"
       }
     }
