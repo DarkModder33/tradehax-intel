@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T09:59:45.815Z",
+    "asOf": "2026-12-16T12:19:38.220Z",
     "source": "Nasdaq calendars",
     "rows": 59,
     "delay": "daily",
@@ -127,15 +127,15 @@
     {
       "kind": "earnings",
       "date": "2026-12-16",
-      "lastYearRptDt": "12/17/2025",
-      "lastYearEPS": "$0.24",
-      "time": "time-not-supplied",
-      "symbol": "OPXS",
-      "name": "Optex Systems Holdings, Inc.",
-      "marketCap": "$50,493,880",
+      "lastYearRptDt": "12/16/2025",
+      "lastYearEPS": "($0.20)",
+      "time": "time-pre-market",
+      "symbol": "OGI",
+      "name": "Organigram Global Inc.",
+      "marketCap": "$81,181,280",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.25",
-      "noOfEsts": "1"
+      "epsForecast": "$0.05",
+      "noOfEsts": "2"
     },
     {
       "kind": "earnings",
@@ -697,7 +697,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-16T09:59:45.815Z",
+      "asOf": "2026-12-16T12:19:38.220Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 19,
       "delay": "daily",
@@ -705,7 +705,7 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-16T09:59:45.860Z",
+      "asOf": "2026-12-16T12:19:38.241Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
