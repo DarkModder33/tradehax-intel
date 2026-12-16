@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T19:47:58.225Z",
+    "asOf": "2026-12-16T20:17:53.629Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -383,6 +383,23 @@
       }
     },
     {
+      "id": "0001628280-26-079636:wk-form4_1797451512.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Durn Daniel  (CIK 0001610062)",
+        "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632)"
+      ],
+      "trade": {
+        "owner": "Durn Daniel",
+        "ticker": "MRVL",
+        "code": "M",
+        "shares": 6469,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-079582:wk-form4_1797449931.xml",
       "filed": "2026-12-15",
       "names": [
@@ -411,23 +428,6 @@
         "ticker": "SEIC",
         "code": "F",
         "shares": 1700,
-        "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079524:wk-form4_1797440696.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Shah Sneha S.  (CIK 0002147135)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Shah Sneha S.",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 1023,
         "price": 99.1,
         "acquired": false,
         "form": "4"
