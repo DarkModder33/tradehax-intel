@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15T22:47:49.542Z",
+    "asOf": "2026-12-16T05:53:47.430Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0002167276-26-000004:form4-12162026_121206.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Ulrich Christian  (CIK 0002167276)",
+        "Latigo Biotherapeutics, Inc.  (LTGO)  (CIK 0002056611)"
+      ],
+      "trade": {
+        "owner": "Ulrich Christian",
+        "ticker": "LTGO",
+        "code": "A",
+        "shares": 125000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002167265-26-000002:primarydocument.xml",
       "filed": "2026-12-14",
       "names": [
@@ -37,6 +54,40 @@
         "ticker": "ULCC",
         "code": "A",
         "shares": 115607,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002158436-26-000004:wk-form4_1797374905.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hussain Mohammad  (CIK 0002158436)",
+        "AMERICAN INTERNATIONAL GROUP, INC.  (AIG)  (CIK 0000005272)"
+      ],
+      "trade": {
+        "owner": "Hussain Mohammad",
+        "ticker": "AIG",
+        "code": "F",
+        "shares": 1295,
+        "price": 72.83,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002157538-26-000006:wk-form4_1797385301.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "DiCiollo Anthony J  (CIK 0002157538)",
+        "StoneX Group Inc.  (SNEX)  (CIK 0000913760)"
+      ],
+      "trade": {
+        "owner": "DiCiollo Anthony J",
+        "ticker": "SNEX",
+        "code": "A",
+        "shares": 285000,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -89,6 +140,23 @@
         "code": "M",
         "shares": 961,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002144890-26-000012:wk-form4_1797382599.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Vollert Karl Alexander  (CIK 0002144890)",
+        "Guidewire Software, Inc.  (GWRE)  (CIK 0001528396)"
+      ],
+      "trade": {
+        "owner": "Vollert Karl Alexander",
+        "ticker": "GWRE",
+        "code": "A",
+        "shares": 1726,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -247,6 +315,40 @@
       }
     },
     {
+      "id": "0002097626-26-000006:form4-12162026_011214.xml",
+      "filed": "2026-12-12",
+      "names": [
+        "Paraie Melinda  (CIK 0002097626)",
+        "Vera Bradley, Inc.  (VRA)  (CIK 0001495320)"
+      ],
+      "trade": {
+        "owner": "Paraie Melinda",
+        "ticker": "VRA",
+        "code": "F",
+        "shares": 28314,
+        "price": 5.85,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002097504-26-000005:form4-12152026_111234.xml",
+      "filed": "2026-12-11",
+      "names": [
+        "Teichman Steven  (CIK 0002097504)",
+        "MoneyHero Ltd  (MNY, MNYWW)  (CIK 0001974044)"
+      ],
+      "trade": {
+        "owner": "Teichman Steven",
+        "ticker": "MNY",
+        "code": "J",
+        "shares": 594946,
+        "price": null,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002096815-26-000004:primarydocument.xml",
       "filed": "2026-12-15",
       "names": [
@@ -328,109 +430,6 @@
         "shares": 500,
         "price": 3.1,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002082296-26-000013:form4-12152026_071240.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Vahaviolos Aspasia Felice  (CIK 0002082296)",
-        "Mistras Group, Inc.  (MG)  (CIK 0001436126)"
-      ],
-      "trade": {
-        "owner": "Vahaviolos Aspasia Felice",
-        "ticker": "MG",
-        "code": "G",
-        "shares": 374063,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002082289-26-000017:form4-12152026_071221.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Foglia Stephanie Athena  (CIK 0002082289)",
-        "2025 Irrevocable Two-Year Grantor Retained Annuity Trust of Aspasia F. Vahaviolos  (CIK 0002102046)",
-        "Mistras Group, Inc.  (MG)  (CIK 0001436126)"
-      ],
-      "trade": {
-        "owner": "Foglia Stephanie Athena",
-        "ticker": "MG",
-        "code": "G",
-        "shares": 374063,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002076000-26-000018:form4-12152026_051209.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Langan Brian  (CIK 0002076000)",
-        "CRA INTERNATIONAL, INC.  (CRAI)  (CIK 0001053706)"
-      ],
-      "trade": {
-        "owner": "Langan Brian",
-        "ticker": "CRAI",
-        "code": "A",
-        "shares": 1.6102,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002074844-26-000018:form4-12152026_051212.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Nierenberg Eric  (CIK 0002074844)",
-        "CRA INTERNATIONAL, INC.  (CRAI)  (CIK 0001053706)"
-      ],
-      "trade": {
-        "owner": "Nierenberg Eric",
-        "ticker": "CRAI",
-        "code": "A",
-        "shares": 1.6102,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002074755-26-000010:wk-form4_1797370682.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Colodney Benjamin T  (CIK 0002074755)",
-        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
-      ],
-      "trade": {
-        "owner": "Colodney Benjamin T",
-        "ticker": "MTDR",
-        "code": "P",
-        "shares": 250,
-        "price": 42.99,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071371-26-000004:form4.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Turi Gregory Richard  (CIK 0002071371)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Turi Gregory Richard",
-        "ticker": "VMI",
-        "code": "F",
-        "shares": 108,
-        "price": 401.56,
-        "acquired": false,
         "form": "4"
       }
     }
