@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T12:17:57.538Z",
+    "asOf": "2026-12-16T12:47:50.417Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,40 @@
         "code": "A",
         "shares": 150000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002033535-26-000008:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Eleftheriou Katerina  (CIK 0002116439)",
+        "Costamare Bulkers Holdings Ltd  (CMDB)  (CIK 0002033535)"
+      ],
+      "trade": {
+        "owner": "Eleftheriou Katerina",
+        "ticker": "CMDB",
+        "code": "P",
+        "shares": 50,
+        "price": 16.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001786877-26-000009:wk-form4_1797424429.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Ehrman Monika U  (CIK 0001786877)",
+        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+      ],
+      "trade": {
+        "owner": "Ehrman Monika U",
+        "ticker": "MTDR",
+        "code": "P",
+        "shares": 425,
+        "price": 42.93,
         "acquired": true,
         "form": "4"
       }
@@ -55,6 +89,40 @@
         "code": "P",
         "shares": 450000,
         "price": 8.764,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001540655-26-000047:wk-form4_1797424386.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Foran Joseph Wm  (CIK 0001540655)",
+        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
+      ],
+      "trade": {
+        "owner": "Foran Joseph Wm",
+        "ticker": "MTDR",
+        "code": "P",
+        "shares": 2500,
+        "price": 42.59,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056956:ownership.xml",
+      "filed": "2026-11-06",
+      "names": [
+        "Wong Khai Fei  (CIK 0001949583)",
+        "CBL International Ltd  (BANL)  (CIK 0001914805)"
+      ],
+      "trade": {
+        "owner": "Wong Khai Fei",
+        "ticker": "BANL",
+        "code": "A",
+        "shares": 4000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -141,6 +209,91 @@
         "shares": 500,
         "price": 90.7,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000739421-26-000104:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hilfiger Janie M  (CIK 0001913575)",
+        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
+      ],
+      "trade": {
+        "owner": "Hilfiger Janie M",
+        "ticker": "CZFS",
+        "code": "A",
+        "shares": 81,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000739421-26-000103:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Painter John P II  (CIK 0001964749)",
+        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
+      ],
+      "trade": {
+        "owner": "Painter John P II",
+        "ticker": "CZFS",
+        "code": "A",
+        "shares": 81,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000739421-26-000102:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Behm John D  (CIK 0001693115)",
+        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
+      ],
+      "trade": {
+        "owner": "Behm John D",
+        "ticker": "CZFS",
+        "code": "A",
+        "shares": 81,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000739421-26-000101:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "BOWER JOSEPH B JR  (CIK 0001195264)",
+        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
+      ],
+      "trade": {
+        "owner": "BOWER JOSEPH B JR",
+        "ticker": "CZFS",
+        "code": "A",
+        "shares": 81,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000739421-26-000100:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Freeman Thomas E.  (CIK 0001479588)",
+        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
+      ],
+      "trade": {
+        "owner": "Freeman Thomas E.",
+        "ticker": "CZFS",
+        "code": "A",
+        "shares": 81,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -276,159 +429,6 @@
         "code": "A",
         "shares": 115607,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002158436-26-000004:wk-form4_1797374905.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Hussain Mohammad  (CIK 0002158436)",
-        "AMERICAN INTERNATIONAL GROUP, INC.  (AIG)  (CIK 0000005272)"
-      ],
-      "trade": {
-        "owner": "Hussain Mohammad",
-        "ticker": "AIG",
-        "code": "F",
-        "shares": 1295,
-        "price": 72.83,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002157538-26-000006:wk-form4_1797385301.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "DiCiollo Anthony J  (CIK 0002157538)",
-        "StoneX Group Inc.  (SNEX)  (CIK 0000913760)"
-      ],
-      "trade": {
-        "owner": "DiCiollo Anthony J",
-        "ticker": "SNEX",
-        "code": "A",
-        "shares": 285000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002147680-26-000026:wk-form4_1797370685.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "Renner Alexandra  (CIK 0002147680)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Renner Alexandra",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 1202,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002147680-26-000024:wk-form4_1797369904.xml",
-      "filed": "2026-11-09",
-      "names": [
-        "Renner Alexandra  (CIK 0002147680)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Renner Alexandra",
-        "ticker": "OKLO",
-        "code": "A",
-        "shares": 3633,
-        "price": null,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002146828-26-000018:wk-form4_1797370370.xml",
-      "filed": "2026-12-13",
-      "names": [
-        "Hanson John  (CIK 0002146828)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Hanson John",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 961,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002144890-26-000012:wk-form4_1797382599.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Vollert Karl Alexander  (CIK 0002144890)",
-        "Guidewire Software, Inc.  (GWRE)  (CIK 0001528396)"
-      ],
-      "trade": {
-        "owner": "Vollert Karl Alexander",
-        "ticker": "GWRE",
-        "code": "A",
-        "shares": 1726,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141866-26-000012:wk-form4_1797352494.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Roeder Clinton William  (CIK 0002141866)",
-        "TEAM INC  (TISI)  (CIK 0000318833)"
-      ],
-      "trade": {
-        "owner": "Roeder Clinton William",
-        "ticker": "TISI",
-        "code": "P",
-        "shares": 3578,
-        "price": 26.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002140696-26-000006:wk-form4_1797368709.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Hood Rodney E.  (CIK 0002140696)",
-        "NORTHPOINTE BANCSHARES INC  (NPB)  (CIK 0001336706)"
-      ],
-      "trade": {
-        "owner": "Hood Rodney E.",
-        "ticker": "NPB",
-        "code": "P",
-        "shares": 1250,
-        "price": 13.37,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002133572-26-000005:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Schlehuber Lisa Ann  (CIK 0002133572)",
-        "EQUITY BANCSHARES INC  (EQBK)  (CIK 0001227500)"
-      ],
-      "trade": {
-        "owner": "Schlehuber Lisa Ann",
-        "ticker": "EQBK",
-        "code": "P",
-        "shares": 4350,
-        "price": 44,
         "acquired": true,
         "form": "4"
       }
