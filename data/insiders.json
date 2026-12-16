@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T15:17:47.990Z",
+    "asOf": "2026-12-16T15:48:08.012Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -72,6 +72,23 @@
         "code": "P",
         "shares": 50,
         "price": 16.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001845216-26-000012:wk-form4_1797435584.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Edmonds Franklin S. Jr.  (CIK 0001845216)",
+        "KLX Energy Services Holdings, Inc.  (KLXE)  (CIK 0001738827)"
+      ],
+      "trade": {
+        "owner": "Edmonds Franklin S. Jr.",
+        "ticker": "KLXE",
+        "code": "P",
+        "shares": 200000,
+        "price": 0.83,
         "acquired": true,
         "form": "4"
       }
@@ -247,6 +264,23 @@
       }
     },
     {
+      "id": "0001542694-26-000002:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Baker Laurie  (CIK 0001542694)",
+        "CAMDEN PROPERTY TRUST  (CPT)  (CIK 0000906345)"
+      ],
+      "trade": {
+        "owner": "Baker Laurie",
+        "ticker": "CPT",
+        "code": "G",
+        "shares": 650,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001540655-26-000047:wk-form4_1797424386.xml",
       "filed": "2026-12-14",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 13022,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009675:doc4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "CURTIN TERRENCE R  (CIK 0001401842)",
-        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
-      ],
-      "trade": {
-        "owner": "CURTIN TERRENCE R",
-        "ticker": "TEL",
-        "code": "A",
-        "shares": 97671,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-498649:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Schlachet Amir  (CIK 0001964286)",
-        "Global-E Online Ltd.  (GLBE)  (CIK 0001835963)"
-      ],
-      "trade": {
-        "owner": "Schlachet Amir",
-        "ticker": "GLBE",
-        "code": "S",
-        "shares": 9631,
-        "price": 36.0884,
-        "acquired": false,
         "form": "4"
       }
     }
