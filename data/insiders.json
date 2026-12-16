@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T14:17:51.617Z",
+    "asOf": "2026-12-16T14:48:22.146Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -111,6 +111,23 @@
       }
     },
     {
+      "id": "0001683168-26-009560:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "LORD ALBERT L  (CIK 0001065138)",
+        "AppTech Payments Corp.  (APCX, APCXW)  (CIK 0001070050)"
+      ],
+      "trade": {
+        "owner": "LORD ALBERT L",
+        "ticker": "APCX",
+        "code": "P",
+        "shares": 40000,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001683168-26-009553:ownership.xml",
       "filed": "2026-12-15",
       "names": [
@@ -123,6 +140,40 @@
         "code": "P",
         "shares": 1506,
         "price": 1.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079488:wk-form4_1797431165.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Smernoff Chris  (CIK 0001732958)",
+        "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)"
+      ],
+      "trade": {
+        "owner": "Smernoff Chris",
+        "ticker": "EFC",
+        "code": "A",
+        "shares": 23937,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079486:wk-form4_1797431130.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Herlihy John  (CIK 0001734053)",
+        "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)"
+      ],
+      "trade": {
+        "owner": "Herlihy John",
+        "ticker": "EFC",
+        "code": "A",
+        "shares": 50976,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "L",
         "shares": 19,
         "price": 2.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-498370:ownership.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
-        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
-      ],
-      "trade": {
-        "owner": "HO LAWRENCE YAU LUNG",
-        "ticker": "MSC",
-        "code": "P",
-        "shares": 15572,
-        "price": 0.267,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005737:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Nissan Yitzhak  (CIK 0001970576)",
-        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
-      ],
-      "trade": {
-        "owner": "Nissan Yitzhak",
-        "ticker": "ELTK",
-        "code": "P",
-        "shares": 2200,
-        "price": 5.285,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-137550:tm2632074-1_4seq1.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Qiu Wenbin  (CIK 0001975717)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Qiu Wenbin",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 6050,
-        "price": 3.25,
         "acquired": true,
         "form": "4"
       }
