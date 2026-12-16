@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T14:48:22.146Z",
+    "asOf": "2026-12-16T15:17:47.990Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 150000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127484-26-000028:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Pittas Aristeidis P  (CIK 0002127484)",
+        "EuroDry Ltd.  (EDRY)  (CIK 0001731388)"
+      ],
+      "trade": {
+        "owner": "Pittas Aristeidis P",
+        "ticker": "EDRY",
+        "code": "P",
+        "shares": 450,
+        "price": 35.12,
         "acquired": true,
         "form": "4"
       }
@@ -298,6 +315,23 @@
       }
     },
     {
+      "id": "0001232523-26-000004:wk-form4_1797433268.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "RICHARDSON BRADLEY C  (CIK 0001232523)",
+        "BRADY CORP  (BRC)  (CIK 0000746598)"
+      ],
+      "trade": {
+        "owner": "RICHARDSON BRADLEY C",
+        "ticker": "BRC",
+        "code": "S",
+        "shares": 2000,
+        "price": 78.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001225208-26-009679:doc4.xml",
       "filed": "2026-12-14",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 9631,
         "price": 36.0884,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-498592:ownership.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Debbi Nir  (CIK 0001964141)",
-        "Global-E Online Ltd.  (GLBE)  (CIK 0001835963)"
-      ],
-      "trade": {
-        "owner": "Debbi Nir",
-        "ticker": "GLBE",
-        "code": "S",
-        "shares": 6766,
-        "price": 36.0343,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-498589:ownership.xml",
-      "filed": "2026-11-11",
-      "names": [
-        "Liu Chang  (CIK 0001843196)",
-        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
-      ],
-      "trade": {
-        "owner": "Liu Chang",
-        "ticker": "YQ",
-        "code": "L",
-        "shares": 19,
-        "price": 2.48,
-        "acquired": true,
         "form": "4"
       }
     }
