@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T16:18:43.073Z",
+    "asOf": "2026-12-16T16:47:55.219Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -349,6 +349,40 @@
       }
     },
     {
+      "id": "0001438327-26-000005:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hosseinion Warren  (CIK 0001438327)",
+        "Nutex Health Inc.  (NUTX)  (CIK 0001479681)"
+      ],
+      "trade": {
+        "owner": "Hosseinion Warren",
+        "ticker": "NUTX",
+        "code": "P",
+        "shares": 133,
+        "price": 149.185,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001344078-26-000006:wk-form4_1797438674.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "EDWARDS CRAWFORD H  (CIK 0001344078)",
+        "CULLEN/FROST BANKERS, INC.  (CFR, CFR-PB)  (CIK 0000039263)"
+      ],
+      "trade": {
+        "owner": "EDWARDS CRAWFORD H",
+        "ticker": "CFR",
+        "code": "G",
+        "shares": 385,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001232523-26-000004:wk-form4_1797433268.xml",
       "filed": "2026-12-15",
       "names": [
@@ -394,40 +428,6 @@
         "ticker": "TEL",
         "code": "A",
         "shares": 17099,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009677:doc4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "SAGAR MALAVIKA  (CIK 0001969020)",
-        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
-      ],
-      "trade": {
-        "owner": "SAGAR MALAVIKA",
-        "ticker": "TEL",
-        "code": "A",
-        "shares": 8470,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001225208-26-009676:doc4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Stucki Aaron Kyle  (CIK 0001824640)",
-        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
-      ],
-      "trade": {
-        "owner": "Stucki Aaron Kyle",
-        "ticker": "TEL",
-        "code": "A",
-        "shares": 13022,
         "price": 0,
         "acquired": true,
         "form": "4"
