@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T19:17:58.949Z",
+    "asOf": "2026-12-16T19:47:58.225Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -162,6 +162,23 @@
       }
     },
     {
+      "id": "0002001460-26-000009:form4a-12162026_071200.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Ledet Don P  (CIK 0002001460)",
+        "Catalyst Bancorp, Inc.  (CLST)  (CIK 0001849867)"
+      ],
+      "trade": {
+        "owner": "Ledet Don P",
+        "ticker": "CLST",
+        "code": "F",
+        "shares": 544,
+        "price": 17.6,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001893058-26-000002:primary_doc.xml",
       "filed": "2026-12-14",
       "names": [
@@ -230,6 +247,23 @@
       }
     },
     {
+      "id": "0001790261-26-000022:form4-12162026_071210.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Shackley Brian Charles  (CIK 0001790261)",
+        "AeroVironment Inc  (AVAV)  (CIK 0001368622)"
+      ],
+      "trade": {
+        "owner": "Shackley Brian Charles",
+        "ticker": "AVAV",
+        "code": "S",
+        "shares": 100,
+        "price": 130.63,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001786877-26-000009:wk-form4_1797424429.xml",
       "filed": "2026-12-14",
       "names": [
@@ -243,6 +277,40 @@
         "shares": 425,
         "price": 42.93,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001779917-26-000006:form4-12162026_071236.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "ABRAHAM THOMAS  (CIK 0001779917)",
+        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
+      ],
+      "trade": {
+        "owner": "ABRAHAM THOMAS",
+        "ticker": "BY",
+        "code": "G",
+        "shares": 2232,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001772874-26-000008:form4-12162026_071212.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Pryor Felecia J.  (CIK 0001772874)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Pryor Felecia J.",
+        "ticker": "DE",
+        "code": "S",
+        "shares": 108,
+        "price": 629.97,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -315,6 +383,23 @@
       }
     },
     {
+      "id": "0001628280-26-079582:wk-form4_1797449931.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Bharathi Sandeep  (CIK 0001975808)",
+        "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632)"
+      ],
+      "trade": {
+        "owner": "Bharathi Sandeep",
+        "ticker": "MRVL",
+        "code": "M",
+        "shares": 4713,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-079526:wk-form4_1797440733.xml",
       "filed": "2026-12-15",
       "names": [
@@ -343,91 +428,6 @@
         "ticker": "SEIC",
         "code": "F",
         "shares": 1023,
-        "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079522:wk-form4_1797440662.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Sharma Sanjay  (CIK 0001964495)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Sharma Sanjay",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 1740,
-        "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079520:wk-form4_1797440625.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Hicke Ryan  (CIK 0001799975)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Hicke Ryan",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 13047,
-        "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079518:wk-form4_1797440558.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "MCCARTHY KATHRYN  (CIK 0001101310)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "MCCARTHY KATHRYN",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 31,
-        "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079516:wk-form4_1797440517.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "McCabe Philip  (CIK 0001964748)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "McCabe Philip",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 1750,
-        "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079514:wk-form4_1797440487.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Warner Mark Andrew  (CIK 0001972425)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Warner Mark Andrew",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 486,
         "price": 99.1,
         "acquired": false,
         "form": "4"
