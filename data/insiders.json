@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T13:48:10.645Z",
+    "asOf": "2026-12-16T14:17:51.617Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 150000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117905-26-000065:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "P",
+        "shares": 2491,
+        "price": 21.7132,
         "acquired": true,
         "form": "4"
       }
@@ -107,6 +124,23 @@
         "shares": 1506,
         "price": 1.62,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079474:wk-form4_1797429474.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Rayment Kevin  (CIK 0001836011)",
+        "CURTISS WRIGHT CORP  (CW)  (CIK 0000026324)"
+      ],
+      "trade": {
+        "owner": "Rayment Kevin",
+        "ticker": "CW",
+        "code": "G",
+        "shares": 418,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -213,6 +247,142 @@
       }
     },
     {
+      "id": "0001225208-26-009679:doc4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "MITTS HEATH A  (CIK 0001339142)",
+        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
+      ],
+      "trade": {
+        "owner": "MITTS HEATH A",
+        "ticker": "TEL",
+        "code": "A",
+        "shares": 30519,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009678:doc4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Kroeger Shadrak W  (CIK 0001724314)",
+        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
+      ],
+      "trade": {
+        "owner": "Kroeger Shadrak W",
+        "ticker": "TEL",
+        "code": "A",
+        "shares": 17099,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009677:doc4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "SAGAR MALAVIKA  (CIK 0001969020)",
+        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
+      ],
+      "trade": {
+        "owner": "SAGAR MALAVIKA",
+        "ticker": "TEL",
+        "code": "A",
+        "shares": 8470,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009676:doc4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Stucki Aaron Kyle  (CIK 0001824640)",
+        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
+      ],
+      "trade": {
+        "owner": "Stucki Aaron Kyle",
+        "ticker": "TEL",
+        "code": "A",
+        "shares": 13022,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001225208-26-009675:doc4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "CURTIN TERRENCE R  (CIK 0001401842)",
+        "TE Connectivity plc  (TEL)  (CIK 0001385157)"
+      ],
+      "trade": {
+        "owner": "CURTIN TERRENCE R",
+        "ticker": "TEL",
+        "code": "A",
+        "shares": 97671,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-498649:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Schlachet Amir  (CIK 0001964286)",
+        "Global-E Online Ltd.  (GLBE)  (CIK 0001835963)"
+      ],
+      "trade": {
+        "owner": "Schlachet Amir",
+        "ticker": "GLBE",
+        "code": "S",
+        "shares": 9631,
+        "price": 36.0884,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-498592:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Debbi Nir  (CIK 0001964141)",
+        "Global-E Online Ltd.  (GLBE)  (CIK 0001835963)"
+      ],
+      "trade": {
+        "owner": "Debbi Nir",
+        "ticker": "GLBE",
+        "code": "S",
+        "shares": 6766,
+        "price": 36.0343,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-498589:ownership.xml",
+      "filed": "2026-11-11",
+      "names": [
+        "Liu Chang  (CIK 0001843196)",
+        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
+      ],
+      "trade": {
+        "owner": "Liu Chang",
+        "ticker": "YQ",
+        "code": "L",
+        "shares": 19,
+        "price": 2.48,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-498370:ownership.xml",
       "filed": "2026-12-14",
       "names": [
@@ -259,176 +429,6 @@
         "code": "P",
         "shares": 6050,
         "price": 3.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-137547:tm2632052-1_4seq1.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Shen Nan  (CIK 0001982355)",
-        "So-Young International Inc.  (SY)  (CIK 0001758530)"
-      ],
-      "trade": {
-        "owner": "Shen Nan",
-        "ticker": "SY",
-        "code": "A",
-        "shares": 153846,
-        "price": 0.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001049521-26-000106:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Caulfield Brian Robert  (CIK 0002166214)",
-        "MERCURY SYSTEMS INC  (MRCY)  (CIK 0001049521)"
-      ],
-      "trade": {
-        "owner": "Caulfield Brian Robert",
-        "ticker": "MRCY",
-        "code": "S",
-        "shares": 500,
-        "price": 90.7,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000194:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Bickford Chad  (CIK 0002019064)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "Bickford Chad",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 4844,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000193:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Bell Matthew Lane  (CIK 0002098057)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "Bell Matthew Lane",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 4844,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000192:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Anderson James Stanley  (CIK 0001921061)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "Anderson James Stanley",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 9687,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000191:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Poinsatte Richard A  (CIK 0001438345)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "Poinsatte Richard A",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 9687,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000190:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "SCHNEIDER BARRY  (CIK 0001397059)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "SCHNEIDER BARRY",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 9687,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000189:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Graham Christopher A  (CIK 0001607477)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "Graham Christopher A",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 9687,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001022671-26-000188:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Alvarez Miguel  (CIK 0001767177)",
-        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
-      ],
-      "trade": {
-        "owner": "Alvarez Miguel",
-        "ticker": "STLD",
-        "code": "A",
-        "shares": 9687,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000106:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "LANDY R JOSEPH  (CIK 0001215877)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "LANDY R JOSEPH",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
