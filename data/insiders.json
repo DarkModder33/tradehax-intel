@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T17:47:52.962Z",
+    "asOf": "2026-12-16T18:17:51.120Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,57 @@
         "code": "P",
         "shares": 50,
         "price": 16.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002014229-26-000005:wk-form4_1797444574.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Norris Jennifer  (CIK 0002014229)",
+        "FIRSTSUN CAPITAL BANCORP  (FSUN)  (CIK 0001709442)"
+      ],
+      "trade": {
+        "owner": "Norris Jennifer",
+        "ticker": "FSUN",
+        "code": "A",
+        "shares": 1720,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002014188-26-000005:wk-form4_1797444529.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Frazier Laura J  (CIK 0002014188)",
+        "FIRSTSUN CAPITAL BANCORP  (FSUN)  (CIK 0001709442)"
+      ],
+      "trade": {
+        "owner": "Frazier Laura J",
+        "ticker": "FSUN",
+        "code": "A",
+        "shares": 1564,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002014130-26-000005:wk-form4_1797444474.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Cafera Robert A  (CIK 0002014130)",
+        "FIRSTSUN CAPITAL BANCORP  (FSUN)  (CIK 0001709442)"
+      ],
+      "trade": {
+        "owner": "Cafera Robert A",
+        "ticker": "FSUN",
+        "code": "A",
+        "shares": 15644,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "P",
         "shares": 28281,
         "price": 0.69,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001619762-26-000087:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Drago Enrico  (CIK 0001967798)",
-        "Brightstar Lottery PLC  (BRSL)  (CIK 0001619762)"
-      ],
-      "trade": {
-        "owner": "Drago Enrico",
-        "ticker": "BRSL",
-        "code": "P",
-        "shares": 450000,
-        "price": 8.764,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001542694-26-000002:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Baker Laurie  (CIK 0001542694)",
-        "CAMDEN PROPERTY TRUST  (CPT)  (CIK 0000906345)"
-      ],
-      "trade": {
-        "owner": "Baker Laurie",
-        "ticker": "CPT",
-        "code": "G",
-        "shares": 650,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001540655-26-000047:wk-form4_1797424386.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Foran Joseph Wm  (CIK 0001540655)",
-        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
-      ],
-      "trade": {
-        "owner": "Foran Joseph Wm",
-        "ticker": "MTDR",
-        "code": "P",
-        "shares": 2500,
-        "price": 42.59,
         "acquired": true,
         "form": "4"
       }
