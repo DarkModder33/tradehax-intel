@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T20:48:40.724Z",
+    "asOf": "2026-12-16T20:59:58.495Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -123,6 +123,23 @@
         "code": "P",
         "shares": 50,
         "price": 16.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002032661-26-000004:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hunsberger Mary Elizabeth  (CIK 0002032661)",
+        "CULP INC  (CULP)  (CIK 0000723603)"
+      ],
+      "trade": {
+        "owner": "Hunsberger Mary Elizabeth",
+        "ticker": "CULP",
+        "code": "P",
+        "shares": 5000,
+        "price": 3.56,
         "acquired": true,
         "form": "4"
       }
@@ -400,34 +417,17 @@
       }
     },
     {
-      "id": "0001628280-26-079636:wk-form4_1797451512.xml",
+      "id": "0001628280-26-079666:wk-form4_1797454669.xml",
       "filed": "2026-12-15",
       "names": [
-        "Durn Daniel  (CIK 0001610062)",
-        "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632)"
+        "Lavorato John  (CIK 0002109575)",
+        "Madison Air Solutions Corp  (MAIR)  (CIK 0002098430)"
       ],
       "trade": {
-        "owner": "Durn Daniel",
-        "ticker": "MRVL",
-        "code": "M",
-        "shares": 6469,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079582:wk-form4_1797449931.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Bharathi Sandeep  (CIK 0001975808)",
-        "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632)"
-      ],
-      "trade": {
-        "owner": "Bharathi Sandeep",
-        "ticker": "MRVL",
-        "code": "M",
-        "shares": 4713,
+        "owner": "Lavorato John",
+        "ticker": "MAIR",
+        "code": "A",
+        "shares": 29206,
         "price": 0,
         "acquired": true,
         "form": "4"
