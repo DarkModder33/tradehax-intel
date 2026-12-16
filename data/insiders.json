@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T18:47:55.136Z",
+    "asOf": "2026-12-16T19:17:58.949Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -55,6 +55,23 @@
         "code": "P",
         "shares": 2491,
         "price": 21.7132,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002081604-26-000016:form4-12162026_071253.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Seger Andrew M  (CIK 0002081604)",
+        "GERMAN AMERICAN BANCORP, INC.  (GABC)  (CIK 0000714395)"
+      ],
+      "trade": {
+        "owner": "Seger Andrew M",
+        "ticker": "GABC",
+        "code": "P",
+        "shares": 28.3014,
+        "price": 42.4007,
         "acquired": true,
         "form": "4"
       }
@@ -196,6 +213,23 @@
       }
     },
     {
+      "id": "0001791771-26-000008:form4-12162026_071242.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Ryan Christina M  (CIK 0001791771)",
+        "GERMAN AMERICAN BANCORP, INC.  (GABC)  (CIK 0000714395)"
+      ],
+      "trade": {
+        "owner": "Ryan Christina M",
+        "ticker": "GABC",
+        "code": "P",
+        "shares": 28.3014,
+        "price": 42.4007,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001786877-26-000009:wk-form4_1797424429.xml",
       "filed": "2026-12-14",
       "names": [
@@ -225,6 +259,23 @@
         "code": "P",
         "shares": 38412,
         "price": 1.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001746448-26-000012:form4-12162026_071214.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Bawel Zachary W  (CIK 0001746448)",
+        "GERMAN AMERICAN BANCORP, INC.  (GABC)  (CIK 0000714395)"
+      ],
+      "trade": {
+        "owner": "Bawel Zachary W",
+        "ticker": "GABC",
+        "code": "P",
+        "shares": 28.3014,
+        "price": 42.4007,
         "acquired": true,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "F",
         "shares": 486,
         "price": 99.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079488:wk-form4_1797431165.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Smernoff Chris  (CIK 0001732958)",
-        "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)"
-      ],
-      "trade": {
-        "owner": "Smernoff Chris",
-        "ticker": "EFC",
-        "code": "A",
-        "shares": 23937,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079486:wk-form4_1797431130.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Herlihy John  (CIK 0001734053)",
-        "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)"
-      ],
-      "trade": {
-        "owner": "Herlihy John",
-        "ticker": "EFC",
-        "code": "A",
-        "shares": 50976,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079474:wk-form4_1797429474.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Rayment Kevin  (CIK 0001836011)",
-        "CURTISS WRIGHT CORP  (CW)  (CIK 0000026324)"
-      ],
-      "trade": {
-        "owner": "Rayment Kevin",
-        "ticker": "CW",
-        "code": "G",
-        "shares": 418,
-        "price": 0,
         "acquired": false,
         "form": "4"
       }
