@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T20:59:58.495Z",
+    "asOf": "2026-12-16T21:48:11.818Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,74 @@
       }
     },
     {
+      "id": "0002159441-26-000007:wk-form4_1797456422.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Cohen Andrew Phillip  (CIK 0002159441)",
+        "Douglas Emmett Inc  (DEI)  (CIK 0001364250)"
+      ],
+      "trade": {
+        "owner": "Cohen Andrew Phillip",
+        "ticker": "DEI",
+        "code": "A",
+        "shares": 16941,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002136316-26-000007:wk-form4_1797455353.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Brenner Eric D.  (CIK 0002136316)",
+        "Koppers Holdings Inc.  (KOP)  (CIK 0001315257)"
+      ],
+      "trade": {
+        "owner": "Brenner Eric D.",
+        "ticker": "KOP",
+        "code": "A",
+        "shares": 44,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002132897-26-000013:wk-form4_1797455418.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Fitzgerald Buffum Shannon  (CIK 0002132897)",
+        "Booz Allen Hamilton Holding Corp  (BAH)  (CIK 0001443646)"
+      ],
+      "trade": {
+        "owner": "Fitzgerald Buffum Shannon",
+        "ticker": "BAH",
+        "code": "S",
+        "shares": 466,
+        "price": 106.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002129863-26-000014:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Schwietz John L  (CIK 0002129863)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Schwietz John L",
+        "ticker": "VMI",
+        "code": "A",
+        "shares": 759,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002127484-26-000028:primary_doc.xml",
       "filed": "2026-12-14",
       "names": [
@@ -38,6 +106,40 @@
         "code": "P",
         "shares": 450,
         "price": 35.12,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002122933-26-000005:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Mulukutla Sobharani  (CIK 0002122933)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Mulukutla Sobharani",
+        "ticker": "VMI",
+        "code": "A",
+        "shares": 304,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002120516-26-000020:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Miller Michael Francis  (CIK 0002120516)",
+        "Quanterix Corp  (QTRX)  (CIK 0001503274)"
+      ],
+      "trade": {
+        "owner": "Miller Michael Francis",
+        "ticker": "QTRX",
+        "code": "M",
+        "shares": 81,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -56,6 +158,23 @@
         "shares": 2491,
         "price": 21.7132,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002093857-26-000007:wk-form4_1797455145.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Haydon William Geoffrey  (CIK 0002093857)",
+        "COMMVAULT SYSTEMS INC  (CVLT)  (CIK 0001169561)"
+      ],
+      "trade": {
+        "owner": "Haydon William Geoffrey",
+        "ticker": "CVLT",
+        "code": "S",
+        "shares": 711,
+        "price": 163.58,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -94,6 +213,23 @@
       }
     },
     {
+      "id": "0002071371-26-000005:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Turi Gregory Richard  (CIK 0002071371)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Turi Gregory Richard",
+        "ticker": "VMI",
+        "code": "A",
+        "shares": 519,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002071271-26-000026:primary_doc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -107,6 +243,159 @@
         "shares": 2000,
         "price": 62.1,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002068039-26-000005:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Colwell James Christopher  (CIK 0002068039)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Colwell James Christopher",
+        "ticker": "VMI",
+        "code": "A",
+        "shares": 713,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000381:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Carrolo Patricia  (CIK 0002167973)",
+        "Butterfly Network, Inc.  (BFLY)  (CIK 0001804176)"
+      ],
+      "trade": {
+        "owner": "Carrolo Patricia",
+        "ticker": "BFLY",
+        "code": "A",
+        "shares": 52356,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002062781-26-000030:form4-12162026_041204.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Mecklenburg Gabriel M.I.  (CIK 0002062781)",
+        "Hinge Health, Inc.  (HNGE)  (CIK 0001673743)"
+      ],
+      "trade": {
+        "owner": "Mecklenburg Gabriel M.I.",
+        "ticker": "HNGE",
+        "code": "C",
+        "shares": 150000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002057699-26-000006:wk-form4_1797455239.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Lovalekar Tushar  (CIK 0002057699)",
+        "Koppers Holdings Inc.  (KOP)  (CIK 0001315257)"
+      ],
+      "trade": {
+        "owner": "Lovalekar Tushar",
+        "ticker": "KOP",
+        "code": "A",
+        "shares": 47,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002051327-26-000028:form4-12162026_091215.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Canup Edward G  (CIK 0002051327)",
+        "COLONY BANKCORP INC  (CBAN)  (CIK 0000711669)"
+      ],
+      "trade": {
+        "owner": "Canup Edward G",
+        "ticker": "CBAN",
+        "code": "P",
+        "shares": 500,
+        "price": 16.65,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002048588-26-000024:primarydocument.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Feider Stephen  (CIK 0002048588)",
+        "Beta Bionics, Inc.  (BBNX)  (CIK 0001674632)"
+      ],
+      "trade": {
+        "owner": "Feider Stephen",
+        "ticker": "BBNX",
+        "code": "M",
+        "shares": 2197,
+        "price": 7.51,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002046429-26-000010:wk-form4_1797456193.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "King Melissa Ann  (CIK 0002046429)",
+        "Paylocity Holding Corp  (PCTY)  (CIK 0001591698)"
+      ],
+      "trade": {
+        "owner": "King Melissa Ann",
+        "ticker": "PCTY",
+        "code": "S",
+        "shares": 2297,
+        "price": 181.39,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002043648-26-000004:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Paisley Jennifer  (CIK 0002043648)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Paisley Jennifer",
+        "ticker": "VMI",
+        "code": "A",
+        "shares": 388,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002034458-26-000015:form4-12162026_041201.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Katz Zachary  (CIK 0002034458)",
+        "Grindr Inc.  (GRND)  (CIK 0001820144)"
+      ],
+      "trade": {
+        "owner": "Katz Zachary",
+        "ticker": "GRND",
+        "code": "S",
+        "shares": 13507,
+        "price": 17.33,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -140,295 +429,6 @@
         "code": "P",
         "shares": 5000,
         "price": 3.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002014229-26-000005:wk-form4_1797444574.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Norris Jennifer  (CIK 0002014229)",
-        "FIRSTSUN CAPITAL BANCORP  (FSUN)  (CIK 0001709442)"
-      ],
-      "trade": {
-        "owner": "Norris Jennifer",
-        "ticker": "FSUN",
-        "code": "A",
-        "shares": 1720,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002014188-26-000005:wk-form4_1797444529.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Frazier Laura J  (CIK 0002014188)",
-        "FIRSTSUN CAPITAL BANCORP  (FSUN)  (CIK 0001709442)"
-      ],
-      "trade": {
-        "owner": "Frazier Laura J",
-        "ticker": "FSUN",
-        "code": "A",
-        "shares": 1564,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002014130-26-000005:wk-form4_1797444474.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Cafera Robert A  (CIK 0002014130)",
-        "FIRSTSUN CAPITAL BANCORP  (FSUN)  (CIK 0001709442)"
-      ],
-      "trade": {
-        "owner": "Cafera Robert A",
-        "ticker": "FSUN",
-        "code": "A",
-        "shares": 15644,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002001460-26-000009:form4a-12162026_071200.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Ledet Don P  (CIK 0002001460)",
-        "Catalyst Bancorp, Inc.  (CLST)  (CIK 0001849867)"
-      ],
-      "trade": {
-        "owner": "Ledet Don P",
-        "ticker": "CLST",
-        "code": "F",
-        "shares": 544,
-        "price": 17.6,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001893058-26-000002:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Hobson Louis  (CIK 0001893058)",
-        "Knight-Swift Transportation Holdings Inc.  (KNX)  (CIK 0001492691)"
-      ],
-      "trade": {
-        "owner": "Hobson Louis",
-        "ticker": "KNX",
-        "code": "G",
-        "shares": 800,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001845216-26-000012:wk-form4_1797435584.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Edmonds Franklin S. Jr.  (CIK 0001845216)",
-        "KLX Energy Services Holdings, Inc.  (KLXE)  (CIK 0001738827)"
-      ],
-      "trade": {
-        "owner": "Edmonds Franklin S. Jr.",
-        "ticker": "KLXE",
-        "code": "P",
-        "shares": 200000,
-        "price": 0.83,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001801313-26-000006:wk-form4_1797426711.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Teufel Christopher  (CIK 0001801313)",
-        "Rent the Runway, Inc.  (RENT)  (CIK 0001468327)"
-      ],
-      "trade": {
-        "owner": "Teufel Christopher",
-        "ticker": "RENT",
-        "code": "A",
-        "shares": 120000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001791771-26-000008:form4-12162026_071242.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Ryan Christina M  (CIK 0001791771)",
-        "GERMAN AMERICAN BANCORP, INC.  (GABC)  (CIK 0000714395)"
-      ],
-      "trade": {
-        "owner": "Ryan Christina M",
-        "ticker": "GABC",
-        "code": "P",
-        "shares": 28.3014,
-        "price": 42.4007,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001790261-26-000022:form4-12162026_071210.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Shackley Brian Charles  (CIK 0001790261)",
-        "AeroVironment Inc  (AVAV)  (CIK 0001368622)"
-      ],
-      "trade": {
-        "owner": "Shackley Brian Charles",
-        "ticker": "AVAV",
-        "code": "S",
-        "shares": 100,
-        "price": 130.63,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001786877-26-000009:wk-form4_1797424429.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Ehrman Monika U  (CIK 0001786877)",
-        "Matador Resources Co  (MTDR)  (CIK 0001520006)"
-      ],
-      "trade": {
-        "owner": "Ehrman Monika U",
-        "ticker": "MTDR",
-        "code": "P",
-        "shares": 425,
-        "price": 42.93,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001779917-26-000006:form4-12162026_071236.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "ABRAHAM THOMAS  (CIK 0001779917)",
-        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
-      ],
-      "trade": {
-        "owner": "ABRAHAM THOMAS",
-        "ticker": "BY",
-        "code": "G",
-        "shares": 2232,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001772874-26-000008:form4-12162026_071212.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Pryor Felecia J.  (CIK 0001772874)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Pryor Felecia J.",
-        "ticker": "DE",
-        "code": "S",
-        "shares": 108,
-        "price": 629.97,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753926-26-002433:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Williams Gregg  (CIK 0001624919)",
-        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
-      ],
-      "trade": {
-        "owner": "Williams Gregg",
-        "ticker": "VANI",
-        "code": "P",
-        "shares": 38412,
-        "price": 1.43,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001746448-26-000012:form4-12162026_071214.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Bawel Zachary W  (CIK 0001746448)",
-        "GERMAN AMERICAN BANCORP, INC.  (GABC)  (CIK 0000714395)"
-      ],
-      "trade": {
-        "owner": "Bawel Zachary W",
-        "ticker": "GABC",
-        "code": "P",
-        "shares": 28.3014,
-        "price": 42.4007,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001683168-26-009560:ownership.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "LORD ALBERT L  (CIK 0001065138)",
-        "AppTech Payments Corp.  (APCX, APCXW)  (CIK 0001070050)"
-      ],
-      "trade": {
-        "owner": "LORD ALBERT L",
-        "ticker": "APCX",
-        "code": "P",
-        "shares": 40000,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001683168-26-009553:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Wesemann William  (CIK 0001310687)",
-        "Aclarion, Inc.  (ACON, ACONW)  (CIK 0001635077)"
-      ],
-      "trade": {
-        "owner": "Wesemann William",
-        "ticker": "ACON",
-        "code": "P",
-        "shares": 1506,
-        "price": 1.62,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079666:wk-form4_1797454669.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Lavorato John  (CIK 0002109575)",
-        "Madison Air Solutions Corp  (MAIR)  (CIK 0002098430)"
-      ],
-      "trade": {
-        "owner": "Lavorato John",
-        "ticker": "MAIR",
-        "code": "A",
-        "shares": 29206,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
