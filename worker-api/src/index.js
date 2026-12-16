@@ -10,6 +10,7 @@ import { accountView, PRICES, TRIAL_DAYS, usedTrial } from "./entitlements.js";
 import { randomToken, sessionPayload, sha256Hex, signToken } from "./session.js";
 import { checkoutParams, ensureCatalog, stripeClient, verifyStripeSignature } from "./stripe.js";
 import { processEvent } from "./webhook.js";
+import { qwenConsume, qwenStatus } from "./qwen.js";
 
 const PROD_ORIGINS = ["https://tradehaxai.tech", "https://www.tradehaxai.tech"];
 const LINK_TTL = 15 * 60;
@@ -195,6 +196,18 @@ async function handle(request, env) {
     if (!auth) return reply({ error: "signed_out" }, 401);
     await bumpSessionVersion(env.DB, auth.user.id);
     return reply({ ok: true });
+  }
+
+  if (path === "/v1/qwen/usage") {
+    if (!env.DB) return reply({ error: "unavailable" }, 503);
+    if (request.method === "GET") {
+      const result = await qwenStatus(env, request, url.searchParams.get("session") ?? "");
+      return reply(result.body, result.status);
+    }
+    if (request.method === "POST") {
+      const result = await qwenConsume(env, request, await readJson(request));
+      return reply(result.body, result.status);
+    }
   }
 
   return reply({ error: "Not found" }, 404);

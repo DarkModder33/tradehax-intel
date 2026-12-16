@@ -4,6 +4,9 @@ export const PRICES = { month: { amount: 2900, lookupKey: "tradehax_pro_monthly"
 export const TRIAL_DAYS = 7;
 export const FREE_AI_DAILY = 5;
 export const PRO_AI_DAILY = 200; // fair-use ceiling per Pro member per UTC day
+/** In-browser abliterated Qwen. Counts are prompt+completion tokens per UTC day; Stripe metering plugs in here later. */
+export const FREE_QWEN_DAILY_TOKENS = 25_000;
+export const PRO_QWEN_DAILY_TOKENS = 250_000;
 
 // Stripe keeps a subscription past_due while it retries a failed renewal (Smart Retries). Access
 // stays on during that window; Stripe then moves it to canceled or unpaid, which ends Pro.

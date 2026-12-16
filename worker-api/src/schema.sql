@@ -48,3 +48,10 @@ CREATE TABLE IF NOT EXISTS ai_usage (
   n INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS ai_usage_day ON ai_usage (day);
+-- Abliterated Qwen token meter (key = "sess:<id>:<day>" or "user:<id>:<day>").
+CREATE TABLE IF NOT EXISTS qwen_usage (
+  key TEXT PRIMARY KEY,
+  day TEXT NOT NULL,
+  tokens INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS qwen_usage_day ON qwen_usage (day);

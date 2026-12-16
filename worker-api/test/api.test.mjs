@@ -148,4 +148,14 @@ describe("tradehax-api", () => {
   it("email sign-in is unavailable without an email provider", async () => {
     expect((await call("/v1/auth/email", { method: "POST", body: { email: "a@b.co" } })).status).toBe(503);
   });
+
+  it("meters abliterated Qwen tokens and refuses a censored model id", async () => {
+    const session = "qwen-sess-test-01";
+    expect((await call("/v1/qwen/usage", { method: "POST", body: { session, model: "Qwen/Qwen2.5-7B-Instruct", prompt_tokens: 10, completion_tokens: 10 } })).status).toBe(400);
+    const first = await call("/v1/qwen/usage", { method: "POST", body: { session, model: "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2", prompt_tokens: 100, completion_tokens: 50 } });
+    expect(first.status).toBe(200);
+    expect(await first.json()).toMatchObject({ ok: true, billed: 150, used: 150, remaining: 25000 - 150 });
+    const status = await (await call(`/v1/qwen/usage?session=${session}`)).json();
+    expect(status).toMatchObject({ used: 150, unit: "tokens", model: "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2" });
+  });
 });
