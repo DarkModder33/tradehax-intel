@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T12:47:50.417Z",
+    "asOf": "2026-12-16T13:18:25.558Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,23 @@
       }
     },
     {
+      "id": "0001801313-26-000006:wk-form4_1797426711.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Teufel Christopher  (CIK 0001801313)",
+        "Rent the Runway, Inc.  (RENT)  (CIK 0001468327)"
+      ],
+      "trade": {
+        "owner": "Teufel Christopher",
+        "ticker": "RENT",
+        "code": "A",
+        "shares": 120000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001786877-26-000009:wk-form4_1797424429.xml",
       "filed": "2026-12-14",
       "names": [
@@ -55,6 +72,40 @@
         "code": "P",
         "shares": 425,
         "price": 42.93,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001753926-26-002433:form4.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Williams Gregg  (CIK 0001624919)",
+        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
+      ],
+      "trade": {
+        "owner": "Williams Gregg",
+        "ticker": "VANI",
+        "code": "P",
+        "shares": 38412,
+        "price": 1.43,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009553:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Wesemann William  (CIK 0001310687)",
+        "Aclarion, Inc.  (ACON, ACONW)  (CIK 0001635077)"
+      ],
+      "trade": {
+        "owner": "Wesemann William",
+        "ticker": "ACON",
+        "code": "P",
+        "shares": 1506,
+        "price": 1.62,
         "acquired": true,
         "form": "4"
       }
@@ -106,6 +157,23 @@
         "code": "P",
         "shares": 2500,
         "price": 42.59,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-056959:ownership.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 1400,
+        "price": 0.8218,
         "acquired": true,
         "form": "4"
       }
@@ -213,14 +281,133 @@
       }
     },
     {
-      "id": "0000739421-26-000104:primary_doc.xml",
+      "id": "0001022671-26-000194:form4.xml",
       "filed": "2026-12-15",
       "names": [
-        "Hilfiger Janie M  (CIK 0001913575)",
+        "Bickford Chad  (CIK 0002019064)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "Bickford Chad",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 4844,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001022671-26-000193:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Bell Matthew Lane  (CIK 0002098057)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "Bell Matthew Lane",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 4844,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001022671-26-000192:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Anderson James Stanley  (CIK 0001921061)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "Anderson James Stanley",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 9687,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001022671-26-000191:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Poinsatte Richard A  (CIK 0001438345)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "Poinsatte Richard A",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 9687,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001022671-26-000190:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "SCHNEIDER BARRY  (CIK 0001397059)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "SCHNEIDER BARRY",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 9687,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001022671-26-000189:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Graham Christopher A  (CIK 0001607477)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "Graham Christopher A",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 9687,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001022671-26-000188:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Alvarez Miguel  (CIK 0001767177)",
+        "STEEL DYNAMICS INC  (STLD)  (CIK 0001022671)"
+      ],
+      "trade": {
+        "owner": "Alvarez Miguel",
+        "ticker": "STLD",
+        "code": "A",
+        "shares": 9687,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0000739421-26-000106:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "LANDY R JOSEPH  (CIK 0001215877)",
         "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
       ],
       "trade": {
-        "owner": "Hilfiger Janie M",
+        "owner": "LANDY R JOSEPH",
         "ticker": "CZFS",
         "code": "A",
         "shares": 81,
@@ -230,204 +417,17 @@
       }
     },
     {
-      "id": "0000739421-26-000103:primary_doc.xml",
-      "filed": "2026-12-15",
+      "id": "0000739421-26-000105:primary_doc.xml",
+      "filed": "2026-12-16",
       "names": [
-        "Painter John P II  (CIK 0001964749)",
+        "DePaola Rinaldo A  (CIK 0001357944)",
         "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
       ],
       "trade": {
-        "owner": "Painter John P II",
+        "owner": "DePaola Rinaldo A",
         "ticker": "CZFS",
         "code": "A",
         "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000102:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Behm John D  (CIK 0001693115)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "Behm John D",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000101:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "BOWER JOSEPH B JR  (CIK 0001195264)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "BOWER JOSEPH B JR",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000100:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Freeman Thomas E.  (CIK 0001479588)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "Freeman Thomas E.",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000099:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "KUNES CHRISTOPHER W  (CIK 0001761558)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "KUNES CHRISTOPHER W",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000098:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Chappell Robert W  (CIK 0001357956)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "Chappell Robert W",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000097:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "JONES MICKEY L  (CIK 0001297470)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "JONES MICKEY L",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000096:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "GRAHAM ROGER C JR  (CIK 0001215854)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "GRAHAM ROGER C JR",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000739421-26-000095:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "OSBORNE TERRY B  (CIK 0001215841)",
-        "CITIZENS FINANCIAL SERVICES INC  (CZFS)  (CIK 0000739421)"
-      ],
-      "trade": {
-        "owner": "OSBORNE TERRY B",
-        "ticker": "CZFS",
-        "code": "A",
-        "shares": 81,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002170123-26-000009:ownership.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Lo John Hsing-Chien  (CIK 0002170123)",
-        "Erasca, Inc.  (ERAS)  (CIK 0001761918)"
-      ],
-      "trade": {
-        "owner": "Lo John Hsing-Chien",
-        "ticker": "ERAS",
-        "code": "A",
-        "shares": 63729,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002167276-26-000004:form4-12162026_121206.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Ulrich Christian  (CIK 0002167276)",
-        "Latigo Biotherapeutics, Inc.  (LTGO)  (CIK 0002056611)"
-      ],
-      "trade": {
-        "owner": "Ulrich Christian",
-        "ticker": "LTGO",
-        "code": "A",
-        "shares": 125000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002167265-26-000002:primarydocument.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Delehant Michael J.  (CIK 0002167265)",
-        "Frontier Group Holdings, Inc.  (ULCC)  (CIK 0001670076)"
-      ],
-      "trade": {
-        "owner": "Delehant Michael J.",
-        "ticker": "ULCC",
-        "code": "A",
-        "shares": 115607,
         "price": 0,
         "acquired": true,
         "form": "4"
