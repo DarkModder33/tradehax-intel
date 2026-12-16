@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T20:17:53.629Z",
+    "asOf": "2026-12-16T20:48:40.724Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -55,6 +55,23 @@
         "code": "P",
         "shares": 2491,
         "price": 21.7132,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002090144-26-000002:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Heatherton Lynn D  (CIK 0002090144)",
+        "CULP INC  (CULP)  (CIK 0000723603)"
+      ],
+      "trade": {
+        "owner": "Heatherton Lynn D",
+        "ticker": "CULP",
+        "code": "P",
+        "shares": 2000,
+        "price": 3.62,
         "acquired": true,
         "form": "4"
       }
@@ -413,23 +430,6 @@
         "shares": 4713,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079526:wk-form4_1797440733.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Peterson Michael  (CIK 0001745371)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Peterson Michael",
-        "ticker": "SEIC",
-        "code": "F",
-        "shares": 1700,
-        "price": 99.1,
-        "acquired": false,
         "form": "4"
       }
     }
