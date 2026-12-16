@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T22:10:01.595Z",
+    "asOf": "2026-12-16T22:47:52.749Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -162,6 +162,23 @@
       }
     },
     {
+      "id": "0002119764-26-000057:section16.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 3800,
+        "price": 2.6757,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002117905-26-000065:primary_doc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -175,6 +192,57 @@
         "shares": 2491,
         "price": 21.7132,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002103719-26-000010:wk-form4_1797459390.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Sparks Paul Eugene  (CIK 0002103719)",
+        "Baldwin Insurance Group, Inc.  (BWIN)  (CIK 0001781755)"
+      ],
+      "trade": {
+        "owner": "Sparks Paul Eugene",
+        "ticker": "BWIN",
+        "code": "G",
+        "shares": 76950,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002096961-26-000021:wk-form4_1797460203.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "PERDUE PETER  (CIK 0002096961)",
+        "Restaurant Brands International Inc.  (QSR)  (CIK 0001618756)"
+      ],
+      "trade": {
+        "owner": "PERDUE PETER",
+        "ticker": "QSR",
+        "code": "M",
+        "shares": 512.0946,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002095749-26-000001:primary_01.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Boyan Barry C.  (CIK 0002095749)",
+        "RBC Bearings INC  (RBC)  (CIK 0001324948)"
+      ],
+      "trade": {
+        "owner": "Boyan Barry C.",
+        "ticker": "RBC",
+        "code": "S",
+        "shares": 224,
+        "price": 518.44,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -264,6 +332,40 @@
       }
     },
     {
+      "id": "0002070979-26-000314:wk-form4_1797460507.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Horacio Stel Santiago  (CIK 0001999388)",
+        "Inter & Co, Inc.  (INTR)  (CIK 0001864163)"
+      ],
+      "trade": {
+        "owner": "Horacio Stel Santiago",
+        "ticker": "INTR",
+        "code": "P",
+        "shares": 37939,
+        "price": 3.9753,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002070979-26-000313:wk-form4_1797460417.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Ximenes de Almeida Guilherme  (CIK 0002002055)",
+        "Inter & Co, Inc.  (INTR)  (CIK 0001864163)"
+      ],
+      "trade": {
+        "owner": "Ximenes de Almeida Guilherme",
+        "ticker": "INTR",
+        "code": "S",
+        "shares": 5000,
+        "price": 4.15,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002068039-26-000005:form4.xml",
       "filed": "2026-12-14",
       "names": [
@@ -328,108 +430,6 @@
         "shares": 47,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002051327-26-000028:form4-12162026_091215.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Canup Edward G  (CIK 0002051327)",
-        "COLONY BANKCORP INC  (CBAN)  (CIK 0000711669)"
-      ],
-      "trade": {
-        "owner": "Canup Edward G",
-        "ticker": "CBAN",
-        "code": "P",
-        "shares": 500,
-        "price": 16.65,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002050857-26-000022:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Larson Keith D  (CIK 0002050857)",
-        "Venture Global, Inc.  (VG)  (CIK 0002007855)"
-      ],
-      "trade": {
-        "owner": "Larson Keith D",
-        "ticker": "VG",
-        "code": "M",
-        "shares": 394978,
-        "price": 0.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002048588-26-000024:primarydocument.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Feider Stephen  (CIK 0002048588)",
-        "Beta Bionics, Inc.  (BBNX)  (CIK 0001674632)"
-      ],
-      "trade": {
-        "owner": "Feider Stephen",
-        "ticker": "BBNX",
-        "code": "M",
-        "shares": 2197,
-        "price": 7.51,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002046429-26-000010:wk-form4_1797456193.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "King Melissa Ann  (CIK 0002046429)",
-        "Paylocity Holding Corp  (PCTY)  (CIK 0001591698)"
-      ],
-      "trade": {
-        "owner": "King Melissa Ann",
-        "ticker": "PCTY",
-        "code": "S",
-        "shares": 2297,
-        "price": 181.39,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002043648-26-000004:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Paisley Jennifer  (CIK 0002043648)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Paisley Jennifer",
-        "ticker": "VMI",
-        "code": "A",
-        "shares": 388,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002034458-26-000015:form4-12162026_041201.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Katz Zachary  (CIK 0002034458)",
-        "Grindr Inc.  (GRND)  (CIK 0001820144)"
-      ],
-      "trade": {
-        "owner": "Katz Zachary",
-        "ticker": "GRND",
-        "code": "S",
-        "shares": 13507,
-        "price": 17.33,
-        "acquired": false,
         "form": "4"
       }
     }
