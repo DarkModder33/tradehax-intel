@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T21:53:32.698Z",
+    "asOf": "2026-12-16T22:10:01.595Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -54,6 +54,23 @@
         "ticker": "KOP",
         "code": "A",
         "shares": 44,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002133005-26-000010:form4-12162026_101256.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Norwood Terry Brent  (CIK 0002133005)",
+        "DEERE & CO  (DE)  (CIK 0000315189)"
+      ],
+      "trade": {
+        "owner": "Norwood Terry Brent",
+        "ticker": "DE",
+        "code": "M",
+        "shares": 124,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -332,6 +349,23 @@
       }
     },
     {
+      "id": "0002050857-26-000022:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Larson Keith D  (CIK 0002050857)",
+        "Venture Global, Inc.  (VG)  (CIK 0002007855)"
+      ],
+      "trade": {
+        "owner": "Larson Keith D",
+        "ticker": "VG",
+        "code": "M",
+        "shares": 394978,
+        "price": 0.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002048588-26-000024:primarydocument.xml",
       "filed": "2026-12-14",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 13507,
         "price": 17.33,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002033535-26-000008:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Eleftheriou Katerina  (CIK 0002116439)",
-        "Costamare Bulkers Holdings Ltd  (CMDB)  (CIK 0002033535)"
-      ],
-      "trade": {
-        "owner": "Eleftheriou Katerina",
-        "ticker": "CMDB",
-        "code": "P",
-        "shares": 50,
-        "price": 16.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002032661-26-000004:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Hunsberger Mary Elizabeth  (CIK 0002032661)",
-        "CULP INC  (CULP)  (CIK 0000723603)"
-      ],
-      "trade": {
-        "owner": "Hunsberger Mary Elizabeth",
-        "ticker": "CULP",
-        "code": "P",
-        "shares": 5000,
-        "price": 3.56,
-        "acquired": true,
         "form": "4"
       }
     }
