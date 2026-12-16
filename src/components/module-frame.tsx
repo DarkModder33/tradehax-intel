@@ -3,12 +3,13 @@ import Link from "next/link";
 import { BrandLink } from "@/components/brand";
 import { SiteNav } from "@/components/site-nav";
 import { LEGAL_LINKS } from "@/components/legal/legal-page";
+import { servicesReferralHref } from "@/lib/referrals";
 
 const FOOTER_COLUMNS = [
   { title: "Markets", links: [["/markets/", "Overview"], ["/screener/", "Movers"], ["/map/", "Heatmap"], ["/watchlist/", "Watchlists"], ["/outlook/", "Daily outlook"]] },
   { title: "Flow", links: [["/alerts/", "Smart money alerts"], ["/flow/", "Options flow"], ["/offex/", "Dark pool"], ["/gex/", "Gamma"]] },
   { title: "Intelligence", links: [["/terminal/", "AI Terminal"], ["/news/", "Market news"], ["/tickers/", "Ticker pages"], ["/earnings/", "Earnings"], ["/congress/", "Congress trades"]] },
-  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Pricing"], ["/account/", "Account"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"], ["https://tradehax.net", "TradeHax services"]] },
+  { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Pricing"], ["/account/", "Account"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"], [servicesReferralHref("company-menu"), "TradeHax services"]] },
 ] as const;
 
 export function SiteFooter() {
@@ -19,7 +20,7 @@ export function SiteFooter() {
           <BrandLink size="lg" />
           <p className="mt-3 text-[12px] leading-relaxed text-muted-foreground">Institutional market intelligence for retail traders. Free to use, with an optional Pro plan.</p>
           <p className="mt-2 text-[12px]">
-            <a href="https://tradehax.net" className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">
+            <a href={servicesReferralHref("site-footer")} className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">
               tradehax.net → services, repairs & builds
             </a>
           </p>

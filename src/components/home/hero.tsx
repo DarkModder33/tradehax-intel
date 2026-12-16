@@ -10,6 +10,7 @@ import type { Pulse } from "@/lib/intel/pulse";
 import type { TrackRecord } from "@/lib/intel/track";
 import { newsTypeLabel } from "@/lib/news/labels";
 import { storyHref, type Story } from "@/lib/news/load";
+import { servicesReferralHref } from "@/lib/referrals";
 
 const VALUE = [
   { icon: Activity, title: "Track where smart money is positioning", body: "Every large sweep and block scored 0-100, with the reasons spelled out.", href: "/alerts/", cta: "Smart money alerts" },
@@ -53,7 +54,7 @@ export function HomeHero({ stories, pulse, board, track, generatedAt, datasets, 
             </div>
             <p className="mt-3 text-[12px] text-muted-foreground">Free needs no account or card. <Link href="/plans/" className="text-gold hover:underline">Pro: live tape, full gamma tools, unlimited AI, no ads. 7-day free trial · $29/mo or $249/yr.</Link> Delayed public data, clearly labeled. Not investment advice.</p>
             <p className="mt-2 text-[12px]">
-              <a href="https://tradehax.net" className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">
+              <a href={servicesReferralHref("home-hero")} className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">
                 Looking for repairs, builds or Web3 consulting? → tradehax.net
               </a>
             </p>
