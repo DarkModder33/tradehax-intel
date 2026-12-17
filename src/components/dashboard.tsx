@@ -22,6 +22,8 @@ import { PopoutView } from "@/components/popout-view";
 import { SiteNav } from "@/components/site-nav";
 import { useBreakaway } from "@/components/use-breakaway";
 import { useDashboard } from "@/components/use-dashboard";
+import { useLiveQuotes } from "@/components/live/use-live-quotes";
+import { isSchwabLive, quoteView, SESSION_LABEL } from "@/lib/live/quote";
 import { postPopout } from "@/lib/popout/channel";
 import { getPopoutSnapshot } from "@/lib/popout/live-prefs";
 import { useWatchlist } from "@/components/use-watchlist";
@@ -48,6 +50,8 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
 
   const symbolKey = symbols.join(",");
   const { data, error, refreshing, reload } = useDashboard(symbolKey, symbols.length > 0);
+  const live = useLiveQuotes(symbols);
+  const schwabLive = isSchwabLive(live.quotes);
   const breakaway = useBreakaway();
   const popTimeframe: Timeframe = view === "board" ? "15m" : view;
 
@@ -61,6 +65,25 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
     void breakaway.open({ symbols: nextSymbols, timeframe, sound });
   };
   const session = now == null ? null : usEquitySession(new Date(now));
+  const liveSessionLabel = live.session ? SESSION_LABEL[live.session] : null;
+
+  // Prefer Schwab live marks on the watchlist when available
+  const deskQuotes = useMemo(() => {
+    const base = data?.quotes ?? [];
+    if (!Object.keys(live.quotes).length) return base;
+    return base.map((q) => {
+      const lq = live.quotes[q.symbol];
+      if (!lq || lq.error || !live.session) return q;
+      const view = quoteView(lq, live.session);
+      if (!view) return q;
+      return {
+        ...q,
+        price: view.price,
+        changePercent: view.changePct,
+        asOf: Date.parse(lq.fetchedAt) || q.asOf,
+      };
+    });
+  }, [data?.quotes, live.quotes, live.session]);
 
   const hints = useMemo(() => {
     const next: Record<string, WatchHint> = {};
@@ -100,7 +123,7 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
 
   const selectedSignals = data?.signals.filter((signal) => signal.symbol === selected) ?? [];
   const agreement = selected ? describeAgreement(selectedSignals) : null;
-  const quote = data?.quotes.find((item) => item.symbol === selected);
+  const quote = deskQuotes.find((item) => item.symbol === selected);
   const featured = selected && view !== "board" ? ranked.find((signal) => signal.symbol === selected) : undefined;
   const rest = featured ? ranked.filter((signal) => signal.symbol !== selected) : ranked;
   const latestBar = data?.signals.reduce((max, signal) => Math.max(max, signal.asOf), 0) ?? 0;
@@ -114,6 +137,17 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
     setSelected((current) => (current === symbol ? null : current));
   };
 
+  const sourceBadge =
+    data?.health.status === "demo"
+      ? "Demo data"
+      : data?.health.status === "disagrees"
+        ? "Sources differ"
+        : schwabLive
+          ? "Schwab live"
+          : data
+            ? "Yahoo Finance"
+            : null;
+
   return (
     <div className="min-h-dvh">
       <SiteNav />
@@ -123,48 +157,47 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
           <p className="eyebrow">Signal desk</p>
           <h2 className="text-xl font-semibold tracking-tight md:text-2xl">Your watchlist, scored on six timeframes</h2>
         </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {data ? (
-              <Badge
-                variant="outline"
-                className={cn(
-                  data.health.status === "demo" && "border-gold/50 text-gold",
-                  data.health.status === "disagrees" && "border-bearish/50 text-bearish",
-                )}
-              >
-                {data.health.status === "demo"
-                  ? "Demo data"
-                  : data.health.status === "disagrees"
-                    ? "Sources differ"
-                    : "Yahoo Finance"}
-              </Badge>
-            ) : null}
-            {session ? (
-              <span className="text-xs text-muted-foreground">{session.label}</span>
-            ) : null}
-            <span className="text-xs text-muted-foreground" aria-live="polite">
-              {refreshing ? "Updating" : data && now ? `Synced ${formatAge(data.updatedAt, now)}` : "Loading"}
-            </span>
-            <Button
-              type="button"
+        <div className="flex flex-wrap items-center gap-2">
+          {sourceBadge ? (
+            <Badge
               variant="outline"
-              size="sm"
-              onClick={() => openPopout(selected ? [selected] : symbols.slice(0, 4), popTimeframe)}
-              disabled={symbols.length === 0}
+              className={cn(
+                data?.health.status === "demo" && "border-gold/50 text-gold",
+                data?.health.status === "disagrees" && "border-bearish/50 text-bearish",
+                schwabLive && data?.health.status !== "demo" && data?.health.status !== "disagrees" && "border-bullish/50 text-bullish",
+              )}
             >
-              Pop out
-            </Button>
-            <Button type="button" variant="ghost" size="icon-sm" aria-label="Refresh signals" onClick={reload} disabled={symbols.length === 0}>
-              <RefreshCw className={refreshing ? "animate-spin" : undefined} />
-            </Button>
-          </div>
+              {sourceBadge}
+            </Badge>
+          ) : null}
+          {liveSessionLabel ? (
+            <span className="text-xs text-muted-foreground">{liveSessionLabel}</span>
+          ) : session ? (
+            <span className="text-xs text-muted-foreground">{session.label}</span>
+          ) : null}
+          <span className="text-xs text-muted-foreground" aria-live="polite">
+            {refreshing ? "Updating" : data && now ? `Synced ${formatAge(data.updatedAt, now)}` : "Loading"}
+          </span>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => openPopout(selected ? [selected] : symbols.slice(0, 4), popTimeframe)}
+            disabled={symbols.length === 0}
+          >
+            Pop out
+          </Button>
+          <Button type="button" variant="ghost" size="icon-sm" aria-label="Refresh signals" onClick={reload} disabled={symbols.length === 0}>
+            <RefreshCw className={refreshing ? "animate-spin" : undefined} />
+          </Button>
+        </div>
       </section>
 
       <div className="mx-auto grid w-full max-w-[1400px] gap-6 px-4 py-4 md:grid-cols-[280px_minmax(0,1fr)] md:px-6 md:py-6">
         <aside className="min-w-0 md:sticky md:top-[4.5rem] md:h-[calc(100dvh-5.5rem)]">
           <Watchlist
             symbols={symbols}
-            quotes={data?.quotes ?? []}
+            quotes={deskQuotes}
             errors={data?.errors ?? []}
             hints={hints}
             selected={selected}
@@ -182,9 +215,7 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
                   {view === "board" ? "Where the timeframes agree" : `Ranked on the ${TIMEFRAME_LABEL[view]}`}
                 </h3>
               </div>
-              {latestBar ? (
-                <p className="text-xs text-muted-foreground">Last bar {formatEt(latestBar)}</p>
-              ) : null}
+              {latestBar ? <p className="text-xs text-muted-foreground">Last bar {formatEt(latestBar)}</p> : null}
             </div>
             <div role="group" aria-label="Timeframe" className="flex gap-1 overflow-x-auto pb-1">
               {TIMEFRAMES.map((timeframe) => (
@@ -218,7 +249,7 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
               <p className="mt-1 text-foreground/90">{data.source.disclaimer}</p>
             </div>
           ) : data ? (
-            <DataHealthPanel data={data} />
+            <DataHealthPanel data={data} schwabLive={schwabLive} />
           ) : null}
 
           {session?.status === "closed" && data?.source.kind === "live" ? (
@@ -272,7 +303,7 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
               {featured ? (
                 <SignalCard
                   signal={featured}
-                  quote={data.quotes.find((item) => item.symbol === featured.symbol)}
+                  quote={deskQuotes.find((item) => item.symbol === featured.symbol)}
                   peers={data.signals.filter((item) => item.symbol === featured.symbol)}
                   selected
                   onSelect={() => setSelected(featured.symbol)}
@@ -286,16 +317,14 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
               {rest.length > 0 ? (
                 <>
                   {featured ? (
-                    <h3 className="text-[11px] tracking-[0.18em] text-muted-foreground uppercase">
-                      Also on this timeframe
-                    </h3>
+                    <h3 className="text-[11px] tracking-[0.18em] text-muted-foreground uppercase">Also on this timeframe</h3>
                   ) : null}
                   <div className="grid gap-4 xl:grid-cols-2">
                     {rest.map((signal) => (
                       <SignalCard
                         key={`${signal.symbol}-${signal.timeframe}`}
                         signal={signal}
-                        quote={data.quotes.find((item) => item.symbol === signal.symbol)}
+                        quote={deskQuotes.find((item) => item.symbol === signal.symbol)}
                         peers={data.signals.filter((item) => item.symbol === signal.symbol)}
                         selected={selected === signal.symbol}
                         onSelect={() => setSelected(signal.symbol)}
@@ -331,14 +360,15 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
           </p>
         </main>
       </div>
-      {breakaway.pipWindow
-        ? createPortal(<PopoutView />, breakaway.pipWindow.document.body)
-        : null}
+      {breakaway.pipWindow ? createPortal(<PopoutView />, breakaway.pipWindow.document.body) : null}
     </div>
   );
 }
 
-function historyFor(data: NonNullable<ReturnType<typeof useDashboard>["data"]>, signal: { symbol: string; timeframe: Timeframe; direction: "bullish" | "bearish" | "neutral" }): string {
+function historyFor(
+  data: NonNullable<ReturnType<typeof useDashboard>["data"]>,
+  signal: { symbol: string; timeframe: Timeframe; direction: "bullish" | "bearish" | "neutral" },
+): string {
   if (signal.direction === "neutral") return "Mixed readings are left out of the hit rate.";
   return data.cells[cellKey(signal.symbol, signal.timeframe, signal.direction)]?.label ?? "History has not been measured for this timeframe yet.";
 }
@@ -352,22 +382,26 @@ function noteFor(
   const sector = SYMBOL_SECTOR[symbol];
   const row = data.context?.sectors.find((item) => item.symbol === sector);
   if (!row) return base;
-  const excess = `${row.excessVsSpy >= 0 ? "+" : ""}${formatDigits((row.excessVsSpy * 100), 1)}% vs SPY over 20 days`;
+  const excess = `${row.excessVsSpy >= 0 ? "+" : ""}${formatDigits(row.excessVsSpy * 100, 1)}% vs SPY over 20 days`;
   const sectorLine = `${row.name} is ${excess}.`;
   return base ? `${base} ${sectorLine}` : sectorLine;
 }
 
-function DataHealthPanel({ data }: { data: NonNullable<ReturnType<typeof useDashboard>["data"]> }) {
+function DataHealthPanel({
+  data,
+  schwabLive,
+}: {
+  data: NonNullable<ReturnType<typeof useDashboard>["data"]>;
+  schwabLive: boolean;
+}) {
   const context = data.context;
   const leaders = context?.sectors.slice(0, 2) ?? [];
   const laggard = context?.sectors.at(-1);
   return (
     <section className="rounded-2xl bg-card/70 px-4 py-3 text-sm leading-relaxed ring-1 ring-foreground/10">
       <p>
-        <span className="font-medium">{data.health.primaryLabel}.</span>{" "}
-        <span className={data.health.status === "disagrees" ? "text-bearish" : "text-muted-foreground"}>
-          {data.health.detail}
-        </span>
+        <span className="font-medium">{schwabLive ? "Live marks: Schwab." : `${data.health.primaryLabel}.`}</span>{" "}
+        <span className={data.health.status === "disagrees" ? "text-bearish" : "text-muted-foreground"}>{data.health.detail}</span>
       </p>
       <p className="mt-1 text-muted-foreground">{data.source.disclaimer}</p>
       <p className="mt-1 text-muted-foreground">{journalLine(data.journal)}</p>
@@ -378,8 +412,8 @@ function DataHealthPanel({ data }: { data: NonNullable<ReturnType<typeof useDash
       ) : null}
       {leaders.length > 0 ? (
         <p className="mt-1 text-muted-foreground">
-          Strongest vs SPY: {leaders.map((item) => `${item.name} ${formatDigits((item.excessVsSpy * 100), 1)}%`).join(", ")}
-          {laggard ? `. Softest: ${laggard.name} ${formatDigits((laggard.excessVsSpy * 100), 1)}%` : ""}.
+          Strongest vs SPY: {leaders.map((item) => `${item.name} ${formatDigits(item.excessVsSpy * 100, 1)}%`).join(", ")}
+          {laggard ? `. Softest: ${laggard.name} ${formatDigits(laggard.excessVsSpy * 100, 1)}%` : ""}.
         </p>
       ) : null}
       {context && context.crypto.length > 0 ? (
@@ -395,7 +429,8 @@ function DataHealthPanel({ data }: { data: NonNullable<ReturnType<typeof useDash
       ) : null}
       <p className="mt-1 text-xs text-muted-foreground">{context?.earnings.detail ?? "Earnings dates: not checked."}</p>
       <p className="mt-2 text-xs text-muted-foreground">
-        Track record: {data.track.trials} configurations tried. Deflated Sharpe probability {formatDigits(data.track.deflatedSharpe, 2)}. Logistic combiner {data.track.adopted ? "adopted" : "not adopted"}. {data.track.reason}
+        Track record: {data.track.trials} configurations tried. Deflated Sharpe probability {formatDigits(data.track.deflatedSharpe, 2)}. Logistic combiner{" "}
+        {data.track.adopted ? "adopted" : "not adopted"}. {data.track.reason}
         {data.track.modelLogLoss != null && data.track.baseLogLoss != null && data.track.legacyLogLoss != null
           ? ` Out-of-sample log-loss ${formatDigits(data.track.modelLogLoss, 3)} versus base ${formatDigits(data.track.baseLogLoss, 3)} and legacy ${formatDigits(data.track.legacyLogLoss, 3)}.`
           : ""}
@@ -420,38 +455,26 @@ function EmptyWatchlist() {
     <div className="rounded-2xl bg-card/80 px-5 py-8 ring-1 ring-foreground/10">
       <h2 className="text-lg font-semibold">The watchlist is empty</h2>
       <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
-        Add a ticker to start a briefing. The desk holds up to {MAX_SYMBOLS} names. SPY, QQQ, and NVDA are a reasonable place to begin.
+        Add a few names to score them across six timeframes. Live marks come from Schwab when the feed is up.
       </p>
     </div>
   );
 }
 
 function ScoreLegend() {
-  const weights = (Object.keys(FACTOR_WEIGHTS) as Array<keyof typeof FACTOR_WEIGHTS>).map((id) => ({
-    id,
-    label: id === "macd" ? "MACD 12/26/9" : id === "rsi" ? "RSI 14" : id === "volume" ? "Volume vs the last 20 bars" : FACTOR_LABEL[id],
-    weight: FACTOR_WEIGHTS[id],
-  }));
   return (
-    <details className="rounded-2xl bg-card/60 px-4 py-3 ring-1 ring-foreground/10">
-      <summary className="cursor-pointer text-sm font-medium">How the confidence score works</summary>
-      <div className="mt-3 max-w-2xl space-y-3 text-sm leading-relaxed text-muted-foreground">
-        <p>Five standard indicators each cast a fixed share of the vote:</p>
-        <ul className="grid gap-1 sm:grid-cols-2">
-          {weights.map((item) => (
-            <li key={item.id} className="flex justify-between gap-3 rounded-lg bg-foreground/5 px-3 py-1.5 font-mono text-xs text-foreground/90">
-              <span>{item.label}</span>
-              <span>{Math.round(item.weight * 100)}%</span>
-            </li>
-          ))}
-        </ul>
-        <p>
-          Each one votes bullish, bearish, or neutral. Confidence is {Math.round(SCORE_BLEND.strength * 100)}% the strength of that weighted vote and {Math.round(SCORE_BLEND.agreement * 100)}% how many of the votes agree, then reduced when some indicators sit out. One loud reading cannot look like a full agreement.
-        </p>
-        <p>
-          If the weighted vote is within {NEUTRAL_NET} of zero, the timeframe is mixed. The same rules run independently on 1m, 5m, 15m, 1h, 4h, and 1D. The agreement line counts how many of those timeframes share a side. Intraday VWAP resets each US session. The daily timeframe uses a 20-session VWAP.
-        </p>
-      </div>
+    <details className="rounded-xl border border-border/80 px-4 py-3 text-sm">
+      <summary className="cursor-pointer font-medium">How the score is built</summary>
+      <ul className="mt-3 flex flex-col gap-1 text-muted-foreground">
+        {Object.entries(FACTOR_WEIGHTS).map(([id, weight]) => (
+          <li key={id}>
+            {FACTOR_LABEL[id as keyof typeof FACTOR_LABEL] ?? id}: {Math.round(weight * 100)}%
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-xs text-muted-foreground">
+        Neutral band {NEUTRAL_NET}. Blend {SCORE_BLEND}. Bars still load from the research feed; marks on the desk prefer Schwab live when available.
+      </p>
     </details>
   );
 }
