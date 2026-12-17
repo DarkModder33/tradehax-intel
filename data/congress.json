@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-17T18:57:14.908Z",
+    "asOf": "2026-12-17T19:48:03.100Z",
     "source": "House Clerk periodic transaction reports",
-    "rows": 1122,
+    "rows": 1120,
     "delay": "daily",
     "stale": false,
     "unavailable": false
@@ -1377,6 +1377,44 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
     },
     {
+      "ticker": "GOOGL",
+      "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
+      "assetType": "ST",
+      "type": "Purchase",
+      "owner": "DC",
+      "transactionDate": "2026-11-20",
+      "notifiedDate": "2026-11-20",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Grace Meng",
+      "party": "Democrat",
+      "chamber": "House",
+      "district": "NY06",
+      "filed": "2026-12-16",
+      "docId": "20021826",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+    },
+    {
+      "ticker": "GOOGL",
+      "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
+      "assetType": "ST",
+      "type": "Purchase",
+      "owner": "JT",
+      "transactionDate": "2026-11-20",
+      "notifiedDate": "2026-11-20",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Grace Meng",
+      "party": "Democrat",
+      "chamber": "House",
+      "district": "NY06",
+      "filed": "2026-12-16",
+      "docId": "20021826",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+    },
+    {
       "ticker": "AMZN",
       "asset": "Amazon.com, Inc. - Common Stock (AMZN)",
       "assetType": "ST",
@@ -1413,6 +1451,25 @@
       "filed": "2026-12-08",
       "docId": "20037974",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
+      "ticker": "SVBT",
+      "asset": "SVB&T CORP (SVBT)",
+      "assetType": "ST",
+      "type": "Sale",
+      "owner": "Self",
+      "transactionDate": "2026-11-20",
+      "notifiedDate": "2026-11-20",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Mark Messmer",
+      "party": "Republican",
+      "chamber": "House",
+      "district": "IN08",
+      "filed": "2026-12-16",
+      "docId": "20037968",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
     },
     {
       "ticker": "VZ",
@@ -1774,6 +1831,25 @@
       "filed": "2026-12-15",
       "docId": "20038026",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+      "ticker": "LHX",
+      "asset": "L3Harris Technologies, Inc. Common Stock (LHX)",
+      "assetType": "ST",
+      "type": "Sale",
+      "owner": "SP",
+      "transactionDate": "2026-11-16",
+      "notifiedDate": "2026-11-16",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Grace Meng",
+      "party": "Democrat",
+      "chamber": "House",
+      "district": "NY06",
+      "filed": "2026-12-16",
+      "docId": "20021826",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
     },
     {
       "ticker": "CMI",
@@ -15874,25 +15950,6 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf"
     },
     {
-      "ticker": "IBP",
-      "asset": "Installed Building Products, Inc. Common Stock (IBP)",
-      "assetType": "ST",
-      "type": "Purchase",
-      "owner": "Self",
-      "transactionDate": "2026-08-14",
-      "notifiedDate": "2026-08-20",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-08-20",
-      "docId": "20035289",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf"
-    },
-    {
       "ticker": "MSFT",
       "asset": "Microsoft Corporation - Common Stock (MSFT)",
       "assetType": "OP",
@@ -16043,25 +16100,6 @@
       "filed": "2026-09-01",
       "docId": "20035326",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf"
-    },
-    {
-      "ticker": "T",
-      "asset": "AT&T Inc. (T)",
-      "assetType": "ST",
-      "type": "Sale",
-      "owner": "Self",
-      "transactionDate": "2026-08-14",
-      "notifiedDate": "2026-08-14",
-      "amount": "$50,001 - $100,000",
-      "amountLow": 50001,
-      "amountHigh": 100000,
-      "member": "Tim Moore",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "NC14",
-      "filed": "2026-08-20",
-      "docId": "20035291",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035291.pdf"
     },
     {
       "ticker": "AAPL",
@@ -16480,82 +16518,6 @@
       "filed": "2026-09-15",
       "docId": "20035420",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf"
-    },
-    {
-      "ticker": "GOOGL",
-      "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
-      "assetType": "ST",
-      "type": "Purchase",
-      "owner": "Self",
-      "transactionDate": "2026-08-11",
-      "notifiedDate": "2026-08-20",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-08-20",
-      "docId": "20035289",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf"
-    },
-    {
-      "ticker": "GOOGL",
-      "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
-      "assetType": "ST",
-      "type": "Purchase",
-      "owner": "Self",
-      "transactionDate": "2026-08-11",
-      "notifiedDate": "2026-08-20",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-08-20",
-      "docId": "20035289",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf"
-    },
-    {
-      "ticker": "MSFT",
-      "asset": "Microsoft Corporation - Common Stock (MSFT)",
-      "assetType": "ST",
-      "type": "Sale",
-      "owner": "Self",
-      "transactionDate": "2026-08-11",
-      "notifiedDate": "2026-08-20",
-      "amount": "$15,001 - $50,000",
-      "amountLow": 15001,
-      "amountHigh": 50000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-08-20",
-      "docId": "20035289",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf"
-    },
-    {
-      "ticker": "PG",
-      "asset": "Procter & Gamble Company (PG)",
-      "assetType": "ST",
-      "type": "Purchase",
-      "owner": "Self",
-      "transactionDate": "2026-08-11",
-      "notifiedDate": "2026-08-20",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "David J. Taylor",
-      "party": "Republican",
-      "chamber": "House",
-      "district": "OH02",
-      "filed": "2026-08-20",
-      "docId": "20035289",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf"
     },
     {
       "ticker": "SHAK",
@@ -21327,11 +21289,11 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     }
   ],
-  "note": "1,122 trades parsed from 134 electronic House filings in the last 120 days. 26 scanned paper filings have no text and are linked, not parsed.",
+  "note": "1,120 trades parsed from 135 electronic House filings in the last 120 days. 25 scanned paper filings have no text and are linked, not parsed.",
   "counts": {
     "filings": 160,
-    "parsed": 134,
-    "scanned": 26,
+    "parsed": 135,
+    "scanned": 25,
     "errors": 0
   },
   "docs": [
@@ -21964,19 +21926,40 @@
       "status": "parsed"
     },
     {
-      "docId": "20035289",
+      "docId": "20038024",
       "status": "parsed"
     },
     {
-      "docId": "20035291",
+      "docId": "20021826",
       "status": "parsed"
     },
     {
-      "docId": "9116311",
-      "status": "scanned"
+      "docId": "20037968",
+      "status": "parsed"
     }
   ],
   "filings": [
+    {
+      "name": "Hon. Scott H. Peters",
+      "state": "CA50",
+      "filed": "2026-12-16",
+      "docId": "20038024",
+      "year": 2026
+    },
+    {
+      "name": "Hon. Mark Messmer",
+      "state": "IN08",
+      "filed": "2026-12-16",
+      "docId": "20037968",
+      "year": 2026
+    },
+    {
+      "name": "Hon. Grace Meng",
+      "state": "NY06",
+      "filed": "2026-12-16",
+      "docId": "20021826",
+      "year": 2026
+    },
     {
       "name": "Hon. William R. Timmons IV",
       "state": "SC04",
@@ -23074,27 +23057,6 @@
       "state": "WA01",
       "filed": "2026-08-21",
       "docId": "20035274",
-      "year": 2026
-    },
-    {
-      "name": "Hon. David J. Taylor",
-      "state": "OH02",
-      "filed": "2026-08-20",
-      "docId": "20035289",
-      "year": 2026
-    },
-    {
-      "name": "Hon. Harold Dallas Rogers",
-      "state": "KY05",
-      "filed": "2026-08-20",
-      "docId": "9116311",
-      "year": 2026
-    },
-    {
-      "name": "Hon. Tim Moore",
-      "state": "NC14",
-      "filed": "2026-08-20",
-      "docId": "20035291",
       "year": 2026
     }
   ],

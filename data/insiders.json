@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T18:57:14.608Z",
+    "asOf": "2026-12-17T19:48:02.512Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 2.43,
         "price": 105.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002153675-26-000004:primary_doc.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Aulet Thomas Barclay  (CIK 0002153675)",
+        "Interactive Strength, Inc.  (TRNR)  (CIK 0001785056)"
+      ],
+      "trade": {
+        "owner": "Aulet Thomas Barclay",
+        "ticker": "TRNR",
+        "code": "J",
+        "shares": 388386,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -94,6 +111,23 @@
       }
     },
     {
+      "id": "0002115436-26-000056:form4.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Chapman Neil A  (CIK 0001628306)",
+        "ExxonMobil Holdings Corp  (XOM)  (CIK 0002115436)"
+      ],
+      "trade": {
+        "owner": "Chapman Neil A",
+        "ticker": "XOM",
+        "code": "G",
+        "shares": 1295,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002112450-26-000003:primary_doc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -162,6 +196,23 @@
       }
     },
     {
+      "id": "0002050028-26-000008:wk-form4_1797534803.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Meisner Mary E  (CIK 0002050028)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
+      ],
+      "trade": {
+        "owner": "Meisner Mary E",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 56,
+        "price": 69.48,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002010288-26-000009:form4.xml",
       "filed": "2026-12-15",
       "names": [
@@ -173,6 +224,23 @@
         "ticker": "HUM",
         "code": "M",
         "shares": 5789,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002006065-26-000007:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Rechtin James A.  (CIK 0002006065)",
+        "HUMANA INC  (HUM)  (CIK 0000049071)"
+      ],
+      "trade": {
+        "owner": "Rechtin James A.",
+        "ticker": "HUM",
+        "code": "M",
+        "shares": 19585,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -332,104 +400,36 @@
       }
     },
     {
-      "id": "0001775052-26-000009:wk-form4_1797529619.xml",
-      "filed": "2026-12-16",
+      "id": "0001836770-26-000009:wk-form4_1797536171.xml",
+      "filed": "2026-12-15",
       "names": [
-        "Gardner Donald T. III  (CIK 0001775052)",
-        "KEWAUNEE SCIENTIFIC CORP /DE/  (KEQU)  (CIK 0000055529)"
+        "Kenefick Jeffrey P.  (CIK 0001836770)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
       ],
       "trade": {
-        "owner": "Gardner Donald T. III",
-        "ticker": "KEQU",
-        "code": "S",
-        "shares": 200,
-        "price": 35.6,
+        "owner": "Kenefick Jeffrey P.",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 107,
+        "price": 69.48,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001768291-26-000010:form4.xml",
+      "id": "0001785682-26-000006:wk-form4_1797534439.xml",
       "filed": "2026-12-15",
       "names": [
-        "Ventura Joseph C  (CIK 0001768291)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
+        "Cosgrove Peter K  (CIK 0001785682)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
       ],
       "trade": {
-        "owner": "Ventura Joseph C",
-        "ticker": "HUM",
-        "code": "M",
-        "shares": 5486,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001748812-26-000007:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Mellet Celeste  (CIK 0001748812)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
-      ],
-      "trade": {
-        "owner": "Mellet Celeste",
-        "ticker": "HUM",
-        "code": "M",
-        "shares": 7257,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001736979-26-000032:wk-form4_1797518860.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Tejada Jennifer  (CIK 0001736979)",
-        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
-      ],
-      "trade": {
-        "owner": "Tejada Jennifer",
-        "ticker": "EL",
-        "code": "A",
-        "shares": 17.06,
-        "price": 105.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001734650-26-000004:wk-form4_1797530982.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "SHIN YONG SIN  (CIK 0001734650)",
-        "OP Bancorp  (OPBK)  (CIK 0001722010)"
-      ],
-      "trade": {
-        "owner": "SHIN YONG SIN",
-        "ticker": "OPBK",
-        "code": "G",
-        "shares": 3500,
-        "price": 0,
+        "owner": "Cosgrove Peter K",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 124,
+        "price": 69.48,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001708055-26-000101:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Marmurek Eric S  (CIK 0001720721)",
-        "Ribbon Communications Inc.  (RBBN)  (CIK 0001708055)"
-      ],
-      "trade": {
-        "owner": "Marmurek Eric S",
-        "ticker": "RBBN",
-        "code": "M",
-        "shares": 84860,
-        "price": null,
-        "acquired": true,
         "form": "4"
       }
     }
