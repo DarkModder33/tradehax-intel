@@ -69,8 +69,6 @@ export function ForecastBoard() {
 
   useEffect(() => {
     const ctrl = new AbortController();
-    setPending(true);
-    setError("");
     fetch(`${ENDPOINT}?symbol=${symbol}`, { signal: ctrl.signal })
       .then(async (res) => {
         const body = (await res.json()) as Desk;
@@ -96,7 +94,12 @@ export function ForecastBoard() {
           <button
             key={name}
             type="button"
-            onClick={() => setSymbol(name)}
+            onClick={() => {
+              if (name === symbol) return;
+              setSymbol(name);
+              setPending(true);
+              setError("");
+            }}
             className={name === symbol ? "rounded-full bg-[#E6B84A] px-3 py-1 text-[12px] font-semibold text-[#1c1508]" : "rounded-full border border-white/10 px-3 py-1 text-[12px] text-foreground/80 hover:border-white/30"}
           >
             {name}
@@ -155,7 +158,7 @@ export function ForecastBoard() {
           </ul>
         </div>
         <div className="rounded-2xl border border-white/10 p-4">
-          <p className="text-[12px] tracking-wide text-muted-foreground uppercase">This name's replay</p>
+          <p className="text-[12px] tracking-wide text-muted-foreground uppercase">Replay on this name</p>
           <p className="mt-2 text-[28px] font-semibold">{desk?.record.hitRate == null ? "—" : `${(desk.record.hitRate * 100).toFixed(0)}%`}</p>
           <p className="text-[13px] text-muted-foreground">
             {desk ? `${desk.record.hits} hit · ${desk.record.misses} miss · ${desk.record.flats} flat · MAE ${desk.record.maeBps.toFixed(0)} bps` : "Scored only when the lean and the next bar both leave flat."}
