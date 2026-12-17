@@ -1,6 +1,7 @@
 /**
  * Live quotes with pre-market and after-hours prices, from the tradehax-quote Worker
- * (worker-quote/). Keyless sources fetched server side; the browser only sees this Worker.
+ * (worker-quote/). Schwab is primary when SCHWAB_ACCESS_TOKEN is set on the Worker;
+ * Nasdaq/Yahoo are fallbacks. The browser only talks to this Worker.
  * Set NEXT_PUBLIC_QUOTE_URL=off to fall back to the static data-run prices everywhere.
  */
 export const QUOTE_URL = (process.env.NEXT_PUBLIC_QUOTE_URL ?? "https://tradehax-quote.mike-flaherty.workers.dev").replace(/\/+$/, "");
@@ -20,9 +21,18 @@ export interface LiveQuote {
   regularChange: number | null;
   regularChangePct: number | null;
   prevClose: number | null;
+  bid?: number | null;
+  ask?: number | null;
+  mark?: number | null;
+  volume?: number | null;
+  high?: number | null;
+  low?: number | null;
+  open?: number | null;
   /** Latest pre-market or after-hours trade, with its change vs the regular close. */
   ext: { price: number; time: string | null; change: number | null; changePct: number | null } | null;
   fetchedAt: string;
+  live?: boolean;
+  realtime?: boolean;
   /** Both sources failed and this is the last good quote (up to 15 min old). */
   stale?: boolean;
   error?: string;
@@ -34,7 +44,26 @@ export interface QuoteResponse {
   quotes: Record<string, LiveQuote>;
 }
 
-export const SESSION_LABEL: Record<Session, string> = { pre: "Pre-market", regular: "Market open", post: "After-hours", closed: "Market closed" };
+export interface SessionResponse {
+  source: string;
+  date: string;
+  isOpen: boolean;
+  marketType: string;
+  sessionHours: {
+    preMarket?: { start: string; end: string }[];
+    regularMarket?: { start: string; end: string }[];
+    postMarket?: { start: string; end: string }[];
+  };
+  clockSession: Session;
+  asOf: string;
+}
+
+export const SESSION_LABEL: Record<Session, string> = {
+  pre: "Pre-market",
+  regular: "Market open",
+  post: "After-hours",
+  closed: "Market closed",
+};
 
 export interface QuoteView {
   price: number;
@@ -75,9 +104,43 @@ export function quoteEnabled(): boolean {
   return QUOTE_URL.length > 0 && QUOTE_URL !== "off";
 }
 
+/** True when any of the live quotes are coming from Schwab (primary path). */
+export function isSchwabLive(quotes: Record<string, LiveQuote> | LiveQuote[]): boolean {
+  const list = Array.isArray(quotes) ? quotes : Object.values(quotes);
+  return list.some((q) => q && !q.error && String(q.source).toLowerCase() === "schwab");
+}
+
 export async function fetchQuotes(symbols: string[], signal?: AbortSignal): Promise<QuoteResponse> {
   const response = await fetch(`${QUOTE_URL}/v1/quote?symbols=${encodeURIComponent(symbols.join(","))}`, { signal });
   if (!response.ok) throw new Error(`quote ${response.status}`);
+  return response.json();
+}
+
+export async function fetchSession(signal?: AbortSignal): Promise<SessionResponse> {
+  const response = await fetch(`${QUOTE_URL}/v1/session`, { signal });
+  if (!response.ok) throw new Error(`session ${response.status}`);
+  return response.json();
+}
+
+export async function fetchExpirations(symbol: string, signal?: AbortSignal) {
+  const response = await fetch(`${QUOTE_URL}/v1/expirations?symbol=${encodeURIComponent(symbol)}`, { signal });
+  if (!response.ok) throw new Error(`expirations ${response.status}`);
+  return response.json();
+}
+
+export async function fetchChain(
+  symbol: string,
+  opts: { fromDate?: string; toDate?: string; contractType?: string; strikeCount?: number; range?: string } = {},
+  signal?: AbortSignal,
+) {
+  const params = new URLSearchParams({ symbol });
+  if (opts.fromDate) params.set("fromDate", opts.fromDate);
+  if (opts.toDate) params.set("toDate", opts.toDate);
+  if (opts.contractType) params.set("contractType", opts.contractType);
+  if (opts.strikeCount) params.set("strikeCount", String(opts.strikeCount));
+  if (opts.range) params.set("range", opts.range);
+  const response = await fetch(`${QUOTE_URL}/v1/chain?${params}`, { signal });
+  if (!response.ok) throw new Error(`chain ${response.status}`);
   return response.json();
 }
 
@@ -86,7 +149,15 @@ export function etTime(iso: string | null | undefined, now = new Date()): string
   if (!iso) return "";
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return "";
-  const day = (d: Date) => new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+  const day = (d: Date) =>
+    new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
   const sameDay = day(date) === day(now);
-  return new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", ...(sameDay ? {} : { month: "short", day: "numeric" }), hour: "numeric", minute: "2-digit" }).format(date) + " ET";
+  return (
+    new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York",
+      ...(sameDay ? {} : { month: "short", day: "numeric" }),
+      hour: "numeric",
+      minute: "2-digit",
+    }).format(date) + " ET"
+  );
 }
