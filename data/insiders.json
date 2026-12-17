@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T12:48:04.183Z",
+    "asOf": "2026-12-17T13:18:05.409Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,40 @@
         "shares": 6000,
         "price": 9,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001708055-26-000101:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Marmurek Eric S  (CIK 0001720721)",
+        "Ribbon Communications Inc.  (RBBN)  (CIK 0001708055)"
+      ],
+      "trade": {
+        "owner": "Marmurek Eric S",
+        "ticker": "RBBN",
+        "code": "M",
+        "shares": 84860,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079950:wk-form4_1797513245.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Llusha Stela  (CIK 0002168999)",
+        "Cellebrite DI Ltd.  (CLBT)  (CIK 0001854587)"
+      ],
+      "trade": {
+        "owner": "Llusha Stela",
+        "ticker": "CLBT",
+        "code": "A",
+        "shares": 346695,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -264,6 +298,23 @@
       }
     },
     {
+      "id": "0001493152-26-057131:ownership.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Dai Kun  (CIK 0001764279)",
+        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
+      ],
+      "trade": {
+        "owner": "Dai Kun",
+        "ticker": "UXIN",
+        "code": "P",
+        "shares": 1202,
+        "price": 0.833,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001458423-26-000014:wk-form4_1797505660.xml",
       "filed": "2026-12-16",
       "names": [
@@ -315,6 +366,23 @@
       }
     },
     {
+      "id": "0001193125-26-500352:ownership.xml",
+      "filed": "2026-12-12",
+      "names": [
+        "Conacher Lionel F.  (CIK 0001417326)",
+        "DESTINATION XL GROUP, INC.  (DXLG)  (CIK 0000813298)"
+      ],
+      "trade": {
+        "owner": "Conacher Lionel F.",
+        "ticker": "DXLG",
+        "code": "A",
+        "shares": 38284,
+        "price": 0.3918,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-500273:ownership.xml",
       "filed": "2026-12-15",
       "names": [
@@ -361,74 +429,6 @@
         "code": "S",
         "shares": 722,
         "price": 73.48,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000849395-26-000020:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Peck Thomas R Jr  (CIK 0001839286)",
-        "CRH PUBLIC LTD CO  (CRH)  (CIK 0000849395)"
-      ],
-      "trade": {
-        "owner": "Peck Thomas R Jr",
-        "ticker": "CRH",
-        "code": "M",
-        "shares": 10942,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002170321-26-000004:form4-12162026_111228.xml",
-      "filed": "2026-12-11",
-      "names": [
-        "Elliott Kristi  (CIK 0002170321)",
-        "CAPRICOR THERAPEUTICS, INC.  (CAPR)  (CIK 0001133869)"
-      ],
-      "trade": {
-        "owner": "Elliott Kristi",
-        "ticker": "CAPR",
-        "code": "A",
-        "shares": 150000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002165723-26-000003:form4-12162026_111256.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Preston Ashley John  (CIK 0002165723)",
-        "BlossomHill Therapeutics, Inc.  (BLSM)  (CIK 0001839970)"
-      ],
-      "trade": {
-        "owner": "Preston Ashley John",
-        "ticker": "BLSM",
-        "code": "A",
-        "shares": 60000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002163031-26-000005:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Mckinney Shannon J  (CIK 0002163031)",
-        "JACK IN THE BOX INC  (JACK)  (CIK 0000807882)"
-      ],
-      "trade": {
-        "owner": "Mckinney Shannon J",
-        "ticker": "JACK",
-        "code": "S",
-        "shares": 1812,
-        "price": 12.83,
         "acquired": false,
         "form": "4"
       }
