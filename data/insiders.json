@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T21:48:13.150Z",
+    "asOf": "2026-12-17T22:17:53.726Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002169281-26-000004:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Padilla Prairie Rachel  (CIK 0002169281)",
+        "Nutanix, Inc.  (NTNX)  (CIK 0001618732)"
+      ],
+      "trade": {
+        "owner": "Padilla Prairie Rachel",
+        "ticker": "NTNX",
+        "code": "M",
+        "shares": 1112,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002166144-26-000005:wk-form4_1797543201.xml",
       "filed": "2026-12-15",
@@ -72,6 +89,24 @@
         "code": "J",
         "shares": 388386,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002152866-26-000001:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "SOROS JONATHAN T ALLAN  (CIK 0001387590)",
+        "JS Capital Management LLC  (CIK 0001562668)",
+        "Ranpak Holdings Corp.  (PACK)  (CIK 0001712463)"
+      ],
+      "trade": {
+        "owner": "JS Capital Management LLC",
+        "ticker": "PACK",
+        "code": "P",
+        "shares": 4630292,
+        "price": 3.75,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +180,23 @@
       }
     },
     {
+      "id": "0002135960-26-000003:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Kaercher Julia L.  (CIK 0002135960)",
+        "Merchants Bancorp  (MBIN, MBINL, MBINM, MBINN)  (CIK 0001629019)"
+      ],
+      "trade": {
+        "owner": "Kaercher Julia L.",
+        "ticker": "MBIN",
+        "code": "G",
+        "shares": 9050,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002134303-26-000007:form4-12172026_091223.xml",
       "filed": "2026-12-15",
       "names": [
@@ -175,6 +227,23 @@
         "shares": 1500,
         "price": 41.41,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002129863-26-000015:form4.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Schwietz John L  (CIK 0002129863)",
+        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
+      ],
+      "trade": {
+        "owner": "Schwietz John L",
+        "ticker": "VMI",
+        "code": "F",
+        "shares": 41,
+        "price": 393.63,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -360,74 +429,6 @@
         "ticker": "NBP",
         "code": "A",
         "shares": 97750,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002107555-26-000007:form4-12172026_091241.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Biscotti Larry Joseph  (CIK 0002107555)",
-        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
-      ],
-      "trade": {
-        "owner": "Biscotti Larry Joseph",
-        "ticker": "SRTS",
-        "code": "A",
-        "shares": 10000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002107272-26-000009:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Martin Aaron  (CIK 0002107272)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
-      ],
-      "trade": {
-        "owner": "Martin Aaron",
-        "ticker": "HUM",
-        "code": "M",
-        "shares": 2735,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002105218-26-000012:wk-form4_1797543445.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Boss Michael E.  (CIK 0002105218)",
-        "ALEXANDRIA REAL ESTATE EQUITIES, INC.  (ARE)  (CIK 0001035443)"
-      ],
-      "trade": {
-        "owner": "Boss Michael E.",
-        "ticker": "ARE",
-        "code": "F",
-        "shares": 924,
-        "price": 39.35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002097345-26-000023:form4-12172026_081227.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Sachetta Eric  (CIK 0002097345)",
-        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
-      ],
-      "trade": {
-        "owner": "Sachetta Eric",
-        "ticker": "SRTS",
-        "code": "A",
-        "shares": 10000,
         "price": 0,
         "acquired": true,
         "form": "4"
