@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T15:47:57.489Z",
+    "asOf": "2026-12-17T16:18:06.794Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -196,6 +196,23 @@
       }
     },
     {
+      "id": "0001768291-26-000010:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Ventura Joseph C  (CIK 0001768291)",
+        "HUMANA INC  (HUM)  (CIK 0000049071)"
+      ],
+      "trade": {
+        "owner": "Ventura Joseph C",
+        "ticker": "HUM",
+        "code": "M",
+        "shares": 5486,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001736979-26-000032:wk-form4_1797518860.xml",
       "filed": "2026-12-15",
       "names": [
@@ -226,6 +243,23 @@
         "shares": 84860,
         "price": null,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001672909-26-000015:primary_doc.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Dehmer Randy J  (CIK 0001778622)",
+        "Canterbury Park Holding Corp  (CPHC)  (CIK 0001672909)"
+      ],
+      "trade": {
+        "owner": "Dehmer Randy J",
+        "ticker": "CPHC",
+        "code": "G",
+        "shares": 996,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -391,40 +425,6 @@
       ],
       "trade": {
         "owner": "Chiaruttini Alexandra C",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 234.1621,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079969:wk-form4_1797514802.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Seibel Donald Arthur Jr  (CIK 0001710898)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Seibel Donald Arthur Jr",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 234.1621,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079968:wk-form4_1797514797.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Newell Donna M  (CIK 0001549564)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Newell Donna M",
         "ticker": "ACNB",
         "code": "A",
         "shares": 234.1621,
