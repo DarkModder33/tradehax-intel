@@ -1,8 +1,9 @@
 // tradehax-quote: live quotes with pre-market and after-hours prices for tradehaxai.tech.
 // GET /v1/quote?symbols=AAPL,SPY  ->  { asOf, session, quotes: { AAPL: Quote } }
-// Keyless public sources, fetched server side so the browser never talks to them:
-//   1. Nasdaq quote API (real-time Nasdaq last sale, including pre-market and after-hours)
-//   2. Yahoo chart API with pre/post bars (fallback)
+// Sources (precedence order):
+//   1. Schwab Market Data API (Bearer token from SCHWAB_ACCESS_TOKEN secret) — primary for signals
+//   2. Nasdaq quote API (real-time Nasdaq last sale, including pre-market and after-hours)
+//   3. Yahoo chart API with pre/post bars (fallback)
 // Each symbol is cached ~20 s at the edge. CORS is limited to the site. Symbols are limited to the
 // covered universe so this cannot be used as an open proxy.
 
@@ -15,7 +16,7 @@ export const UNIVERSE = [
 const ETFS = new Set(UNIVERSE.slice(0, 18));
 const ORIGINS = new Set(["https://tradehaxai.tech", "https://www.tradehaxai.tech"]);
 const TTL = 20;
-// Free-plan Workers allow 50 subrequests per request; each symbol uses up to 5 (cache, Nasdaq, Yahoo, cache writes).
+// Free-plan Workers allow 50 subrequests per request; each symbol uses up to 5 (cache, sources, cache writes).
 const MAX_SYMBOLS = 8;
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
@@ -82,6 +83,73 @@ export function nasdaqSession(text) {
   if (t.includes("closed")) return "closed";
   if (t.includes("open")) return "regular";
   return null;
+}
+
+async function fromSchwab(symbol, token) {
+  if (!token) throw new Error("schwab no token");
+  const query = symbol === "BRKB" ? "BRK.B" : symbol;
+  // Prefer single-symbol endpoint for clarity; multi-symbol also works
+  const url = `https://api.schwabapi.com/marketdata/v1/${encodeURIComponent(query)}/quotes?fields=quote,reference`;
+  const response = await fetch(url, {
+    headers: {
+      Accept: "application/json",
+      Authorization: `Bearer ${token}`,
+    },
+    signal: AbortSignal.timeout(5000),
+  });
+  if (!response.ok) throw new Error(`schwab ${response.status}`);
+  const body = await response.json();
+  const data = body?.[query] || body?.[symbol] || Object.values(body || {})[0];
+  if (!data?.quote) throw new Error("schwab empty");
+  return normalizeSchwab(data, symbol);
+}
+
+export function normalizeSchwab(data, symbol) {
+  const q = data.quote || {};
+  const last = num(q.lastPrice ?? q.mark);
+  if (last == null) throw new Error("schwab no price");
+  const change = num(q.netChange ?? q.markChange);
+  const changePct = num(q.netPercentChange ?? q.markPercentChange);
+  const prevClose = num(q.closePrice);
+  const ask = num(q.askPrice);
+  const bid = num(q.bidPrice);
+  const tradeTime = q.tradeTime ? new Date(q.tradeTime).toISOString() : null;
+  const quoteTime = q.quoteTime ? new Date(q.quoteTime).toISOString() : null;
+  // Schwab securityStatus: Normal, Closed, etc.
+  let marketStatus = null;
+  const status = String(q.securityStatus || "").toLowerCase();
+  if (status.includes("closed")) marketStatus = "closed";
+  else if (status.includes("pre") || status.includes("early")) marketStatus = "pre";
+  else if (status.includes("post") || status.includes("after")) marketStatus = "post";
+  else if (status.includes("normal") || status.includes("open") || status === "") marketStatus = sessionAt(new Date());
+
+  // Prefer last over mark when available; treat extended as present when postMarketChange is non-zero or outside regular
+  const postChange = num(q.postMarketChange);
+  const hasExt = postChange != null && postChange !== 0;
+  const regularClose = hasExt && prevClose != null ? prevClose : last;
+  const out = {
+    source: "Schwab",
+    marketStatus,
+    regularClose,
+    regularCloseTime: tradeTime || quoteTime,
+    regularChange: change,
+    regularChangePct: changePct,
+    prevClose,
+    bid,
+    ask,
+    volume: num(q.totalVolume),
+    ext: null,
+    live: true,
+  };
+  if (hasExt) {
+    out.ext = {
+      price: last,
+      time: quoteTime || tradeTime,
+      change: postChange,
+      changePct: num(q.postMarketPercentChange),
+    };
+  }
+  return out;
 }
 
 async function fromNasdaq(symbol) {
@@ -185,14 +253,18 @@ export function marketSession(now, quotes) {
   return clock;
 }
 
-async function quoteFor(symbol, ctx) {
+async function quoteFor(symbol, ctx, token) {
   const cache = caches.default;
-  const key = new Request(`https://quote.cache/v2/${symbol}`);
+  const key = new Request(`https://quote.cache/v3/${symbol}`); // bumped cache key for Schwab primary
   const hit = await cache.match(key);
   if (hit) return hit.json();
   let quote = null;
   const errors = [];
-  for (const source of [fromNasdaq, fromYahoo]) {
+  // Schwab first (takes precedence), then Nasdaq, then Yahoo
+  const sources = [];
+  if (token) sources.push((s) => fromSchwab(s, token));
+  sources.push(fromNasdaq, fromYahoo);
+  for (const source of sources) {
     try {
       quote = await source(symbol);
       break;
@@ -202,7 +274,7 @@ async function quoteFor(symbol, ctx) {
   }
   const lastGood = new Request(`https://quote.cache/last/${symbol}`);
   if (!quote) {
-    // Both sources failed: serve the last good quote (up to 15 min old), flagged stale.
+    // All sources failed: serve the last good quote (up to 15 min old), flagged stale.
     const old = await cache.match(lastGood);
     if (old) return { ...(await old.json()), stale: true, error: undefined };
     return { symbol, error: errors.join("; ") };
@@ -222,11 +294,22 @@ export default {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(origin) });
     if (request.method !== "GET") return json({ error: "method" }, 405, origin, 0);
+    const token = env.SCHWAB_ACCESS_TOKEN || null;
     if (url.pathname === "/health" || url.pathname === "/") {
-      const body = { ok: true, session: sessionAt(new Date()), asOf: new Date().toISOString() };
-      // ?probe=1 checks both upstream sources live (uncached).
+      const body = { ok: true, session: sessionAt(new Date()), asOf: new Date().toISOString(), schwab: !!token };
+      // ?probe=1 checks upstream sources live (uncached).
       if (url.searchParams.get("probe")) {
         body.sources = {};
+        if (token) {
+          try {
+            const q = await fromSchwab("AAPL", token);
+            body.sources.schwab = { ok: true, price: q.ext?.price ?? q.regularClose };
+          } catch (error) {
+            body.sources.schwab = { ok: false, error: String(error?.message ?? error) };
+          }
+        } else {
+          body.sources.schwab = { ok: false, error: "no token" };
+        }
         for (const [name, source] of [["nasdaq", fromNasdaq], ["yahoo", fromYahoo]]) {
           try {
             const q = await source("AAPL");
@@ -242,7 +325,7 @@ export default {
     const wanted = [...new Set((url.searchParams.get("symbols") ?? "").toUpperCase().split(",").map((s) => s.trim().replace("BRK.B", "BRKB")).filter((s) => UNIVERSE.includes(s)))].slice(0, MAX_SYMBOLS);
     if (!wanted.length) return json({ error: "symbols must be covered tickers" }, 400, origin, 60);
     const now = new Date();
-    const results = await Promise.all(wanted.map((symbol) => quoteFor(symbol, ctx).catch((error) => ({ symbol, error: String(error?.message ?? error) }))));
+    const results = await Promise.all(wanted.map((symbol) => quoteFor(symbol, ctx, token).catch((error) => ({ symbol, error: String(error?.message ?? error) }))));
     const quotes = {};
     for (const quote of results) quotes[quote.symbol] = quote;
     return json({ asOf: now.toISOString(), session: marketSession(now, results), quotes }, 200, origin);
