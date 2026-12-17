@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T16:47:58.168Z",
+    "asOf": "2026-12-17T17:17:56.910Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -332,6 +332,40 @@
       }
     },
     {
+      "id": "0001628280-26-080003:wk-form4_1797527642.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Sriram Vandana  (CIK 0001908223)",
+        "DAKTRONICS INC /SD/  (DAKT)  (CIK 0000915779)"
+      ],
+      "trade": {
+        "owner": "Sriram Vandana",
+        "ticker": "DAKT",
+        "code": "A",
+        "shares": 22229,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079999:wk-form4_1797526067.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Yates Bryant J  (CIK 0001385324)",
+        "NATURES SUNSHINE PRODUCTS INC  (NATR)  (CIK 0000275053)"
+      ],
+      "trade": {
+        "owner": "Yates Bryant J",
+        "ticker": "NATR",
+        "code": "S",
+        "shares": 3789,
+        "price": 10.14,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-079997:wk-form4_1797525971.xml",
       "filed": "2026-12-15",
       "names": [
@@ -391,40 +425,6 @@
       ],
       "trade": {
         "owner": "Draganosky Eugene J.",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 175.4087,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079974:wk-form4_1797514829.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Lott James J  (CIK 0001399227)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Lott James J",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 175.4087,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079973:wk-form4_1797514824.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Carson Elizabeth F.  (CIK 0002055139)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Carson Elizabeth F.",
         "ticker": "ACNB",
         "code": "A",
         "shares": 175.4087,
