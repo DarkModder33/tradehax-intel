@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Plus, X } from "lucide-react";
 import { AlertsStrip } from "@/components/alerts/feed";
+import { CryptoStrip } from "@/components/live/crypto-strip";
 import { useLiveQuotes } from "@/components/live/use-live-quotes";
 import { quoteView } from "@/lib/live/quote";
 import { useWatchlist } from "@/components/use-watchlist";
@@ -35,7 +36,12 @@ export function WatchCard({ row, onRemove }: { row: BoardRow; onRemove?: () => v
   return (
     <div className="surface relative p-4">
       {onRemove ? (
-        <button type="button" onClick={onRemove} aria-label={`Remove ${row.symbol}`} className="absolute top-2 right-2 flex size-7 items-center justify-center rounded-md text-muted-foreground hover:bg-white/5 hover:text-foreground">
+        <button
+          type="button"
+          onClick={onRemove}
+          aria-label={`Remove ${row.symbol}`}
+          className="absolute top-2 right-2 flex size-7 items-center justify-center rounded-md text-muted-foreground hover:bg-white/5 hover:text-foreground"
+        >
           <X className="size-3.5" />
         </button>
       ) : null}
@@ -46,8 +52,21 @@ export function WatchCard({ row, onRemove }: { row: BoardRow; onRemove?: () => v
         </div>
         <div className="mt-1 flex items-baseline gap-2 font-mono tabular-nums">
           <span className="text-lg">{price != null ? formatDigits(price, 2) : "—"}</span>
-          {change != null ? <span className={cn("text-xs", change >= 0 ? "text-bullish" : "text-bearish")}>{change >= 0 ? "+" : ""}{formatDigits(change, 2)}%</span> : null}
-          <span className="text-[10px] text-muted-foreground">{live ? (live.session === "pre" || live.session === "post") && live.close ? live.label : live.session === "regular" ? "Live" : live.label : "Delayed"}</span>
+          {change != null ? (
+            <span className={cn("text-xs", change >= 0 ? "text-bullish" : "text-bearish")}>
+              {change >= 0 ? "+" : ""}
+              {formatDigits(change, 2)}%
+            </span>
+          ) : null}
+          <span className="text-[10px] text-muted-foreground">
+            {live
+              ? live.session === "pre" || live.session === "post"
+                ? live.label
+                : live.session === "regular"
+                  ? "Live"
+                  : live.label
+              : "Delayed"}
+          </span>
         </div>
         <div className={cn("mt-2 text-[12px] font-semibold", tone(row.label))}>
           {row.rating != null ? `${formatDigits(row.rating, 1)}/10 ${row.label}` : "Not rated"}
@@ -66,16 +85,34 @@ export function MyDesk({ board, pulseLine }: { board: Record<string, BoardRow>; 
     const timer = window.setTimeout(() => setCustom(Boolean(localStorage.getItem(STORAGE_KEY))), 0);
     return () => window.clearTimeout(timer);
   }, [symbols]);
-  const rows = symbols.map((symbol) => board[symbol] ?? { symbol, name: "", price: null, change: null, rating: null, label: "Not covered", reason: "Open the live ticker page for delayed prices." });
-  const suggestions = Object.keys(board).filter((symbol) => !symbols.includes(symbol)).slice(0, 10);
+  const rows = symbols.map(
+    (symbol) =>
+      board[symbol] ?? {
+        symbol,
+        name: "",
+        price: null,
+        change: null,
+        rating: null,
+        label: "Not covered",
+        reason: "Open the live ticker page for delayed prices.",
+      },
+  );
+  const suggestions = Object.keys(board)
+    .filter((symbol) => !symbols.includes(symbol))
+    .slice(0, 10);
 
   return (
     <section aria-labelledby="my-desk" className="grid gap-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 id="my-desk" className="section-title">{custom ? "Your desk" : "Start free: build your desk"}</h2>
-        <p className="text-[12px] text-muted-foreground">{custom ? "Saved on this device. No account needed." : "Pick names to follow. They are saved in this browser only."}</p>
+        <h2 id="my-desk" className="section-title">
+          {custom ? "Your desk" : "Start free: build your desk"}
+        </h2>
+        <p className="text-[12px] text-muted-foreground">
+          {custom ? "Saved on this device. No account needed." : "Pick names to follow. They are saved in this browser only."}
+        </p>
       </div>
       <p className="text-[13px] text-foreground/85">{pulseLine}</p>
+      <CryptoStrip />
       <div className="swipe-row" style={{ ["--cols" as string]: 4 }}>
         {rows.map((row) => (
           <WatchCard key={row.symbol} row={row} onRemove={() => setSymbols(symbols.filter((symbol) => symbol !== row.symbol))} />
@@ -89,7 +126,9 @@ export function MyDesk({ board, pulseLine }: { board: Record<string, BoardRow>; 
             {symbol}
           </button>
         ))}
-        <Link href="/watchlist/" className="chip">Manage watchlist →</Link>
+        <Link href="/watchlist/" className="chip">
+          Manage watchlist →
+        </Link>
       </div>
       {custom ? <AlertsStrip tickers={symbols} limit={6} title="Alerts on your names" sort="score" /> : null}
     </section>
