@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T22:17:53.726Z",
+    "asOf": "2026-12-17T22:44:36.480Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -248,6 +248,23 @@
       }
     },
     {
+      "id": "0002129230-26-000002:wk-form4_1797546317.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Adatia Karim  (CIK 0002129230)",
+        "INSIGHT ENTERPRISES INC  (NSIT)  (CIK 0000932696)"
+      ],
+      "trade": {
+        "owner": "Adatia Karim",
+        "ticker": "NSIT",
+        "code": "M",
+        "shares": 3328,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002127470-26-000010:form4-12172026_091234.xml",
       "filed": "2026-12-15",
       "names": [
@@ -401,36 +418,19 @@
       }
     },
     {
-      "id": "0002108856-26-000006:wk-form4_1797536884.xml",
+      "id": "0002109703-26-000014:wk-form4_1797546595.xml",
       "filed": "2026-12-15",
       "names": [
-        "Virnig Michael Edward  (CIK 0002108856)",
-        "TEREX CORP  (TEX)  (CIK 0000097216)"
+        "Thomas Gregory Calvin  (CIK 0002109703)",
+        "ALEXANDRIA REAL ESTATE EQUITIES, INC.  (ARE)  (CIK 0001035443)"
       ],
       "trade": {
-        "owner": "Virnig Michael Edward",
-        "ticker": "TEX",
+        "owner": "Thomas Gregory Calvin",
+        "ticker": "ARE",
         "code": "F",
-        "shares": 9355,
-        "price": 55.39,
+        "shares": 672,
+        "price": 39.35,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002108597-26-000004:form4-12172026_041210.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Dewhurst Martin William  (CIK 0002108597)",
-        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
-      ],
-      "trade": {
-        "owner": "Dewhurst Martin William",
-        "ticker": "NBP",
-        "code": "A",
-        "shares": 97750,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }

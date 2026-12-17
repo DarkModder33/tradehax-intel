@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T22:17:54.183Z",
+    "asOf": "2026-12-17T22:44:36.611Z",
     "source": "House Clerk periodic transaction reports",
     "rows": 1120,
     "delay": "daily",
@@ -21298,6 +21298,18 @@
   },
   "docs": [
     {
+      "docId": "20038024",
+      "status": "parsed"
+    },
+    {
+      "docId": "20037968",
+      "status": "parsed"
+    },
+    {
+      "docId": "20021826",
+      "status": "parsed"
+    },
+    {
       "docId": "20038054",
       "status": "parsed"
     },
@@ -21923,18 +21935,6 @@
     },
     {
       "docId": "20035274",
-      "status": "parsed"
-    },
-    {
-      "docId": "20038024",
-      "status": "parsed"
-    },
-    {
-      "docId": "20021826",
-      "status": "parsed"
-    },
-    {
-      "docId": "20037968",
       "status": "parsed"
     }
   ],
@@ -23062,6 +23062,6 @@
   ],
   "senate": {
     "unavailable": true,
-    "error": "Senate eFD answered, but the report table needs the agreement cookie. Rows were not parsed."
+    "error": "403 https://efdsearch.senate.gov/search/"
   }
 }
