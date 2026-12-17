@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T20:18:31.685Z",
+    "asOf": "2026-12-17T20:48:34.247Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -37,6 +37,23 @@
         "ticker": "TRNR",
         "code": "J",
         "shares": 388386,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002143433-26-000004:form4-12172026_081238.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Judy Mary Jane  (CIK 0002143433)",
+        "SOUTHERN MISSOURI BANCORP, INC.  (SMBC)  (CIK 0000916907)"
+      ],
+      "trade": {
+        "owner": "Judy Mary Jane",
+        "ticker": "SMBC",
+        "code": "A",
+        "shares": 5000,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -196,6 +213,23 @@
       }
     },
     {
+      "id": "0002097345-26-000023:form4-12172026_081227.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Sachetta Eric  (CIK 0002097345)",
+        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
+      ],
+      "trade": {
+        "owner": "Sachetta Eric",
+        "ticker": "SRTS",
+        "code": "A",
+        "shares": 10000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002080157-26-000021:edgardoc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -259,6 +293,23 @@
         "code": "P",
         "shares": 5000,
         "price": 4.4,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002053625-26-000011:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Mehta Japan  (CIK 0002053625)",
+        "HUMANA INC  (HUM)  (CIK 0000049071)"
+      ],
+      "trade": {
+        "owner": "Mehta Japan",
+        "ticker": "HUM",
+        "code": "M",
+        "shares": 4343,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "M",
         "shares": 5285,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001963781-26-000016:edgardoc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Kosaraju Sheela  (CIK 0001963781)",
-        "CIENA CORP  (CIEN)  (CIK 0000936395)"
-      ],
-      "trade": {
-        "owner": "Kosaraju Sheela",
-        "ticker": "CIEN",
-        "code": "A",
-        "shares": 8137.03,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001958142-26-000002:wk-form4_1797536954.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "LaDue Joseph  (CIK 0001958142)",
-        "TEREX CORP  (TEX)  (CIK 0000097216)"
-      ],
-      "trade": {
-        "owner": "LaDue Joseph",
-        "ticker": "TEX",
-        "code": "F",
-        "shares": 3712,
-        "price": 55.39,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001936663-26-000012:wk-form4_1797530045.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Weir Daniel F  (CIK 0001936663)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Weir Daniel F",
-        "ticker": "TFSL",
-        "code": "P",
-        "shares": 16500,
-        "price": 14.01,
         "acquired": true,
         "form": "4"
       }
