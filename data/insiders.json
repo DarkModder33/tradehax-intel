@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T13:47:53.491Z",
+    "asOf": "2026-12-17T14:17:54.473Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002060188-26-000011:wk-form4_1797516992.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Steele William Robert Jr  (CIK 0002060188)",
+        "USA Rare Earth, Inc.  (USAR)  (CIK 0001970622)"
+      ],
+      "trade": {
+        "owner": "Steele William Robert Jr",
+        "ticker": "USAR",
+        "code": "P",
+        "shares": 5000,
+        "price": 4.4,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001976408-26-001058:primary_doc.xml",
       "filed": "2026-12-15",
@@ -411,23 +428,6 @@
         "ticker": "JHX",
         "code": "A",
         "shares": 786,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079924:wk-form4_1797510145.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "PETERSON RENEE J  (CIK 0001528002)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "PETERSON RENEE J",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 778,
         "price": 0,
         "acquired": true,
         "form": "4"
