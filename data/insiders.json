@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T17:54:17.316Z",
+    "asOf": "2026-12-17T18:35:39.527Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 2.43,
         "price": 105.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141720-26-000004:edgardoc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hoffman Grant  (CIK 0002141720)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Hoffman Grant",
+        "ticker": "CIEN",
+        "code": "A",
+        "shares": 7119.9,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -60,6 +77,23 @@
       }
     },
     {
+      "id": "0002116336-26-000004:soni_form4.xml",
+      "filed": "2026-10-16",
+      "names": [
+        "Soni Deven  (CIK 0002116336)",
+        "Vertical Data Inc.  (VDTA)  (CIK 0002033264)"
+      ],
+      "trade": {
+        "owner": "Soni Deven",
+        "ticker": "VDTA",
+        "code": "F",
+        "shares": 21134,
+        "price": 4.1,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002112450-26-000003:primary_doc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -94,6 +128,23 @@
       }
     },
     {
+      "id": "0002080157-26-000021:edgardoc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Graff Marc D.  (CIK 0002080157)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Graff Marc D.",
+        "ticker": "CIEN",
+        "code": "A",
+        "shares": 13832.95,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002060188-26-000011:wk-form4_1797516992.xml",
       "filed": "2026-12-16",
       "names": [
@@ -106,6 +157,23 @@
         "code": "P",
         "shares": 5000,
         "price": 4.4,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002010288-26-000009:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Dintenfass David  (CIK 0002010288)",
+        "HUMANA INC  (HUM)  (CIK 0000049071)"
+      ],
+      "trade": {
+        "owner": "Dintenfass David",
+        "ticker": "HUM",
+        "code": "M",
+        "shares": 5789,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -124,6 +192,23 @@
         "shares": 322,
         "price": 52.48,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001998460-26-000017:edgardoc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "DiPerna Dino  (CIK 0001998460)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "DiPerna Dino",
+        "ticker": "CIEN",
+        "code": "A",
+        "shares": 7446,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -174,6 +259,23 @@
         "code": "A",
         "shares": 8137.03,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001936663-26-000012:wk-form4_1797530045.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Weir Daniel F  (CIK 0001936663)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Weir Daniel F",
+        "ticker": "TFSL",
+        "code": "P",
+        "shares": 16500,
+        "price": 14.01,
         "acquired": true,
         "form": "4"
       }
@@ -281,6 +383,23 @@
       }
     },
     {
+      "id": "0001734650-26-000004:wk-form4_1797530982.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "SHIN YONG SIN  (CIK 0001734650)",
+        "OP Bancorp  (OPBK)  (CIK 0001722010)"
+      ],
+      "trade": {
+        "owner": "SHIN YONG SIN",
+        "ticker": "OPBK",
+        "code": "G",
+        "shares": 3500,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001708055-26-000101:form4.xml",
       "filed": "2026-12-15",
       "names": [
@@ -309,125 +428,6 @@
         "ticker": "CIEN",
         "code": "A",
         "shares": 9727,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001672909-26-000015:primary_doc.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Dehmer Randy J  (CIK 0001778622)",
-        "Canterbury Park Holding Corp  (CPHC)  (CIK 0001672909)"
-      ],
-      "trade": {
-        "owner": "Dehmer Randy J",
-        "ticker": "CPHC",
-        "code": "G",
-        "shares": 996,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001662661-26-000011:wk-form4_1797519000.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Long Annabelle Yu  (CIK 0001662661)",
-        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
-      ],
-      "trade": {
-        "owner": "Long Annabelle Yu",
-        "ticker": "EL",
-        "code": "A",
-        "shares": 11.12,
-        "price": 105.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001654954-26-010619:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "McKnight Stephen H.  (CIK 0002114378)",
-        "374Water Inc.  (SCWO)  (CIK 0000933972)"
-      ],
-      "trade": {
-        "owner": "McKnight Stephen H.",
-        "ticker": "SCWO",
-        "code": "P",
-        "shares": 4250,
-        "price": 1.196,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001653242-26-000190:wk-form4_1797522382.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Lynch Mark T  (CIK 0001829065)",
-        "Bank of N.T. Butterfield & Son Ltd  (NTB)  (CIK 0001653242)"
-      ],
-      "trade": {
-        "owner": "Lynch Mark T",
-        "ticker": "NTB",
-        "code": "P",
-        "shares": 1182,
-        "price": 50.375,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080003:wk-form4_1797527642.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Sriram Vandana  (CIK 0001908223)",
-        "DAKTRONICS INC /SD/  (DAKT)  (CIK 0000915779)"
-      ],
-      "trade": {
-        "owner": "Sriram Vandana",
-        "ticker": "DAKT",
-        "code": "A",
-        "shares": 22229,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079999:wk-form4_1797526067.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Yates Bryant J  (CIK 0001385324)",
-        "NATURES SUNSHINE PRODUCTS INC  (NATR)  (CIK 0000275053)"
-      ],
-      "trade": {
-        "owner": "Yates Bryant J",
-        "ticker": "NATR",
-        "code": "S",
-        "shares": 3789,
-        "price": 10.14,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079997:wk-form4_1797525971.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Chai Eldad  (CIK 0002168968)",
-        "Cellebrite DI Ltd.  (CLBT)  (CIK 0001854587)"
-      ],
-      "trade": {
-        "owner": "Chai Eldad",
-        "ticker": "CLBT",
-        "code": "A",
-        "shares": 693391,
         "price": 0,
         "acquired": true,
         "form": "4"
