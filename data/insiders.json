@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T12:17:58.140Z",
+    "asOf": "2026-12-17T12:48:04.183Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,261 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001976408-26-001058:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Makov Efrat  (CIK 0001728659)",
+        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
+      ],
+      "trade": {
+        "owner": "Makov Efrat",
+        "ticker": "ALLT",
+        "code": "S",
+        "shares": 6000,
+        "price": 9,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079938:wk-form4_1797510332.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Scalzo Richard William  (CIK 0001789545)",
+        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
+      ],
+      "trade": {
+        "owner": "Scalzo Richard William",
+        "ticker": "CBIO",
+        "code": "S",
+        "shares": 568,
+        "price": 22.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079936:wk-form4_1797510298.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Im Ellie Eunkyung  (CIK 0002075219)",
+        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
+      ],
+      "trade": {
+        "owner": "Im Ellie Eunkyung",
+        "ticker": "CBIO",
+        "code": "S",
+        "shares": 623,
+        "price": 22.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079934:wk-form4_1797510244.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Pinkas Jan  (CIK 0002077126)",
+        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
+      ],
+      "trade": {
+        "owner": "Pinkas Jan",
+        "ticker": "CBIO",
+        "code": "S",
+        "shares": 658,
+        "price": 22.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079933:wk-form4_1797510235.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Skelly Jonathan  (CIK 0001814380)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Skelly Jonathan",
+        "ticker": "JHX",
+        "code": "F",
+        "shares": 11160,
+        "price": 24.61,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079930:wk-form4_1797510218.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hendrickson Gary E  (CIK 0001331749)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Hendrickson Gary E",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 1417,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079929:wk-form4_1797510208.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Lynch Ryan  (CIK 0001709271)",
+        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
+      ],
+      "trade": {
+        "owner": "Lynch Ryan",
+        "ticker": "CBIO",
+        "code": "S",
+        "shares": 240,
+        "price": 22.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079927:wk-form4_1797510194.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Stein Nigel  (CIK 0002114504)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Stein Nigel",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 948,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079926:wk-form4_1797510170.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Bispham Barbara Harlin  (CIK 0002075230)",
+        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
+      ],
+      "trade": {
+        "owner": "Bispham Barbara Harlin",
+        "ticker": "CBIO",
+        "code": "S",
+        "shares": 620,
+        "price": 22.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079925:wk-form4_1797510169.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Pfeifer John C  (CIK 0001434515)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Pfeifer John C",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 786,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079924:wk-form4_1797510145.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "PETERSON RENEE J  (CIK 0001528002)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "PETERSON RENEE J",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 778,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079922:wk-form4_1797510118.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Sindel Alan Robert Harold  (CIK 0002138364)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Sindel Alan Robert Harold",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 831,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079921:wk-form4_1797510093.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "HECKES HOWARD C  (CIK 0001635164)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "HECKES HOWARD C",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 1327,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079920:wk-form4_1797510069.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Rowland Suzanne B  (CIK 0001433826)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Rowland Suzanne B",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 783,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079919:wk-form4_1797510040.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Singh Jesse G  (CIK 0001594032)",
+        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
+      ],
+      "trade": {
+        "owner": "Singh Jesse G",
+        "ticker": "JHX",
+        "code": "A",
+        "shares": 779,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001458423-26-000014:wk-form4_1797505660.xml",
       "filed": "2026-12-16",
@@ -22,6 +277,23 @@
         "shares": 600000,
         "price": 4.66,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001341767-26-000012:wk-form4_1797511126.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Micallef Andrew  (CIK 0001341767)",
+        "NXP Semiconductors N.V.  (NXPI)  (CIK 0001413447)"
+      ],
+      "trade": {
+        "owner": "Micallef Andrew",
+        "ticker": "NXPI",
+        "code": "S",
+        "shares": 1000,
+        "price": 244.33,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -94,6 +366,23 @@
       }
     },
     {
+      "id": "0000849395-26-000020:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Peck Thomas R Jr  (CIK 0001839286)",
+        "CRH PUBLIC LTD CO  (CRH)  (CIK 0000849395)"
+      ],
+      "trade": {
+        "owner": "Peck Thomas R Jr",
+        "ticker": "CRH",
+        "code": "M",
+        "shares": 10942,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002170321-26-000004:form4-12162026_111228.xml",
       "filed": "2026-12-11",
       "names": [
@@ -141,295 +430,6 @@
         "shares": 1812,
         "price": 12.83,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002162273-26-000006:form4-12162026_061201.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Flynn Katherine E  (CIK 0002162273)",
-        "EchoStar CORP  (ECHO)  (CIK 0001415404)"
-      ],
-      "trade": {
-        "owner": "Flynn Katherine E",
-        "ticker": "ECHO",
-        "code": "M",
-        "shares": 1754,
-        "price": 14.04,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002159441-26-000007:wk-form4_1797456422.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Cohen Andrew Phillip  (CIK 0002159441)",
-        "Douglas Emmett Inc  (DEI)  (CIK 0001364250)"
-      ],
-      "trade": {
-        "owner": "Cohen Andrew Phillip",
-        "ticker": "DEI",
-        "code": "A",
-        "shares": 16941,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002136316-26-000007:wk-form4_1797455353.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Brenner Eric D.  (CIK 0002136316)",
-        "Koppers Holdings Inc.  (KOP)  (CIK 0001315257)"
-      ],
-      "trade": {
-        "owner": "Brenner Eric D.",
-        "ticker": "KOP",
-        "code": "A",
-        "shares": 44,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002133005-26-000010:form4-12162026_101256.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Norwood Terry Brent  (CIK 0002133005)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Norwood Terry Brent",
-        "ticker": "DE",
-        "code": "M",
-        "shares": 124,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002132897-26-000013:wk-form4_1797455418.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Fitzgerald Buffum Shannon  (CIK 0002132897)",
-        "Booz Allen Hamilton Holding Corp  (BAH)  (CIK 0001443646)"
-      ],
-      "trade": {
-        "owner": "Fitzgerald Buffum Shannon",
-        "ticker": "BAH",
-        "code": "S",
-        "shares": 466,
-        "price": 106.35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002130310-26-000011:wk-form4_1797469267.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Russell Amber  (CIK 0002130310)",
-        "Delek US Holdings, Inc.  (DK)  (CIK 0001694426)"
-      ],
-      "trade": {
-        "owner": "Russell Amber",
-        "ticker": "DK",
-        "code": "S",
-        "shares": 5054,
-        "price": 52.635,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002130035-26-000014:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "MILLER BRIAN K  (CIK 0001086072)",
-        "TYLER TECHNOLOGIES INC  (TYL)  (CIK 0000860731)"
-      ],
-      "trade": {
-        "owner": "MILLER BRIAN K",
-        "ticker": "TYL",
-        "code": "G",
-        "shares": 23,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002129863-26-000014:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Schwietz John L  (CIK 0002129863)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Schwietz John L",
-        "ticker": "VMI",
-        "code": "A",
-        "shares": 759,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002127969-26-000006:wk-form4_1797464704.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Nahas John  (CIK 0002127969)",
-        "Rexford Industrial Realty, Inc.  (REXR, REXR-PB, REXR-PC)  (CIK 0001571283)"
-      ],
-      "trade": {
-        "owner": "Nahas John",
-        "ticker": "REXR",
-        "code": "A",
-        "shares": 19198,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002127850-26-000003:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Weber Mary Rose  (CIK 0002127850)",
-        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
-      ],
-      "trade": {
-        "owner": "Weber Mary Rose",
-        "ticker": "LCLN",
-        "code": "A",
-        "shares": 135,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002127484-26-000028:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Pittas Aristeidis P  (CIK 0002127484)",
-        "EuroDry Ltd.  (EDRY)  (CIK 0001731388)"
-      ],
-      "trade": {
-        "owner": "Pittas Aristeidis P",
-        "ticker": "EDRY",
-        "code": "P",
-        "shares": 450,
-        "price": 35.12,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002124457-26-000003:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Oleniczak John William  (CIK 0002124457)",
-        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
-      ],
-      "trade": {
-        "owner": "Oleniczak John William",
-        "ticker": "LCLN",
-        "code": "A",
-        "shares": 7,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002122933-26-000005:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Mulukutla Sobharani  (CIK 0002122933)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Mulukutla Sobharani",
-        "ticker": "VMI",
-        "code": "A",
-        "shares": 304,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002120516-26-000020:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Miller Michael Francis  (CIK 0002120516)",
-        "Quanterix Corp  (QTRX)  (CIK 0001503274)"
-      ],
-      "trade": {
-        "owner": "Miller Michael Francis",
-        "ticker": "QTRX",
-        "code": "M",
-        "shares": 81,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000057:section16.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 3800,
-        "price": 2.6757,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002118769-26-000003:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Malchow Eric Dennis  (CIK 0002118769)",
-        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
-      ],
-      "trade": {
-        "owner": "Malchow Eric Dennis",
-        "ticker": "LCLN",
-        "code": "A",
-        "shares": 604,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117905-26-000065:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Sousa Mauad Bruno  (CIK 0002117905)",
-        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
-      ],
-      "trade": {
-        "owner": "Sousa Mauad Bruno",
-        "ticker": "AUGO",
-        "code": "P",
-        "shares": 2491,
-        "price": 21.7132,
-        "acquired": true,
         "form": "4"
       }
     }
