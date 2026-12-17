@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T14:17:54.473Z",
+    "asOf": "2026-12-17T14:48:00.447Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002159683-26-000009:wk-form4_1797518214.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Dufour Jean Frederic  (CIK 0002159683)",
+        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
+      ],
+      "trade": {
+        "owner": "Dufour Jean Frederic",
+        "ticker": "EL",
+        "code": "A",
+        "shares": 2.43,
+        "price": 105.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002060188-26-000011:wk-form4_1797516992.xml",
       "filed": "2026-12-16",
@@ -22,6 +39,23 @@
         "shares": 5000,
         "price": 4.4,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001999599-26-000012:wk-form4_1797518782.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Griffiths Simon  (CIK 0001999599)",
+        "CAMDEN NATIONAL CORP  (CAC)  (CIK 0000750686)"
+      ],
+      "trade": {
+        "owner": "Griffiths Simon",
+        "ticker": "CAC",
+        "code": "F",
+        "shares": 322,
+        "price": 52.48,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -43,6 +77,23 @@
       }
     },
     {
+      "id": "0001923467-26-000013:wk-form4_1797518390.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Nunez Arturo  (CIK 0001923467)",
+        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
+      ],
+      "trade": {
+        "owner": "Nunez Arturo",
+        "ticker": "EL",
+        "code": "A",
+        "shares": 16.63,
+        "price": 105.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001878313-26-000109:form4.xml",
       "filed": "2026-12-15",
       "names": [
@@ -55,6 +106,23 @@
         "code": "P",
         "shares": 93342,
         "price": 1.08,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001846224-26-000011:wk-form4_1797518731.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Strong Dana  (CIK 0001846224)",
+        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
+      ],
+      "trade": {
+        "owner": "Strong Dana",
+        "ticker": "EL",
+        "code": "A",
+        "shares": 11.12,
+        "price": 105.84,
         "acquired": true,
         "form": "4"
       }
@@ -360,74 +428,6 @@
         "ticker": "JHX",
         "code": "A",
         "shares": 1417,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079929:wk-form4_1797510208.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Lynch Ryan  (CIK 0001709271)",
-        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
-      ],
-      "trade": {
-        "owner": "Lynch Ryan",
-        "ticker": "CBIO",
-        "code": "S",
-        "shares": 240,
-        "price": 22.41,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079927:wk-form4_1797510194.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Stein Nigel  (CIK 0002114504)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "Stein Nigel",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 948,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079926:wk-form4_1797510170.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Bispham Barbara Harlin  (CIK 0002075230)",
-        "CRESCENT BIOPHARMA, INC.  (CBIO)  (CIK 0001253689)"
-      ],
-      "trade": {
-        "owner": "Bispham Barbara Harlin",
-        "ticker": "CBIO",
-        "code": "S",
-        "shares": 620,
-        "price": 22.41,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079925:wk-form4_1797510169.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Pfeifer John C  (CIK 0001434515)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "Pfeifer John C",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 786,
         "price": 0,
         "acquired": true,
         "form": "4"
