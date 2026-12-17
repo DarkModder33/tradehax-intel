@@ -77,6 +77,7 @@ export const NAV_GROUPS: (NavGroup & { items: NavItemHint[] })[] = [
       { href: "/c/", label: "Contract" },
       { href: "/t/", label: "Live ticker" },
       { href: "/backtest/", label: "Backtest" },
+      { href: "/forecast/", label: "Next session", hint: "Walk-forward lean from delayed daily bars", keywords: "forecast signal prediction" },
       { href: "/lab/", label: "Lab" },
     ],
   },

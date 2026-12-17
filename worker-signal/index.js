@@ -126,7 +126,7 @@ function logRets(closes) {
 }
 
 async function loadBars(symbol) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=1d&range=2y`;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=1d&range=6mo`;
   const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(8000) });
   if (!res.ok) throw new Error(`tape ${symbol} ${res.status}`);
   const result = (await res.json())?.chart?.result?.[0];
@@ -230,15 +230,16 @@ function addBusinessDays(ymd, n) {
 }
 
 export async function buildDesk(symbol) {
+  const names = symbol === "SPY" ? ["SPY"] : ["SPY", symbol];
   const books = {};
-  await Promise.all(UNIVERSE.map(async (row) => {
-    books[row.symbol] = await loadBars(row.symbol);
+  await Promise.all(names.map(async (name) => {
+    books[name] = await loadBars(name);
   }));
   const spy = books.SPY;
   const spyClose = new Map(spy.bars.map((bar) => [bar.date, bar.close]));
   const dates = spy.bars.map((bar) => bar.date);
   const index = {};
-  for (const row of UNIVERSE) index[row.symbol] = new Map(books[row.symbol].bars.map((bar, i) => [bar.date, i]));
+  for (const name of names) index[name] = new Map(books[name].bars.map((bar, i) => [bar.date, i]));
   let weights = { momentum: 0.25, reversion: 0.25, factor: 0.25, residual: 0.25 };
   let hits = 0;
   let misses = 0;
@@ -252,14 +253,14 @@ export async function buildDesk(symbol) {
     const loss = { momentum: 0, reversion: 0, factor: 0, residual: 0 };
     let count = 0;
     const day = [];
-    for (const row of UNIVERSE) {
-      const idx = index[row.symbol].get(date);
-      const nextIdx = index[row.symbol].get(next);
+    for (const name of names) {
+      const idx = index[name].get(date);
+      const nextIdx = index[name].get(next);
       if (idx == null || nextIdx == null) continue;
-      const features = featuresAt(books[row.symbol], spyClose, idx);
+      const features = featuresAt(books[name], spyClose, idx);
       if (!features) continue;
       const parts = partsOf(features);
-      const realized = Math.log(books[row.symbol].bars[nextIdx].close / books[row.symbol].bars[idx].close);
+      const realized = Math.log(books[name].bars[nextIdx].close / books[name].bars[idx].close);
       for (const key of KEYS) loss[key] += (parts[key] - realized) ** 2;
       count += 1;
       if (di >= keepFrom) day.push({ pred: combine(parts, weights), realized });
@@ -328,7 +329,7 @@ export async function buildDesk(symbol) {
     history,
     cone,
     quality: "delayed",
-    disclaimer: "Not investment advice. Delayed bars. The hit rate is this replay of stored calls, not a promise about the next one.",
+    disclaimer: "Not investment advice. Delayed bars. The hit rate is this name's replay, not a promise about the next bar.",
     fetchedAt: new Date().toISOString(),
   };
 }
