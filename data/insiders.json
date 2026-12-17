@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T13:18:05.409Z",
+    "asOf": "2026-12-17T13:47:53.491Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0001878313-26-000109:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Guerrero Ramiro  (CIK 0001913253)",
+        "MAIA Biotechnology, Inc.  (MAIA)  (CIK 0001878313)"
+      ],
+      "trade": {
+        "owner": "Guerrero Ramiro",
+        "ticker": "MAIA",
+        "code": "P",
+        "shares": 93342,
+        "price": 1.08,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001708055-26-000101:form4.xml",
       "filed": "2026-12-15",
       "names": [
@@ -38,6 +55,193 @@
         "code": "M",
         "shares": 84860,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079977:wk-form4_1797514845.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Herring Todd L  (CIK 0001710848)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Herring Todd L",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 234.1621,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079976:wk-form4_1797514840.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Stock Alan J  (CIK 0001343134)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Stock Alan J",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 234.1621,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079975:wk-form4_1797514834.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Draganosky Eugene J.  (CIK 0002055135)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Draganosky Eugene J.",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 175.4087,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079974:wk-form4_1797514829.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Lott James J  (CIK 0001399227)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Lott James J",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 175.4087,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079973:wk-form4_1797514824.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Carson Elizabeth F.  (CIK 0002055139)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Carson Elizabeth F.",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 175.4087,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079972:wk-form4_1797514818.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Polli John M.  (CIK 0002055170)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Polli John M.",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 234.1621,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079971:wk-form4_1797514813.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Chaney Kimberly S  (CIK 0001800429)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Chaney Kimberly S",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 175.4087,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079970:wk-form4_1797514808.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Chiaruttini Alexandra C  (CIK 0001828738)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Chiaruttini Alexandra C",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 234.1621,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079969:wk-form4_1797514802.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Seibel Donald Arthur Jr  (CIK 0001710898)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Seibel Donald Arthur Jr",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 234.1621,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079968:wk-form4_1797514797.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Newell Donna M  (CIK 0001549564)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "Newell Donna M",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 234.1621,
+        "price": 58.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079967:wk-form4_1797514791.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "ELSNER FRANK III  (CIK 0001271480)",
+        "ACNB CORP  (ACNB)  (CIK 0000715579)"
+      ],
+      "trade": {
+        "owner": "ELSNER FRANK III",
+        "ticker": "ACNB",
+        "code": "A",
+        "shares": 175.4087,
+        "price": 58.72,
         "acquired": true,
         "form": "4"
       }
@@ -226,210 +430,6 @@
         "shares": 778,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079922:wk-form4_1797510118.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Sindel Alan Robert Harold  (CIK 0002138364)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "Sindel Alan Robert Harold",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 831,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079921:wk-form4_1797510093.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "HECKES HOWARD C  (CIK 0001635164)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "HECKES HOWARD C",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 1327,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079920:wk-form4_1797510069.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Rowland Suzanne B  (CIK 0001433826)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "Rowland Suzanne B",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 783,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079919:wk-form4_1797510040.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Singh Jesse G  (CIK 0001594032)",
-        "James Hardie Industries plc  (JHX, JHIUF)  (CIK 0001159152)"
-      ],
-      "trade": {
-        "owner": "Singh Jesse G",
-        "ticker": "JHX",
-        "code": "A",
-        "shares": 779,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057131:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Dai Kun  (CIK 0001764279)",
-        "Uxin Ltd  (UXIN)  (CIK 0001729173)"
-      ],
-      "trade": {
-        "owner": "Dai Kun",
-        "ticker": "UXIN",
-        "code": "P",
-        "shares": 1202,
-        "price": 0.833,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001458423-26-000014:wk-form4_1797505660.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "BLITZER MICHAEL  (CIK 0001458423)",
-        "USA Rare Earth, Inc.  (USAR)  (CIK 0001970622)"
-      ],
-      "trade": {
-        "owner": "BLITZER MICHAEL",
-        "ticker": "USAR",
-        "code": "P",
-        "shares": 600000,
-        "price": 4.66,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001341767-26-000012:wk-form4_1797511126.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Micallef Andrew  (CIK 0001341767)",
-        "NXP Semiconductors N.V.  (NXPI)  (CIK 0001413447)"
-      ],
-      "trade": {
-        "owner": "Micallef Andrew",
-        "ticker": "NXPI",
-        "code": "S",
-        "shares": 1000,
-        "price": 244.33,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-130243:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Evans Allan Thomas  (CIK 0001840143)",
-        "XTI Aerospace, Inc.  (XTIA)  (CIK 0001529113)"
-      ],
-      "trade": {
-        "owner": "Evans Allan Thomas",
-        "ticker": "XTIA",
-        "code": "P",
-        "shares": 100000,
-        "price": 0.62,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-500352:ownership.xml",
-      "filed": "2026-12-12",
-      "names": [
-        "Conacher Lionel F.  (CIK 0001417326)",
-        "DESTINATION XL GROUP, INC.  (DXLG)  (CIK 0000813298)"
-      ],
-      "trade": {
-        "owner": "Conacher Lionel F.",
-        "ticker": "DXLG",
-        "code": "A",
-        "shares": 38284,
-        "price": 0.3918,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-500273:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 706640,
-        "price": 0.1254,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-500271:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "DE VENECIA-FABUL JOAN ALVAREZ  (CIK 0002120264)",
-        "PLDT Inc.  (PHI, PHTCF)  (CIK 0000078150)"
-      ],
-      "trade": {
-        "owner": "DE VENECIA-FABUL JOAN ALVAREZ",
-        "ticker": "PHI",
-        "code": "S",
-        "shares": 10,
-        "price": 14.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-500213:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Wang Yanjun  (CIK 0002113214)",
-        "Sea Ltd  (SE)  (CIK 0001703399)"
-      ],
-      "trade": {
-        "owner": "Wang Yanjun",
-        "ticker": "SE",
-        "code": "S",
-        "shares": 722,
-        "price": 73.48,
-        "acquired": false,
         "form": "4"
       }
     }
