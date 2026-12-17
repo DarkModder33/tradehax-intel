@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T19:48:02.512Z",
+    "asOf": "2026-12-17T20:18:31.685Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0002133000-26-000009:primarydocument.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Rogerson Donald Scott  (CIK 0002133000)",
+        "EQUITY BANCSHARES INC  (EQBK)  (CIK 0001227500)"
+      ],
+      "trade": {
+        "owner": "Rogerson Donald Scott",
+        "ticker": "EQBK",
+        "code": "P",
+        "shares": 1500,
+        "price": 41.41,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002118983-26-000003:primary_doc.xml",
       "filed": "2026-12-16",
       "names": [
@@ -145,6 +162,23 @@
       }
     },
     {
+      "id": "0002108856-26-000006:wk-form4_1797536884.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Virnig Michael Edward  (CIK 0002108856)",
+        "TEREX CORP  (TEX)  (CIK 0000097216)"
+      ],
+      "trade": {
+        "owner": "Virnig Michael Edward",
+        "ticker": "TEX",
+        "code": "F",
+        "shares": 9355,
+        "price": 55.39,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002107272-26-000009:form4.xml",
       "filed": "2026-12-15",
       "names": [
@@ -174,6 +208,40 @@
         "code": "A",
         "shares": 13832.95,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002075704-26-000050:wk-form4_1797537035.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Schubach Sarah Elizabeth  (CIK 0002075704)",
+        "DROPBOX, INC.  (DBX)  (CIK 0001467623)"
+      ],
+      "trade": {
+        "owner": "Schubach Sarah Elizabeth",
+        "ticker": "DBX",
+        "code": "S",
+        "shares": 1276,
+        "price": 36.66,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002069822-26-000002:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Hiridjee Hassanein Shahreza  (CIK 0002118544)",
+        "Jumia Technologies AG  (JMIA)  (CIK 0001756708)"
+      ],
+      "trade": {
+        "owner": "Hiridjee Hassanein Shahreza",
+        "ticker": "JMIA",
+        "code": "P",
+        "shares": 300000,
+        "price": 4.3737,
         "acquired": true,
         "form": "4"
       }
@@ -332,6 +400,23 @@
       }
     },
     {
+      "id": "0001958142-26-000002:wk-form4_1797536954.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "LaDue Joseph  (CIK 0001958142)",
+        "TEREX CORP  (TEX)  (CIK 0000097216)"
+      ],
+      "trade": {
+        "owner": "LaDue Joseph",
+        "ticker": "TEX",
+        "code": "F",
+        "shares": 3712,
+        "price": 55.39,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001936663-26-000012:wk-form4_1797530045.xml",
       "filed": "2026-12-15",
       "names": [
@@ -345,91 +430,6 @@
         "shares": 16500,
         "price": 14.01,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001923467-26-000013:wk-form4_1797518390.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Nunez Arturo  (CIK 0001923467)",
-        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
-      ],
-      "trade": {
-        "owner": "Nunez Arturo",
-        "ticker": "EL",
-        "code": "A",
-        "shares": 16.63,
-        "price": 105.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001878313-26-000109:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Guerrero Ramiro  (CIK 0001913253)",
-        "MAIA Biotechnology, Inc.  (MAIA)  (CIK 0001878313)"
-      ],
-      "trade": {
-        "owner": "Guerrero Ramiro",
-        "ticker": "MAIA",
-        "code": "P",
-        "shares": 93342,
-        "price": 1.08,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001846224-26-000011:wk-form4_1797518731.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Strong Dana  (CIK 0001846224)",
-        "ESTEE LAUDER COMPANIES INC  (EL)  (CIK 0001001250)"
-      ],
-      "trade": {
-        "owner": "Strong Dana",
-        "ticker": "EL",
-        "code": "A",
-        "shares": 11.12,
-        "price": 105.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001836770-26-000009:wk-form4_1797536171.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Kenefick Jeffrey P.  (CIK 0001836770)",
-        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
-      ],
-      "trade": {
-        "owner": "Kenefick Jeffrey P.",
-        "ticker": "CHMG",
-        "code": "F",
-        "shares": 107,
-        "price": 69.48,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001785682-26-000006:wk-form4_1797534439.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Cosgrove Peter K  (CIK 0001785682)",
-        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
-      ],
-      "trade": {
-        "owner": "Cosgrove Peter K",
-        "ticker": "CHMG",
-        "code": "F",
-        "shares": 124,
-        "price": 69.48,
-        "acquired": false,
         "form": "4"
       }
     }
