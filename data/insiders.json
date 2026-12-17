@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T22:47:52.749Z",
+    "asOf": "2026-12-17T02:50:38.278Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,57 @@
         "code": "A",
         "shares": 150000,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002165723-26-000003:form4-12162026_111256.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Preston Ashley John  (CIK 0002165723)",
+        "BlossomHill Therapeutics, Inc.  (BLSM)  (CIK 0001839970)"
+      ],
+      "trade": {
+        "owner": "Preston Ashley John",
+        "ticker": "BLSM",
+        "code": "A",
+        "shares": 60000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002163031-26-000005:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Mckinney Shannon J  (CIK 0002163031)",
+        "JACK IN THE BOX INC  (JACK)  (CIK 0000807882)"
+      ],
+      "trade": {
+        "owner": "Mckinney Shannon J",
+        "ticker": "JACK",
+        "code": "S",
+        "shares": 1812,
+        "price": 12.83,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002162273-26-000006:form4-12162026_061201.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Flynn Katherine E  (CIK 0002162273)",
+        "EchoStar CORP  (ECHO)  (CIK 0001415404)"
+      ],
+      "trade": {
+        "owner": "Flynn Katherine E",
+        "ticker": "ECHO",
+        "code": "M",
+        "shares": 1754,
+        "price": 14.04,
         "acquired": true,
         "form": "4"
       }
@@ -94,6 +145,40 @@
       }
     },
     {
+      "id": "0002130310-26-000011:wk-form4_1797469267.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "Russell Amber  (CIK 0002130310)",
+        "Delek US Holdings, Inc.  (DK)  (CIK 0001694426)"
+      ],
+      "trade": {
+        "owner": "Russell Amber",
+        "ticker": "DK",
+        "code": "S",
+        "shares": 5054,
+        "price": 52.635,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002130035-26-000014:primary_doc.xml",
+      "filed": "2026-12-14",
+      "names": [
+        "MILLER BRIAN K  (CIK 0001086072)",
+        "TYLER TECHNOLOGIES INC  (TYL)  (CIK 0000860731)"
+      ],
+      "trade": {
+        "owner": "MILLER BRIAN K",
+        "ticker": "TYL",
+        "code": "G",
+        "shares": 23,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002129863-26-000014:form4.xml",
       "filed": "2026-12-14",
       "names": [
@@ -105,6 +190,40 @@
         "ticker": "VMI",
         "code": "A",
         "shares": 759,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127969-26-000006:wk-form4_1797464704.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Nahas John  (CIK 0002127969)",
+        "Rexford Industrial Realty, Inc.  (REXR, REXR-PB, REXR-PC)  (CIK 0001571283)"
+      ],
+      "trade": {
+        "owner": "Nahas John",
+        "ticker": "REXR",
+        "code": "A",
+        "shares": 19198,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127850-26-000003:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Weber Mary Rose  (CIK 0002127850)",
+        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
+      ],
+      "trade": {
+        "owner": "Weber Mary Rose",
+        "ticker": "LCLN",
+        "code": "A",
+        "shares": 135,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -123,6 +242,23 @@
         "code": "P",
         "shares": 450,
         "price": 35.12,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002124457-26-000003:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Oleniczak John William  (CIK 0002124457)",
+        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
+      ],
+      "trade": {
+        "owner": "Oleniczak John William",
+        "ticker": "LCLN",
+        "code": "A",
+        "shares": 7,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -179,6 +315,23 @@
       }
     },
     {
+      "id": "0002118769-26-000003:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Malchow Eric Dennis  (CIK 0002118769)",
+        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
+      ],
+      "trade": {
+        "owner": "Malchow Eric Dennis",
+        "ticker": "LCLN",
+        "code": "A",
+        "shares": 604,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002117905-26-000065:primary_doc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -191,6 +344,40 @@
         "code": "P",
         "shares": 2491,
         "price": 21.7132,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002116135-26-000004:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Brown Robert Todd  (CIK 0002116135)",
+        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
+      ],
+      "trade": {
+        "owner": "Brown Robert Todd",
+        "ticker": "LCLN",
+        "code": "A",
+        "shares": 939,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002114339-26-000003:primarydocument.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Marvin Kristin Marie  (CIK 0002114339)",
+        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
+      ],
+      "trade": {
+        "owner": "Marvin Kristin Marie",
+        "ticker": "LCLN",
+        "code": "A",
+        "shares": 68,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -243,193 +430,6 @@
         "shares": 224,
         "price": 518.44,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002093857-26-000007:wk-form4_1797455145.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Haydon William Geoffrey  (CIK 0002093857)",
-        "COMMVAULT SYSTEMS INC  (CVLT)  (CIK 0001169561)"
-      ],
-      "trade": {
-        "owner": "Haydon William Geoffrey",
-        "ticker": "CVLT",
-        "code": "S",
-        "shares": 711,
-        "price": 163.58,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002090144-26-000002:primary_doc.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Heatherton Lynn D  (CIK 0002090144)",
-        "CULP INC  (CULP)  (CIK 0000723603)"
-      ],
-      "trade": {
-        "owner": "Heatherton Lynn D",
-        "ticker": "CULP",
-        "code": "P",
-        "shares": 2000,
-        "price": 3.62,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002081604-26-000016:form4-12162026_071253.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Seger Andrew M  (CIK 0002081604)",
-        "GERMAN AMERICAN BANCORP, INC.  (GABC)  (CIK 0000714395)"
-      ],
-      "trade": {
-        "owner": "Seger Andrew M",
-        "ticker": "GABC",
-        "code": "P",
-        "shares": 28.3014,
-        "price": 42.4007,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071371-26-000005:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Turi Gregory Richard  (CIK 0002071371)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Turi Gregory Richard",
-        "ticker": "VMI",
-        "code": "A",
-        "shares": 519,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002071271-26-000026:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "MCDEARMAN JOHN  (CIK 0001252813)",
-        "WILSON BANK HOLDING CO  (WBHC)  (CIK 0000885275)"
-      ],
-      "trade": {
-        "owner": "MCDEARMAN JOHN",
-        "ticker": "NONE",
-        "code": "M",
-        "shares": 2000,
-        "price": 62.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070979-26-000314:wk-form4_1797460507.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Horacio Stel Santiago  (CIK 0001999388)",
-        "Inter & Co, Inc.  (INTR)  (CIK 0001864163)"
-      ],
-      "trade": {
-        "owner": "Horacio Stel Santiago",
-        "ticker": "INTR",
-        "code": "P",
-        "shares": 37939,
-        "price": 3.9753,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070979-26-000313:wk-form4_1797460417.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Ximenes de Almeida Guilherme  (CIK 0002002055)",
-        "Inter & Co, Inc.  (INTR)  (CIK 0001864163)"
-      ],
-      "trade": {
-        "owner": "Ximenes de Almeida Guilherme",
-        "ticker": "INTR",
-        "code": "S",
-        "shares": 5000,
-        "price": 4.15,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002068039-26-000005:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Colwell James Christopher  (CIK 0002068039)",
-        "VALMONT INDUSTRIES INC  (VMI)  (CIK 0000102729)"
-      ],
-      "trade": {
-        "owner": "Colwell James Christopher",
-        "ticker": "VMI",
-        "code": "A",
-        "shares": 713,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002064832-26-000381:form4.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Carrolo Patricia  (CIK 0002167973)",
-        "Butterfly Network, Inc.  (BFLY)  (CIK 0001804176)"
-      ],
-      "trade": {
-        "owner": "Carrolo Patricia",
-        "ticker": "BFLY",
-        "code": "A",
-        "shares": 52356,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002062781-26-000030:form4-12162026_041204.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Mecklenburg Gabriel M.I.  (CIK 0002062781)",
-        "Hinge Health, Inc.  (HNGE)  (CIK 0001673743)"
-      ],
-      "trade": {
-        "owner": "Mecklenburg Gabriel M.I.",
-        "ticker": "HNGE",
-        "code": "C",
-        "shares": 150000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002057699-26-000006:wk-form4_1797455239.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Lovalekar Tushar  (CIK 0002057699)",
-        "Koppers Holdings Inc.  (KOP)  (CIK 0001315257)"
-      ],
-      "trade": {
-        "owner": "Lovalekar Tushar",
-        "ticker": "KOP",
-        "code": "A",
-        "shares": 47,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }

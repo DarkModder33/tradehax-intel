@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-16T22:47:53.296Z",
+    "asOf": "2026-12-17T02:50:38.696Z",
     "source": "House Clerk periodic transaction reports",
     "rows": 1122,
     "delay": "daily",
@@ -4227,25 +4227,6 @@
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
     },
     {
-      "ticker": "BBIO",
-      "asset": "BridgeBio Pharma, Inc. - Common Stock (BBIO)",
-      "assetType": "ST",
-      "type": "Purchase",
-      "owner": "Self",
-      "transactionDate": "2026-11-02",
-      "notifiedDate": "2026-11-09",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "Gilbert Cisneros",
-      "party": "Democrat",
-      "chamber": "House",
-      "district": "CA31",
-      "filed": "2026-11-10",
-      "docId": "20035788",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
-    },
-    {
       "ticker": "SUPN",
       "asset": "Supernus, Inc. - Common Stock (SUPN)",
       "assetType": "ST",
@@ -4263,6 +4244,25 @@
       "filed": "2026-12-15",
       "docId": "20038026",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+      "ticker": "BBIO",
+      "asset": "BridgeBio Pharma, Inc. - Common Stock (BBIO)",
+      "assetType": "ST",
+      "type": "Purchase",
+      "owner": "Self",
+      "transactionDate": "2026-11-02",
+      "notifiedDate": "2026-11-09",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Gilbert Cisneros",
+      "party": "Democrat",
+      "chamber": "House",
+      "district": "CA31",
+      "filed": "2026-11-10",
+      "docId": "20035788",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
     },
     {
       "ticker": "NVDA",
@@ -21336,6 +21336,18 @@
   },
   "docs": [
     {
+      "docId": "20038054",
+      "status": "parsed"
+    },
+    {
+      "docId": "20037978",
+      "status": "parsed"
+    },
+    {
+      "docId": "20038026",
+      "status": "parsed"
+    },
+    {
       "docId": "20038041",
       "status": "parsed"
     },
@@ -21961,18 +21973,6 @@
     },
     {
       "docId": "20035291",
-      "status": "parsed"
-    },
-    {
-      "docId": "20038054",
-      "status": "parsed"
-    },
-    {
-      "docId": "20038026",
-      "status": "parsed"
-    },
-    {
-      "docId": "20037978",
       "status": "parsed"
     }
   ],
