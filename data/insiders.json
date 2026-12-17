@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T18:35:39.527Z",
+    "asOf": "2026-12-17T18:57:14.608Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -366,6 +366,23 @@
       }
     },
     {
+      "id": "0001748812-26-000007:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Mellet Celeste  (CIK 0001748812)",
+        "HUMANA INC  (HUM)  (CIK 0000049071)"
+      ],
+      "trade": {
+        "owner": "Mellet Celeste",
+        "ticker": "HUM",
+        "code": "M",
+        "shares": 7257,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001736979-26-000032:wk-form4_1797518860.xml",
       "filed": "2026-12-15",
       "names": [
@@ -412,23 +429,6 @@
         "code": "M",
         "shares": 84860,
         "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001699193-26-000013:edgardoc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Phipps Jason  (CIK 0001699193)",
-        "CIENA CORP  (CIEN)  (CIK 0000936395)"
-      ],
-      "trade": {
-        "owner": "Phipps Jason",
-        "ticker": "CIEN",
-        "code": "A",
-        "shares": 9727,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
