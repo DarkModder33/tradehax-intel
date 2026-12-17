@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T21:19:22.795Z",
+    "asOf": "2026-12-17T21:49:55.071Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -21,13 +21,6 @@
       "change": 4.6423187,
       "volume": 134178564,
       "name": "Anthropic, PBC"
-    },
-    {
-      "symbol": "INTC",
-      "price": 58.59,
-      "change": 9.207826,
-      "volume": 108843130,
-      "name": "Intel Corporation"
     },
     {
       "symbol": "SPCX",
@@ -56,6 +49,13 @@
       "change": 12.898329,
       "volume": 91022367,
       "name": "Cipher Digital Inc."
+    },
+    {
+      "symbol": "INTC",
+      "price": 58.59,
+      "change": 9.207826,
+      "volume": 108843130,
+      "name": "Intel Corporation"
     },
     {
       "symbol": "RIG",
@@ -100,6 +100,13 @@
       "name": "Nu Holdings Ltd."
     },
     {
+      "symbol": "ONDS",
+      "price": 4.22,
+      "change": 13.1367235,
+      "volume": 46077249,
+      "name": "Ondas Inc"
+    },
+    {
       "symbol": "SOFI",
       "price": 12.61,
       "change": 5.2587657,
@@ -107,25 +114,11 @@
       "name": "SoFi Technologies, Inc."
     },
     {
-      "symbol": "BMNR",
-      "price": 12.51,
-      "change": 17.3546,
-      "volume": 43850732,
-      "name": "BitMine Immersion Technologies,"
-    },
-    {
       "symbol": "F",
       "price": 11.61,
-      "change": 1.5747974,
-      "volume": 41086557,
+      "change": 1.5748,
+      "volume": 43619241,
       "name": "Ford Motor Company"
-    },
-    {
-      "symbol": "ONDS",
-      "price": 4.22,
-      "change": 13.1367235,
-      "volume": 46077249,
-      "name": "Ondas Inc"
     },
     {
       "symbol": "GRAB",
@@ -144,8 +137,8 @@
     {
       "symbol": "PFE",
       "price": 26.01,
-      "change": 2.000001,
-      "volume": 40549615,
+      "change": 2,
+      "volume": 42122838,
       "name": "Pfizer, Inc."
     },
     {
@@ -179,9 +172,16 @@
     {
       "symbol": "ORCL",
       "price": 120.01,
-      "change": 6.751471,
-      "volume": 41223736,
+      "change": 6.75147,
+      "volume": 42166302,
       "name": "Oracle Corporation"
+    },
+    {
+      "symbol": "MU",
+      "price": 859.81,
+      "change": 7.2363114,
+      "volume": 45610765,
+      "name": "Micron Technology, Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
