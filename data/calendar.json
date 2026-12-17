@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-17T02:52:15.489Z",
+    "asOf": "2026-12-17T12:19:43.821Z",
     "source": "Nasdaq calendars",
-    "rows": 70,
+    "rows": 68,
     "delay": "daily",
     "unavailable": false
   },
@@ -71,19 +71,6 @@
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.95",
       "noOfEsts": "7"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-17",
-      "lastYearRptDt": "12/18/2025",
-      "lastYearEPS": "$2.11",
-      "time": "time-not-supplied",
-      "symbol": "KEP",
-      "name": "Korea Electric Power Corporation",
-      "marketCap": "$13,006,192,600",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$1.17",
-      "noOfEsts": "1"
     },
     {
       "kind": "earnings",
@@ -367,19 +354,6 @@
       "symbol": "MTR",
       "name": "Mesa Royalty Trust",
       "marketCap": "$4,658,975",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-17",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($8.33)",
-      "time": "time-not-supplied",
-      "symbol": "SEGG",
-      "name": "Sports Entertainment Gaming Global Corporation ",
-      "marketCap": "$2,107,070",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -840,15 +814,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-17T02:52:15.489Z",
+      "asOf": "2026-12-17T12:19:43.821Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 30,
+      "rows": 28,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-17T02:52:15.533Z",
+      "asOf": "2026-12-17T12:19:43.892Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",

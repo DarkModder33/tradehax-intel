@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T02:50:38.278Z",
+    "asOf": "2026-12-17T12:17:58.140Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,91 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001458423-26-000014:wk-form4_1797505660.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "BLITZER MICHAEL  (CIK 0001458423)",
+        "USA Rare Earth, Inc.  (USAR)  (CIK 0001970622)"
+      ],
+      "trade": {
+        "owner": "BLITZER MICHAEL",
+        "ticker": "USAR",
+        "code": "P",
+        "shares": 600000,
+        "price": 4.66,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-130243:ownership.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Evans Allan Thomas  (CIK 0001840143)",
+        "XTI Aerospace, Inc.  (XTIA)  (CIK 0001529113)"
+      ],
+      "trade": {
+        "owner": "Evans Allan Thomas",
+        "ticker": "XTIA",
+        "code": "P",
+        "shares": 100000,
+        "price": 0.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-500273:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 706640,
+        "price": 0.1254,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-500271:ownership.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "DE VENECIA-FABUL JOAN ALVAREZ  (CIK 0002120264)",
+        "PLDT Inc.  (PHI, PHTCF)  (CIK 0000078150)"
+      ],
+      "trade": {
+        "owner": "DE VENECIA-FABUL JOAN ALVAREZ",
+        "ticker": "PHI",
+        "code": "S",
+        "shares": 10,
+        "price": 14.46,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-500213:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Wang Yanjun  (CIK 0002113214)",
+        "Sea Ltd  (SE)  (CIK 0001703399)"
+      ],
+      "trade": {
+        "owner": "Wang Yanjun",
+        "ticker": "SE",
+        "code": "S",
+        "shares": 722,
+        "price": 73.48,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002170321-26-000004:form4-12162026_111228.xml",
       "filed": "2026-12-11",
@@ -345,91 +430,6 @@
         "shares": 2491,
         "price": 21.7132,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002116135-26-000004:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Brown Robert Todd  (CIK 0002116135)",
-        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
-      ],
-      "trade": {
-        "owner": "Brown Robert Todd",
-        "ticker": "LCLN",
-        "code": "A",
-        "shares": 939,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114339-26-000003:primarydocument.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Marvin Kristin Marie  (CIK 0002114339)",
-        "Lincoln International, Inc.  (LCLN)  (CIK 0001925283)"
-      ],
-      "trade": {
-        "owner": "Marvin Kristin Marie",
-        "ticker": "LCLN",
-        "code": "A",
-        "shares": 68,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002103719-26-000010:wk-form4_1797459390.xml",
-      "filed": "2026-12-14",
-      "names": [
-        "Sparks Paul Eugene  (CIK 0002103719)",
-        "Baldwin Insurance Group, Inc.  (BWIN)  (CIK 0001781755)"
-      ],
-      "trade": {
-        "owner": "Sparks Paul Eugene",
-        "ticker": "BWIN",
-        "code": "G",
-        "shares": 76950,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002096961-26-000021:wk-form4_1797460203.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "PERDUE PETER  (CIK 0002096961)",
-        "Restaurant Brands International Inc.  (QSR)  (CIK 0001618756)"
-      ],
-      "trade": {
-        "owner": "PERDUE PETER",
-        "ticker": "QSR",
-        "code": "M",
-        "shares": 512.0946,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002095749-26-000001:primary_01.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Boyan Barry C.  (CIK 0002095749)",
-        "RBC Bearings INC  (RBC)  (CIK 0001324948)"
-      ],
-      "trade": {
-        "owner": "Boyan Barry C.",
-        "ticker": "RBC",
-        "code": "S",
-        "shares": 224,
-        "price": 518.44,
-        "acquired": false,
         "form": "4"
       }
     }
