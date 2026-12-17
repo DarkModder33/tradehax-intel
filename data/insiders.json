@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T16:18:06.794Z",
+    "asOf": "2026-12-17T16:47:58.168Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 2.43,
         "price": 105.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002136935-26-000010:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Shechter Guy  (CIK 0002136935)",
+        "AMTECH SYSTEMS INC  (ASYS)  (CIK 0000720500)"
+      ],
+      "trade": {
+        "owner": "Shechter Guy",
+        "ticker": "ASYS",
+        "code": "P",
+        "shares": 2310,
+        "price": 12.98,
         "acquired": true,
         "form": "4"
       }
@@ -281,6 +298,23 @@
       }
     },
     {
+      "id": "0001654954-26-010619:form4.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "McKnight Stephen H.  (CIK 0002114378)",
+        "374Water Inc.  (SCWO)  (CIK 0000933972)"
+      ],
+      "trade": {
+        "owner": "McKnight Stephen H.",
+        "ticker": "SCWO",
+        "code": "P",
+        "shares": 4250,
+        "price": 1.196,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001653242-26-000190:wk-form4_1797522382.xml",
       "filed": "2026-12-15",
       "names": [
@@ -293,6 +327,23 @@
         "code": "P",
         "shares": 1182,
         "price": 50.375,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-079997:wk-form4_1797525971.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Chai Eldad  (CIK 0002168968)",
+        "Cellebrite DI Ltd.  (CLBT)  (CIK 0001854587)"
+      ],
+      "trade": {
+        "owner": "Chai Eldad",
+        "ticker": "CLBT",
+        "code": "A",
+        "shares": 693391,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -377,57 +428,6 @@
         "ticker": "ACNB",
         "code": "A",
         "shares": 175.4087,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079972:wk-form4_1797514818.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Polli John M.  (CIK 0002055170)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Polli John M.",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 234.1621,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079971:wk-form4_1797514813.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Chaney Kimberly S  (CIK 0001800429)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Chaney Kimberly S",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 175.4087,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079970:wk-form4_1797514808.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Chiaruttini Alexandra C  (CIK 0001828738)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Chiaruttini Alexandra C",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 234.1621,
         "price": 58.72,
         "acquired": true,
         "form": "4"
