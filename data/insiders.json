@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T20:48:34.247Z",
+    "asOf": "2026-12-17T21:17:48.791Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -94,6 +94,23 @@
       }
     },
     {
+      "id": "0002134303-26-000007:form4-12172026_091223.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "HALVIN FRED  (CIK 0002134303)",
+        "Mama's Creations, Inc.  (MAMA)  (CIK 0001520358)"
+      ],
+      "trade": {
+        "owner": "HALVIN FRED",
+        "ticker": "MAMA",
+        "code": "P",
+        "shares": 1000,
+        "price": 8.88,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002133000-26-000009:primarydocument.xml",
       "filed": "2026-12-16",
       "names": [
@@ -106,6 +123,57 @@
         "code": "P",
         "shares": 1500,
         "price": 41.41,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002127470-26-000010:form4-12172026_091234.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Zeitouni Patrick Elie  (CIK 0002127470)",
+        "HawkEye 360, Inc.  (HAWK)  (CIK 0001750704)"
+      ],
+      "trade": {
+        "owner": "Zeitouni Patrick Elie",
+        "ticker": "HAWK",
+        "code": "M",
+        "shares": 100,
+        "price": 2.31,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002121924-26-000003:form4-12172026_041205.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Yang Conor Chia-hung  (CIK 0002121924)",
+        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
+      ],
+      "trade": {
+        "owner": "Yang Conor Chia-hung",
+        "ticker": "NBP",
+        "code": "A",
+        "shares": 97750,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000059:section16.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 13413,
+        "price": 2.8075,
         "acquired": true,
         "form": "4"
       }
@@ -162,6 +230,23 @@
       }
     },
     {
+      "id": "0002115245-26-000006:form4-12172026_041207.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Woo Ian Ying  (CIK 0002115245)",
+        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
+      ],
+      "trade": {
+        "owner": "Woo Ian Ying",
+        "ticker": "NBP",
+        "code": "A",
+        "shares": 97750,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002112450-26-000003:primary_doc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -192,6 +277,40 @@
         "shares": 9355,
         "price": 55.39,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108597-26-000004:form4-12172026_041210.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Dewhurst Martin William  (CIK 0002108597)",
+        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
+      ],
+      "trade": {
+        "owner": "Dewhurst Martin William",
+        "ticker": "NBP",
+        "code": "A",
+        "shares": 97750,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002107555-26-000007:form4-12172026_091241.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Biscotti Larry Joseph  (CIK 0002107555)",
+        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
+      ],
+      "trade": {
+        "owner": "Biscotti Larry Joseph",
+        "ticker": "SRTS",
+        "code": "A",
+        "shares": 10000,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -230,6 +349,40 @@
       }
     },
     {
+      "id": "0002093505-26-000007:form4-12172026_041234.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Suri Karthik  (CIK 0002093505)",
+        "Sprinklr, Inc.  (CXM)  (CIK 0001569345)"
+      ],
+      "trade": {
+        "owner": "Suri Karthik",
+        "ticker": "CXM",
+        "code": "S",
+        "shares": 96802,
+        "price": 5.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002092487-26-000005:form4-12172026_041231.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Coletta Anthony  (CIK 0002092487)",
+        "Sprinklr, Inc.  (CXM)  (CIK 0001569345)"
+      ],
+      "trade": {
+        "owner": "Coletta Anthony",
+        "ticker": "CXM",
+        "code": "S",
+        "shares": 30383,
+        "price": 5.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002080157-26-000021:edgardoc.xml",
       "filed": "2026-12-15",
       "names": [
@@ -264,171 +417,18 @@
       }
     },
     {
-      "id": "0002069822-26-000002:primary_doc.xml",
+      "id": "0002075228-26-000038:wk-form4_1797541570.xml",
       "filed": "2026-12-15",
       "names": [
-        "Hiridjee Hassanein Shahreza  (CIK 0002118544)",
-        "Jumia Technologies AG  (JMIA)  (CIK 0001756708)"
+        "Kerdman Alina  (CIK 0002075228)",
+        "COGNIZANT TECHNOLOGY SOLUTIONS CORP  (CTSH)  (CIK 0001058290)"
       ],
       "trade": {
-        "owner": "Hiridjee Hassanein Shahreza",
-        "ticker": "JMIA",
-        "code": "P",
-        "shares": 300000,
-        "price": 4.3737,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060188-26-000011:wk-form4_1797516992.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Steele William Robert Jr  (CIK 0002060188)",
-        "USA Rare Earth, Inc.  (USAR)  (CIK 0001970622)"
-      ],
-      "trade": {
-        "owner": "Steele William Robert Jr",
-        "ticker": "USAR",
-        "code": "P",
-        "shares": 5000,
-        "price": 4.4,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002053625-26-000011:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Mehta Japan  (CIK 0002053625)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
-      ],
-      "trade": {
-        "owner": "Mehta Japan",
-        "ticker": "HUM",
+        "owner": "Kerdman Alina",
+        "ticker": "CTSH",
         "code": "M",
-        "shares": 4343,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002050028-26-000008:wk-form4_1797534803.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Meisner Mary E  (CIK 0002050028)",
-        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
-      ],
-      "trade": {
-        "owner": "Meisner Mary E",
-        "ticker": "CHMG",
-        "code": "F",
-        "shares": 56,
-        "price": 69.48,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002010288-26-000009:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Dintenfass David  (CIK 0002010288)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
-      ],
-      "trade": {
-        "owner": "Dintenfass David",
-        "ticker": "HUM",
-        "code": "M",
-        "shares": 5789,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002006065-26-000007:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Rechtin James A.  (CIK 0002006065)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
-      ],
-      "trade": {
-        "owner": "Rechtin James A.",
-        "ticker": "HUM",
-        "code": "M",
-        "shares": 19585,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001999599-26-000012:wk-form4_1797518782.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Griffiths Simon  (CIK 0001999599)",
-        "CAMDEN NATIONAL CORP  (CAC)  (CIK 0000750686)"
-      ],
-      "trade": {
-        "owner": "Griffiths Simon",
-        "ticker": "CAC",
-        "code": "F",
-        "shares": 322,
-        "price": 52.48,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001998460-26-000017:edgardoc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "DiPerna Dino  (CIK 0001998460)",
-        "CIENA CORP  (CIEN)  (CIK 0000936395)"
-      ],
-      "trade": {
-        "owner": "DiPerna Dino",
-        "ticker": "CIEN",
-        "code": "A",
-        "shares": 7446,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001058:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Makov Efrat  (CIK 0001728659)",
-        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
-      ],
-      "trade": {
-        "owner": "Makov Efrat",
-        "ticker": "ALLT",
-        "code": "S",
-        "shares": 6000,
-        "price": 9,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001969331-26-000009:form4.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Shetty Sanjay K  (CIK 0001969331)",
-        "HUMANA INC  (HUM)  (CIK 0000049071)"
-      ],
-      "trade": {
-        "owner": "Shetty Sanjay K",
-        "ticker": "HUM",
-        "code": "M",
-        "shares": 5285,
-        "price": 0,
+        "shares": 199,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
