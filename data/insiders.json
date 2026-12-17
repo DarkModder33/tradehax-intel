@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T17:17:56.910Z",
+    "asOf": "2026-12-17T17:47:54.281Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -156,6 +156,23 @@
         "ticker": "HUM",
         "code": "M",
         "shares": 5285,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001963781-26-000016:edgardoc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Kosaraju Sheela  (CIK 0001963781)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Kosaraju Sheela",
+        "ticker": "CIEN",
+        "code": "A",
+        "shares": 8137.03,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -411,23 +428,6 @@
         "ticker": "ACNB",
         "code": "A",
         "shares": 234.1621,
-        "price": 58.72,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-079975:wk-form4_1797514834.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Draganosky Eugene J.  (CIK 0002055135)",
-        "ACNB CORP  (ACNB)  (CIK 0000715579)"
-      ],
-      "trade": {
-        "owner": "Draganosky Eugene J.",
-        "ticker": "ACNB",
-        "code": "A",
-        "shares": 175.4087,
         "price": 58.72,
         "acquired": true,
         "form": "4"
