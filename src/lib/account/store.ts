@@ -1,16 +1,17 @@
 /**
- * Browser account state. The session token lives in localStorage (`tradehax.session`) and goes to
- * tradehax-api / tradehax-ai as a Bearer header. The last known plan is cached
- * (`tradehax.plan`, 24 h) so Pro members don't see ads or locks flash on page load; the server
- * re-checks on every page view and on every AI question, so a stale cache can't unlock anything
- * server-side.
+ * Browser account state. The session token lives in localStorage (`tradehax.session`) with a
+ * SameSite=Lax cookie backup (`tradehax_session`) so sign-in survives Safari / private-mode
+ * localStorage wipes. Bearer goes to tradehax-api / tradehax-ai. Plan cache (`tradehax.plan`, 24 h)
+ * avoids Pro UI flash; the server re-checks on every page view and AI question.
  */
 import type { Plan } from "./plans";
 
 export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "https://tradehax-api.mike-flaherty.workers.dev").replace(/\/+$/, "");
 const TOKEN_KEY = "tradehax.session";
 const PLAN_KEY = "tradehax.plan";
+const COOKIE_TOKEN = "tradehax_session";
 const PLAN_TTL = 24 * 3600 * 1000;
+const TOKEN_MAX_AGE = 30 * 86400; // matches SESSION_DAYS on the API
 
 export interface Account {
   signedIn: boolean;
@@ -73,24 +74,82 @@ function storage(): Storage | null {
   }
 }
 
+function readCookie(name: string): string | null {
+  if (typeof document === "undefined") return null;
+  try {
+    const match = document.cookie.match(new RegExp(?:^|; )${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}=([^;]*)`));
+    return match ? decodeURIComponent(match[1]) : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeCookie(name: string, value: string | null, maxAgeSec: number) {
+  if (typeof document === "undefined") return;
+  try {
+    if (!value) {
+      document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax`;
+      return;
+    }
+    document.cookie = `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=${maxAgeSec}; SameSite=Lax`;
+  } catch {
+    // Cookie blocked — localStorage is the primary store.
+  }
+}
+
 export function getToken(): string | null {
-  return storage()?.getItem(TOKEN_KEY) ?? null;
+  const fromStorage = storage()?.getItem(TOKEN_KEY);
+  if (fromStorage) return fromStorage;
+  const fromCookie = readCookie(COOKIE_TOKEN);
+  if (fromCookie) {
+    // Rehydrate localStorage so later tabs share the same source of truth.
+    try {
+      storage()?.setItem(TOKEN_KEY, fromCookie);
+    } catch {
+      /* ignore */
+    }
+    return fromCookie;
+  }
+  return null;
 }
 
 function saveAccount(account: Account) {
   const store = storage();
-  if (account.token) store?.setItem(TOKEN_KEY, account.token);
+  if (account.token) {
+    try {
+      store?.setItem(TOKEN_KEY, account.token);
+    } catch {
+      /* private mode */
+    }
+    writeCookie(COOKIE_TOKEN, account.token, TOKEN_MAX_AGE);
+  }
   const plan = planFromAccount(account);
-  if (plan === "pro") store?.setItem(PLAN_KEY, JSON.stringify({ plan, until: Date.now() + PLAN_TTL }));
-  else store?.removeItem(PLAN_KEY);
+  if (plan === "pro") {
+    try {
+      store?.setItem(PLAN_KEY, JSON.stringify({ plan, until: Date.now() + PLAN_TTL }));
+    } catch {
+      /* ignore */
+    }
+  } else {
+    try {
+      store?.removeItem(PLAN_KEY);
+    } catch {
+      /* ignore */
+    }
+  }
   const { token, ...rest } = account;
   void token;
   emit({ account: rest, plan, loading: false });
 }
 
 export function signOutLocal() {
-  storage()?.removeItem(TOKEN_KEY);
-  storage()?.removeItem(PLAN_KEY);
+  try {
+    storage()?.removeItem(TOKEN_KEY);
+    storage()?.removeItem(PLAN_KEY);
+  } catch {
+    /* ignore */
+  }
+  writeCookie(COOKIE_TOKEN, null, 0);
   emit({ account: { signedIn: false, plan: "free" }, plan: "free", loading: false });
 }
 
@@ -100,7 +159,12 @@ export function authHeaders(): Record<string, string> {
 }
 
 async function api<T>(path: string, init: RequestInit = {}): Promise<{ ok: boolean; status: number; body: T }> {
-  const response = await fetch(`${API_URL}${path}`, { ...init, headers: { ...(init.body ? { "Content-Type": "application/json" } : {}), ...authHeaders(), ...(init.headers ?? {}) }, cache: "no-store" });
+  const response = await fetch(`${API_URL}${path}`, {
+    ...init,
+    headers: { ...(init.body ? { "Content-Type": "application/json" } : {}), ...authHeaders(), ...(init.headers ?? {}) },
+    cache: "no-store",
+    credentials: "omit",
+  });
   const body = (await response.json().catch(() => ({}))) as T;
   return { ok: response.ok, status: response.status, body };
 }
@@ -116,7 +180,10 @@ export async function refresh(): Promise<void> {
     const { ok, body } = await api<Account>("/v1/me");
     if (!ok) throw new Error("me failed");
     if (!body.signedIn) signOutLocal();
-    else saveAccount(body);
+    else {
+      // Keep the existing token when the server does not rotate (most /v1/me responses).
+      saveAccount({ ...body, token: body.token ?? getToken() ?? undefined });
+    }
   } catch {
     // Network trouble: keep the cached plan for now.
     emit({ loading: false });
@@ -126,10 +193,15 @@ export async function refresh(): Promise<void> {
 function start() {
   if (started || typeof window === "undefined") return;
   started = true;
-  state = { plan: readCachedPlan(storage()?.getItem(PLAN_KEY) ?? null), account: null, loading: Boolean(getToken()) };
+  const token = getToken();
+  state = { plan: readCachedPlan(storage()?.getItem(PLAN_KEY) ?? null), account: null, loading: Boolean(token) };
   void refresh();
   window.addEventListener("storage", (event) => {
     if (event.key === TOKEN_KEY || event.key === PLAN_KEY) void refresh();
+  });
+  // Re-check when the tab becomes visible again (mobile backgrounding drops state less often).
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") void refresh();
   });
 }
 
