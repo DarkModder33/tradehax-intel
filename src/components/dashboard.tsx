@@ -23,6 +23,7 @@ import { SiteNav } from "@/components/site-nav";
 import { useBreakaway } from "@/components/use-breakaway";
 import { useDashboard } from "@/components/use-dashboard";
 import { CryptoStrip } from "@/components/live/crypto-strip";
+import { TopSignals } from "@/components/signals/top-signals";
 import { useLiveQuotes } from "@/components/live/use-live-quotes";
 import { isSchwabLive, quoteView, SESSION_LABEL } from "@/lib/live/quote";
 import { postPopout } from "@/lib/popout/channel";
@@ -256,6 +257,10 @@ export function Dashboard({ intro }: { intro?: ReactNode } = {}) {
             <DataHealthPanel data={data} schwabLive={schwabLive} />
           ) : null}
 
+          {data && symbols.length > 0 ? (
+            <TopSignals signals={data.signals} onAdd={addSymbol} />
+          ) : null}
+
           {session?.status === "closed" && data?.source.kind === "live" ? (
             <p className="text-xs leading-relaxed text-muted-foreground">
               The US cash session is closed, so these readings hold at the last completed bars until the tape moves again.
@@ -461,6 +466,7 @@ function EmptyWatchlist() {
       <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
         Add a few names to score them across six timeframes. Live marks come from Schwab when the feed is up; crypto tape runs 24/7 from Coinbase.
       </p>
+      <p className="mt-3 text-xs text-muted-foreground">Quick start: NVDA, AMD, SPY, META, TSLA — heavy flow and momentum names from the latest tape.</p>
     </div>
   );
 }
