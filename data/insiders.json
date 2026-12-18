@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-17T22:44:36.480Z",
+    "asOf": "2026-12-18T01:47:45.359Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,40 @@
       }
     },
     {
+      "id": "0002157490-26-000004:wk-form4_1797550164.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Kumar Manav  (CIK 0002157490)",
+        "AECOM  (ACM)  (CIK 0000868857)"
+      ],
+      "trade": {
+        "owner": "Kumar Manav",
+        "ticker": "ACM",
+        "code": "A",
+        "shares": 6404,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002156232-26-000013:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Harris Ronan  (CIK 0002156232)",
+        "Snap Inc  (SNAP)  (CIK 0001564408)"
+      ],
+      "trade": {
+        "owner": "Harris Ronan",
+        "ticker": "SNAP",
+        "code": "S",
+        "shares": 100000,
+        "price": 5.2719,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002153675-26-000004:primary_doc.xml",
       "filed": "2026-12-10",
       "names": [
@@ -142,6 +176,108 @@
         "shares": 7119.9,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141211-26-000004:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Mancone Francesco  (CIK 0002141211)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Mancone Francesco",
+        "ticker": "BSP",
+        "code": "M",
+        "shares": 151052,
+        "price": 0.0599,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141210-26-000004:primary_doc.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Martinelli Enrico  (CIK 0002141210)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Martinelli Enrico",
+        "ticker": "BSP",
+        "code": "S",
+        "shares": 59871,
+        "price": 39.7907,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141208-26-000004:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Scarpazza Davide Giorgio Andrea  (CIK 0002141208)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Scarpazza Davide Giorgio Andrea",
+        "ticker": "BSP",
+        "code": "M",
+        "shares": 204500,
+        "price": 0.0599,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141061-26-000006:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Patarnello Francesco  (CIK 0002141061)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Patarnello Francesco",
+        "ticker": "BSP",
+        "code": "S",
+        "shares": 115612,
+        "price": 39.8258,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141043-26-000009:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Danieli Matteo  (CIK 0002141043)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Danieli Matteo",
+        "ticker": "BSP",
+        "code": "S",
+        "shares": 56731,
+        "price": 39.7139,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141041-26-000006:primary_doc.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Ferrari Luca  (CIK 0002141041)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Ferrari Luca",
+        "ticker": "BSP",
+        "code": "S",
+        "shares": 74904,
+        "price": 39.7819,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -282,154 +418,18 @@
       }
     },
     {
-      "id": "0002121924-26-000003:form4-12172026_041205.xml",
+      "id": "0002127025-26-000010:wk-form4_1797555689.xml",
       "filed": "2026-12-15",
       "names": [
-        "Yang Conor Chia-hung  (CIK 0002121924)",
-        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
+        "Beaulier Jonathan Mead  (CIK 0002127025)",
+        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
       ],
       "trade": {
-        "owner": "Yang Conor Chia-hung",
-        "ticker": "NBP",
-        "code": "A",
-        "shares": 97750,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000059:section16.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 13413,
-        "price": 2.8075,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002118983-26-000003:primary_doc.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Gapare Victor  (CIK 0002118983)",
-        "Caledonia Mining Corp Plc  (CMCL)  (CIK 0000766011)"
-      ],
-      "trade": {
-        "owner": "Gapare Victor",
-        "ticker": "CMCL",
-        "code": "P",
-        "shares": 14494,
-        "price": 17.2484,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002116336-26-000004:soni_form4.xml",
-      "filed": "2026-10-16",
-      "names": [
-        "Soni Deven  (CIK 0002116336)",
-        "Vertical Data Inc.  (VDTA)  (CIK 0002033264)"
-      ],
-      "trade": {
-        "owner": "Soni Deven",
-        "ticker": "VDTA",
+        "owner": "Beaulier Jonathan Mead",
+        "ticker": "SNOW",
         "code": "F",
-        "shares": 21134,
-        "price": 4.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115436-26-000056:form4.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Chapman Neil A  (CIK 0001628306)",
-        "ExxonMobil Holdings Corp  (XOM)  (CIK 0002115436)"
-      ],
-      "trade": {
-        "owner": "Chapman Neil A",
-        "ticker": "XOM",
-        "code": "G",
-        "shares": 1295,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115245-26-000006:form4-12172026_041207.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Woo Ian Ying  (CIK 0002115245)",
-        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
-      ],
-      "trade": {
-        "owner": "Woo Ian Ying",
-        "ticker": "NBP",
-        "code": "A",
-        "shares": 97750,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002112450-26-000003:primary_doc.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Chester Adam David Mark  (CIK 0002112450)",
-        "Caledonia Mining Corp Plc  (CMCL)  (CIK 0000766011)"
-      ],
-      "trade": {
-        "owner": "Chester Adam David Mark",
-        "ticker": "CMCL",
-        "code": "P",
-        "shares": 1719,
-        "price": 18.2,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002112276-26-000010:wk-form4_1797543408.xml",
-      "filed": "2026-12-01",
-      "names": [
-        "Eelman Anthony J.  (CIK 0002112276)",
-        "Amerant Bancorp Inc.  (AMTB)  (CIK 0001734342)"
-      ],
-      "trade": {
-        "owner": "Eelman Anthony J.",
-        "ticker": "AMTB",
-        "code": "M",
-        "shares": 762,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109703-26-000014:wk-form4_1797546595.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Thomas Gregory Calvin  (CIK 0002109703)",
-        "ALEXANDRIA REAL ESTATE EQUITIES, INC.  (ARE)  (CIK 0001035443)"
-      ],
-      "trade": {
-        "owner": "Thomas Gregory Calvin",
-        "ticker": "ARE",
-        "code": "F",
-        "shares": 672,
-        "price": 39.35,
+        "shares": 101,
+        "price": 278.1,
         "acquired": false,
         "form": "4"
       }
