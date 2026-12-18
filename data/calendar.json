@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-18T01:49:31.216Z",
+    "asOf": "2026-12-18T13:23:11.695Z",
     "source": "Nasdaq calendars",
-    "rows": 57,
+    "rows": 56,
     "delay": "daily",
     "unavailable": false
   },
@@ -107,19 +107,6 @@
       "symbol": "CSPI",
       "name": "CSP Inc.",
       "marketCap": "$68,951,616",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-18",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.48",
-      "time": "time-not-supplied",
-      "symbol": "BDL",
-      "name": "Flanigan's Enterprises, Inc.",
-      "marketCap": "$65,294,268",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -333,10 +320,10 @@
       "gmt": "05:00",
       "country": "Euro Zone",
       "eventName": "Core CPI",
-      "actual": "2.4%",
-      "consensus": "2.4%",
-      "previous": "2.6%",
-      "description": "The Core Consumer Price Index (CPI) measures the change in the price of goods and services purchased by consumers, excluding food, energy, alcohol, and tobacco. The data has a relatively mild impact because overall CPI is the European Central Bank&#039;s mandated <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a> target.\n&lt;BR/&gt;\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR."
+      "actual": "-0.7%",
+      "consensus": "-0.7%",
+      "previous": "0.3%",
+      "description": "The Core Consumer Price Index (CPI) measures the changes in the price of goods and services, excluding food and energy. The CPI measures price change from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.\n\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR."
     },
     {
       "kind": "economic",
@@ -344,10 +331,10 @@
       "gmt": "05:00",
       "country": "Euro Zone",
       "eventName": "Core CPI",
-      "actual": "-0.7%",
-      "consensus": "-0.7%",
-      "previous": "0.3%",
-      "description": "The Core Consumer Price Index (CPI) measures the changes in the price of goods and services, excluding food and energy. The CPI measures price change from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.\n\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR."
+      "actual": "2.4%",
+      "consensus": "2.4%",
+      "previous": "2.6%",
+      "description": "The Core Consumer Price Index (CPI) measures the change in the price of goods and services purchased by consumers, excluding food, energy, alcohol, and tobacco. The data has a relatively mild impact because overall CPI is the European Central Bank&#039;s mandated <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a> target.\n&lt;BR/&gt;\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR."
     },
     {
       "kind": "economic",
@@ -671,15 +658,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-18T01:49:31.216Z",
+      "asOf": "2026-12-18T13:23:11.695Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 17,
+      "rows": 16,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-18T01:49:31.239Z",
+      "asOf": "2026-12-18T13:23:11.754Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",

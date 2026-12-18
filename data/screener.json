@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-18T01:49:54.739Z",
+    "asOf": "2026-12-18T13:23:25.858Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -44,18 +44,18 @@
       "name": "Sandisk Corporation"
     },
     {
-      "symbol": "CIFR",
-      "price": 7.44,
-      "change": 12.8983,
-      "volume": 91342981,
-      "name": "Cipher Digital Inc."
-    },
-    {
       "symbol": "IREN",
       "price": 13.19,
       "change": 7.32302,
       "volume": 98448543,
       "name": "IREN LIMITED"
+    },
+    {
+      "symbol": "CIFR",
+      "price": 7.44,
+      "change": 12.8983,
+      "volume": 91342981,
+      "name": "Cipher Digital Inc."
     },
     {
       "symbol": "RIG",
@@ -100,6 +100,13 @@
       "name": "Nu Holdings Ltd."
     },
     {
+      "symbol": "SOFI",
+      "price": 12.61,
+      "change": 5.25877,
+      "volume": 47896894,
+      "name": "SoFi Technologies, Inc."
+    },
+    {
       "symbol": "AMZN",
       "price": 259.43,
       "change": 3.65176,
@@ -112,13 +119,6 @@
       "change": 13.1367,
       "volume": 47112747,
       "name": "Ondas Inc"
-    },
-    {
-      "symbol": "SOFI",
-      "price": 12.61,
-      "change": 5.25877,
-      "volume": 47896894,
-      "name": "SoFi Technologies, Inc."
     },
     {
       "symbol": "F",
@@ -149,6 +149,13 @@
       "name": "Pfizer, Inc."
     },
     {
+      "symbol": "NFLX",
+      "price": 60.48,
+      "change": 1.47651,
+      "volume": 42052092,
+      "name": "Netflix, Inc."
+    },
+    {
       "symbol": "CSCO",
       "price": 125.22,
       "change": 4.21973,
@@ -175,13 +182,6 @@
       "change": -2.12629,
       "volume": 40134633,
       "name": "Rocket Companies, Inc."
-    },
-    {
-      "symbol": "MU",
-      "price": 859.81,
-      "change": 7.23631,
-      "volume": 48325541,
-      "name": "Micron Technology, Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
