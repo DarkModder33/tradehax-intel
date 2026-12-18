@@ -105,7 +105,7 @@ export const NAV_HREFS = [...new Set([...NAV_GROUPS.flatMap((group) => group.ite
 export const UNLISTED_ROUTES = ["/popout/", "/offline/", "/ticker/[symbol]/", "/news/[year]/[month]/[slug]/", "/news/t/[ticker]/", "/news/type/[type]/", "/legal/terms/", "/legal/privacy/", "/legal/refunds/", "/legal/disclaimer/"];
 
 export function routeFromPage(file: string): string {
-  const cleaned = file.replace(/^src\\/app/, "").replace(/\\/page\\.tsx$/, "") || "/";
+  const cleaned = file.replace(/^src\/app/, "").replace(/\/page\.tsx$/, "") || "/";
   return cleaned.endsWith("/") ? cleaned : `${cleaned}/`;
 }
 
