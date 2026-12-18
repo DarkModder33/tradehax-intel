@@ -4,7 +4,7 @@ export type Plan = "free" | "pro";
 export type Interval = "month" | "year";
 
 export const PRICE = { month: 29, year: 249 } as const;
-export const TRIAL_DAYS = 7;
+export const TRIAL_DAYS = 3;
 export const FREE_AI_DAILY = 5;
 
 /** Annual saving against 12 monthly payments, rounded to whole dollars and percent. */
