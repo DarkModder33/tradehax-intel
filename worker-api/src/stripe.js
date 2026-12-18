@@ -1,7 +1,7 @@
 // Minimal Stripe REST client (form-encoded, no SDK), webhook signature verification and the
 // idempotent catalog setup shared by the Worker and scripts/stripe-setup.mjs.
 import { hmacHex, safeEqual } from "./session.js";
-import { PRICES } from "./entitlements.js";
+import { PRICES, TRIAL_DAYS } from "./entitlements.js";
 
 export const API_VERSION = "2025-03-31.basil";
 export const PRODUCT_ID = "tradehax_pro";
@@ -119,11 +119,11 @@ export async function ensureCatalog(call, log = () => {}) {
   return { monthly, annual, portal };
 }
 
-/** Checkout Session parameters: subscription, 7-day trial, card required up front, clear terms. */
+/** Checkout Session parameters: subscription, card required up front, clear terms. Trial length from TRIAL_DAYS. */
 export function checkoutParams({ price, interval, trial, customerId, email, userId, site = SITE }) {
   const amount = interval === "year" ? "$249/year" : "$29/month";
   const terms = trial
-    ? `Free for 7 days, then ${amount} until you cancel. You will not be charged if you cancel before the trial ends. Cancel anytime online at tradehaxai.tech/account. Not investment advice. By starting you agree to the Terms (tradehaxai.tech/legal/terms) and Refund policy (tradehaxai.tech/legal/refunds).`
+    ? `Free for ${TRIAL_DAYS} days, then ${amount} until you cancel. You will not be charged if you cancel before the trial ends. Cancel anytime online at tradehaxai.tech/account. Not investment advice. By starting you agree to the Terms (tradehaxai.tech/legal/terms) and Refund policy (tradehaxai.tech/legal/refunds).`
     : `${amount}, billed today and on each renewal until you cancel. Cancel anytime online at tradehaxai.tech/account. Not investment advice. By subscribing you agree to the Terms (tradehaxai.tech/legal/terms) and Refund policy (tradehaxai.tech/legal/refunds).`;
   return {
     mode: "subscription",
@@ -133,7 +133,7 @@ export function checkoutParams({ price, interval, trial, customerId, email, user
     ...(customerId ? { customer: customerId } : email ? { customer_email: email } : {}),
     ...(userId ? { client_reference_id: userId } : {}),
     subscription_data: {
-      ...(trial ? { trial_period_days: 7, trial_settings: { end_behavior: { missing_payment_method: "cancel" } } } : {}),
+      ...(trial ? { trial_period_days: TRIAL_DAYS, trial_settings: { end_behavior: { missing_payment_method: "cancel" } } } : {}),
       metadata: { app: "tradehax", ...(userId ? { user_id: userId } : {}) },
     },
     custom_text: { submit: { message: terms } },
