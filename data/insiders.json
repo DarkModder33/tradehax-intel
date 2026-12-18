@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-18T18:18:56.248Z",
+    "asOf": "2026-12-18T18:47:33.988Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0001936663-26-000014:wk-form4_1797618422.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Weir Daniel F  (CIK 0001936663)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Weir Daniel F",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 6000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001884757-26-000014:wk-form4_1797603620.xml",
       "filed": "2026-12-17",
       "names": [
@@ -124,6 +141,23 @@
         "shares": 3030,
         "price": 58.9635,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001757689-26-000006:wk-form4_1797618489.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Williams Ashley H  (CIK 0001757689)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Williams Ashley H",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 9000,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -396,41 +430,6 @@
         "shares": 6000,
         "price": 277.84,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057312:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "LOO SEE YUEN  (CIK 0002159016)",
-        "Bradbury Capital Inc.  (BBCI, BBCIW)  (CIK 0001986694)"
-      ],
-      "trade": {
-        "owner": "LOO SEE YUEN",
-        "ticker": "BBCI",
-        "code": "P",
-        "shares": 20000,
-        "price": 4.52,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057296:ownership.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Yu Jiang  (CIK 0001999118)",
-        "I Financial Ventures Group LLC  (CIK 0002011890)",
-        "LIS Technologies Inc  (LIS)  (CIK 0001973276)"
-      ],
-      "trade": {
-        "owner": "Yu Jiang",
-        "ticker": "LIS",
-        "code": "P",
-        "shares": 41000,
-        "price": 6,
-        "acquired": true,
         "form": "4"
       }
     }
