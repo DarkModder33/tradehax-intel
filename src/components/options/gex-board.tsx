@@ -32,24 +32,35 @@ export function GexBoard({ initial, compact = false }: { initial?: string; compa
 
   useEffect(() => {
     let stopped = false;
-    const timer = window.setTimeout(() => setLoading(true), 0);
-    fetchChainSummary(symbol)
-      .then((next) => {
-        if (stopped) return;
-        setSummary(next);
-        setError(null);
-      })
-      .catch((err: unknown) => {
-        if (stopped) return;
-        setSummary(null);
-        setError(err instanceof Error ? err.message : "The gamma book did not load.");
-      })
-      .finally(() => {
-        if (!stopped) setLoading(false);
-      });
+    const load = (showLoading: boolean) => {
+      if (showLoading) setLoading(true);
+      fetchChainSummary(symbol)
+        .then((next) => {
+          if (stopped) return;
+          setSummary(next);
+          setError(null);
+        })
+        .catch((err: unknown) => {
+          if (stopped) return;
+          setSummary(null);
+          setError(err instanceof Error ? err.message : "The gamma book did not load.");
+        })
+        .finally(() => {
+          if (!stopped) setLoading(false);
+        });
+    };
+    load(true);
+    // SPX near-true-GEX cadence: recompute walls/flip every 5 minutes while the tab is open.
+    // Source is still the delayed chain (not OPRA), but levels refresh at UW-Max style cadence.
+    const root = symbol.trim().toUpperCase();
+    const intervalMs = root === "_SPX" || root === "SPX" || root === "SPY" ? 5 * 60_000 : 15 * 60_000;
+    const poll = window.setInterval(() => {
+      if (document.visibilityState !== "visible") return;
+      load(false);
+    }, intervalMs);
     return () => {
       stopped = true;
-      window.clearTimeout(timer);
+      window.clearInterval(poll);
     };
   }, [symbol]);
 
@@ -225,7 +236,7 @@ function HedgeSimulator({ summary }: { summary: ChainSummary }) {
   return (
     <section className="surface p-3 md:p-4">
       <h2 className="section-title">What happens if price moves?</h2>
-      <p className="mb-3 mt-1 text-[12px] text-muted-foreground">Estimated dealer hedging as {summary.symbol} moves, from the chain&apos;s net gamma repriced at each price.</p>
+      <p className="mb-3 mt-1 text-[12px] text-muted-foreground">Estimated dealer hedging as {summary.symbol} moves, from the chain's net gamma repriced at each price.</p>
       {profile.length < 3 ? (
         <div className="grid gap-2 text-[13px] text-muted-foreground">
           <p>The simulation reprices every contract in the chain across ±15% of spot. That needs the full chain, a larger download.</p>
