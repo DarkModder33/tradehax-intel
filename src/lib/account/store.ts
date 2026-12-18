@@ -77,8 +77,13 @@ function storage(): Storage | null {
 function readCookie(name: string): string | null {
   if (typeof document === "undefined") return null;
   try {
-    const match = document.cookie.match(new RegExp(?:^|; )${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}=([^;]*)`));
-    return match ? decodeURIComponent(match[1]) : null;
+    const parts = document.cookie.split("; ");
+    for (const part of parts) {
+      const eq = part.indexOf("=");
+      if (eq < 0) continue;
+      if (part.slice(0, eq) === name) return decodeURIComponent(part.slice(eq + 1));
+    }
+    return null;
   } catch {
     return null;
   }
@@ -102,7 +107,6 @@ export function getToken(): string | null {
   if (fromStorage) return fromStorage;
   const fromCookie = readCookie(COOKIE_TOKEN);
   if (fromCookie) {
-    // Rehydrate localStorage so later tabs share the same source of truth.
     try {
       storage()?.setItem(TOKEN_KEY, fromCookie);
     } catch {
@@ -181,11 +185,9 @@ export async function refresh(): Promise<void> {
     if (!ok) throw new Error("me failed");
     if (!body.signedIn) signOutLocal();
     else {
-      // Keep the existing token when the server does not rotate (most /v1/me responses).
       saveAccount({ ...body, token: body.token ?? getToken() ?? undefined });
     }
   } catch {
-    // Network trouble: keep the cached plan for now.
     emit({ loading: false });
   }
 }
@@ -199,7 +201,6 @@ function start() {
   window.addEventListener("storage", (event) => {
     if (event.key === TOKEN_KEY || event.key === PLAN_KEY) void refresh();
   });
-  // Re-check when the tab becomes visible again (mobile backgrounding drops state less often).
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") void refresh();
   });
