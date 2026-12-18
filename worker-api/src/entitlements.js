@@ -1,7 +1,7 @@
 // Plan logic in one place. Pure functions: no I/O, so it is unit-tested directly.
 
 export const PRICES = { month: { amount: 2900, lookupKey: "tradehax_pro_monthly", label: "$29/month" }, year: { amount: 24900, lookupKey: "tradehax_pro_annual", label: "$249/year" } };
-export const TRIAL_DAYS = 7;
+export const TRIAL_DAYS = 3;
 export const FREE_AI_DAILY = 5;
 export const PRO_AI_DAILY = 200; // fair-use ceiling per Pro member per UTC day
 
