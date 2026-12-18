@@ -1,81 +1,81 @@
 {
   "meta": {
-    "asOf": "2026-12-18T18:48:59.890Z",
+    "asOf": "2026-12-18T22:44:50.042Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
     "stale": false,
     "unavailable": false,
-    "coverage": 1
+    "coverage": 0
   },
   "rows": [
     {
       "id": "DGS3MO",
-      "value": 4.39
+      "value": null
     },
     {
       "id": "DGS2",
-      "value": 4.71
+      "value": null
     },
     {
       "id": "DGS5",
-      "value": 4.73
+      "value": null
     },
     {
       "id": "DGS10",
-      "value": 4.9
+      "value": null
     },
     {
       "id": "DGS30",
-      "value": 5.3
+      "value": null
     },
     {
       "id": "T10Y2Y",
-      "value": 0.18
+      "value": null
     },
     {
       "id": "T10Y3M",
-      "value": 0.59
+      "value": null
     },
     {
       "id": "BAMLH0A0HYM2",
-      "value": 3.71
+      "value": null
     },
     {
       "id": "DFF",
-      "value": 4.14
+      "value": null
     },
     {
       "id": "CPIAUCSL",
-      "value": 337.196
+      "value": null
     },
     {
       "id": "UNRATE",
-      "value": 4
+      "value": null
     },
     {
       "id": "ICSA",
-      "value": 181000
+      "value": null
     },
     {
       "id": "WALCL",
-      "value": 6749679
+      "value": null
     }
   ],
-  "note": "VIX futures CSV is unverified and is left unavailable until a file answers.",
+  "note": "VIX futures CSV is unverified and is left unavailable until a file answers. DGS3MO: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2025-11-13; DGS2: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2025-11-13; DGS5: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2025-11-13",
   "latest": {
-    "DGS3MO": 4.39,
-    "DGS2": 4.71,
-    "DGS5": 4.73,
-    "DGS10": 4.9,
-    "DGS30": 5.3,
-    "T10Y2Y": 0.18,
-    "T10Y3M": 0.59,
-    "BAMLH0A0HYM2": 3.71,
-    "DFF": 4.14,
-    "CPIAUCSL": 337.196,
-    "UNRATE": 4,
-    "ICSA": 181000,
-    "WALCL": 6749679
+    "DGS3MO": null,
+    "DGS2": null,
+    "DGS5": null,
+    "DGS10": null,
+    "DGS30": null,
+    "T10Y2Y": null,
+    "T10Y3M": null,
+    "BAMLH0A0HYM2": null,
+    "DFF": null,
+    "CPIAUCSL": null,
+    "UNRATE": null,
+    "ICSA": null,
+    "WALCL": null
   }
 }
