@@ -2276,9 +2276,41 @@
     "COIN|mover|2026-12-17": [
       "telegram",
       "discord"
+    ],
+    "XLE|gamma|2026-12-18": [
+      "telegram",
+      "discord"
+    ],
+    "SECTORS|rotation|2026-12-18": [
+      "telegram",
+      "discord"
+    ],
+    "SPY|gamma|2026-12-18": [
+      "telegram",
+      "discord"
+    ],
+    "alert:gamma-flip|SPY|2026-12-18": [
+      "telegram",
+      "discord"
+    ],
+    "alert:gamma-flip|XLE|2026-12-18": [
+      "telegram",
+      "discord"
+    ],
+    "alert:block|SPX270115P08000000|2026-12-18T16:20:27.987189932Z": [
+      "telegram",
+      "discord"
+    ],
+    "alert:insider|LIS|2026-12-17": [
+      "telegram",
+      "discord"
+    ],
+    "alert:mover|PLTR|2026-12-18": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-17T20:50:31.394Z",
+  "updatedAt": "2026-12-18T17:41:53.151Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -4476,16 +4508,48 @@
     "COIN|mover|2026-12-17": {
       "telegram": "570",
       "discord": "1583224899483205633"
+    },
+    "XLE|gamma|2026-12-18": {
+      "telegram": "571",
+      "discord": "1583539810457358520"
+    },
+    "SECTORS|rotation|2026-12-18": {
+      "telegram": "572",
+      "discord": "1583539812621615288"
+    },
+    "SPY|gamma|2026-12-18": {
+      "telegram": "573",
+      "discord": "1583539815469813883"
+    },
+    "alert:gamma-flip|SPY|2026-12-18": {
+      "telegram": "574",
+      "discord": "1583539819680628867"
+    },
+    "alert:gamma-flip|XLE|2026-12-18": {
+      "telegram": "575",
+      "discord": "1583539821769392279"
+    },
+    "alert:block|SPX270115P08000000|2026-12-18T16:20:27.987189932Z": {
+      "telegram": "576",
+      "discord": "1583539836604645467"
+    },
+    "alert:insider|LIS|2026-12-17": {
+      "telegram": "577",
+      "discord": "1583539838450139146"
+    },
+    "alert:mover|PLTR|2026-12-18": {
+      "telegram": "578",
+      "discord": "1583539840480317491"
     }
   },
   "alertDays": {
-    "2026-12-10": 30,
     "2026-12-11": 2,
     "2026-12-12": 8,
     "2026-12-14": 30,
     "2026-12-15": 30,
     "2026-12-16": 30,
-    "2026-12-17": 30
+    "2026-12-17": 30,
+    "2026-12-18": 5
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-18T13:21:35.150Z",
+    "asOf": "2026-12-18T17:40:25.681Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,108 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002153518-26-000002:primary_doc.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Gotbaum Alessandra Schaer  (CIK 0002153518)",
+        "Interactive Strength, Inc.  (TRNR)  (CIK 0001785056)"
+      ],
+      "trade": {
+        "owner": "Gotbaum Alessandra Schaer",
+        "ticker": "TRNR",
+        "code": "J",
+        "shares": 388368,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117905-26-000066:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "C",
+        "shares": 75000,
+        "price": 67.54,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001884757-26-000014:wk-form4_1797603620.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Radulescu Razvan  (CIK 0001884757)",
+        "Blue Bird Corp  (BLBD)  (CIK 0001589526)"
+      ],
+      "trade": {
+        "owner": "Radulescu Razvan",
+        "ticker": "BLBD",
+        "code": "S",
+        "shares": 5718,
+        "price": 36.86,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001850778-26-000004:primary_doc.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Wilkerson Aubrey M.  (CIK 0001850778)",
+        "F&M BANK CORP  (FMBM)  (CIK 0000740806)"
+      ],
+      "trade": {
+        "owner": "Wilkerson Aubrey M.",
+        "ticker": "FMBM",
+        "code": "P",
+        "shares": 136,
+        "price": 44.11,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001848475-26-000008:wk-form4_1797602399.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Dignam Denise  (CIK 0001848475)",
+        "KULICKE & SOFFA INDUSTRIES INC  (KLIC)  (CIK 0000056978)"
+      ],
+      "trade": {
+        "owner": "Dignam Denise",
+        "ticker": "KLIC",
+        "code": "S",
+        "shares": 3030,
+        "price": 58.9635,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001720602-26-000003:form4-12182026_051225.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Sardano Michael  (CIK 0001720602)",
+        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
+      ],
+      "trade": {
+        "owner": "Sardano Michael",
+        "ticker": "SRTS",
+        "code": "A",
+        "shares": 32000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001714174-26-000123:wk-form4_1797591640.xml",
       "filed": "2026-12-16",
@@ -21,6 +123,74 @@
         "code": "I",
         "shares": 21759.27,
         "price": 3,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080296:wk-form4_1797613366.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Mawjee Jehan  (CIK 0002115154)",
+        "Borr Drilling Ltd  (BORR)  (CIK 0001715497)"
+      ],
+      "trade": {
+        "owner": "Mawjee Jehan",
+        "ticker": "BORR",
+        "code": "P",
+        "shares": 50000,
+        "price": 1.66,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080264:wk-form4_1797607027.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Wendler Brett David  (CIK 0002130344)",
+        "DAKTRONICS INC /SD/  (DAKT)  (CIK 0000915779)"
+      ],
+      "trade": {
+        "owner": "Wendler Brett David",
+        "ticker": "DAKT",
+        "code": "M",
+        "shares": 6000,
+        "price": 3.02,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080257:wk-form4_1797603952.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Lawal Olalekan J  (CIK 0002167811)",
+        "Construction Partners, Inc.  (ROAD)  (CIK 0001718227)"
+      ],
+      "trade": {
+        "owner": "Lawal Olalekan J",
+        "ticker": "ROAD",
+        "code": "A",
+        "shares": 2667,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080254:wk-form4_1797602665.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Domingo Soriano Carlos Francisco  (CIK 0002117346)",
+        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
+      ],
+      "trade": {
+        "owner": "Domingo Soriano Carlos Francisco",
+        "ticker": "SECZ",
+        "code": "M",
+        "shares": 55713,
+        "price": 0.38,
         "acquired": true,
         "form": "4"
       }
@@ -162,6 +332,58 @@
       }
     },
     {
+      "id": "0001493152-26-057312:ownership.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "LOO SEE YUEN  (CIK 0002159016)",
+        "Bradbury Capital Inc.  (BBCI, BBCIW)  (CIK 0001986694)"
+      ],
+      "trade": {
+        "owner": "LOO SEE YUEN",
+        "ticker": "BBCI",
+        "code": "P",
+        "shares": 20000,
+        "price": 4.52,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057296:ownership.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Yu Jiang  (CIK 0001999118)",
+        "I Financial Ventures Group LLC  (CIK 0002011890)",
+        "LIS Technologies Inc  (LIS)  (CIK 0001973276)"
+      ],
+      "trade": {
+        "owner": "Yu Jiang",
+        "ticker": "LIS",
+        "code": "P",
+        "shares": 41000,
+        "price": 6,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057295:ownership.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Liebenberg Christo Johannes  (CIK 0002162160)",
+        "LIS Technologies Inc  (LIS)  (CIK 0001973276)"
+      ],
+      "trade": {
+        "owner": "Liebenberg Christo Johannes",
+        "ticker": "LIS",
+        "code": "P",
+        "shares": 41000,
+        "price": 6,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-057281:ownership.xml",
       "filed": "2026-12-16",
       "names": [
@@ -179,257 +401,36 @@
       }
     },
     {
-      "id": "0001437749-26-040231:rdgdoc.xml",
-      "filed": "2026-12-17",
+      "id": "0001437749-26-040246:rdgdoc.xml",
+      "filed": "2026-12-16",
       "names": [
-        "WALKER LOUISE A  (CIK 0001185946)",
-        "FIRST NORTHERN COMMUNITY BANCORP  (FNRN)  (CIK 0001114927)"
+        "Powers Richard T  (CIK 0001709893)",
+        "Esquire Financial Holdings, Inc.  (ESQ)  (CIK 0001531031)"
       ],
       "trade": {
-        "owner": "WALKER LOUISE A",
-        "ticker": "FNRN",
+        "owner": "Powers Richard T",
+        "ticker": "ESQ",
+        "code": "S",
+        "shares": 500,
+        "price": 112.67,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-040245:rdgdoc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Helmick Kevin J  (CIK 0001454688)",
+        "FARMERS NATIONAL BANC CORP /OH/  (FMNB)  (CIK 0000709337)"
+      ],
+      "trade": {
+        "owner": "Helmick Kevin J",
+        "ticker": "FMNB",
         "code": "G",
         "shares": 4000,
-        "price": 14.85,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-130687:ownership.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Akselbrad Dikla Czaczkes  (CIK 0002117249)",
-        "PolyPid Ltd.  (PYPD)  (CIK 0001611842)"
-      ],
-      "trade": {
-        "owner": "Akselbrad Dikla Czaczkes",
-        "ticker": "PYPD",
-        "code": "P",
-        "shares": 4166,
-        "price": 3.67,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-130679:ownership.xml",
-      "filed": "2026-09-08",
-      "names": [
-        "Cheng Kwan Hung  (CIK 0002121137)",
-        "SAMFINE CREATION HOLDINGS GROUP Ltd  (SFHG)  (CIK 0001926792)"
-      ],
-      "trade": {
-        "owner": "Cheng Kwan Hung",
-        "ticker": "SFHG",
-        "code": "A",
-        "shares": 100000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001209929-26-000009:wk-form4_1797599857.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "NEMETH ANDY L  (CIK 0001209929)",
-        "PATRICK INDUSTRIES INC  (PATK)  (CIK 0000076605)"
-      ],
-      "trade": {
-        "owner": "NEMETH ANDY L",
-        "ticker": "PATK",
-        "code": "G",
-        "shares": 900,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-502178:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "FMR LLC  (CIK 0000315066)",
-        "Beam Therapeutics Inc.  (BEAM)  (CIK 0001745999)"
-      ],
-      "trade": {
-        "owner": "FMR LLC",
-        "ticker": "BEAM",
-        "code": "S",
-        "shares": 185161,
-        "price": 26.68,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-502157:ownership.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Liu Chang  (CIK 0001843196)",
-        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
-      ],
-      "trade": {
-        "owner": "Liu Chang",
-        "ticker": "YQ",
-        "code": "L",
-        "shares": 3063,
-        "price": 2.2696,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-502104:ownership.xml",
-      "filed": "2026-05-04",
-      "names": [
-        "Torres Denice  (CIK 0001820278)",
-        "Seaport Therapeutics, Inc.  (SPTX)  (CIK 0002042347)"
-      ],
-      "trade": {
-        "owner": "Torres Denice",
-        "ticker": "SPTX",
-        "code": "P",
-        "shares": 2777,
-        "price": 18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-502102:ownership.xml",
-      "filed": "2026-05-04",
-      "names": [
-        "HOMBACH ROBERT J.  (CIK 0001496182)",
-        "Seaport Therapeutics, Inc.  (SPTX)  (CIK 0002042347)"
-      ],
-      "trade": {
-        "owner": "HOMBACH ROBERT J.",
-        "ticker": "SPTX",
-        "code": "P",
-        "shares": 13888,
-        "price": 18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-502099:ownership.xml",
-      "filed": "2026-05-04",
-      "names": [
-        "PETERSON SANDRA E  (CIK 0001192752)",
-        "Seaport Therapeutics, Inc.  (SPTX)  (CIK 0002042347)"
-      ],
-      "trade": {
-        "owner": "PETERSON SANDRA E",
-        "ticker": "SPTX",
-        "code": "P",
-        "shares": 16666,
-        "price": 18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-502097:ownership.xml",
-      "filed": "2026-05-04",
-      "names": [
-        "Gladstein Lana  (CIK 0002127496)",
-        "Seaport Therapeutics, Inc.  (SPTX)  (CIK 0002042347)"
-      ],
-      "trade": {
-        "owner": "Gladstein Lana",
-        "ticker": "SPTX",
-        "code": "P",
-        "shares": 11111,
-        "price": 18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005783:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Nissan Yitzhak  (CIK 0001970576)",
-        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
-      ],
-      "trade": {
-        "owner": "Nissan Yitzhak",
-        "ticker": "ELTK",
-        "code": "P",
-        "shares": 23,
-        "price": 5.3,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005781:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Luski Ido  (CIK 0002087694)",
-        "Innoviz Technologies Ltd.  (INVZ)  (CIK 0001835654)"
-      ],
-      "trade": {
-        "owner": "Luski Ido",
-        "ticker": "INVZ",
-        "code": "P",
-        "shares": 8300,
-        "price": 1.8374,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001140361-26-048690:form4.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Paterson Wayne  (CIK 0001640666)",
-        "Anteris Technologies Global Corp.  (AVR)  (CIK 0002011514)"
-      ],
-      "trade": {
-        "owner": "Paterson Wayne",
-        "ticker": "AVR",
-        "code": "M",
-        "shares": 333333,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-138835:tm2632291-2_4seq1.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Qiu Wenbin  (CIK 0001975717)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Qiu Wenbin",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 6250,
-        "price": 3.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-138819:tm2632059-64_4seq1.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Kirschner Richard Gary  (CIK 0002163525)",
-        "Sysco Holdings Corp  (CIK 0002134688)"
-      ],
-      "trade": {
-        "owner": "Kirschner Richard Gary",
-        "ticker": "SYY",
-        "code": "A",
-        "shares": 62134,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
