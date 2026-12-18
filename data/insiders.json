@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-18T17:40:25.681Z",
+    "asOf": "2026-12-18T18:18:56.248Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002156859-26-000006:form4-12182026_051226.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Armstrong Jason J.  (CIK 0002156859)",
+        "Clean Energy Fuels Corp.  (CLNE)  (CIK 0001368265)"
+      ],
+      "trade": {
+        "owner": "Armstrong Jason J.",
+        "ticker": "CLNE",
+        "code": "P",
+        "shares": 10000,
+        "price": 1.16,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002153518-26-000002:primary_doc.xml",
       "filed": "2026-12-10",
@@ -21,6 +38,23 @@
         "code": "J",
         "shares": 388368,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002138285-26-000006:form4-12182026_051242.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Frabotta Bartolomeo A.  (CIK 0002138285)",
+        "Clean Energy Fuels Corp.  (CLNE)  (CIK 0001368265)"
+      ],
+      "trade": {
+        "owner": "Frabotta Bartolomeo A.",
+        "ticker": "CLNE",
+        "code": "P",
+        "shares": 15000,
+        "price": 1.1299,
         "acquired": true,
         "form": "4"
       }
@@ -123,6 +157,23 @@
         "code": "I",
         "shares": 21759.27,
         "price": 3,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080305:wk-form4_1797615780.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Snowling Harvey Edward  (CIK 0002116137)",
+        "Borr Drilling Ltd  (BORR)  (CIK 0001715497)"
+      ],
+      "trade": {
+        "owner": "Snowling Harvey Edward",
+        "ticker": "BORR",
+        "code": "P",
+        "shares": 150000,
+        "price": 1.66,
         "acquired": true,
         "form": "4"
       }
@@ -332,6 +383,23 @@
       }
     },
     {
+      "id": "0001543091-26-000004:wk-form4_1797616503.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "DeNinno David L  (CIK 0001543091)",
+        "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP  (WAB)  (CIK 0000943452)"
+      ],
+      "trade": {
+        "owner": "DeNinno David L",
+        "ticker": "WAB",
+        "code": "S",
+        "shares": 6000,
+        "price": 277.84,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-057312:ownership.xml",
       "filed": "2026-12-15",
       "names": [
@@ -363,74 +431,6 @@
         "shares": 41000,
         "price": 6,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057295:ownership.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Liebenberg Christo Johannes  (CIK 0002162160)",
-        "LIS Technologies Inc  (LIS)  (CIK 0001973276)"
-      ],
-      "trade": {
-        "owner": "Liebenberg Christo Johannes",
-        "ticker": "LIS",
-        "code": "P",
-        "shares": 41000,
-        "price": 6,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057281:ownership.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "LEWIS JIM  (CIK 0001260150)",
-        "LANDMARK BANCORP INC  (LARK)  (CIK 0001141688)"
-      ],
-      "trade": {
-        "owner": "LEWIS JIM",
-        "ticker": "LARK",
-        "code": "S",
-        "shares": 523,
-        "price": 28.58,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040246:rdgdoc.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Powers Richard T  (CIK 0001709893)",
-        "Esquire Financial Holdings, Inc.  (ESQ)  (CIK 0001531031)"
-      ],
-      "trade": {
-        "owner": "Powers Richard T",
-        "ticker": "ESQ",
-        "code": "S",
-        "shares": 500,
-        "price": 112.67,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040245:rdgdoc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Helmick Kevin J  (CIK 0001454688)",
-        "FARMERS NATIONAL BANC CORP /OH/  (FMNB)  (CIK 0000709337)"
-      ],
-      "trade": {
-        "owner": "Helmick Kevin J",
-        "ticker": "FMNB",
-        "code": "G",
-        "shares": 4000,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
