@@ -32,6 +32,7 @@ export const NAV_GROUPS: (NavGroup & { items: NavItemHint[] })[] = [
       { href: "/spx/", label: "SPX" },
       { href: "/chart/", label: "Chart" },
       { href: "/desk/", label: "Signal desk", keywords: "dashboard timeframe" },
+      { href: "/command/", label: "Command", hint: "Levels, net premium and flow on one screen", keywords: "command levels walls tide terminal" },
       { href: "/journal/", label: "Trade journal", hint: "Log trades and review them" },
       { href: "/portfolio/", label: "Portfolio" },
       { href: "/workspace/", label: "Workspace" },
@@ -88,7 +89,7 @@ export const NAV_GROUPS: (NavGroup & { items: NavItemHint[] })[] = [
       { href: "/learn/", label: "Education", hint: "Flow, gamma and dark pools in plain English" },
     ],
   },
-  { label: "Pricing", items: [{ href: "/plans/", label: "Plans and pricing", hint: "Free, or Pro with a 7-day free trial" }, { href: "/account/", label: "Your account", hint: "Plan, billing, cancel" }] },
+  { label: "Pricing", items: [{ href: "/plans/", label: "Plans and pricing", hint: "Free, or Pro with a 3-day free trial" }, { href: "/account/", label: "Your account", hint: "Plan, billing, cancel" }] },
 ];
 
 export const NAV_RIGHT: NavItem[] = [
@@ -104,7 +105,7 @@ export const NAV_HREFS = [...new Set([...NAV_GROUPS.flatMap((group) => group.ite
 export const UNLISTED_ROUTES = ["/popout/", "/offline/", "/ticker/[symbol]/", "/news/[year]/[month]/[slug]/", "/news/t/[ticker]/", "/news/type/[type]/", "/legal/terms/", "/legal/privacy/", "/legal/refunds/", "/legal/disclaimer/"];
 
 export function routeFromPage(file: string): string {
-  const cleaned = file.replace(/^src\/app/, "").replace(/\/page\.tsx$/, "") || "/";
+  const cleaned = file.replace(/^src\\/app/, "").replace(/\\/page\\.tsx$/, "") || "/";
   return cleaned.endsWith("/") ? cleaned : `${cleaned}/`;
 }
 
@@ -135,6 +136,6 @@ export function matchShortcut(events: KeyEvent[], now: number): string | null {
   if (recent.length < 2) return null;
   const [first, second] = recent.slice(-2);
   if (first.key !== "g" || now - first.at > 1000) return null;
-  const routes: Record<string, string> = { c: "/chart/", f: "/flow/", g: "/gex/", s: "/screener/", b: "/backtest/", p: "/portfolio/", a: "/alerts/", t: "/terminal/", n: "/news/", w: "/watchlist/" };
+  const routes: Record<string, string> = { c: "/command/", f: "/flow/", g: "/gex/", s: "/screener/", b: "/backtest/", p: "/portfolio/", a: "/alerts/", t: "/terminal/", n: "/news/", w: "/watchlist/", d: "/desk/", h: "/chart/" };
   return routes[second.key] ?? null;
 }
