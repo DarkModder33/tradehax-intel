@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-18T22:42:35.798Z",
+    "asOf": "2026-12-19T01:42:43.784Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002168633-26-000007:wk-form4_1797639269.xml",
+      "filed": "2026-09-22",
+      "names": [
+        "Benchikh Soraya Zoueihed  (CIK 0002168633)",
+        "COTY INC.  (COTY)  (CIK 0001024305)"
+      ],
+      "trade": {
+        "owner": "Benchikh Soraya Zoueihed",
+        "ticker": "COTY",
+        "code": "A",
+        "shares": 909091,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002156859-26-000006:form4-12182026_051226.xml",
       "filed": "2026-12-18",
@@ -123,6 +140,23 @@
         "code": "A",
         "shares": 4210,
         "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002126704-26-000007:form4-12182026_101211.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "White Timothy Ogden  (CIK 0002126704)",
+        "Alamar Biosciences, Inc.  (ALMR)  (CIK 0002104204)"
+      ],
+      "trade": {
+        "owner": "White Timothy Ogden",
+        "ticker": "ALMR",
+        "code": "M",
+        "shares": 10000,
+        "price": 0.58,
         "acquired": true,
         "form": "4"
       }
@@ -247,6 +281,23 @@
       }
     },
     {
+      "id": "0002111867-26-000016:primarydocument.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "Krishnamurthy Balaji (A)  (CIK 0002111867)",
+        "Uber Technologies, Inc  (UBER)  (CIK 0001543151)"
+      ],
+      "trade": {
+        "owner": "Krishnamurthy Balaji (A)",
+        "ticker": "UBER",
+        "code": "M",
+        "shares": 567,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002108317-26-000004:wk-form4_1797629597.xml",
       "filed": "2026-12-16",
       "names": [
@@ -264,6 +315,108 @@
       }
     },
     {
+      "id": "0002105965-26-000053:primary_01.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "March Matthew  (CIK 0001627637)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "March Matthew",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 361,
+        "price": 55.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000052:primary_01.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Situ Min  (CIK 0001580739)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "Situ Min",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 1700,
+        "price": 55.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000051:primary_01.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Sinclair Maxwell  (CIK 0001602370)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "Sinclair Maxwell",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 619,
+        "price": 55.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000050:primary_01.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Lipman Shawn  (CIK 0002097852)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "Lipman Shawn",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 619,
+        "price": 55.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000049:primary_01.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Gouvion Mark  (CIK 0002097854)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "Gouvion Mark",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 310,
+        "price": 55.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000048:primary_01.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "DeBernardo Angelo Jr.  (CIK 0002125241)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "DeBernardo Angelo Jr.",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 458,
+        "price": 55.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002104052-26-000154:wk-form4_1797631569.xml",
       "filed": "2026-12-16",
       "names": [
@@ -276,159 +429,6 @@
         "code": "M",
         "shares": 12627,
         "price": 4.57,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002096372-26-000007:wk-form4_1797627669.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "McGivern Arthur Richard  (CIK 0002096372)",
-        "Royalty Pharma plc  (RPRX)  (CIK 0001802768)"
-      ],
-      "trade": {
-        "owner": "McGivern Arthur Richard",
-        "ticker": "RPRX",
-        "code": "S",
-        "shares": 13555,
-        "price": 67.64,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002090991-26-000004:form4-12182026_041213.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Giner Maria Elena  (CIK 0002090991)",
-        "Consolidated Water Co. Ltd.  (CWCO)  (CIK 0000928340)"
-      ],
-      "trade": {
-        "owner": "Giner Maria Elena",
-        "ticker": "CWCO",
-        "code": "A",
-        "shares": 1215,
-        "price": 33.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089529-26-000002:form4-12182026_041218.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Adamson Kimberly Anne  (CIK 0002089529)",
-        "Consolidated Water Co. Ltd.  (CWCO)  (CIK 0000928340)"
-      ],
-      "trade": {
-        "owner": "Adamson Kimberly Anne",
-        "ticker": "CWCO",
-        "code": "A",
-        "shares": 1224,
-        "price": 33.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089373-26-000002:form4-12182026_041211.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Gutierrez Fernandez Geronimo  (CIK 0002089373)",
-        "Consolidated Water Co. Ltd.  (CWCO)  (CIK 0000928340)"
-      ],
-      "trade": {
-        "owner": "Gutierrez Fernandez Geronimo",
-        "ticker": "CWCO",
-        "code": "A",
-        "shares": 1261,
-        "price": 33.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089362-26-000027:form4-12182026_051201.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Colis Peter George  (CIK 0002089362)",
-        "Ethos Technologies Inc.  (LIFE)  (CIK 0001788451)"
-      ],
-      "trade": {
-        "owner": "Colis Peter George",
-        "ticker": "LIFE",
-        "code": "C",
-        "shares": 40000,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089263-26-000024:form4-12182026_051204.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Wang Lingke  (CIK 0002089263)",
-        "Ethos Technologies Inc.  (LIFE)  (CIK 0001788451)"
-      ],
-      "trade": {
-        "owner": "Wang Lingke",
-        "ticker": "LIFE",
-        "code": "C",
-        "shares": 118333,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002065459-26-000008:wk-form4_1797631235.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Bowen Julie Marie  (CIK 0002065459)",
-        "BUTLER NATIONAL CORP  (BUKS)  (CIK 0000015847)"
-      ],
-      "trade": {
-        "owner": "Bowen Julie Marie",
-        "ticker": "BUKS",
-        "code": "A",
-        "shares": 4108,
-        "price": 4.26,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002062017-26-000008:wk-form4_1797625011.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Han Fei  (CIK 0002062017)",
-        "DeFi Development Corp.  (CHAD, DFDV, DFDVW, DFUKF)  (CIK 0001805526)"
-      ],
-      "trade": {
-        "owner": "Han Fei",
-        "ticker": "DFDV",
-        "code": "F",
-        "shares": 2803,
-        "price": 1.84,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002060294-26-000006:wk-form4_1797629493.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Wauson Christopher J.  (CIK 0002060294)",
-        "USA Compression Partners, LP  (USAC)  (CIK 0001522727)"
-      ],
-      "trade": {
-        "owner": "Wauson Christopher J.",
-        "ticker": "USAC",
-        "code": "M",
-        "shares": 6684,
-        "price": null,
         "acquired": true,
         "form": "4"
       }
