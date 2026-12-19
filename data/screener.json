@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-19T02:11:46.237Z",
+    "asOf": "2026-12-19T17:37:16.909Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -11,63 +11,49 @@
     {
       "symbol": "NVDA",
       "price": 141.22,
-      "change": 2.50417,
+      "change": 2.5041711,
       "volume": 375444553,
       "name": "NVIDIA Corporation"
     },
     {
       "symbol": "ANT",
       "price": 155.07,
-      "change": 12.7782,
+      "change": 12.778187,
       "volume": 560163127,
       "name": "Anthropic, PBC"
     },
     {
       "symbol": "INTC",
       "price": 58.8,
-      "change": 0.358421,
+      "change": 0.3584214,
       "volume": 152990297,
       "name": "Intel Corporation"
     },
     {
       "symbol": "ROIV",
       "price": 41.68,
-      "change": -1.46572,
+      "change": -1.4657185,
       "volume": 136765756,
       "name": "Roivant Sciences Ltd."
     },
     {
       "symbol": "SPCX",
       "price": 154,
-      "change": 1.04324,
+      "change": 1.0432361,
       "volume": 383203092,
       "name": "Space Exploration Technologies "
     },
     {
       "symbol": "SNDK",
       "price": 92.32,
-      "change": -4.38115,
+      "change": -4.381153,
       "volume": 135739927,
       "name": "Sandisk Corporation"
     },
     {
-      "symbol": "CRWV",
-      "price": 55.51,
-      "change": 7.55667,
-      "volume": 94816807,
-      "name": "CoreWeave, Inc."
-    },
-    {
-      "symbol": "RIG",
-      "price": 4.87,
-      "change": 4.28265,
-      "volume": 90111023,
-      "name": "Transocean Ltd (Switzerland)"
-    },
-    {
       "symbol": "NFLX",
       "price": 61.53,
-      "change": 1.73611,
+      "change": 1.7361099,
       "volume": 88282573,
       "name": "Netflix, Inc."
     },
@@ -79,6 +65,13 @@
       "name": "AT&T Inc."
     },
     {
+      "symbol": "RIG",
+      "price": 4.87,
+      "change": 4.28265,
+      "volume": 90111023,
+      "name": "Transocean Ltd (Switzerland)"
+    },
+    {
       "symbol": "BAC",
       "price": 46.56,
       "change": 0.975929,
@@ -88,35 +81,35 @@
     {
       "symbol": "MDLN",
       "price": 41.8,
-      "change": -0.333809,
+      "change": -0.33380875,
       "volume": 82989759,
       "name": "Medline Inc."
     },
     {
       "symbol": "CSCO",
       "price": 130.97,
-      "change": 4.59192,
+      "change": 4.5919185,
       "volume": 80802919,
       "name": "Cisco Systems, Inc."
     },
     {
       "symbol": "AMZN",
       "price": 264.38,
-      "change": 1.90803,
+      "change": 1.9080338,
       "volume": 89533887,
       "name": "Amazon.com, Inc."
     },
     {
       "symbol": "KMB",
       "price": 102.83,
-      "change": 0.527912,
+      "change": 0.5279117,
       "volume": 76403497,
       "name": "Kimberly-Clark Corporation"
     },
     {
       "symbol": "CMCSA",
       "price": 26.62,
-      "change": 4.22866,
+      "change": 4.2286606,
       "volume": 76013653,
       "name": "Comcast Corporation"
     },
@@ -137,23 +130,16 @@
     {
       "symbol": "GM",
       "price": 85.1,
-      "change": 2.07508,
+      "change": 2.0750816,
       "volume": 74456437,
       "name": "General Motors Company"
     },
     {
       "symbol": "IREN",
       "price": 14.18,
-      "change": 7.50569,
+      "change": 7.505692,
       "volume": 81454492,
       "name": "IREN LIMITED"
-    },
-    {
-      "symbol": "SKYD",
-      "price": 8.35,
-      "change": -1.18343,
-      "volume": 71467586,
-      "name": "Skydance Corporation"
     },
     {
       "symbol": "VZ",
@@ -161,6 +147,13 @@
       "change": 3.38353,
       "volume": 71900239,
       "name": "Verizon Communications Inc."
+    },
+    {
+      "symbol": "SKYD",
+      "price": 8.35,
+      "change": -1.18343,
+      "volume": 71467586,
+      "name": "Skydance Corporation"
     },
     {
       "symbol": "F",
@@ -172,7 +165,7 @@
     {
       "symbol": "WMT",
       "price": 121.78,
-      "change": 1.38195,
+      "change": 1.381948,
       "volume": 66774395,
       "name": "Walmart Inc."
     },
@@ -182,6 +175,13 @@
       "change": 8.62511,
       "volume": 64821275,
       "name": "BlackBerry Limited"
+    },
+    {
+      "symbol": "MCHP",
+      "price": 64.51,
+      "change": 1.4308233,
+      "volume": 63553046,
+      "name": "Microchip Technology Incorporat"
     }
   ],
   "note": "A predefined list, not the full nightly universe."
