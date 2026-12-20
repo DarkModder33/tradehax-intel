@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-20T21:50:02.450Z",
+    "asOf": "2026-12-20T22:20:12.156Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
     "stale": false,
     "unavailable": false,
-    "coverage": 0
+    "coverage": 0.07692307692307693
   },
   "rows": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "id": "WALCL",
-      "value": null
+      "value": 6749679
     }
   ],
   "note": "VIX futures CSV is unverified and is left unavailable until a file answers. DGS3MO: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2025-11-15; DGS2: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2025-11-15; DGS5: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2025-11-15",
@@ -76,6 +76,6 @@
     "CPIAUCSL": null,
     "UNRATE": null,
     "ICSA": null,
-    "WALCL": null
+    "WALCL": 6749679
   }
 }
