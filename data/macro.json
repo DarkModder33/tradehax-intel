@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-20T19:19:37.337Z",
+    "asOf": "2026-12-20T19:49:58.941Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
     "stale": false,
     "unavailable": false,
-    "coverage": 0.07692307692307693
+    "coverage": 0
   },
   "rows": [
     {
@@ -47,7 +47,7 @@
     },
     {
       "id": "CPIAUCSL",
-      "value": 337.196
+      "value": null
     },
     {
       "id": "UNRATE",
@@ -73,7 +73,7 @@
     "T10Y3M": null,
     "BAMLH0A0HYM2": null,
     "DFF": null,
-    "CPIAUCSL": 337.196,
+    "CPIAUCSL": null,
     "UNRATE": null,
     "ICSA": null,
     "WALCL": null
