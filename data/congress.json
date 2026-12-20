@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-20T17:17:53.026Z",
+    "asOf": "2026-12-20T17:48:31.937Z",
     "source": "House Clerk periodic transaction reports",
     "rows": 1121,
     "delay": "daily",
@@ -23081,6 +23081,6 @@
   ],
   "senate": {
     "unavailable": true,
-    "error": "403 https://efdsearch.senate.gov/search/"
+    "error": "Senate eFD answered, but the report table needs the agreement cookie. Rows were not parsed."
   }
 }
