@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-20T15:50:10.499Z",
+    "asOf": "2026-12-20T16:20:45.253Z",
     "source": "FRED public CSV",
     "rows": 13,
     "delay": "daily",
     "stale": false,
     "unavailable": false,
-    "coverage": 0.07692307692307693
+    "coverage": 0
   },
   "rows": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "id": "DGS2",
-      "value": 4.81
+      "value": null
     },
     {
       "id": "DGS5",
@@ -62,10 +62,10 @@
       "value": null
     }
   ],
-  "note": "VIX futures CSV is unverified and is left unavailable until a file answers. DGS3MO: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2025-11-15; DGS5: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2025-11-15; DGS10: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-11-15",
+  "note": "VIX futures CSV is unverified and is left unavailable until a file answers. DGS3MO: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2025-11-15; DGS2: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2025-11-15; DGS5: 403 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2025-11-15",
   "latest": {
     "DGS3MO": null,
-    "DGS2": 4.81,
+    "DGS2": null,
     "DGS5": null,
     "DGS10": null,
     "DGS30": null,
