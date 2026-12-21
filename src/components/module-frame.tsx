@@ -7,7 +7,7 @@ import { LEGAL_LINKS } from "@/components/legal/legal-page";
 const FOOTER_COLUMNS = [
   { title: "Markets", links: [["/markets/", "Overview"], ["/screener/", "Movers"], ["/map/", "Heatmap"], ["/watchlist/", "Watchlists"], ["/outlook/", "Daily outlook"]] },
   { title: "Flow", links: [["/alerts/", "Smart money alerts"], ["/flow/", "Options flow"], ["/offex/", "Dark pool"], ["/gex/", "Gamma"]] },
-  { title: "Intelligence", links: [["/terminal/", "AI Terminal"], ["/news/", "Market news"], ["/tickers/", "Ticker pages"], ["/earnings/", "Earnings"], ["/congress/", "Congress trades"]] },
+  { title: "Intelligence", links: [["/terminal/", "AI Terminal"], ["/news/", "Market news"], ["/tickers/", "Ticker pages"], ["/earnings/", "Earnings"], ["/congress/", "Congress trades"], ["/scalp/", "Scalping desk"]] },
   { title: "Company", links: [["/about/", "About"], ["/about/methodology/", "Methodology"], ["/plans/", "Pricing"], ["/account/", "Account"], ["/community/", "Community"], ["/learn/", "Education"], ["/status/", "Status"], ["https://tradehax.net", "TradeHax services"]] },
 ] as const;
 

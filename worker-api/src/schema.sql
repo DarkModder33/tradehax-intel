@@ -48,3 +48,26 @@ CREATE TABLE IF NOT EXISTS ai_usage (
   n INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS ai_usage_day ON ai_usage (day);
+-- Schwab account tokens are encrypted before persistence; states and order approvals are one-time.
+CREATE TABLE IF NOT EXISTS schwab_connections (
+  user_id TEXT PRIMARY KEY,
+  token_blob TEXT NOT NULL,
+  updated_at INTEGER NOT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE TABLE IF NOT EXISTS schwab_oauth_states (
+  state_hash TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL,
+  expires_at INTEGER NOT NULL,
+  used_at INTEGER,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE TABLE IF NOT EXISTS schwab_order_approvals (
+  approval_hash TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL,
+  account_hash TEXT NOT NULL,
+  order_json TEXT NOT NULL,
+  expires_at INTEGER NOT NULL,
+  used_at INTEGER,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);

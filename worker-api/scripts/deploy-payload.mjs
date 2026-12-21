@@ -1,7 +1,7 @@
 // Bundles tradehax-api and tradehax-ai with esbuild and writes a Cloudflare API deploy payload
 // (an async arrow function for the Cloudflare MCP `execute` tool) to the given path.
 // Usage: node worker-api/scripts/deploy-payload.mjs /workspace/tradehax-deploy/deploy.js
-// Then: execute with code "$file:/workspace/tradehax-deploy/deploy.js". Secrets are preserved
+// Then: execute with code "$file:/workspace/tradehax-deploy/deploy.js". Secrets and vars are preserved
 // (keep_bindings) and SESSION_SECRET is generated inside Cloudflare only if missing.
 // `npx wrangler deploy` from worker-api/ and worker-ai/ works too if you have a token.
 import { execFileSync } from "node:child_process";
@@ -19,7 +19,7 @@ const code = `async () => {
   const api = ${JSON.stringify(api)};
   const ai = ${JSON.stringify(ai)};
   const upload = async (name, src, bindings) => {
-    const metadata = { main_module: 'worker.js', compatibility_date: '2026-11-30', bindings, keep_bindings: ['secret_text', 'secret_key'] };
+    const metadata = { main_module: 'worker.js', compatibility_date: '2026-11-30', bindings, keep_bindings: ['plain_text', 'secret_text', 'secret_key'] };
     const form = new FormData();
     form.append('metadata', new Blob([JSON.stringify(metadata)], { type: 'application/json' }));
     form.append('worker.js', new Blob([src], { type: 'application/javascript+module' }), 'worker.js');

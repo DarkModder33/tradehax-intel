@@ -36,6 +36,68 @@ export interface BillingConfig {
   portalLoginUrl: string | null;
 }
 
+export interface SchwabStatus {
+  connected: boolean;
+  ordersEnabled: boolean;
+  linkedAt: number | null;
+}
+
+export interface SchwabAccountNumber {
+  accountNumber: string;
+  hashValue: string;
+}
+
+export interface SchwabPosition {
+  instrument?: { symbol?: string; description?: string };
+  longQuantity?: number;
+  shortQuantity?: number;
+  marketValue?: number;
+  averagePrice?: number;
+}
+
+export interface SchwabAccountDetail {
+  securitiesAccount?: {
+    accountNumber?: string;
+    displayAcctId?: string;
+    type?: string;
+    roundTrips?: number;
+    isDayTrader?: boolean;
+    isClosingOnlyRestricted?: boolean;
+    currentBalances?: Record<string, number>;
+    initialBalances?: Record<string, number>;
+    projectedBalances?: Record<string, number>;
+    positions?: SchwabPosition[];
+  };
+  aggregatedBalance?: {
+    currentLiquidationValue?: number;
+    liquidationValue?: number;
+    intradayBuyingPowerAmount?: number;
+    currentIntradayBuyingPowerAmount?: number;
+  };
+}
+
+export interface SchwabAccounts {
+  accountNumbers: SchwabAccountNumber[];
+  accounts: SchwabAccountDetail[];
+}
+
+export interface SchwabOrder {
+  orderId?: number | string;
+  status?: string;
+  orderType?: string;
+  price?: number | string;
+  enteredTime?: string;
+}
+
+export interface SchwabOrderPreview {
+  approvalToken: string;
+  expiresIn: number;
+  order: { symbol: string; instruction: "BUY_TO_OPEN" | "SELL_TO_CLOSE"; quantity: number; limitPrice: string };
+  estimatedDebit: number;
+  estimatedCredit: number;
+  maximumLoss: number;
+}
+
 export interface State {
   plan: Plan;
   account: Account | null;
@@ -244,6 +306,79 @@ export async function openPortal(): Promise<{ url?: string; error?: string }> {
     return { url: body.url, error: body.message ?? body.error };
   } catch {
     return { error: "Billing could not be reached. Try again in a minute." };
+  }
+}
+
+export async function connectSchwab(): Promise<{ authorizeUrl?: string; error?: string }> {
+  try {
+    const { ok, body } = await api<{ authorizeUrl?: string; error?: string }>("/v1/schwab/connect", { method: "POST" });
+    return { authorizeUrl: body.authorizeUrl, error: ok ? undefined : body.error ?? "Could not connect Schwab." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Try again in a minute." };
+  }
+}
+
+export async function getSchwabStatus(): Promise<{ status?: SchwabStatus; error?: string }> {
+  try {
+    const { ok, body } = await api<SchwabStatus & { error?: string }>("/v1/schwab/status");
+    return ok ? { status: body } : { error: body.error ?? "Could not check the Schwab connection." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Try again in a minute." };
+  }
+}
+
+export async function disconnectSchwab(): Promise<{ error?: string }> {
+  try {
+    const { ok, body } = await api<{ error?: string }>("/v1/schwab/disconnect", { method: "POST" });
+    return ok ? {} : { error: body.error ?? "Could not disconnect Schwab." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Try again in a minute." };
+  }
+}
+
+export async function getSchwabAccounts(): Promise<{ accounts?: SchwabAccounts; error?: string }> {
+  try {
+    const { ok, body } = await api<SchwabAccounts & { error?: string }>("/v1/schwab/accounts");
+    return ok ? { accounts: body } : { error: body.error ?? "Could not load Schwab accounts." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Try again in a minute." };
+  }
+}
+
+export async function getSchwabOrders(accountHash: string): Promise<{ orders?: SchwabOrder[]; error?: string }> {
+  try {
+    const query = new URLSearchParams({ accountHash });
+    const { ok, body } = await api<SchwabOrder[] | { error?: string }>(`/v1/schwab/orders?${query}`);
+    if (ok && Array.isArray(body)) return { orders: body };
+    return { error: Array.isArray(body) ? "Could not load Schwab orders." : body.error ?? "Could not load Schwab orders." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Try again in a minute." };
+  }
+}
+
+export type SchwabOrderInput = {
+  accountHash: string;
+  symbol: string;
+  instruction: "BUY_TO_OPEN" | "SELL_TO_CLOSE";
+  quantity: number;
+  limitPrice: number;
+};
+
+export async function previewSchwabOrder(order: SchwabOrderInput): Promise<{ preview?: SchwabOrderPreview; error?: string }> {
+  try {
+    const { ok, body } = await api<SchwabOrderPreview & { error?: string }>("/v1/schwab/orders/preview", { method: "POST", body: JSON.stringify(order) });
+    return ok ? { preview: body } : { error: body.error ?? "Could not preview this order." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Try again in a minute." };
+  }
+}
+
+export async function submitSchwabOrder(approvalToken: string): Promise<{ orderId?: string | number | null; error?: string }> {
+  try {
+    const { ok, body } = await api<{ orderId?: string | number | null; error?: string }>("/v1/schwab/orders", { method: "POST", body: JSON.stringify({ approvalToken }) });
+    return ok ? { orderId: body.orderId } : { error: body.error ?? "Schwab did not accept the order." };
+  } catch {
+    return { error: "Schwab account access could not be reached. Check the order status in Schwab before trying again." };
   }
 }
 

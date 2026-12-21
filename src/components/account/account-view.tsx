@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { CreditCard, Laptop, LogOut, Mail, Sparkles } from "lucide-react";
 import { PRICE, TRIAL_DAYS } from "@/lib/account/plans";
 import { claimCheckout, deviceLink, getConfig, openPortal, redeemLink, requestEmailLink, signOutEverywhere, signOutLocal, type BillingConfig } from "@/lib/account/store";
+import { SchwabTrading } from "./schwab-trading";
 import { useAccount } from "./use-plan";
 
 const day = (sec?: number | null) => (sec ? new Date(sec * 1000).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" }) : "n/a");
@@ -36,6 +37,15 @@ export function AccountView() {
     const params = new URLSearchParams(window.location.search);
     const checkout = params.get("checkout");
     const login = params.get("login");
+    const schwab = params.get("schwab");
+    if (schwab) {
+      window.history.replaceState(null, "", "/account/");
+      const message = schwab === "connected"
+        ? { tone: "ok" as const, text: "Schwab account connected. Account data remains private to your signed-in TradeHax account." }
+        : { tone: "bad" as const, text: "Schwab authorization did not complete. Verify Trader API approval and the registered callback URL, then try again." };
+      const statusTimer = window.setTimeout(() => setFlash(message), 0);
+      if (!checkout && !login) return () => window.clearTimeout(statusTimer);
+    }
     if (!checkout && !login) return;
     // Drop the one-time value from the address bar and history right away.
     window.history.replaceState(null, "", "/account/");
@@ -50,6 +60,7 @@ export function AccountView() {
     return () => window.clearTimeout(timer);
   }, []);
 
+  const signedIn = Boolean(account?.signedIn);
   const portal = async () => {
     setBusy("portal");
     const result = await openPortal();
@@ -74,7 +85,6 @@ export function AccountView() {
     setFlash(result.ok ? { tone: "ok", text: "If that email has a TradeHax Pro membership, a sign-in link is on its way. It works once and expires in 15 minutes." } : { tone: "bad", text: result.error ?? "Could not send a link." });
   };
 
-  const signedIn = Boolean(account?.signedIn);
   return (
     <div className="grid gap-4 md:grid-cols-[1.2fr_1fr]">
       {flash ? <p role="status" className={`surface col-span-full border-l-2 px-4 py-3 text-[13.5px] ${flash.tone === "ok" ? "border-l-bullish" : "border-l-bearish"}`}>{flash.text}</p> : null}
@@ -126,6 +136,7 @@ export function AccountView() {
               <p className="mt-2 text-[12px] text-muted-foreground">Signing out doesn&apos;t cancel Pro. To cancel, use Manage billing.</p>
             </div>
           </section>
+          <SchwabTrading />
         </>
       ) : busy !== "signin" ? (
         <>

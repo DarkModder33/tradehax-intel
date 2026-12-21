@@ -8,6 +8,7 @@ import { bumpSessionVersion, linkCustomer, recentLoginTokens, redeemLoginToken, 
 import { emailEnabled, loginEmail, sendEmail, trialEndingEmail } from "./email.js";
 import { accountView, PRICES, TRIAL_DAYS, usedTrial } from "./entitlements.js";
 import { randomToken, sessionPayload, sha256Hex, signToken } from "./session.js";
+import { beginSchwabConnect, completeSchwabConnect, disconnectSchwab, previewSchwabOrder, SchwabError, schwabAccounts, schwabOrders, schwabStatus, submitSchwabOrder } from "./schwab.js";
 import { checkoutParams, ensureCatalog, stripeClient, verifyStripeSignature } from "./stripe.js";
 import { processEvent } from "./webhook.js";
 
@@ -75,6 +76,14 @@ async function handle(request, env) {
 
   if (request.method === "OPTIONS") return new Response(null, { status: origins(env).has(origin) ? 204 : 403, headers: cors(origin, env) });
   if (path === "/health") return reply({ ok: true, db: Boolean(env.DB), session: Boolean(env.SESSION_SECRET), billing: billingReady(env), email: emailEnabled(env) });
+  if (path === "/v1/schwab/callback" && request.method === "GET") {
+    try {
+      return Response.redirect(await completeSchwabConnect(env, url), 302);
+    } catch (error) {
+      console.error("Schwab OAuth callback failed", String(error?.message ?? error).slice(0, 200));
+      return Response.redirect(`${site(env)}/account/?schwab=error`, 302);
+    }
+  }
 
   // Stripe calls this server-to-server: no Origin, authenticated by signature.
   if (path === "/v1/stripe/webhook" && request.method === "POST") {
@@ -105,6 +114,28 @@ async function handle(request, env) {
 
   if (path === "/v1/config" && request.method === "GET") {
     return reply({ billing: billingReady(env), emailLogin: emailEnabled(env) && Boolean(env.DB), trialDays: TRIAL_DAYS, prices: { month: PRICES.month.amount / 100, year: PRICES.year.amount / 100 }, portalLoginUrl: env.STRIPE_PORTAL_LOGIN_URL || null });
+  }
+
+  if (path.startsWith("/v1/schwab/")) {
+    const auth = await authenticate(request, env);
+    if (!auth) return reply({ error: "signed_out" }, 401);
+    if (await limited(env, request, "schwab")) return reply({ error: "Too many Schwab requests. Try again in a minute." }, 429);
+    try {
+      if (path === "/v1/schwab/status" && request.method === "GET") return reply(await schwabStatus(env, auth.user.id));
+      if (path === "/v1/schwab/connect" && request.method === "POST") return reply(await beginSchwabConnect(env, auth.user.id));
+      if (path === "/v1/schwab/disconnect" && request.method === "POST") return reply(await disconnectSchwab(env, auth.user.id));
+      if (path === "/v1/schwab/accounts" && request.method === "GET") return reply(await schwabAccounts(env, auth.user.id));
+      if (path === "/v1/schwab/orders" && request.method === "GET") return reply(await schwabOrders(env, auth.user.id, url.searchParams.get("accountHash"), url.searchParams.get("from"), url.searchParams.get("to")));
+      if (path === "/v1/schwab/orders/preview" && request.method === "POST") return reply(await previewSchwabOrder(env, auth.user.id, await readJson(request)));
+      if (path === "/v1/schwab/orders" && request.method === "POST") {
+        const result = await submitSchwabOrder(env, auth.user.id, (await readJson(request)).approvalToken);
+        return reply(result, result.status === 201 ? 201 : 200);
+      }
+      return reply({ error: "Not found" }, 404);
+    } catch (error) {
+      if (error instanceof SchwabError) return reply({ error: error.message }, error.status);
+      throw error;
+    }
   }
 
   if (path === "/v1/me" && request.method === "GET") {

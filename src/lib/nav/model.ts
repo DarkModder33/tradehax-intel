@@ -75,6 +75,7 @@ export const NAV_GROUPS: (NavGroup & { items: NavItemHint[] })[] = [
       { href: "/chain/", label: "Option chain" },
       { href: "/oi/", label: "Open interest" },
       { href: "/strategy/", label: "Strategy builder" },
+      { href: "/scalp/", label: "Scalping desk", hint: "Rule-based SPY, QQQ and SPX setup readiness", keywords: "scalp scalp setup gamma vwap" },
       { href: "/c/", label: "Contract" },
       { href: "/t/", label: "Live ticker" },
       { href: "/backtest/", label: "Backtest" },

@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import worker from "../src/index.js";
 import { createD1 } from "./d1-shim.mjs";
 import { signStripePayload } from "../src/stripe.js";
+import { randomToken, sessionPayload, signToken } from "../src/session.js";
 
 const fixture = (name) => JSON.parse(readFileSync(new URL(`./fixtures/${name}.json`, import.meta.url), "utf8"));
 const ORIGIN = "https://tradehaxai.tech";
@@ -147,5 +148,98 @@ describe("tradehax-api", () => {
 
   it("email sign-in is unavailable without an email provider", async () => {
     expect((await call("/v1/auth/email", { method: "POST", body: { email: "a@b.co" } })).status).toBe(503);
+  });
+
+  it("links Schwab with one-time OAuth state, encrypts tokens, and gates manual option orders", async () => {
+    const user = { id: "schwab-user", session_version: 1 };
+    await env.DB.prepare("INSERT INTO users (id, session_version, created_at, updated_at) VALUES (?, 1, 1, 1)").bind(user.id).run();
+    const token = await signToken(sessionPayload(user), env.SESSION_SECRET);
+    const encryptionKey = randomToken(32);
+    env.SCHWAB_APP_KEY = "test-app-key";
+    env.SCHWAB_APP_SECRET = "test-app-secret";
+    env.SCHWAB_REDIRECT_URI = "https://tradehax-api.example.workers.dev/v1/schwab/callback";
+    env.SCHWAB_TOKEN_ENCRYPTION_KEY = encryptionKey;
+    const schwabCalls = [];
+    vi.stubGlobal("fetch", async (input, init = {}) => {
+      const url = new URL(input);
+      schwabCalls.push({ url, init });
+      if (url.pathname === "/v1/oauth/token") {
+        expect(init.headers.Authorization).toMatch(/^Basic /);
+        return new Response(JSON.stringify({ access_token: "access-test", refresh_token: "refresh-test", expires_in: 3600 }), { headers: { "Content-Type": "application/json" } });
+      }
+      if (url.pathname.endsWith("/accounts/accountNumbers")) {
+        return new Response(JSON.stringify([{ accountNumber: "masked", hashValue: "account-hash-123" }]), { headers: { "Content-Type": "application/json" } });
+      }
+      if (url.pathname.endsWith("/accounts") && init.method !== "POST") {
+        return new Response(JSON.stringify([{
+          securitiesAccount: {
+            type: "CASH",
+            accountNumber: "masked",
+            roundTrips: 3,
+            isDayTrader: false,
+            isClosingOnlyRestricted: false,
+            initialBalances: { cashBalance: 100, cashAvailableForTrading: 100, liquidationValue: 125, longOptionMarketValue: 25 },
+            currentBalances: { cashBalance: 100, cashAvailableForTrading: 100, cashAvailableForWithdrawal: 100, liquidationValue: 130, longOptionMarketValue: 30 },
+            positions: [],
+          },
+          aggregatedBalance: { currentLiquidationValue: 130, currentIntradayBuyingPowerAmount: 0 },
+        }]), { headers: { "Content-Type": "application/json" } });
+      }
+      if (url.pathname.endsWith("/orders") && init.method === "POST") {
+        return new Response(null, { status: 201, headers: { Location: `${url.pathname}/987654` } });
+      }
+      if (url.pathname.endsWith("/orders")) return new Response(JSON.stringify([]), { headers: { "Content-Type": "application/json" } });
+      return new Response(JSON.stringify({ errors: [{ detail: "unexpected route" }] }), { status: 404, headers: { "Content-Type": "application/json" } });
+    });
+
+    const connect = await (await call("/v1/schwab/connect", { method: "POST", token })).json();
+    const authorize = new URL(connect.authorizeUrl);
+    expect(authorize.origin + authorize.pathname).toBe("https://api.schwabapi.com/v1/oauth/authorize");
+    expect(authorize.searchParams.get("client_id")).toBe("test-app-key");
+    expect(authorize.searchParams.get("redirect_uri")).toBe(env.SCHWAB_REDIRECT_URI);
+    expect(authorize.searchParams.get("scope")).toBe("api");
+    const callback = await call(`/v1/schwab/callback?code=authorization-code&state=${encodeURIComponent(authorize.searchParams.get("state"))}`, { origin: null });
+    expect(callback.status).toBe(302);
+    expect(callback.headers.get("Location")).toContain("schwab=connected");
+    const replay = await call(`/v1/schwab/callback?code=authorization-code&state=${encodeURIComponent(authorize.searchParams.get("state"))}`, { origin: null });
+    expect(replay.headers.get("Location")).toContain("schwab=error");
+    const stored = await env.DB.prepare("SELECT token_blob FROM schwab_connections WHERE user_id = ?").bind(user.id).first();
+    expect(stored.token_blob).not.toContain("access-test");
+    expect(stored.token_blob).not.toContain("refresh-test");
+    expect(await (await call("/v1/schwab/status", { token })).json()).toMatchObject({ connected: true, ordersEnabled: false });
+
+    const accounts = await (await call("/v1/schwab/accounts", { token })).json();
+    expect(accounts.accountNumbers[0].hashValue).toBe("account-hash-123");
+    expect(accounts.accounts[0]).toMatchObject({
+      securitiesAccount: {
+        type: "CASH",
+        currentBalances: { cashAvailableForTrading: 100, cashAvailableForWithdrawal: 100, longOptionMarketValue: 30 },
+        initialBalances: { liquidationValue: 125 },
+      },
+      aggregatedBalance: { currentLiquidationValue: 130, currentIntradayBuyingPowerAmount: 0 },
+    });
+    const order = { accountHash: "account-hash-123", symbol: "SPY   261220C00600000", instruction: "BUY_TO_OPEN", quantity: 1, limitPrice: 0.5 };
+    expect((await call("/v1/schwab/orders/preview", { method: "POST", body: order, token })).status).toBe(503);
+    env.SCHWAB_TRADING_ENABLED = "true";
+    expect((await call("/v1/schwab/orders/preview", { method: "POST", body: { ...order, instruction: "SELL_TO_OPEN" }, token })).status).toBe(400);
+    const previewResponse = await call("/v1/schwab/orders/preview", { method: "POST", body: order, token });
+    const preview = await previewResponse.json();
+    expect(previewResponse.status).toBe(200);
+    expect(preview).toMatchObject({ order: { symbol: order.symbol, quantity: 1, limitPrice: "0.50" }, estimatedDebit: 50, maximumLoss: 50 });
+    const submitted = await call("/v1/schwab/orders", { method: "POST", body: { approvalToken: preview.approvalToken }, token });
+    expect(submitted.status).toBe(201);
+    expect(await submitted.json()).toMatchObject({ submitted: true, orderId: "987654" });
+    const placed = schwabCalls.find(({ url, init }) => url.pathname.endsWith("/orders") && init.method === "POST");
+    expect(JSON.parse(placed.init.body)).toMatchObject({
+      orderType: "LIMIT",
+      price: "0.50",
+      orderLegCollection: [{ instruction: "BUY_TO_OPEN", quantity: 1, instrument: { symbol: order.symbol, assetType: "OPTION" } }],
+    });
+    expect((await call("/v1/schwab/orders", { method: "POST", body: { approvalToken: preview.approvalToken }, token })).status).toBe(400);
+
+    const stranger = await env.DB.prepare("INSERT INTO users (id, session_version, created_at, updated_at) VALUES (?, 1, 1, 1)").bind("another-user").run();
+    expect(stranger.meta.changes).toBe(1);
+    const otherToken = await signToken(sessionPayload({ id: "another-user", session_version: 1 }), env.SESSION_SECRET);
+    expect((await call("/v1/schwab/orders/preview", { method: "POST", body: order, token: otherToken })).status).toBe(401);
   });
 });

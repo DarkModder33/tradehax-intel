@@ -47,6 +47,47 @@ everything free keeps working.
 | `STRIPE_PORTAL_LOGIN_URL` | var, optional (Stripe portal login link shown to signed-out members) | unset |
 | `EMAIL_FROM`, `SITE_URL`, `DEV_ORIGINS` | vars, optional | unset |
 
+## Schwab account and order access
+
+The quote Worker uses a market-data token only. Account balances, positions, order history and
+order placement use the separate Schwab Trader API through this authenticated API Worker; Schwab
+credentials and tokens never go to the browser. OAuth tokens are AES-GCM encrypted in D1 per
+signed-in TradeHax account. OAuth state and order approvals are one-time and expire after 10 and
+2 minutes, respectively.
+
+Configure these on `tradehax-api` (never commit or paste secrets into chat):
+
+| Name | Kind | Purpose |
+|---|---|---|
+| `SCHWAB_APP_KEY` | secret | Schwab app key with Trader API approval |
+| `SCHWAB_APP_SECRET` | secret | Matching Schwab app secret |
+| `SCHWAB_REDIRECT_URI` | var | Exact registered callback, e.g. `https://tradehax-api.mike-flaherty.workers.dev/v1/schwab/callback` |
+| `SCHWAB_TOKEN_ENCRYPTION_KEY` | secret | 32 random bytes, base64url encoded; use a key separate from `SESSION_SECRET` |
+| `SCHWAB_TRADING_ENABLED` | var | Must be exactly `true` to enable order previews/submission; leave unset until verified |
+| `SCHWAB_MAX_ORDER_QUANTITY` | var | Optional; default 1, hard maximum 100 |
+| `SCHWAB_MAX_ORDER_NOTIONAL` | var | Optional estimated premium limit per order; default $500 |
+
+Register the callback URI exactly in Schwab's developer portal and ensure the app has the Trader
+API product/access approved. The OAuth flow requests the `api` scope and needs user consent; a
+market-data-only app/token is not sufficient. Generate the encryption key locally with
+`node -e 'console.log(require("node:crypto").randomBytes(32).toString("base64url"))'`. If Schwab
+returns `401 Client not authorized`, check the app's Trader API approval, key/secret pair and exact
+redirect URI, then disconnect/reconnect to obtain a fresh Trader API authorization. Do not copy the
+401 response's request ID into secrets or treat the existing market data token as an account token.
+
+Authenticated routes: `POST /v1/schwab/connect` returns the Schwab authorization URL;
+`GET /v1/schwab/callback` receives the registered redirect; `GET /v1/schwab/status`,
+`GET /v1/schwab/accounts` (account numbers, balances and positions),
+`GET /v1/schwab/orders?accountHash=…&from=…&to=…`, and `POST /v1/schwab/disconnect`.
+The signed-in `/account/` page consumes those endpoints to display balances, positions and recent
+orders and to submit manually reviewed orders.
+Order flow is deliberately opt-in and limited to single-leg long options: preview with
+`POST /v1/schwab/orders/preview` using `{accountHash, symbol, instruction, quantity, limitPrice}`,
+then submit the returned one-time `approvalToken` to `POST /v1/schwab/orders`. Only
+`BUY_TO_OPEN` and `SELL_TO_CLOSE`, DAY limit orders are supported. Live execution stays disabled
+until `SCHWAB_TRADING_ENABLED=true`; no unattended strategy or automated scalp bot is present in
+this repository.
+
 ## Turning billing on (Mike, about 15 minutes, test mode first)
 
 1. Create a Stripe account at https://dashboard.stripe.com/register and stay in **Test mode**
@@ -82,7 +123,7 @@ Cloudflare connector instead of step 5–6's dashboard clicks.
 ## Develop and deploy
 
 - Tests: `npx vitest run worker-api` (entitlements, session tokens, Stripe signature, webhook
-  lifecycle on a real SQLite D1 shim, API flow with a fake Stripe) and `node worker-ai/test.mjs`.
+  lifecycle on a real SQLite D1 shim, API flow with fake Stripe and Schwab services) and `node worker-ai/test.mjs`.
 - Schema: `src/schema.sql` (idempotent). Apply through the Cloudflare D1 query API or
   `npx wrangler d1 execute tradehax-accounts --remote --file worker-api/src/schema.sql`.
 - Deploy both Workers: `node worker-api/scripts/deploy-payload.mjs /workspace/tradehax-deploy/deploy.js`,
