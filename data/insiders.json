@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T21:01:26.008Z",
+    "asOf": "2026-12-21T21:47:55.679Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,91 @@
       }
     },
     {
+      "id": "0002150557-26-000004:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Truban Erica N.  (CIK 0002150557)",
+        "F&M BANK CORP  (FMBM)  (CIK 0000740806)"
+      ],
+      "trade": {
+        "owner": "Truban Erica N.",
+        "ticker": "FMBM",
+        "code": "A",
+        "shares": 145,
+        "price": 42.41,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002148161-26-000019:wk-form4_1797889288.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Thauberger Matthew  (CIK 0002148161)",
+        "Super Micro Computer, Inc.  (SMCI, SMCIP)  (CIK 0001375365)"
+      ],
+      "trade": {
+        "owner": "Thauberger Matthew",
+        "ticker": "SMCI",
+        "code": "M",
+        "shares": 7500,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002146790-26-000041:wk-form4_1797887452.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Narayanadas Vivek  (CIK 0002146790)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Narayanadas Vivek",
+        "ticker": "OKLO",
+        "code": "M",
+        "shares": 367,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002145960-26-000006:form4-12212026_091241.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Furlong David G  (CIK 0002145960)",
+        "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)"
+      ],
+      "trade": {
+        "owner": "Furlong David G",
+        "ticker": "MOD",
+        "code": "F",
+        "shares": 458,
+        "price": 252,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002143073-26-000011:form4-12212026_091250.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Mahan Michael Bernard  (CIK 0002143073)",
+        "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)"
+      ],
+      "trade": {
+        "owner": "Mahan Michael Bernard",
+        "ticker": "MOD",
+        "code": "A",
+        "shares": 5203,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002140078-26-000006:wk-form4_1797871742.xml",
       "filed": "2026-12-17",
       "names": [
@@ -55,6 +140,23 @@
         "code": "A",
         "shares": 9400,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002135314-26-000021:wk-form4_1797889357.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Malyala Vikranth  (CIK 0002135314)",
+        "Super Micro Computer, Inc.  (SMCI, SMCIP)  (CIK 0001375365)"
+      ],
+      "trade": {
+        "owner": "Malyala Vikranth",
+        "ticker": "SMCI",
+        "code": "M",
+        "shares": 7500,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -141,6 +243,40 @@
         "shares": 149734550,
         "price": null,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002111999-26-000014:wk-form4_1797886884.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "BALDEW RUBEN  (CIK 0002111999)",
+        "Nomad Foods Ltd  (NOMD)  (CIK 0001651717)"
+      ],
+      "trade": {
+        "owner": "BALDEW RUBEN",
+        "ticker": "NOMD",
+        "code": "A",
+        "shares": 47962,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002111580-26-000014:wk-form4_1797886876.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "BRISBY DOMINIC  (CIK 0002111580)",
+        "Nomad Foods Ltd  (NOMD)  (CIK 0001651717)"
+      ],
+      "trade": {
+        "owner": "BRISBY DOMINIC",
+        "ticker": "NOMD",
+        "code": "A",
+        "shares": 120000,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -247,6 +383,40 @@
       }
     },
     {
+      "id": "0002102086-26-000006:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Mukhija Manavdeep Singh  (CIK 0002102086)",
+        "Eagle Nuclear Energy Corp.  (NUCL, NUCLW)  (CIK 0002089283)"
+      ],
+      "trade": {
+        "owner": "Mukhija Manavdeep Singh",
+        "ticker": "NUCL",
+        "code": "F",
+        "shares": 81376,
+        "price": 2.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002089237-26-000011:form4-12212026_041204.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Dennis Phillip Andrew  (CIK 0002089237)",
+        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
+      ],
+      "trade": {
+        "owner": "Dennis Phillip Andrew",
+        "ticker": "NBP",
+        "code": "M",
+        "shares": 23695,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002086855-26-000004:wk-form4_1797884433.xml",
       "filed": "2026-12-17",
       "names": [
@@ -259,176 +429,6 @@
         "code": "A",
         "shares": 15000,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002078512-26-000006:wk-form4_1797874829.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Rutledge Joseph M  (CIK 0002078512)",
-        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
-      ],
-      "trade": {
-        "owner": "Rutledge Joseph M",
-        "ticker": "NDSN",
-        "code": "F",
-        "shares": 21,
-        "price": 324.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070402-26-000009:wk-form4_1797874823.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Hall Justin E  (CIK 0002070402)",
-        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
-      ],
-      "trade": {
-        "owner": "Hall Justin E",
-        "ticker": "NDSN",
-        "code": "F",
-        "shares": 21,
-        "price": 324.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002057918-26-000009:wk-form4_1797882142.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Beneski Benjamin Machinas  (CIK 0002057918)",
-        "Allogene Therapeutics, Inc.  (ALLO)  (CIK 0001737287)"
-      ],
-      "trade": {
-        "owner": "Beneski Benjamin Machinas",
-        "ticker": "ALLO",
-        "code": "A",
-        "shares": 25351,
-        "price": 0.7889,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002057292-26-000008:wk-form4_1797886126.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Maxwell Raina  (CIK 0002057292)",
-        "CAMDEN NATIONAL CORP  (CAC)  (CIK 0000750686)"
-      ],
-      "trade": {
-        "owner": "Maxwell Raina",
-        "ticker": "CAC",
-        "code": "A",
-        "shares": 268,
-        "price": 53.58,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002049001-26-000009:wk-form4_1797886132.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Haynes Larry K  (CIK 0002049001)",
-        "CAMDEN NATIONAL CORP  (CAC)  (CIK 0000750686)"
-      ],
-      "trade": {
-        "owner": "Haynes Larry K",
-        "ticker": "CAC",
-        "code": "A",
-        "shares": 268,
-        "price": 53.58,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002046568-26-000006:wk-form4_1797884217.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Long Sandra M  (CIK 0002046568)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Long Sandra M",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 15000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002043837-26-000010:wk-form4_1797873394.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "Duffy Kristine D  (CIK 0002043837)",
-        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
-      ],
-      "trade": {
-        "owner": "Duffy Kristine D",
-        "ticker": "AROW",
-        "code": "P",
-        "shares": 200,
-        "price": 35.57,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002035175-26-000001:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Shankman Michael Elliot  (CIK 0002035175)",
-        "Lexaria Bioscience Corp.  (LEXX)  (CIK 0001348362)"
-      ],
-      "trade": {
-        "owner": "Shankman Michael Elliot",
-        "ticker": "LEXX",
-        "code": "A",
-        "shares": 3400,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002027291-26-000004:wk-form4_1797884287.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Hand Deborah L  (CIK 0002027291)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Hand Deborah L",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 13500,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002022145-26-000010:form4-12212026_081259.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Jones Heather D  (CIK 0002022145)",
-        "BAR HARBOR BANKSHARES  (BHB)  (CIK 0000743367)"
-      ],
-      "trade": {
-        "owner": "Jones Heather D",
-        "ticker": "BHB",
-        "code": "A",
-        "shares": 34.394,
-        "price": 35.14,
         "acquired": true,
         "form": "4"
       }
