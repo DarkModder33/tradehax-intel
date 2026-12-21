@@ -2,11 +2,12 @@ import { resolveChain } from "../../src/lib/sources/chain-feeds.ts";
 import { parseOcc } from "../../src/lib/sources/occ.ts";
 import { inferSide, sentiment, withFlags, type FlowPrint } from "../../src/lib/flow/classify.ts";
 import { alpacaSymbol } from "../../src/lib/market/alpaca-bars.ts";
-import { optionTradesUrl, stockTradesUrl, alpacaConfigured, alpacaHeaders } from "./alpaca.ts";
+import { optionQuotesUrl, optionTradesUrl, stockTradesUrl, alpacaConfigured } from "./alpaca.ts";
 import { printsFromHistory } from "./guard.ts";
 import { addPrints, ingestChain, noteError, state, type OffexPrint } from "./store.ts";
 import { parseUniverse } from "../../src/lib/live/universe.ts";
 import { inSession, lastSessionEnd } from "./time.ts";
+import { researchStore, toResearchQuote, toResearchTrade } from "./research.ts";
 
 export const SYMBOLS = parseUniverse(process.env.UNIVERSE ?? process.env.WORKER_SYMBOLS);
 const CHAIN_BATCH = Number(process.env.CHAIN_BATCH ?? 8);
@@ -19,6 +20,7 @@ const WATCH_CONTRACTS = Number(process.env.WATCH_CONTRACTS ?? 400);
 const BACKFILL_MIN = Number(process.env.BACKFILL_MIN ?? 30);
 const OFFEX_MIN_NOTIONAL = Number(process.env.OFFEX_MIN_NOTIONAL ?? 1_000_000);
 const MIN_OPTION_PREMIUM = Number(process.env.MIN_OPTION_PREMIUM ?? 5_000);
+const RESEARCH_CAPTURE = process.env.OPTIONS_RESEARCH_ENABLED === "true" && Boolean(process.env.OPTIONS_RESEARCH_DB);
 const DELAY_MS = 15.5 * 60_000;
 const MAX_PAGES = 20;
 
@@ -77,21 +79,40 @@ interface RawTrade {
   p: number;
   s: number;
   c: string | string[];
+  i?: string | number;
 }
 
-async function pagedTrades(base: string): Promise<Record<string, RawTrade[]>> {
-  const out: Record<string, RawTrade[]> = {};
+interface RawQuote {
+  t: string;
+  bp: number;
+  ap: number;
+  bs: number;
+  as: number;
+}
+
+async function pagedEvents<T>(base: string, key: "trades" | "quotes"): Promise<Record<string, T[]>> {
+  const out: Record<string, T[]> = {};
   let token: string | null = null;
   for (let page = 0; page < MAX_PAGES; page++) {
     const url = new URL(base);
     url.searchParams.set("limit", "10000");
     if (token) url.searchParams.set("page_token", token);
-    const body = (await getJson(url.toString(), alpacaHeaders())) as { trades?: Record<string, RawTrade[]>; next_page_token?: string | null };
-    for (const [symbol, trades] of Object.entries(body.trades ?? {})) (out[symbol] ??= []).push(...trades);
-    token = body.next_page_token ?? null;
+    const body = await getJson(url.toString(), alpacaHeaders()) as Record<string, unknown>;
+    const rows = body[key] && typeof body[key] === "object" ? body[key] as Record<string, T[]> : {};
+    for (const [symbol, events] of Object.entries(rows)) (out[symbol] ??= []).push(...events);
+    token = typeof body.next_page_token === "string" ? body.next_page_token : null;
     if (!token) break;
   }
+  if (token) throw new Error(`${key} pagination exceeded ${MAX_PAGES} pages`);
   return out;
+}
+
+async function pagedTrades(base: string): Promise<Record<string, RawTrade[]>> {
+  return pagedEvents<RawTrade>(base, "trades");
+}
+
+async function pagedQuotes(base: string): Promise<Record<string, RawQuote[]>> {
+  return pagedEvents<RawQuote>(base, "quotes");
 }
 
 export function optionPrint(contract: string, trade: RawTrade): FlowPrint | null {
@@ -146,8 +167,20 @@ export async function pollAlpaca(now = new Date()): Promise<void> {
   let failed = false;
   const contracts = watchList();
   for (let i = 0; i < contracts.length; i += 100) {
+    const batch = contracts.slice(i, i + 100);
     try {
-      const trades = await pagedTrades(optionTradesUrl(contracts.slice(i, i + 100), span.start, span.end));
+      const trades = await pagedTrades(optionTradesUrl(batch, span.start, span.end));
+      if (RESEARCH_CAPTURE) {
+        try {
+          const receivedAt = new Date().toISOString();
+          researchStore.recordTrades(Object.entries(trades).flatMap(([contract, list]) =>
+            list.map((trade) => toResearchTrade(contract, trade as unknown as Record<string, unknown>, receivedAt)).filter((row) => row !== null),
+          ));
+        } catch (error) {
+          failed = true;
+          noteError("research option trades", error);
+        }
+      }
       for (const [contract, list] of Object.entries(trades)) {
         for (const trade of list) {
           const print = optionPrint(contract, trade);
@@ -157,6 +190,41 @@ export async function pollAlpaca(now = new Date()): Promise<void> {
     } catch (error) {
       failed = true;
       noteError("alpaca options", error);
+    }
+    if (RESEARCH_CAPTURE) {
+      try {
+        const quotes = await pagedQuotes(optionQuotesUrl(batch, span.start, span.end));
+        const receivedAt = new Date().toISOString();
+        const rows = Object.entries(quotes).flatMap(([contract, list]) => {
+          const parsed = parseOcc(contract);
+          if (!parsed) return [];
+          const context = state.quotes.get(contract);
+          const snapshot = state.snapshots.get(parsed.root);
+          return list
+            .map((quote) => {
+              const eventTime = Date.parse(quote.t);
+              const contextTime = snapshot?.asOf ? Date.parse(snapshot.asOf) : NaN;
+              const contextIsKnown = Number.isFinite(eventTime) && Number.isFinite(contextTime) && contextTime <= eventTime;
+              return toResearchQuote(contract, quote as unknown as Record<string, unknown>, receivedAt, contextIsKnown
+                ? {
+                    asOf: snapshot?.asOf ?? undefined,
+                    delta: context?.delta,
+                    gamma: context?.gamma,
+                    vega: context?.vega,
+                    theta: context?.theta,
+                    rho: context?.rho,
+                    iv: context?.iv,
+                    underlyingPrice: snapshot?.spot,
+                  }
+                : undefined);
+            })
+            .filter((row) => row !== null);
+        });
+        researchStore.recordQuotes(rows);
+      } catch (error) {
+        failed = true;
+        noteError("alpaca option quotes", error);
+      }
     }
   }
   const stockSlice: string[] = [];

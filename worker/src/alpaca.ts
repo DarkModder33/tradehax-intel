@@ -7,6 +7,11 @@ export function optionTradesUrl(symbols: string[], start: string, end: string): 
   return `https://data.alpaca.markets/v1beta1/options/trades?${params}`;
 }
 
+export function optionQuotesUrl(symbols: string[], start: string, end: string): string {
+  const params = new URLSearchParams({ symbols: symbols.join(","), start, end, limit: "10000", sort: "asc" });
+  return `https://data.alpaca.markets/v1beta1/options/quotes?${params}`;
+}
+
 export function optionBarsUrl(symbol: string, limit = 300): string {
   const params = new URLSearchParams({ symbols: symbol.toUpperCase(), timeframe: "5Min", limit: String(Math.min(limit, 1000)), sort: "desc" });
   return `https://data.alpaca.markets/v1beta1/options/bars?${params}`;

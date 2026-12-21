@@ -6,6 +6,6 @@ export default defineConfig({
   },
   test: {
     environment: "node",
-    include: ["src/**/*.test.ts", "worker-api/test/**/*.test.mjs"],
+    include: ["src/**/*.test.ts", "worker/src/**/*.test.ts", "worker-api/test/**/*.test.mjs"],
   },
 });

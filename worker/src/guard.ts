@@ -1,4 +1,5 @@
 export function cacheControl(pathname: string): string {
+  if (pathname.startsWith("/v1/research")) return "no-store";
   if (pathname.includes("/stream")) return "no-cache";
   return "public, max-age=15";
 }
@@ -9,7 +10,7 @@ export function rateLimit(hits: number[], now: number, limit = 60, windowMs = 60
   return { allowed: true, next: [...fresh, now] };
 }
 
-const HEAVY = ["/v1/bars", "/v1/chain-summary"];
+const HEAVY = ["/v1/bars", "/v1/chain-summary", "/v1/research"];
 
 export function isHeavy(pathname: string): boolean {
   return HEAVY.some((prefix) => pathname.startsWith(prefix));

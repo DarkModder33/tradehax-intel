@@ -1,4 +1,5 @@
 import http from "node:http";
+import { createHash, timingSafeEqual } from "node:crypto";
 import { healthBody } from "../../src/lib/live/worker.ts";
 import type { FlowPrint } from "../../src/lib/flow/classify.ts";
 import { repeatedHits } from "../../src/lib/flow/rules.ts";
@@ -12,6 +13,7 @@ import { barsPayload, chainPayload, newsPayload, summaryPayload, technicalsPaylo
 import { cacheControl, isHeavy, rateLimit } from "./guard.ts";
 import { unusualScore } from "../../src/lib/flow/score.ts";
 import { optionBarsUrl } from "./alpaca.ts";
+import { labelQuotes, researchStore, walkForwardReport, type ResearchLabel } from "./research.ts";
 
 const port = Number(process.env.PORT ?? 8787);
 const origins = (process.env.ALLOWED_ORIGIN ?? "https://tradehaxai.tech,https://www.tradehaxai.tech,https://darkmodder33.github.io")
@@ -33,7 +35,35 @@ export function noteLive(): { connected: boolean; alpaca: boolean; message: stri
 
 function corsHeaders(requestOrigin: string | undefined): Record<string, string> {
   const allow = requestOrigin && origins.includes(requestOrigin) ? requestOrigin : origins[0];
-  return { "access-control-allow-origin": allow, "access-control-allow-methods": "GET, OPTIONS", vary: "Origin" };
+  return {
+    "access-control-allow-origin": allow,
+    "access-control-allow-methods": "GET, OPTIONS",
+    "access-control-allow-headers": "authorization, content-type",
+    vary: "Origin",
+  };
+}
+
+function validResearchToken(authorization: string | undefined): boolean {
+  const expected = process.env.OPTIONS_RESEARCH_API_TOKEN;
+  const provided = authorization?.match(/^Bearer\s+(.+)$/i)?.[1];
+  if (!expected || !provided) return false;
+  const digest = (value: string) => createHash("sha256").update(value).digest();
+  return timingSafeEqual(digest(provided), digest(expected));
+}
+
+function researchFilters(url: URL): { root: string | null; start?: string; end?: string; error?: string } {
+  const rawRoot = url.searchParams.get("symbol");
+  const root = rawRoot?.trim().toUpperCase() ?? null;
+  if (root && !/^[A-Z][A-Z0-9.]{0,9}$/.test(root)) return { root: null, error: "invalid symbol" };
+  const start = url.searchParams.get("start") ?? undefined;
+  const end = url.searchParams.get("end") ?? undefined;
+  if (start && !Number.isFinite(Date.parse(start))) return { root, error: "invalid start timestamp" };
+  if (end && !Number.isFinite(Date.parse(end))) return { root, error: "invalid end timestamp" };
+  if (start && end && Date.parse(start) > Date.parse(end)) return { root, error: "start must be before end" };
+  if (start && end && Date.parse(end) - Date.parse(start) > 31 * 86_400_000) {
+    return { root, error: "date range is limited to 31 days" };
+  }
+  return { root, start, end };
 }
 
 const hitsByIp = new Map<string, number[]>();
@@ -80,18 +110,148 @@ function withScores(prints: FlowPrint[]): FlowPrint[] {
   });
 }
 
-export async function handle(url: URL, res: http.ServerResponse, requestOrigin?: string, ip = "local") {
+export async function handle(
+  url: URL,
+  res: http.ServerResponse,
+  requestOrigin?: string,
+  ip = "local",
+  authorization?: string,
+) {
   const cors = corsHeaders(requestOrigin);
   const path = url.pathname.replace(/\/+$/, "") || "/";
   if (isHeavy(path)) {
-    const decision = rateLimit(hitsByIp.get(ip) ?? [], Date.now());
+    const limit = path.startsWith("/v1/research/") ? 10 : 60;
+    const decision = rateLimit(hitsByIp.get(ip) ?? [], Date.now(), limit);
     hitsByIp.set(ip, decision.next);
     if (!decision.allowed) {
-      json(res, 429, { error: "rate limit", limit: "60/min" }, cors, path);
+      json(res, 429, { error: "rate limit", limit: `${limit}/min` }, cors, path);
       return;
     }
   }
   const live = noteLive();
+  if (path.startsWith("/v1/research/")) {
+    if (!process.env.OPTIONS_RESEARCH_API_TOKEN) {
+      json(res, 503, { error: "research API is not configured" }, cors, path);
+      return;
+    }
+    if (!validResearchToken(authorization)) {
+      json(res, 401, { error: "unauthorized" }, cors, path);
+      return;
+    }
+  }
+  if (path === "/v1/research/status") {
+    json(res, 200, {
+      captureEnabled: process.env.OPTIONS_RESEARCH_ENABLED === "true" && Boolean(process.env.OPTIONS_RESEARCH_DB),
+      apiAccessConfigured: Boolean(process.env.OPTIONS_RESEARCH_API_TOKEN),
+      provider: "Alpaca historical OPRA",
+      delay: "about 15 minutes; not a real-time or next-tick feed",
+      persistentVolumeConfigured: Boolean(process.env.OPTIONS_RESEARCH_DB),
+      ...researchStore.counts(),
+    }, cors, path);
+    return;
+  }
+  if (path === "/v1/research/history") {
+    const filters = researchFilters(url);
+    if (filters.error) {
+      json(res, 400, { error: filters.error }, cors, path);
+      return;
+    }
+    const root = filters.root;
+    if (!root) {
+      json(res, 400, { error: "symbol is required" }, cors, path);
+      return;
+    }
+    const requestedLimit = Number(url.searchParams.get("limit") ?? 2000);
+    const limit = Math.min(Number.isFinite(requestedLimit) && requestedLimit > 0 ? Math.floor(requestedLimit) : 2000, 5000);
+    json(res, 200, {
+      symbol: root,
+      source: "Alpaca historical OPRA; delayed",
+      quotes: researchStore.quotes({ root, start: filters.start, end: filters.end, limit }),
+      trades: researchStore.trades({ root, start: filters.start, end: filters.end, limit }),
+    }, cors, path);
+    return;
+  }
+  if (path === "/v1/research/labels" || path === "/v1/research/report") {
+    const filters = researchFilters(url);
+    const horizonSeconds = Number(url.searchParams.get("horizonSec") ?? 60);
+    const commissionPerContract = Number(url.searchParams.get("commissionPerContract") ?? 0.65);
+    if (filters.error) {
+      json(res, 400, { error: filters.error }, cors, path);
+      return;
+    }
+    const root = filters.root;
+    if (!root) {
+      json(res, 400, { error: "symbol is required" }, cors, path);
+      return;
+    }
+    if (!Number.isInteger(horizonSeconds) || horizonSeconds < 1 || horizonSeconds > 3600) {
+      json(res, 400, { error: "horizonSec must be an integer from 1 to 3600" }, cors, path);
+      return;
+    }
+    if (!Number.isFinite(commissionPerContract) || commissionPerContract < 0 || commissionPerContract > 10) {
+      json(res, 400, { error: "commissionPerContract must be from 0 to 10 dollars per side" }, cors, path);
+      return;
+    }
+    const quotes = researchStore.quotes({ root, start: filters.start, end: filters.end, limit: 5000 });
+    const labels = labelQuotes(quotes, horizonSeconds, commissionPerContract);
+    if (path === "/v1/research/labels") {
+      const requestedLimit = Number(url.searchParams.get("limit") ?? 1000);
+      const limit = Math.min(Number.isFinite(requestedLimit) && requestedLimit > 0 ? Math.floor(requestedLimit) : 1000, 5000);
+      json(res, 200, {
+        symbol: root,
+        horizonSeconds,
+        commissionPerContractPerSide: commissionPerContract,
+        totalLabels: labels.length,
+        labels: labels.slice(-limit).map((sample) => ({
+          contract: sample.quote.contract,
+          time: sample.quote.time,
+          exitTime: sample.exitTime,
+          label: sample.label,
+          entryBid: sample.quote.bid,
+          entryAsk: sample.quote.ask,
+          longNetPerContract: sample.longNet,
+          shortNetPerContract: sample.shortNet,
+        })),
+        note: "Replay uses executable NBBO sides and the configured commission estimate; slippage beyond quoted size, exchange fees, and market impact are not modeled. Labels are not trade recommendations.",
+      }, cors, path);
+      return;
+    }
+    const labelCounts: Record<ResearchLabel, number> = { down: 0, no_trade: 0, up: 0 };
+    for (const sample of labels) labelCounts[sample.label] += 1;
+    const report = walkForwardReport(labels, Number(url.searchParams.get("folds") ?? 3));
+    const withContext = (key: "delta" | "gamma" | "vega" | "theta" | "rho" | "iv") =>
+      quotes.filter((quote) => quote[key] !== null).length;
+    const quoteConditions: Record<string, number> = {};
+    for (const quote of quotes) {
+      for (const condition of quote.conditions) quoteConditions[condition] = (quoteConditions[condition] ?? 0) + 1;
+    }
+    json(res, 200, {
+      symbol: root,
+      horizonSeconds,
+      commissionPerContractPerSide: commissionPerContract,
+      quoteCount: quotes.length,
+      datasetLimitReached: quotes.length === 5000,
+      dataQuality: {
+        executableSizedQuotes: quotes.filter((quote) => quote.bidSize > 0 && quote.askSize > 0).length,
+        greeksCoverage: {
+          delta: withContext("delta"),
+          gamma: withContext("gamma"),
+          vega: withContext("vega"),
+          theta: withContext("theta"),
+          rho: withContext("rho"),
+          iv: withContext("iv"),
+        },
+        underlyingContext: quotes.filter((quote) => quote.underlyingPrice !== null).length,
+        labelsWithValidFutureQuote: labels.length,
+        quoteConditionCounts: quoteConditions,
+      },
+      labelCounts,
+      walkForward: report,
+      liveProbabilitiesAvailable: false,
+      note: "Historical walk-forward metrics only. The commission input is an estimate; exchange fees, slippage beyond quoted size, and market impact are not modeled. Out-of-sample results are required before any live probabilities can be shown.",
+    }, cors, path);
+    return;
+  }
   if (path === "/v1/push/key") {
     const publicKey = process.env.VAPID_PUBLIC;
     const enabled = Boolean(publicKey && process.env.VAPID_PRIVATE && process.env.VAPID_SUBJECT && process.env.CF_ACCOUNT_ID && process.env.CF_KV_NAMESPACE_ID && process.env.CF_API_TOKEN);
@@ -250,7 +410,7 @@ const server = http.createServer((req, res) => {
   }
   const forwarded = req.headers["x-forwarded-for"];
   const ip = (Array.isArray(forwarded) ? forwarded[0] : forwarded)?.split(",")[0]?.trim() || req.socket.remoteAddress || "local";
-  void handle(new URL(req.url ?? "/", "http://localhost"), res, requestOrigin, ip).catch((error) => {
+  void handle(new URL(req.url ?? "/", "http://localhost"), res, requestOrigin, ip, req.headers.authorization).catch((error) => {
     console.error(error);
     if (!res.headersSent) json(res, 500, { error: "internal error" }, corsHeaders(requestOrigin));
   });
