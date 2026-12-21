@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T13:47:59.946Z",
+    "asOf": "2026-12-21T14:17:55.814Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -55,6 +55,23 @@
         "code": "M",
         "shares": 104283,
         "price": 0.4,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001850133-26-000008:wk-form4_1797861902.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Anderson Barbara J.  (CIK 0001850133)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Anderson Barbara J.",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 6000,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -400,36 +417,19 @@
       }
     },
     {
-      "id": "0001437749-26-040376:rdgdoc.xml",
+      "id": "0001493152-26-057584:ownership.xml",
       "filed": "2026-12-17",
       "names": [
-        "Abraham Spencer  (CIK 0001326633)",
-        "URANIUM ENERGY CORP  (UEC)  (CIK 0001334933)"
+        "LONGO PETER F.  (CIK 0001508592)",
+        "ABUNDIA GLOBAL IMPACT GROUP, INC.  (AGIG)  (CIK 0001156041)"
       ],
       "trade": {
-        "owner": "Abraham Spencer",
-        "ticker": "UEC",
+        "owner": "LONGO PETER F.",
+        "ticker": "AGIG",
         "code": "P",
-        "shares": 19000,
-        "price": 5.2696,
+        "shares": 9604,
+        "price": 0.505,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001215588-26-000006:wk-form4_1797856754.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "CLARKE JEFFREY W  (CIK 0001215588)",
-        "Dell Technologies Inc.  (DELL)  (CIK 0001571996)"
-      ],
-      "trade": {
-        "owner": "CLARKE JEFFREY W",
-        "ticker": "DELL",
-        "code": "G",
-        "shares": 25500,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
