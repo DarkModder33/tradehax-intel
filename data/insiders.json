@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T16:48:27.244Z",
+    "asOf": "2026-12-21T17:47:58.207Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -37,6 +37,23 @@
         "ticker": "KR",
         "code": "A",
         "shares": 9454,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002140078-26-000006:wk-form4_1797871742.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "LaRocca James E  (CIK 0002140078)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "LaRocca James E",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 9400,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -111,6 +128,74 @@
       }
     },
     {
+      "id": "0002078512-26-000006:wk-form4_1797874829.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Rutledge Joseph M  (CIK 0002078512)",
+        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
+      ],
+      "trade": {
+        "owner": "Rutledge Joseph M",
+        "ticker": "NDSN",
+        "code": "F",
+        "shares": 21,
+        "price": 324.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002070402-26-000009:wk-form4_1797874823.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Hall Justin E  (CIK 0002070402)",
+        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
+      ],
+      "trade": {
+        "owner": "Hall Justin E",
+        "ticker": "NDSN",
+        "code": "F",
+        "shares": 21,
+        "price": 324.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002043837-26-000010:wk-form4_1797873394.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "Duffy Kristine D  (CIK 0002043837)",
+        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
+      ],
+      "trade": {
+        "owner": "Duffy Kristine D",
+        "ticker": "AROW",
+        "code": "P",
+        "shares": 200,
+        "price": 35.57,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002035175-26-000001:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Shankman Michael Elliot  (CIK 0002035175)",
+        "Lexaria Bioscience Corp.  (LEXX)  (CIK 0001348362)"
+      ],
+      "trade": {
+        "owner": "Shankman Michael Elliot",
+        "ticker": "LEXX",
+        "code": "A",
+        "shares": 3400,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001063:primary_doc.xml",
       "filed": "2026-12-17",
       "names": [
@@ -157,6 +242,74 @@
         "code": "M",
         "shares": 104283,
         "price": 0.4,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001966801-26-000007:wk-form4_1797874840.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Siddiqui Sarah  (CIK 0001966801)",
+        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
+      ],
+      "trade": {
+        "owner": "Siddiqui Sarah",
+        "ticker": "NDSN",
+        "code": "F",
+        "shares": 94,
+        "price": 324.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001940653-26-000009:wk-form4_1797874834.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Subramanian Srinivas  (CIK 0001940653)",
+        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
+      ],
+      "trade": {
+        "owner": "Subramanian Srinivas",
+        "ticker": "NDSN",
+        "code": "F",
+        "shares": 88,
+        "price": 324.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001921253-26-000010:wk-form4_1797871673.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Stefanski Gavin B  (CIK 0001921253)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Stefanski Gavin B",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 8100,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001921069-26-000009:wk-form4_1797873680.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Stefanski Bradley T  (CIK 0001921069)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Stefanski Bradley T",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 15400,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -275,159 +428,6 @@
         "ticker": "ACT",
         "code": "A",
         "shares": 15,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000268:wk-form4_1797859549.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Gupta Rohit  (CIK 0001848069)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "Gupta Rohit",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 113,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000267:wk-form4_1797859544.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Mitchell Hardin Dean  (CIK 0001859018)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "Mitchell Hardin Dean",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 38,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000266:wk-form4_1797859538.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Addesso Dominic James  (CIK 0001463920)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "Addesso Dominic James",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 366,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000265:wk-form4_1797859533.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "RESTREPO ROBERT P JR  (CIK 0001227758)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "RESTREPO ROBERT P JR",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 210,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000264:wk-form4_1797859528.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "BLESS MICHAEL A  (CIK 0001204903)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "BLESS MICHAEL A",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 185,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000263:wk-form4_1797859522.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "McMullen James  (CIK 0001856018)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "McMullen James",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 5,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000262:wk-form4_1797859517.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Stolove Evan  (CIK 0001858566)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "Stolove Evan",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 15,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000261:wk-form4_1797859511.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Mitchell H Elizabeth  (CIK 0001295482)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "Mitchell H Elizabeth",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 59,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001820740-26-000010:wk-form4_1797871541.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Rubino Andrew J  (CIK 0001820740)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Rubino Andrew J",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 14800,
         "price": 0,
         "acquired": true,
         "form": "4"
