@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T14:48:41.030Z",
+    "asOf": "2026-12-21T15:18:16.700Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002116619-26-000004:wk-form4_1797866211.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Zegna di Monte Rubello Ermenegildo  (CIK 0002116619)",
+        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
+      ],
+      "trade": {
+        "owner": "Zegna di Monte Rubello Ermenegildo",
+        "ticker": "ZGN",
+        "code": "J",
+        "shares": 5246800,
+        "price": null,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002116435-26-000006:wk-form4_1797866126.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Zegna di Monte Rubello Anna  (CIK 0002116435)",
+        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
+      ],
+      "trade": {
+        "owner": "Zegna di Monte Rubello Anna",
+        "ticker": "ZGN",
+        "code": "J",
+        "shares": 149734550,
+        "price": null,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0001976408-26-001063:primary_doc.xml",
       "filed": "2026-12-17",
@@ -366,6 +400,23 @@
       }
     },
     {
+      "id": "0001628280-26-080564:wk-form4_1797865341.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "TYSON JOHN H  (CIK 0001019032)",
+        "TYSON FOODS, INC.  (TSN)  (CIK 0000100493)"
+      ],
+      "trade": {
+        "owner": "TYSON JOHN H",
+        "ticker": "TSN",
+        "code": "G",
+        "shares": 200000,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-080549:wk-form4_1797860353.xml",
       "filed": "2026-12-18",
       "names": [
@@ -379,57 +430,6 @@
         "shares": 23483,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080546:wk-form4_1797860285.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Rosengren Eric S  (CIK 0001973576)",
-        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
-      ],
-      "trade": {
-        "owner": "Rosengren Eric S",
-        "ticker": "BBT",
-        "code": "P",
-        "shares": 1000,
-        "price": 27.075,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001550550-26-000003:form4-12212026_061202.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Conley Gregory A  (CIK 0001550550)",
-        "TTEC Holdings, Inc.  (TTEC)  (CIK 0001013880)"
-      ],
-      "trade": {
-        "owner": "Conley Gregory A",
-        "ticker": "TTEC",
-        "code": "S",
-        "shares": 3142,
-        "price": 4.0622,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057584:ownership.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "LONGO PETER F.  (CIK 0001508592)",
-        "ABUNDIA GLOBAL IMPACT GROUP, INC.  (AGIG)  (CIK 0001156041)"
-      ],
-      "trade": {
-        "owner": "LONGO PETER F.",
-        "ticker": "AGIG",
-        "code": "P",
-        "shares": 9604,
-        "price": 0.505,
-        "acquired": true,
         "form": "4"
       }
     }
