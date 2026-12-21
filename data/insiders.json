@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T15:18:16.700Z",
+    "asOf": "2026-12-21T15:47:54.612Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002116938-26-000006:wk-form4_1797866402.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Ferraris Franco  (CIK 0002116938)",
+        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
+      ],
+      "trade": {
+        "owner": "Ferraris Franco",
+        "ticker": "ZGN",
+        "code": "J",
+        "shares": 149734550,
+        "price": null,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002116899-26-000004:wk-form4_1797866503.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Zegna di Monte Rubello Paolo  (CIK 0002116899)",
+        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
+      ],
+      "trade": {
+        "owner": "Zegna di Monte Rubello Paolo",
+        "ticker": "ZGN",
+        "code": "J",
+        "shares": 149734550,
+        "price": null,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002116619-26-000004:wk-form4_1797866211.xml",
       "filed": "2026-12-18",
@@ -395,40 +429,6 @@
         "code": "S",
         "shares": 3000,
         "price": 325.1882,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080564:wk-form4_1797865341.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "TYSON JOHN H  (CIK 0001019032)",
-        "TYSON FOODS, INC.  (TSN)  (CIK 0000100493)"
-      ],
-      "trade": {
-        "owner": "TYSON JOHN H",
-        "ticker": "TSN",
-        "code": "G",
-        "shares": 200000,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080549:wk-form4_1797860353.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "CRAWFORD MATTHEW V  (CIK 0001132148)",
-        "PARK OHIO HOLDINGS CORP  (PKOH)  (CIK 0000076282)"
-      ],
-      "trade": {
-        "owner": "CRAWFORD MATTHEW V",
-        "ticker": "PKOH",
-        "code": "G",
-        "shares": 23483,
-        "price": 0,
         "acquired": false,
         "form": "4"
       }
