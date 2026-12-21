@@ -31,6 +31,7 @@ export interface Account {
 export interface BillingConfig {
   billing: boolean;
   emailLogin: boolean;
+  passwordLogin?: boolean;
   trialDays: number;
   prices: { month: number; year: number };
   portalLoginUrl: string | null;
@@ -398,6 +399,7 @@ async function signInWith(path: string, payload: object): Promise<{ error?: stri
 
 export const claimCheckout = (sessionId: string) => signInWith("/v1/auth/checkout", { session_id: sessionId });
 export const redeemLink = (token: string) => signInWith("/v1/auth/redeem", { token });
+export const loginPassword = (email: string, password: string) => signInWith("/v1/auth/password", { email, password });
 
 export async function requestEmailLink(email: string): Promise<{ ok: boolean; error?: string }> {
   try {
