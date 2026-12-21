@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T12:17:55.838Z",
+    "asOf": "2026-12-21T12:48:32.247Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -60,6 +60,23 @@
       }
     },
     {
+      "id": "0001797543-26-000008:wk-form4_1797855909.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Caspari Stefan  (CIK 0001797543)",
+        "AGCO CORP /DE  (AGCO)  (CIK 0000880266)"
+      ],
+      "trade": {
+        "owner": "Caspari Stefan",
+        "ticker": "AGCO",
+        "code": "M",
+        "shares": 4500,
+        "price": 72.74,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001712648-26-000019:wk-form4_1797853325.xml",
       "filed": "2026-12-17",
       "names": [
@@ -111,6 +128,23 @@
       }
     },
     {
+      "id": "0001215588-26-000006:wk-form4_1797856754.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "CLARKE JEFFREY W  (CIK 0001215588)",
+        "Dell Technologies Inc.  (DELL)  (CIK 0001571996)"
+      ],
+      "trade": {
+        "owner": "CLARKE JEFFREY W",
+        "ticker": "DELL",
+        "code": "G",
+        "shares": 25500,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-131091:ownership.xml",
       "filed": "2026-12-18",
       "names": [
@@ -123,6 +157,40 @@
         "code": "P",
         "shares": 100000,
         "price": 0.99,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-504272:ownership.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Goldman Rachel Louise  (CIK 0001802839)",
+        "Paramount Gold Nevada Corp.  (PZG)  (CIK 0001629210)"
+      ],
+      "trade": {
+        "owner": "Goldman Rachel Louise",
+        "ticker": "PZG",
+        "code": "M",
+        "shares": 61034,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-504249:ownership.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Reynolds Christopher J.  (CIK 0001502733)",
+        "Paramount Gold Nevada Corp.  (PZG)  (CIK 0001629210)"
+      ],
+      "trade": {
+        "owner": "Reynolds Christopher J.",
+        "ticker": "PZG",
+        "code": "M",
+        "shares": 8500,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -361,74 +429,6 @@
         "code": "M",
         "shares": 10000,
         "price": 0.58,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002121825-26-000015:edgardoc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Iyer Venkataraman Ramaswamy  (CIK 0002121825)",
-        "RESOURCES CONNECTION, INC.  (RGP)  (CIK 0001084765)"
-      ],
-      "trade": {
-        "owner": "Iyer Venkataraman Ramaswamy",
-        "ticker": "RGP",
-        "code": "A",
-        "shares": 2681.6568,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000065:section16.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 1300,
-        "price": 2.8427,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119130-26-000011:edgardoc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Rottmann Scott Glenn  (CIK 0002119130)",
-        "RESOURCES CONNECTION, INC.  (RGP)  (CIK 0001084765)"
-      ],
-      "trade": {
-        "owner": "Rottmann Scott Glenn",
-        "ticker": "RGP",
-        "code": "A",
-        "shares": 6806.7991,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119033-26-000013:edgardoc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Lane Michael Wayne  (CIK 0002119033)",
-        "RESOURCES CONNECTION, INC.  (RGP)  (CIK 0001084765)"
-      ],
-      "trade": {
-        "owner": "Lane Michael Wayne",
-        "ticker": "RGP",
-        "code": "A",
-        "shares": 6839.7844,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
