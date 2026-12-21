@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T20:18:08.234Z",
+    "asOf": "2026-12-21T20:47:59.272Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -56,6 +56,23 @@
         "shares": 9400,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002125533-26-000023:primarydocument.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Lee Tae  (CIK 0002125533)",
+        "Playtika Holding Corp.  (PLTK)  (CIK 0001828016)"
+      ],
+      "trade": {
+        "owner": "Lee Tae",
+        "ticker": "PLTK",
+        "code": "F",
+        "shares": 4674,
+        "price": 1.8,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -145,6 +162,108 @@
       }
     },
     {
+      "id": "0002109627-26-000009:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Harrison Bret V.  (CIK 0002109627)",
+        "F&M BANK CORP  (FMBM)  (CIK 0000740806)"
+      ],
+      "trade": {
+        "owner": "Harrison Bret V.",
+        "ticker": "FMBM",
+        "code": "A",
+        "shares": 194,
+        "price": 42.41,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002107370-26-000014:form4-12212026_081243.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Williams John Mogan  (CIK 0002107370)",
+        "BAR HARBOR BANKSHARES  (BHB)  (CIK 0000743367)"
+      ],
+      "trade": {
+        "owner": "Williams John Mogan",
+        "ticker": "BHB",
+        "code": "A",
+        "shares": 82.043,
+        "price": 35.14,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002107369-26-000014:form4-12212026_081237.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Scully Joseph Patrick  (CIK 0002107369)",
+        "BAR HARBOR BANKSHARES  (BHB)  (CIK 0000743367)"
+      ],
+      "trade": {
+        "owner": "Scully Joseph Patrick",
+        "ticker": "BHB",
+        "code": "A",
+        "shares": 114.998,
+        "price": 35.14,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000055:primary_01.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "DeBernardo Angelo Jr.  (CIK 0002125241)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "DeBernardo Angelo Jr.",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 445,
+        "price": 54.91,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002105965-26-000054:primary_01.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Situ Min  (CIK 0001580739)",
+        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
+      ],
+      "trade": {
+        "owner": "Situ Min",
+        "ticker": "WCCB",
+        "code": "F",
+        "shares": 1279,
+        "price": 54.91,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002086855-26-000004:wk-form4_1797884433.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Carfagna Michael J  (CIK 0002086855)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Carfagna Michael J",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 15000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002078512-26-000006:wk-form4_1797874829.xml",
       "filed": "2026-12-18",
       "names": [
@@ -196,6 +315,23 @@
       }
     },
     {
+      "id": "0002046568-26-000006:wk-form4_1797884217.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Long Sandra M  (CIK 0002046568)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Long Sandra M",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 15000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002043837-26-000010:wk-form4_1797873394.xml",
       "filed": "2026-12-03",
       "names": [
@@ -225,6 +361,40 @@
         "code": "A",
         "shares": 3400,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002027291-26-000004:wk-form4_1797884287.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Hand Deborah L  (CIK 0002027291)",
+        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
+      ],
+      "trade": {
+        "owner": "Hand Deborah L",
+        "ticker": "TFSL",
+        "code": "A",
+        "shares": 13500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002022145-26-000010:form4-12212026_081259.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Jones Heather D  (CIK 0002022145)",
+        "BAR HARBOR BANKSHARES  (BHB)  (CIK 0000743367)"
+      ],
+      "trade": {
+        "owner": "Jones Heather D",
+        "ticker": "BHB",
+        "code": "A",
+        "shares": 34.394,
+        "price": 35.14,
         "acquired": true,
         "form": "4"
       }
@@ -260,176 +430,6 @@
         "shares": 6000,
         "price": 9.1,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001061:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Offer Or  (CIK 0001910424)",
-        "SIMILARWEB LTD.  (SMWB)  (CIK 0001842731)"
-      ],
-      "trade": {
-        "owner": "Offer Or",
-        "ticker": "SMWB",
-        "code": "M",
-        "shares": 104283,
-        "price": 0.4,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001968243-26-000062:wk-form4_1797875866.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Russo Joseph J.  (CIK 0001968243)",
-        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Russo Joseph J.",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 79.765,
-        "price": 13.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001966801-26-000007:wk-form4_1797874840.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Siddiqui Sarah  (CIK 0001966801)",
-        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
-      ],
-      "trade": {
-        "owner": "Siddiqui Sarah",
-        "ticker": "NDSN",
-        "code": "F",
-        "shares": 94,
-        "price": 324.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001950027-26-000061:wk-form4_1797876043.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Venkatesh Vandana  (CIK 0001950027)",
-        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Venkatesh Vandana",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 92.271,
-        "price": 13.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001940653-26-000009:wk-form4_1797874834.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Subramanian Srinivas  (CIK 0001940653)",
-        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
-      ],
-      "trade": {
-        "owner": "Subramanian Srinivas",
-        "ticker": "NDSN",
-        "code": "F",
-        "shares": 88,
-        "price": 324.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001921253-26-000010:wk-form4_1797871673.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Stefanski Gavin B  (CIK 0001921253)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Stefanski Gavin B",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 8100,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001921069-26-000009:wk-form4_1797873680.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Stefanski Bradley T  (CIK 0001921069)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Stefanski Bradley T",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 15400,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001855763-26-000009:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Carle Vanessa  (CIK 0001855763)",
-        "Lexaria Bioscience Corp.  (LEXX)  (CIK 0001348362)"
-      ],
-      "trade": {
-        "owner": "Carle Vanessa",
-        "ticker": "LEXX",
-        "code": "A",
-        "shares": 1000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001851044-26-000007:wk-form4_1797881885.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Roberts Zachary  (CIK 0001851044)",
-        "Allogene Therapeutics, Inc.  (ALLO)  (CIK 0001737287)"
-      ],
-      "trade": {
-        "owner": "Roberts Zachary",
-        "ticker": "ALLO",
-        "code": "A",
-        "shares": 126758,
-        "price": 0.7889,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001850133-26-000008:wk-form4_1797861902.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Anderson Barbara J.  (CIK 0001850133)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Anderson Barbara J.",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 6000,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
