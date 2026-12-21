@@ -85,3 +85,49 @@ export function bearer(request) {
   const match = /^Bearer\s+([A-Za-z0-9._-]+)$/.exec(header.trim());
   return match ? match[1] : null;
 }
+
+// ---- Password auth (PBKDF2-SHA256) ----
+// Stored format: pbkdf2$iterations$saltB64url$hashB64url
+const PBKDF2_ITERS = 120000;
+const PBKDF2_SALT_BYTES = 16;
+const PBKDF2_HASH_BYTES = 32;
+
+async function deriveKey(password, salt, iterations) {
+  const keyMaterial = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits(
+    { name: "PBKDF2", salt, iterations, hash: "SHA-256" },
+    keyMaterial,
+    PBKDF2_HASH_BYTES * 8,
+  );
+  return new Uint8Array(bits);
+}
+
+export async function hashPassword(password) {
+  if (typeof password !== "string" || password.length < 8 || password.length > 128) {
+    throw new Error("Password must be 8–128 characters");
+  }
+  const salt = crypto.getRandomValues(new Uint8Array(PBKDF2_SALT_BYTES));
+  const hash = await deriveKey(password, salt, PBKDF2_ITERS);
+  return `pbkdf2$${PBKDF2_ITERS}$${b64url(salt)}$${b64url(hash)}`;
+}
+
+export async function verifyPassword(password, stored) {
+  if (typeof password !== "string" || typeof stored !== "string" || !stored.startsWith("pbkdf2$")) return false;
+  const parts = stored.split("$");
+  if (parts.length !== 4) return false;
+  const iterations = Number(parts[1]);
+  if (!Number.isFinite(iterations) || iterations < 10000) return false;
+  let salt, expected;
+  try {
+    salt = fromB64url(parts[2]);
+    expected = fromB64url(parts[3]);
+  } catch {
+    return false;
+  }
+  if (salt.length < 8 || expected.length < 16) return false;
+  const actual = await deriveKey(password, salt, iterations);
+  if (actual.length !== expected.length) return false;
+  let diff = 0;
+  for (let i = 0; i < actual.length; i++) diff |= actual[i] ^ expected[i];
+  return diff === 0;
+}
