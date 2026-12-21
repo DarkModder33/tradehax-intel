@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T19:17:54.309Z",
+    "asOf": "2026-12-21T19:48:01.614Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -175,6 +175,23 @@
         "shares": 21,
         "price": 324.57,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002057918-26-000009:wk-form4_1797882142.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Beneski Benjamin Machinas  (CIK 0002057918)",
+        "Allogene Therapeutics, Inc.  (ALLO)  (CIK 0001737287)"
+      ],
+      "trade": {
+        "owner": "Beneski Benjamin Machinas",
+        "ticker": "ALLO",
+        "code": "A",
+        "shares": 25351,
+        "price": 0.7889,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -383,6 +400,23 @@
       }
     },
     {
+      "id": "0001851044-26-000007:wk-form4_1797881885.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Roberts Zachary  (CIK 0001851044)",
+        "Allogene Therapeutics, Inc.  (ALLO)  (CIK 0001737287)"
+      ],
+      "trade": {
+        "owner": "Roberts Zachary",
+        "ticker": "ALLO",
+        "code": "A",
+        "shares": 126758,
+        "price": 0.7889,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001850133-26-000008:wk-form4_1797861902.xml",
       "filed": "2026-12-17",
       "names": [
@@ -394,40 +428,6 @@
         "ticker": "TFSL",
         "code": "A",
         "shares": 6000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000274:wk-form4_1797859582.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "THOMPSON WESTLEY V  (CIK 0001228941)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "THOMPSON WESTLEY V",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 210,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001823529-26-000273:wk-form4_1797859576.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "STILL DEBRA  (CIK 0001733953)",
-        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
-      ],
-      "trade": {
-        "owner": "STILL DEBRA",
-        "ticker": "ACT",
-        "code": "A",
-        "shares": 210,
         "price": 0,
         "acquired": true,
         "form": "4"
