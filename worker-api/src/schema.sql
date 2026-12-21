@@ -5,6 +5,7 @@ CREATE TABLE IF NOT EXISTS users (
   stripe_customer_id TEXT UNIQUE,
   session_version INTEGER NOT NULL DEFAULT 1,
   payment_failed_at INTEGER,
+  password_hash TEXT,
   created_at INTEGER NOT NULL,
   updated_at INTEGER NOT NULL
 );
