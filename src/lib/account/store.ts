@@ -154,11 +154,14 @@ function readCookie(name: string): string | null {
 function writeCookie(name: string, value: string | null, maxAgeSec: number) {
   if (typeof document === "undefined") return;
   try {
+    // Secure is required for Safari / iOS to retain the cookie across tabs and after the
+    // temporary (device-link / checkout) sign-in flow; without it the backup is dropped.
+    const secure = typeof location !== "undefined" && location.protocol === "https:" ? "; Secure" : "";
     if (!value) {
-      document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax`;
+      document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax${secure}`;
       return;
     }
-    document.cookie = `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=${maxAgeSec}; SameSite=Lax`;
+    document.cookie = `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=${maxAgeSec}; SameSite=Lax${secure}`;
   } catch {
     // Cookie blocked — localStorage is the primary store.
   }
