@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { CreditCard, Laptop, LogOut, Mail, Sparkles } from "lucide-react";
 import { PRICE, TRIAL_DAYS } from "@/lib/account/plans";
-import { claimCheckout, deviceLink, getConfig, openPortal, redeemLink, requestEmailLink, signOutEverywhere, signOutLocal, type BillingConfig } from "@/lib/account/store";
+import { claimCheckout, deviceLink, getConfig, loginPassword, openPortal, redeemLink, requestEmailLink, signOutEverywhere, signOutLocal, type BillingConfig } from "@/lib/account/store";
 import { SchwabTrading } from "./schwab-trading";
 import { useAccount } from "./use-plan";
 
@@ -28,6 +28,7 @@ export function AccountView() {
   const [busy, setBusy] = useState<string | null>(null);
   const [link, setLink] = useState<string | null>(null);
   const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const handled = useRef(false);
 
   useEffect(() => {
@@ -85,6 +86,14 @@ export function AccountView() {
     setFlash(result.ok ? { tone: "ok", text: "If that email has a TradeHax Pro membership, a sign-in link is on its way. It works once and expires in 15 minutes." } : { tone: "bad", text: result.error ?? "Could not send a link." });
   };
 
+  const doPasswordLogin = async (event: React.FormEvent) => {
+    event.preventDefault();
+    setBusy("password");
+    const result = await loginPassword(email, password);
+    setBusy(null);
+    setFlash(result.error ? { tone: "bad", text: result.error } : { tone: "ok", text: "Signed in." });
+  };
+
   return (
     <div className="grid gap-4 md:grid-cols-[1.2fr_1fr]">
       {flash ? <p role="status" className={`surface col-span-full border-l-2 px-4 py-3 text-[13.5px] ${flash.tone === "ok" ? "border-l-bullish" : "border-l-bearish"}`}>{flash.text}</p> : null}
@@ -112,7 +121,7 @@ export function AccountView() {
               ) : null}
               {plan !== "pro" ? <Link href="/plans/" className="btn-primary h-11 px-5">See Pro</Link> : null}
             </div>
-            <p className="mt-3 text-[12px] text-muted-foreground">Manage billing opens Stripe&apos;s secure portal: cancel in one click, switch monthly/annual, update your card or download invoices.</p>
+            <p className="mt-3 text-[12px] text-muted-foreground">Manage billing opens Stripe's secure portal: cancel in one click, switch monthly/annual, update your card or download invoices.</p>
           </section>
           <section className="surface grid content-start gap-4 p-5 md:p-6 text-[14px]">
             <div>
@@ -133,7 +142,7 @@ export function AccountView() {
                 <button type="button" onClick={signOutLocal} className="btn-ghost h-10 px-4 text-[13px]">Sign out on this device</button>
                 <button type="button" onClick={() => void signOutEverywhere()} className="btn-ghost h-10 px-4 text-[13px]">Sign out everywhere</button>
               </div>
-              <p className="mt-2 text-[12px] text-muted-foreground">Signing out doesn&apos;t cancel Pro. To cancel, use Manage billing.</p>
+              <p className="mt-2 text-[12px] text-muted-foreground">Signing out doesn't cancel Pro. To cancel, use Manage billing.</p>
             </div>
           </section>
           <SchwabTrading />
@@ -141,23 +150,30 @@ export function AccountView() {
       ) : busy !== "signin" ? (
         <>
           <section className="surface p-5 md:p-6 text-[14px]" data-testid="account-signed-out">
-            <h2 className="section-title">You&apos;re using TradeHax AI free</h2>
+            <h2 className="section-title">You're using TradeHax AI free</h2>
             <p className="mt-2 text-muted-foreground">No account is needed for the free plan. Pro members are signed in automatically after checkout.</p>
             <div className="mt-4 flex flex-wrap gap-2"><Link href="/plans/" className="btn-primary h-11 px-5">Try Pro free for {TRIAL_DAYS} days</Link></div>
           </section>
           <section className="surface p-5 md:p-6 text-[14px]">
             <h2 className="section-title">Already a Pro member?</h2>
+            {config?.passwordLogin !== false ? (
+              <form onSubmit={(event) => void doPasswordLogin(event)} className="mt-3 grid gap-2">
+                <label className="text-[13px] text-muted-foreground" htmlFor="login-email">Email</label>
+                <input id="login-email" type="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="h-10 w-full rounded-lg border border-white/10 bg-white/[0.03] px-3 text-[16px] md:text-[14px]" autoComplete="username" />
+                <label className="text-[13px] text-muted-foreground" htmlFor="login-password">Password</label>
+                <input id="login-password" type="password" required minLength={8} value={password} onChange={(event) => setPassword(event.target.value)} placeholder="Your password" className="h-10 w-full rounded-lg border border-white/10 bg-white/[0.03] px-3 text-[16px] md:text-[14px]" autoComplete="current-password" />
+                <button type="submit" disabled={busy === "password"} className="btn-primary mt-1 h-11 px-5">{busy === "password" ? "Signing in…" : "Sign in"}</button>
+              </form>
+            ) : null}
             {config?.emailLogin ? (
-              <form onSubmit={(event) => void sendEmail(event)} className="mt-3 grid gap-2">
-                <label className="text-[13px] text-muted-foreground" htmlFor="login-email">Email a one-time sign-in link</label>
+              <form onSubmit={(event) => void sendEmail(event)} className="mt-4 grid gap-2">
+                <label className="text-[13px] text-muted-foreground" htmlFor="magic-email">Or email a one-time sign-in link</label>
                 <div className="flex gap-2">
-                  <input id="login-email" type="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="h-10 min-w-0 flex-1 rounded-lg border border-white/10 bg-white/[0.03] px-3 text-[16px] md:text-[14px]" />
-                  <button type="submit" disabled={busy === "email"} className="btn-primary h-10 px-4 text-[13px]"><Mail className="mr-1.5 size-4" />Send</button>
+                  <input id="magic-email" type="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="h-10 min-w-0 flex-1 rounded-lg border border-white/10 bg-white/[0.03] px-3 text-[16px] md:text-[14px]" />
+                  <button type="submit" disabled={busy === "email"} className="btn-ghost h-10 px-4 text-[13px]"><Mail className="mr-1.5 size-4" />Send</button>
                 </div>
               </form>
-            ) : (
-              <p className="mt-2 text-muted-foreground">Open a sign-in link from a device where you&apos;re already signed in (Account → Sign in on another device).</p>
-            )}
+            ) : null}
             <p className="mt-3 text-[12.5px] text-muted-foreground">
               Need to cancel or update your card without signing in?{" "}
               {config?.portalLoginUrl ? <a href={config.portalLoginUrl} className="underline" rel="noopener">Open the Stripe billing portal</a> : "Use the Manage subscription link in any TradeHax receipt email from Stripe"}
