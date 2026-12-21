@@ -7,7 +7,7 @@ import { authenticate } from "./auth.js";
 import { bumpSessionVersion, linkCustomer, recentLoginTokens, redeemLoginToken, storeLoginToken, subscriptionsFor, upsertSubscription, userByEmail } from "./db.js";
 import { emailEnabled, loginEmail, sendEmail, trialEndingEmail } from "./email.js";
 import { accountView, PRICES, TRIAL_DAYS, usedTrial } from "./entitlements.js";
-import { randomToken, sessionPayload, sha256Hex, signToken } from "./session.js";
+import { randomToken, sessionPayload, sha256Hex, signToken, verifyPassword } from "./session.js";
 import { beginSchwabConnect, completeSchwabConnect, disconnectSchwab, previewSchwabOrder, SchwabError, schwabAccounts, schwabOrders, schwabStatus, submitSchwabOrder } from "./schwab.js";
 import { checkoutParams, ensureCatalog, stripeClient, verifyStripeSignature } from "./stripe.js";
 import { processEvent } from "./webhook.js";
@@ -113,7 +113,7 @@ async function handle(request, env) {
   if (!origins(env).has(origin)) return reply({ error: "This API only answers tradehaxai.tech." }, 403);
 
   if (path === "/v1/config" && request.method === "GET") {
-    return reply({ billing: billingReady(env), emailLogin: emailEnabled(env) && Boolean(env.DB), trialDays: TRIAL_DAYS, prices: { month: PRICES.month.amount / 100, year: PRICES.year.amount / 100 }, portalLoginUrl: env.STRIPE_PORTAL_LOGIN_URL || null });
+    return reply({ billing: billingReady(env), emailLogin: emailEnabled(env) && Boolean(env.DB), passwordLogin: Boolean(env.DB && env.SESSION_SECRET), trialDays: TRIAL_DAYS, prices: { month: PRICES.month.amount / 100, year: PRICES.year.amount / 100 }, portalLoginUrl: env.STRIPE_PORTAL_LOGIN_URL || null });
   }
 
   if (path.startsWith("/v1/schwab/")) {
@@ -186,6 +186,22 @@ async function handle(request, env) {
     if (result.error) return reply({ error: result.error }, 400);
     const rows = await subscriptionsFor(env.DB, result.user.id);
     return reply({ token: await issue(env, result.user), ...accountView(result.user, rows) });
+  }
+
+  if (path === "/v1/auth/password" && request.method === "POST") {
+    if (!env.DB || !env.SESSION_SECRET) return reply({ error: "unavailable" }, 503);
+    if (await limited(env, request, "password")) return reply({ error: "Too many requests. Try again in a minute." }, 429);
+    const body = await readJson(request);
+    const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+    const password = typeof body.password === "string" ? body.password : "";
+    if (!email.includes("@") || password.length < 8) return reply({ error: "Invalid email or password." }, 400);
+    const user = await userByEmail(env.DB, email);
+    // Same generic error whether the email exists or the password is wrong.
+    if (!user || !user.password_hash || !(await verifyPassword(password, user.password_hash))) {
+      return reply({ error: "Invalid email or password." }, 401);
+    }
+    const rows = await subscriptionsFor(env.DB, user.id);
+    return reply({ token: await issue(env, user), ...accountView(user, rows) });
   }
 
   if (path === "/v1/auth/email" && request.method === "POST") {
