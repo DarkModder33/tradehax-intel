@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T22:00:15.456Z",
+    "asOf": "2026-12-21T22:48:21.448Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -60,6 +60,23 @@
       }
     },
     {
+      "id": "0002148161-26-000019:wk-form4_1797889288.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Thauberger Matthew  (CIK 0002148161)",
+        "Super Micro Computer, Inc.  (SMCI, SMCIP)  (CIK 0001375365)"
+      ],
+      "trade": {
+        "owner": "Thauberger Matthew",
+        "ticker": "SMCI",
+        "code": "M",
+        "shares": 7500,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002146790-26-000041:wk-form4_1797887452.xml",
       "filed": "2026-12-17",
       "names": [
@@ -77,6 +94,40 @@
       }
     },
     {
+      "id": "0002145960-26-000006:form4-12212026_091241.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Furlong David G  (CIK 0002145960)",
+        "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)"
+      ],
+      "trade": {
+        "owner": "Furlong David G",
+        "ticker": "MOD",
+        "code": "F",
+        "shares": 458,
+        "price": 252,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002143073-26-000011:form4-12212026_091250.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Mahan Michael Bernard  (CIK 0002143073)",
+        "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)"
+      ],
+      "trade": {
+        "owner": "Mahan Michael Bernard",
+        "ticker": "MOD",
+        "code": "A",
+        "shares": 5203,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002140078-26-000006:wk-form4_1797871742.xml",
       "filed": "2026-12-17",
       "names": [
@@ -89,6 +140,23 @@
         "code": "A",
         "shares": 9400,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002135314-26-000021:wk-form4_1797889357.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Malyala Vikranth  (CIK 0002135314)",
+        "Super Micro Computer, Inc.  (SMCI, SMCIP)  (CIK 0001375365)"
+      ],
+      "trade": {
+        "owner": "Malyala Vikranth",
+        "ticker": "SMCI",
+        "code": "M",
+        "shares": 7500,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -179,6 +247,23 @@
       }
     },
     {
+      "id": "0002116164-26-000004:form4-12212026_101247.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Forson Poku Andrew  (CIK 0002116164)",
+        "WISeQey Corp.  (WQEY, WSKEF)  (CIK 0001738699)"
+      ],
+      "trade": {
+        "owner": "Forson Poku Andrew",
+        "ticker": "WQEY",
+        "code": "M",
+        "shares": 5118,
+        "price": 0.01,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002111999-26-000014:wk-form4_1797886884.xml",
       "filed": "2026-12-21",
       "names": [
@@ -242,6 +327,23 @@
         "code": "A",
         "shares": 194,
         "price": 42.41,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108318-26-000002:wk-form4_1797892647.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Bondy Jeremy N.  (CIK 0002108318)",
+        "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)"
+      ],
+      "trade": {
+        "owner": "Bondy Jeremy N.",
+        "ticker": "LFTO",
+        "code": "M",
+        "shares": 29781,
+        "price": 4.84,
         "acquired": true,
         "form": "4"
       }
@@ -315,120 +417,18 @@
       }
     },
     {
-      "id": "0002102086-26-000006:primary_doc.xml",
+      "id": "0002102240-26-000005:primary_doc.xml",
       "filed": "2026-12-17",
       "names": [
-        "Mukhija Manavdeep Singh  (CIK 0002102086)",
+        "Toor Ajaypreet Singh  (CIK 0002102240)",
         "Eagle Nuclear Energy Corp.  (NUCL, NUCLW)  (CIK 0002089283)"
       ],
       "trade": {
-        "owner": "Mukhija Manavdeep Singh",
+        "owner": "Toor Ajaypreet Singh",
         "ticker": "NUCL",
         "code": "F",
-        "shares": 81376,
+        "shares": 18637,
         "price": 2.01,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002089237-26-000011:form4-12212026_041204.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Dennis Phillip Andrew  (CIK 0002089237)",
-        "NovaBridge Biosciences  (NBP)  (CIK 0001778016)"
-      ],
-      "trade": {
-        "owner": "Dennis Phillip Andrew",
-        "ticker": "NBP",
-        "code": "M",
-        "shares": 23695,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002086855-26-000004:wk-form4_1797884433.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Carfagna Michael J  (CIK 0002086855)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "Carfagna Michael J",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 15000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002082564-26-000020:form4-12212026_091236.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Fortunato David  (CIK 0002082564)",
-        "WEALTHFRONT CORP  (WLTH)  (CIK 0001524566)"
-      ],
-      "trade": {
-        "owner": "Fortunato David",
-        "ticker": "WLTH",
-        "code": "S",
-        "shares": 16115,
-        "price": 10.0296,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002078559-26-000018:form4-12212026_091246.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Chen Sean Chihhsiang  (CIK 0002078559)",
-        "Ambiq Micro, Inc.  (AMBQ)  (CIK 0001500412)"
-      ],
-      "trade": {
-        "owner": "Chen Sean Chihhsiang",
-        "ticker": "AMBQ",
-        "code": "M",
-        "shares": 30000,
-        "price": 8.12,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002078512-26-000006:wk-form4_1797874829.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Rutledge Joseph M  (CIK 0002078512)",
-        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
-      ],
-      "trade": {
-        "owner": "Rutledge Joseph M",
-        "ticker": "NDSN",
-        "code": "F",
-        "shares": 21,
-        "price": 324.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070402-26-000009:wk-form4_1797874823.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Hall Justin E  (CIK 0002070402)",
-        "NORDSON CORP  (NDSN)  (CIK 0000072331)"
-      ],
-      "trade": {
-        "owner": "Hall Justin E",
-        "ticker": "NDSN",
-        "code": "F",
-        "shares": 21,
-        "price": 324.57,
         "acquired": false,
         "form": "4"
       }

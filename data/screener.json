@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T22:01:38.527Z",
+    "asOf": "2026-12-21T22:50:22.475Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -121,13 +121,6 @@
       "name": "Pfizer, Inc."
     },
     {
-      "symbol": "AMZN",
-      "price": 269.62,
-      "change": 1.9819919,
-      "volume": 41374700,
-      "name": "Amazon.com, Inc."
-    },
-    {
       "symbol": "RKT",
       "price": 15.79,
       "change": 1.28287,
@@ -182,6 +175,13 @@
       "change": 2.7151453,
       "volume": 37620755,
       "name": "Alphabet Inc."
+    },
+    {
+      "symbol": "T",
+      "price": 23.57,
+      "change": -0.21169,
+      "volume": 37409621,
+      "name": "AT&T Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
