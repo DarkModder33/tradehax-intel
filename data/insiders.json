@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T20:47:59.272Z",
+    "asOf": "2026-12-21T21:01:26.008Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -315,6 +315,40 @@
       }
     },
     {
+      "id": "0002057292-26-000008:wk-form4_1797886126.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Maxwell Raina  (CIK 0002057292)",
+        "CAMDEN NATIONAL CORP  (CAC)  (CIK 0000750686)"
+      ],
+      "trade": {
+        "owner": "Maxwell Raina",
+        "ticker": "CAC",
+        "code": "A",
+        "shares": 268,
+        "price": 53.58,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002049001-26-000009:wk-form4_1797886132.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Haynes Larry K  (CIK 0002049001)",
+        "CAMDEN NATIONAL CORP  (CAC)  (CIK 0000750686)"
+      ],
+      "trade": {
+        "owner": "Haynes Larry K",
+        "ticker": "CAC",
+        "code": "A",
+        "shares": 268,
+        "price": 53.58,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002046568-26-000006:wk-form4_1797884217.xml",
       "filed": "2026-12-17",
       "names": [
@@ -396,40 +430,6 @@
         "shares": 34.394,
         "price": 35.14,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001063:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Erel Tami  (CIK 0002081586)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Erel Tami",
-        "ticker": "NYAX",
-        "code": "M",
-        "shares": 2619,
-        "price": 38.739,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001062:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Makov Efrat  (CIK 0001728659)",
-        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
-      ],
-      "trade": {
-        "owner": "Makov Efrat",
-        "ticker": "ALLT",
-        "code": "S",
-        "shares": 6000,
-        "price": 9.1,
-        "acquired": false,
         "form": "4"
       }
     }
