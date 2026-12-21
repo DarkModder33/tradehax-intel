@@ -85,6 +85,10 @@ export async function bumpSessionVersion(db, userId) {
   await db.prepare("UPDATE users SET session_version = session_version + 1, updated_at = ? WHERE id = ?").bind(now(), userId).run();
 }
 
+export async function setPasswordHash(db, userId, passwordHash) {
+  await db.prepare("UPDATE users SET password_hash = ?, updated_at = ? WHERE id = ?").bind(passwordHash, now(), userId).run();
+}
+
 export async function storeLoginToken(db, { hash, userId, purpose, ttlSec }) {
   const ts = now();
   await db.prepare("INSERT INTO login_tokens (hash, user_id, purpose, expires_at, created_at) VALUES (?, ?, ?, ?, ?)").bind(hash, userId, purpose, ts + ttlSec, ts).run();
