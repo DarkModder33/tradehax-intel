@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T18:18:05.385Z",
+    "asOf": "2026-12-22T18:48:21.262Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,23 +8,6 @@
     "unavailable": false
   },
   "rows": [
-    {
-      "id": "0002171641-26-000005:wk-form4_1797962752.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Raub Summer Leticia  (CIK 0002171641)",
-        "KEWAUNEE SCIENTIFIC CORP /DE/  (KEQU)  (CIK 0000055529)"
-      ],
-      "trade": {
-        "owner": "Raub Summer Leticia",
-        "ticker": "KEQU",
-        "code": "A",
-        "shares": 4222,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
     {
       "id": "0002141720-26-000006:edgardoc.xml",
       "filed": "2026-12-20",
@@ -230,74 +213,6 @@
       }
     },
     {
-      "id": "0001840706-26-000392:wk-form4_1797962914.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "CARDOZA GEORGE  (CIK 0001518734)",
-        "SOPHiA GENETICS SA  (SOPH)  (CIK 0001840706)"
-      ],
-      "trade": {
-        "owner": "CARDOZA GEORGE",
-        "ticker": "SOPH",
-        "code": "S",
-        "shares": 774,
-        "price": 6.93,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001840706-26-000391:wk-form4_1797962909.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Muken Ross  (CIK 0002005463)",
-        "SOPHiA GENETICS SA  (SOPH)  (CIK 0001840706)"
-      ],
-      "trade": {
-        "owner": "Muken Ross",
-        "ticker": "SOPH",
-        "code": "S",
-        "shares": 422,
-        "price": 6.93,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001840706-26-000390:wk-form4_1797962901.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Truesdell John  (CIK 0002163082)",
-        "SOPHiA GENETICS SA  (SOPH)  (CIK 0001840706)"
-      ],
-      "trade": {
-        "owner": "Truesdell John",
-        "ticker": "SOPH",
-        "code": "S",
-        "shares": 19115,
-        "price": 6.9959,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001739974-26-000011:primarydocument.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "BRUBAKER LISA M  (CIK 0001739974)",
-        "WSFS FINANCIAL CORP  (WSFS)  (CIK 0000828944)"
-      ],
-      "trade": {
-        "owner": "BRUBAKER LISA M",
-        "ticker": "WSFS",
-        "code": "F",
-        "shares": 402,
-        "price": 68.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
       "id": "0001699193-26-000018:edgardoc.xml",
       "filed": "2026-12-20",
       "names": [
@@ -431,6 +346,91 @@
         "shares": 50000,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057807:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Malek Mark R.  (CIK 0002165296)",
+        "Sidus Space Inc.  (SIDU)  (CIK 0001879726)"
+      ],
+      "trade": {
+        "owner": "Malek Mark R.",
+        "ticker": "SIDU",
+        "code": "A",
+        "shares": 32522,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057806:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Manz Erich  (CIK 0002087323)",
+        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
+      ],
+      "trade": {
+        "owner": "Manz Erich",
+        "ticker": "KOPN",
+        "code": "F",
+        "shares": 29350,
+        "price": 2.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057801:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Murray Michael Andrew  (CIK 0001943119)",
+        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
+      ],
+      "trade": {
+        "owner": "Murray Michael Andrew",
+        "ticker": "KOPN",
+        "code": "F",
+        "shares": 77018,
+        "price": 2.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057799:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Baker Paul Christopher  (CIK 0001765672)",
+        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
+      ],
+      "trade": {
+        "owner": "Baker Paul Christopher",
+        "ticker": "KOPN",
+        "code": "F",
+        "shares": 14382,
+        "price": 2.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057778:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Zhang Jun  (CIK 0001975996)",
+        "FinVolution Group  (FINV, FVGPY)  (CIK 0001691445)"
+      ],
+      "trade": {
+        "owner": "Zhang Jun",
+        "ticker": "FINV",
+        "code": "S",
+        "shares": 425000,
+        "price": 0.64,
+        "acquired": false,
         "form": "4"
       }
     }
