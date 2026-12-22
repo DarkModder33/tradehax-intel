@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T18:48:21.262Z",
+    "asOf": "2026-12-22T19:18:01.171Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002171641-26-000005:wk-form4_1797962752.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Raub Summer Leticia  (CIK 0002171641)",
+        "KEWAUNEE SCIENTIFIC CORP /DE/  (KEQU)  (CIK 0000055529)"
+      ],
+      "trade": {
+        "owner": "Raub Summer Leticia",
+        "ticker": "KEQU",
+        "code": "A",
+        "shares": 4222,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002141720-26-000006:edgardoc.xml",
       "filed": "2026-12-20",
@@ -60,6 +77,23 @@
       }
     },
     {
+      "id": "0002087925-26-000009:wk-form4_1797965949.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Kang Daniel  (CIK 0002087925)",
+        "DeFi Development Corp.  (CHAD, DFDV, DFDVW, DFUKF)  (CIK 0001805526)"
+      ],
+      "trade": {
+        "owner": "Kang Daniel",
+        "ticker": "DFDV",
+        "code": "J",
+        "shares": 46852,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002080157-26-000023:edgardoc.xml",
       "filed": "2026-12-20",
       "names": [
@@ -72,6 +106,40 @@
         "code": "F",
         "shares": 285.57,
         "price": 293.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002071271-26-000027:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Jordan WIll  (CIK 0001621454)",
+        "WILSON BANK HOLDING CO  (WBHC)  (CIK 0000885275)"
+      ],
+      "trade": {
+        "owner": "Jordan WIll",
+        "ticker": "NONE",
+        "code": "M",
+        "shares": 2000,
+        "price": 62.1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002062017-26-000010:wk-form4_1797965973.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Han Fei  (CIK 0002062017)",
+        "DeFi Development Corp.  (CHAD, DFDV, DFDVW, DFUKF)  (CIK 0001805526)"
+      ],
+      "trade": {
+        "owner": "Han Fei",
+        "ticker": "DFDV",
+        "code": "J",
+        "shares": 468517,
+        "price": 0,
         "acquired": false,
         "form": "4"
       }
@@ -213,6 +281,142 @@
       }
     },
     {
+      "id": "0001840706-26-000392:wk-form4_1797962914.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "CARDOZA GEORGE  (CIK 0001518734)",
+        "SOPHiA GENETICS SA  (SOPH)  (CIK 0001840706)"
+      ],
+      "trade": {
+        "owner": "CARDOZA GEORGE",
+        "ticker": "SOPH",
+        "code": "S",
+        "shares": 774,
+        "price": 6.93,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001840706-26-000391:wk-form4_1797962909.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Muken Ross  (CIK 0002005463)",
+        "SOPHiA GENETICS SA  (SOPH)  (CIK 0001840706)"
+      ],
+      "trade": {
+        "owner": "Muken Ross",
+        "ticker": "SOPH",
+        "code": "S",
+        "shares": 422,
+        "price": 6.93,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001840706-26-000390:wk-form4_1797962901.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Truesdell John  (CIK 0002163082)",
+        "SOPHiA GENETICS SA  (SOPH)  (CIK 0001840706)"
+      ],
+      "trade": {
+        "owner": "Truesdell John",
+        "ticker": "SOPH",
+        "code": "S",
+        "shares": 19115,
+        "price": 6.9959,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001836770-26-000011:wk-form4_1797966704.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Kenefick Jeffrey P.  (CIK 0001836770)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
+      ],
+      "trade": {
+        "owner": "Kenefick Jeffrey P.",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 203,
+        "price": 69.8,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001785682-26-000008:wk-form4_1797963972.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Cosgrove Peter K  (CIK 0001785682)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
+      ],
+      "trade": {
+        "owner": "Cosgrove Peter K",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 223,
+        "price": 69.8,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001762855-26-000014:wk-form4_1797964692.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "COLE LOREN D  (CIK 0001762855)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
+      ],
+      "trade": {
+        "owner": "COLE LOREN D",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 219,
+        "price": 69.8,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001739974-26-000011:primarydocument.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "BRUBAKER LISA M  (CIK 0001739974)",
+        "WSFS FINANCIAL CORP  (WSFS)  (CIK 0000828944)"
+      ],
+      "trade": {
+        "owner": "BRUBAKER LISA M",
+        "ticker": "WSFS",
+        "code": "F",
+        "shares": 402,
+        "price": 68.1,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001727262-26-000015:wk-form4_1797965760.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Fariello Daniel D  (CIK 0001727262)",
+        "CHEMUNG FINANCIAL CORP  (CHMG)  (CIK 0000763563)"
+      ],
+      "trade": {
+        "owner": "Fariello Daniel D",
+        "ticker": "CHMG",
+        "code": "F",
+        "shares": 215,
+        "price": 69.8,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001699193-26-000018:edgardoc.xml",
       "filed": "2026-12-20",
       "names": [
@@ -225,211 +429,6 @@
         "code": "F",
         "shares": 10988.34,
         "price": 293.31,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001698638-26-000012:wk-form4_1797958991.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "FISHER MICHAEL J  (CIK 0001698638)",
-        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
-      ],
-      "trade": {
-        "owner": "FISHER MICHAEL J",
-        "ticker": "FRME",
-        "code": "P",
-        "shares": 460,
-        "price": 32.64,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001687890-26-000010:form4-12222026_051259.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Reed Cory J  (CIK 0001687890)",
-        "DEERE & CO  (DE)  (CIK 0000315189)"
-      ],
-      "trade": {
-        "owner": "Reed Cory J",
-        "ticker": "DE",
-        "code": "M",
-        "shares": 7280,
-        "price": 169.7,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080792:wk-form4_1797951423.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "PRIOR CORNELIUS B JR  (CIK 0000922147)",
-        "ATN International, Inc.  (ATNI)  (CIK 0000879585)"
-      ],
-      "trade": {
-        "owner": "PRIOR CORNELIUS B JR",
-        "ticker": "ATNI",
-        "code": "S",
-        "shares": 2000,
-        "price": 29.175,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080784:wk-form4_1797949232.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Smith Robert Hanson  (CIK 0002102140)",
-        "Merlin, Inc.  (MRLN)  (CIK 0002028707)"
-      ],
-      "trade": {
-        "owner": "Smith Robert Hanson",
-        "ticker": "MRLN",
-        "code": "F",
-        "shares": 43313,
-        "price": 0.82,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-080780:wk-form4_1797947959.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Troim Tor Olav  (CIK 0001709630)",
-        "Borr Drilling Ltd  (BORR)  (CIK 0001715497)"
-      ],
-      "trade": {
-        "owner": "Troim Tor Olav",
-        "ticker": "BORR",
-        "code": "P",
-        "shares": 500000,
-        "price": 4.9985,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057817:ownership.xml",
-      "filed": "2026-11-09",
-      "names": [
-        "Bloomington DH Holdings Ltd  (CIK 0002099449)",
-        "Ma Kwai Hoi  (CIK 0002099450)",
-        "Real Messenger Corp  (RMSG, RMSGW)  (CIK 0001983324)"
-      ],
-      "trade": {
-        "owner": "Ma Kwai Hoi",
-        "ticker": "RMSG",
-        "code": "A",
-        "shares": 1864260,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057812:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Khalili Alan  (CIK 0002147736)",
-        "Sidus Space Inc.  (SIDU)  (CIK 0001879726)"
-      ],
-      "trade": {
-        "owner": "Khalili Alan",
-        "ticker": "SIDU",
-        "code": "A",
-        "shares": 50000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057807:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Malek Mark R.  (CIK 0002165296)",
-        "Sidus Space Inc.  (SIDU)  (CIK 0001879726)"
-      ],
-      "trade": {
-        "owner": "Malek Mark R.",
-        "ticker": "SIDU",
-        "code": "A",
-        "shares": 32522,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057806:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Manz Erich  (CIK 0002087323)",
-        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
-      ],
-      "trade": {
-        "owner": "Manz Erich",
-        "ticker": "KOPN",
-        "code": "F",
-        "shares": 29350,
-        "price": 2.78,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057801:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Murray Michael Andrew  (CIK 0001943119)",
-        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
-      ],
-      "trade": {
-        "owner": "Murray Michael Andrew",
-        "ticker": "KOPN",
-        "code": "F",
-        "shares": 77018,
-        "price": 2.78,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057799:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Baker Paul Christopher  (CIK 0001765672)",
-        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
-      ],
-      "trade": {
-        "owner": "Baker Paul Christopher",
-        "ticker": "KOPN",
-        "code": "F",
-        "shares": 14382,
-        "price": 2.78,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057778:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Zhang Jun  (CIK 0001975996)",
-        "FinVolution Group  (FINV, FVGPY)  (CIK 0001691445)"
-      ],
-      "trade": {
-        "owner": "Zhang Jun",
-        "ticker": "FINV",
-        "code": "S",
-        "shares": 425000,
-        "price": 0.64,
         "acquired": false,
         "form": "4"
       }
