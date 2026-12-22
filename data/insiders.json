@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T16:18:17.049Z",
+    "asOf": "2026-12-22T16:48:00.961Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -145,6 +145,23 @@
       }
     },
     {
+      "id": "0001976408-26-001067:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Mor Rafy  (CIK 0002125353)",
+        "TOWER SEMICONDUCTOR LTD  (TSEM)  (CIK 0000928876)"
+      ],
+      "trade": {
+        "owner": "Mor Rafy",
+        "ticker": "TSEM",
+        "code": "S",
+        "shares": 181,
+        "price": 142.39,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001972766-26-000004:wk-form4_1797946738.xml",
       "filed": "2026-12-21",
       "names": [
@@ -242,6 +259,24 @@
         "code": "P",
         "shares": 500000,
         "price": 4.9985,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057817:ownership.xml",
+      "filed": "2026-11-09",
+      "names": [
+        "Bloomington DH Holdings Ltd  (CIK 0002099449)",
+        "Ma Kwai Hoi  (CIK 0002099450)",
+        "Real Messenger Corp  (RMSG, RMSGW)  (CIK 0001983324)"
+      ],
+      "trade": {
+        "owner": "Ma Kwai Hoi",
+        "ticker": "RMSG",
+        "code": "A",
+        "shares": 1864260,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -394,40 +429,6 @@
         "ticker": "NONE",
         "code": "P",
         "shares": 41.9815,
-        "price": 11.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001435109-26-000180:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Monte Mark David  (CIK 0001910629)",
-        "Fundrise Income Real Estate Fund, LLC  (CIK 0001885551)"
-      ],
-      "trade": {
-        "owner": "Monte Mark David",
-        "ticker": "NONE",
-        "code": "P",
-        "shares": 77.7256,
-        "price": 10.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001435109-26-000179:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Monte Mark David  (CIK 0001910629)",
-        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
-      ],
-      "trade": {
-        "owner": "Monte Mark David",
-        "ticker": "NONE",
-        "code": "P",
-        "shares": 17.8539,
         "price": 11.91,
         "acquired": true,
         "form": "4"
