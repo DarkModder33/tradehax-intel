@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T03:31:55.881Z",
+    "asOf": "2026-12-22T12:17:57.153Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002042355-26-000012:wk-form4_1797937543.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "YOON SUNG  (CIK 0002042355)",
+        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
+      ],
+      "trade": {
+        "owner": "YOON SUNG",
+        "ticker": "KEYS",
+        "code": "S",
+        "shares": 1000,
+        "price": 333,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-139833:tm2632569-1_4seq1.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Qiu Wenbin  (CIK 0001975717)",
+        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
+      ],
+      "trade": {
+        "owner": "Qiu Wenbin",
+        "ticker": "BZUN",
+        "code": "P",
+        "shares": 6250,
+        "price": 3.18,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002171198-26-000004:primarydocument.xml",
       "filed": "2026-12-07",
@@ -395,40 +429,6 @@
         "code": "M",
         "shares": 29781,
         "price": 4.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002107370-26-000014:form4-12212026_081243.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Williams John Mogan  (CIK 0002107370)",
-        "BAR HARBOR BANKSHARES  (BHB)  (CIK 0000743367)"
-      ],
-      "trade": {
-        "owner": "Williams John Mogan",
-        "ticker": "BHB",
-        "code": "A",
-        "shares": 82.043,
-        "price": 35.14,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002107369-26-000014:form4-12212026_081237.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Scully Joseph Patrick  (CIK 0002107369)",
-        "BAR HARBOR BANKSHARES  (BHB)  (CIK 0000743367)"
-      ],
-      "trade": {
-        "owner": "Scully Joseph Patrick",
-        "ticker": "BHB",
-        "code": "A",
-        "shares": 114.998,
-        "price": 35.14,
         "acquired": true,
         "form": "4"
       }

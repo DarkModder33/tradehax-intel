@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T03:34:01.278Z",
+    "asOf": "2026-12-22T12:19:30.945Z",
     "source": "SPDR NAV history",
     "rows": 20,
     "delay": "daily",
@@ -9,6 +9,13 @@
     "coverage": 0.08333333333333333
   },
   "rows": [
+    {
+      "symbol": "SPY",
+      "date": "2026-12-21",
+      "nav": 731.659949,
+      "shares": 1078982116,
+      "flow": 29559061939.6
+    },
     {
       "symbol": "SPY",
       "date": "2026-12-18",
@@ -141,13 +148,6 @@
       "nav": 722.059186,
       "shares": 1068532116,
       "flow": 10217137481.9
-    },
-    {
-      "symbol": "SPY",
-      "date": "2026-11-20",
-      "nav": 689.507034,
-      "shares": 1054382116,
-      "flow": -1482440123.1
     }
   ],
   "note": "Flow is the change in shares outstanding times that day's NAV. Sector workbooks are not on this URL, so only SPY is stored. Coverage is partial."

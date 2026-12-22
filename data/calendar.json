@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-22T03:33:40.397Z",
+    "asOf": "2026-12-22T12:19:19.204Z",
     "source": "Nasdaq calendars",
-    "rows": 30,
+    "rows": 31,
     "delay": "daily",
     "unavailable": false
   },
@@ -18,7 +18,7 @@
       "marketCap": "$93,856,449,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "2"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -161,7 +161,7 @@
       "marketCap": "$27,558,864",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "2"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -174,7 +174,7 @@
       "marketCap": "$14,585,550",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "2"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -361,6 +361,17 @@
     {
       "kind": "economic",
       "date": "2026-12-22",
+      "gmt": "19:00",
+      "country": "South Africa",
+      "eventName": "Budget Balance",
+      "actual": "&nbsp;",
+      "consensus": " ",
+      "previous": "-328.100B",
+      "description": ""
+    },
+    {
+      "kind": "economic",
+      "date": "2026-12-22",
       "gmt": "19:30",
       "country": "Australia",
       "eventName": "RBA Meeting Minutes",
@@ -372,7 +383,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-22T03:33:40.397Z",
+      "asOf": "2026-12-22T12:19:19.204Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 16,
       "delay": "daily",
@@ -380,9 +391,9 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-22T03:33:40.440Z",
+      "asOf": "2026-12-22T12:19:19.222Z",
       "source": "Nasdaq calendar/economicevents",
-      "rows": 14,
+      "rows": 15,
       "delay": "daily",
       "stale": false,
       "unavailable": false
