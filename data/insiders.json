@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T22:18:13.643Z",
+    "asOf": "2026-12-22T22:48:01.879Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -20,6 +20,23 @@
         "ticker": "KEQU",
         "code": "A",
         "shares": 4222,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002170826-26-000004:wk-form4_1797978873.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Kaufmann Jeffrey A  (CIK 0002170826)",
+        "FEDERAL AGRICULTURAL MORTGAGE CORP  (AGM, AGM-A, AGM-PD, AGM-PE, AGM-PF, AGM-PG, AGM-PH, AGM-PI)  (CIK 0000845877)"
+      ],
+      "trade": {
+        "owner": "Kaufmann Jeffrey A",
+        "ticker": "AGM",
+        "code": "A",
+        "shares": 123,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -413,23 +430,6 @@
         "shares": 2000,
         "price": 62.1,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070979-26-000338:wk-form4_1797973988.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Schwening Mateus Scherer  (CIK 0002002480)",
-        "StoneCo Ltd.  (STNE)  (CIK 0001745431)"
-      ],
-      "trade": {
-        "owner": "Schwening Mateus Scherer",
-        "ticker": "STNE",
-        "code": "F",
-        "shares": 37987,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
