@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T14:17:59.725Z",
+    "asOf": "2026-12-22T14:48:04.714Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -106,6 +106,23 @@
         "code": "S",
         "shares": 14997,
         "price": 8.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080784:wk-form4_1797949232.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Smith Robert Hanson  (CIK 0002102140)",
+        "Merlin, Inc.  (MRLN)  (CIK 0002028707)"
+      ],
+      "trade": {
+        "owner": "Smith Robert Hanson",
+        "ticker": "MRLN",
+        "code": "F",
+        "shares": 43313,
+        "price": 0.82,
         "acquired": false,
         "form": "4"
       }
@@ -230,6 +247,40 @@
       }
     },
     {
+      "id": "0001435109-26-000181:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Booth Richard Whitaker  (CIK 0001845014)",
+        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
+      ],
+      "trade": {
+        "owner": "Booth Richard Whitaker",
+        "ticker": "NONE",
+        "code": "P",
+        "shares": 41.9815,
+        "price": 11.91,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001435109-26-000180:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Monte Mark David  (CIK 0001910629)",
+        "Fundrise Income Real Estate Fund, LLC  (CIK 0001885551)"
+      ],
+      "trade": {
+        "owner": "Monte Mark David",
+        "ticker": "NONE",
+        "code": "P",
+        "shares": 77.7256,
+        "price": 10.13,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001435109-26-000179:primary_doc.xml",
       "filed": "2026-12-21",
       "names": [
@@ -260,6 +311,23 @@
         "shares": 30000,
         "price": 23.66,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000021:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Clark Jonathan CHASE  (CIK 0002133795)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "Clark Jonathan CHASE",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 2171,
+        "price": 14.75,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -362,74 +430,6 @@
         "shares": 949,
         "price": 14.75,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-506228:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Sutherland Paul Howard  (CIK 0001552487)",
-        "GAIA, INC  (GAIA)  (CIK 0001089872)"
-      ],
-      "trade": {
-        "owner": "Sutherland Paul Howard",
-        "ticker": "GAIA",
-        "code": "P",
-        "shares": 1000,
-        "price": 1.24,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-506221:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Kerr, II James Y  (CIK 0001601624)",
-        "SOUTHERN CO  (SO, SOJC, SOJD, SOJE, SOJF, SOMN, SONN)  (CIK 0000092122)"
-      ],
-      "trade": {
-        "owner": "Kerr, II James Y",
-        "ticker": "SO",
-        "code": "G",
-        "shares": 3300,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-139833:tm2632569-1_4seq1.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Qiu Wenbin  (CIK 0001975717)",
-        "Baozun Inc.  (BZUN)  (CIK 0001625414)"
-      ],
-      "trade": {
-        "owner": "Qiu Wenbin",
-        "ticker": "BZUN",
-        "code": "P",
-        "shares": 6250,
-        "price": 3.18,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001090872-26-000109:form4.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Anand Mala  (CIK 0001688894)",
-        "AGILENT TECHNOLOGIES, INC.  (A)  (CIK 0001090872)"
-      ],
-      "trade": {
-        "owner": "Anand Mala",
-        "ticker": "A",
-        "code": "S",
-        "shares": 2611,
-        "price": 185.2976,
-        "acquired": false,
         "form": "4"
       }
     }

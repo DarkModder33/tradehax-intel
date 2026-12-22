@@ -1,187 +1,124 @@
 {
   "meta": {
-    "asOf": "2026-12-22T14:19:41.996Z",
+    "asOf": "2026-12-22T14:49:48.636Z",
     "source": "Yahoo most actives",
-    "rows": 25,
+    "rows": 16,
     "delay": "delayed",
     "stale": false,
     "unavailable": false
   },
   "rows": [
     {
-      "symbol": "ANT",
-      "price": 148.5,
-      "change": -4.2368,
-      "volume": 229900801,
-      "name": "Anthropic, PBC"
-    },
-    {
       "symbol": "NVDA",
-      "price": 141.44,
-      "change": 0.155786,
-      "volume": 234550756,
+      "price": 135.25,
+      "change": -4.3764157,
+      "volume": 48288817,
       "name": "NVIDIA Corporation"
     },
     {
+      "symbol": "ANT",
+      "price": 141.04,
+      "change": -5.0235734,
+      "volume": 25042355,
+      "name": "Anthropic, PBC"
+    },
+    {
       "symbol": "SNDK",
-      "price": 91.85,
-      "change": -0.5091,
-      "volume": 95616258,
+      "price": 84.875,
+      "change": -7.593902,
+      "volume": 22462528,
       "name": "Sandisk Corporation"
     },
     {
-      "symbol": "SPCX",
-      "price": 151.77,
-      "change": -1.44805,
-      "volume": 96590512,
-      "name": "Space Exploration Technologies "
-    },
-    {
       "symbol": "INTC",
-      "price": 59.2,
-      "change": 0.680275,
-      "volume": 75757644,
+      "price": 55.8731,
+      "change": -5.6197643,
+      "volume": 16600935,
       "name": "Intel Corporation"
     },
     {
-      "symbol": "ONDS",
-      "price": 5.15,
-      "change": 10.0427,
-      "volume": 67987070,
-      "name": "Ondas Inc"
-    },
-    {
-      "symbol": "F",
-      "price": 12.5,
-      "change": 5.39629,
-      "volume": 67556981,
-      "name": "Ford Motor Company"
-    },
-    {
       "symbol": "IREN",
-      "price": 13.5,
-      "change": -4.79549,
-      "volume": 66638121,
+      "price": 12.59,
+      "change": -6.74074,
+      "volume": 13579456,
       "name": "IREN LIMITED"
     },
     {
+      "symbol": "IRDM",
+      "price": 48.46,
+      "change": 0,
+      "volume": 12288372,
+      "name": "Iridium Communications Inc"
+    },
+    {
+      "symbol": "SPCX",
+      "price": 149.74,
+      "change": -1.3375494,
+      "volume": 11944033,
+      "name": "Space Exploration Technologies "
+    },
+    {
+      "symbol": "USAR",
+      "price": 5.325,
+      "change": 2.4038463,
+      "volume": 8962188,
+      "name": "USA Rare Earth, Inc."
+    },
+    {
+      "symbol": "ONDS",
+      "price": 4.905,
+      "change": -4.7572794,
+      "volume": 7942737,
+      "name": "Ondas Inc"
+    },
+    {
       "symbol": "STLA",
-      "price": 3.09,
-      "change": 7.66551,
-      "volume": 58226811,
+      "price": 3.1,
+      "change": 0.3241488,
+      "volume": 7100019,
       "name": "Stellantis N.V."
     },
     {
-      "symbol": "GRAB",
-      "price": 2.69,
-      "change": -1.10294,
-      "volume": 74664953,
-      "name": "Grab Holdings Limited"
-    },
-    {
-      "symbol": "ASTS",
-      "price": 32.83,
-      "change": 16.7496,
-      "volume": 54556294,
-      "name": "AST SpaceMobile, Inc."
-    },
-    {
-      "symbol": "SOFI",
-      "price": 13.06,
-      "change": -0.533128,
-      "volume": 49510605,
-      "name": "SoFi Technologies, Inc."
-    },
-    {
-      "symbol": "NIO",
-      "price": 2.75,
-      "change": 2.99625,
-      "volume": 47674521,
-      "name": "NIO Inc."
-    },
-    {
-      "symbol": "RIVN",
-      "price": 13.86,
-      "change": 10.2625,
-      "volume": 45438364,
-      "name": "Rivian Automotive, Inc."
-    },
-    {
-      "symbol": "NOK",
-      "price": 8.37,
-      "change": 0.239515,
-      "volume": 42223319,
-      "name": "Nokia Corporation Sponsored"
-    },
-    {
-      "symbol": "PFE",
-      "price": 26.11,
-      "change": 1.24079,
-      "volume": 41407192,
-      "name": "Pfizer, Inc."
-    },
-    {
-      "symbol": "AMZN",
-      "price": 269.62,
-      "change": 1.98199,
-      "volume": 41374700,
-      "name": "Amazon.com, Inc."
-    },
-    {
-      "symbol": "RKT",
-      "price": 15.79,
-      "change": 1.28287,
-      "volume": 40564564,
-      "name": "Rocket Companies, Inc."
-    },
-    {
-      "symbol": "NU",
-      "price": 12.87,
-      "change": 0.862066,
-      "volume": 39935523,
-      "name": "Nu Holdings Ltd."
-    },
-    {
-      "symbol": "RIG",
-      "price": 4.93,
-      "change": 1.23203,
-      "volume": 39819091,
-      "name": "Transocean Ltd (Switzerland)"
-    },
-    {
-      "symbol": "BAC",
-      "price": 46.9,
-      "change": 0.730241,
-      "volume": 39974193,
-      "name": "Bank of America Corporation"
+      "symbol": "MU",
+      "price": 760.95,
+      "change": -4.8812485,
+      "volume": 6525203,
+      "name": "Micron Technology, Inc."
     },
     {
       "symbol": "NFLX",
-      "price": 63.07,
-      "change": 2.50285,
-      "volume": 42987563,
+      "price": 63.525,
+      "change": 0.7214304,
+      "volume": 5507852,
       "name": "Netflix, Inc."
     },
     {
-      "symbol": "WULF",
-      "price": 10.38,
-      "change": -7.65124,
-      "volume": 37966564,
-      "name": "TeraWulf Inc."
+      "symbol": "MP",
+      "price": 39.02,
+      "change": 8.865047,
+      "volume": 5363427,
+      "name": "MP Materials Corp."
     },
     {
-      "symbol": "AAPL",
-      "price": 342.01,
-      "change": 1.25829,
-      "volume": 37752338,
-      "name": "Apple Inc."
+      "symbol": "BBD",
+      "price": 2.465,
+      "change": -1.7928318,
+      "volume": 5216457,
+      "name": "Banco Bradesco Sa"
     },
     {
-      "symbol": "GOOGL",
-      "price": 290.16,
-      "change": 2.71515,
-      "volume": 37620755,
-      "name": "Alphabet Inc."
+      "symbol": "CRWV",
+      "price": 53.11,
+      "change": -3.189938,
+      "volume": 5188339,
+      "name": "CoreWeave, Inc."
+    },
+    {
+      "symbol": "NOK",
+      "price": 8.1307,
+      "change": -2.8590176,
+      "volume": 5209862,
+      "name": "Nokia Corporation Sponsored"
     }
   ],
   "note": "A predefined list, not the full nightly universe."
