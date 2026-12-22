@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-21T22:48:21.448Z",
+    "asOf": "2026-12-22T03:31:55.881Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002171198-26-000004:primarydocument.xml",
+      "filed": "2026-12-07",
+      "names": [
+        "Someson Mandi  (CIK 0002171198)",
+        "CRACKER BARREL OLD COUNTRY STORE, INC  (CBRL)  (CIK 0001067294)"
+      ],
+      "trade": {
+        "owner": "Someson Mandi",
+        "ticker": "CBRL",
+        "code": "A",
+        "shares": 1108,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002154844-26-000006:ownership.xml",
       "filed": "2026-12-18",
@@ -77,6 +94,23 @@
       }
     },
     {
+      "id": "0002147651-26-000001:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Rizzotti Elisabeth  (CIK 0002147651)",
+        "newcleo plc  (NWCL, NWCLW)  (CIK 0002131813)"
+      ],
+      "trade": {
+        "owner": "Rizzotti Elisabeth",
+        "ticker": "NWCL",
+        "code": "M",
+        "shares": 240350,
+        "price": 0.0229,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002146790-26-000041:wk-form4_1797887452.xml",
       "filed": "2026-12-17",
       "names": [
@@ -122,6 +156,23 @@
         "ticker": "MOD",
         "code": "A",
         "shares": 5203,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141314-26-000006:wk-form4_1797906875.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Cohen Matthew Gregory  (CIK 0002141314)",
+        "ARROWHEAD PHARMACEUTICALS, INC.  (ARWR)  (CIK 0000879407)"
+      ],
+      "trade": {
+        "owner": "Cohen Matthew Gregory",
+        "ticker": "ARWR",
+        "code": "A",
+        "shares": 8833,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -379,57 +430,6 @@
         "shares": 114.998,
         "price": 35.14,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002105965-26-000055:primary_01.xml",
-      "filed": "2026-12-20",
-      "names": [
-        "DeBernardo Angelo Jr.  (CIK 0002125241)",
-        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
-      ],
-      "trade": {
-        "owner": "DeBernardo Angelo Jr.",
-        "ticker": "WCCB",
-        "code": "F",
-        "shares": 445,
-        "price": 54.91,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002105965-26-000054:primary_01.xml",
-      "filed": "2026-12-20",
-      "names": [
-        "Situ Min  (CIK 0001580739)",
-        "West Coast Community Bancorp  (WCCB)  (CIK 0002105965)"
-      ],
-      "trade": {
-        "owner": "Situ Min",
-        "ticker": "WCCB",
-        "code": "F",
-        "shares": 1279,
-        "price": 54.91,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002102240-26-000005:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Toor Ajaypreet Singh  (CIK 0002102240)",
-        "Eagle Nuclear Energy Corp.  (NUCL, NUCLW)  (CIK 0002089283)"
-      ],
-      "trade": {
-        "owner": "Toor Ajaypreet Singh",
-        "ticker": "NUCL",
-        "code": "F",
-        "shares": 18637,
-        "price": 2.01,
-        "acquired": false,
         "form": "4"
       }
     }
