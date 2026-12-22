@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T13:18:31.059Z",
+    "asOf": "2026-12-22T13:47:59.686Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,6 +77,23 @@
       }
     },
     {
+      "id": "0001972766-26-000004:wk-form4_1797946738.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Cohen Gil  (CIK 0001972766)",
+        "Cognyte Software Ltd.  (CGNT)  (CIK 0001824814)"
+      ],
+      "trade": {
+        "owner": "Cohen Gil",
+        "ticker": "CGNT",
+        "code": "S",
+        "shares": 14997,
+        "price": 8.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-057778:ownership.xml",
       "filed": "2026-12-18",
       "names": [
@@ -141,6 +158,23 @@
         "shares": 6250,
         "price": 3.18,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001090872-26-000109:form4.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Anand Mala  (CIK 0001688894)",
+        "AGILENT TECHNOLOGIES, INC.  (A)  (CIK 0001090872)"
+      ],
+      "trade": {
+        "owner": "Anand Mala",
+        "ticker": "A",
+        "code": "S",
+        "shares": 2611,
+        "price": 185.2976,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -391,40 +425,6 @@
       ],
       "trade": {
         "owner": "Zegna di Monte Rubello Paolo",
-        "ticker": "ZGN",
-        "code": "J",
-        "shares": 149734550,
-        "price": null,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002116619-26-000004:wk-form4_1797866211.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Zegna di Monte Rubello Ermenegildo  (CIK 0002116619)",
-        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
-      ],
-      "trade": {
-        "owner": "Zegna di Monte Rubello Ermenegildo",
-        "ticker": "ZGN",
-        "code": "J",
-        "shares": 5246800,
-        "price": null,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002116435-26-000006:wk-form4_1797866126.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Zegna di Monte Rubello Anna  (CIK 0002116435)",
-        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
-      ],
-      "trade": {
-        "owner": "Zegna di Monte Rubello Anna",
         "ticker": "ZGN",
         "code": "J",
         "shares": 149734550,
