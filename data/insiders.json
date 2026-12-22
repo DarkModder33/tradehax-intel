@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T14:48:04.714Z",
+    "asOf": "2026-12-22T15:18:37.415Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002141720-26-000006:edgardoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Hoffman Grant  (CIK 0002141720)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Hoffman Grant",
+        "ticker": "CIEN",
+        "code": "F",
+        "shares": 159.1,
+        "price": 293.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002141057-26-000004:primary_doc.xml",
       "filed": "2026-12-18",
@@ -39,6 +56,23 @@
         "shares": 9200,
         "price": 2.8423,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002080157-26-000023:edgardoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Graff Marc D.  (CIK 0002080157)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Graff Marc D.",
+        "ticker": "CIEN",
+        "code": "F",
+        "shares": 285.57,
+        "price": 293.31,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -94,6 +128,23 @@
       }
     },
     {
+      "id": "0001998460-26-000019:edgardoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "DiPerna Dino  (CIK 0001998460)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "DiPerna Dino",
+        "ticker": "CIEN",
+        "code": "F",
+        "shares": 9335.64,
+        "price": 293.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001972766-26-000004:wk-form4_1797946738.xml",
       "filed": "2026-12-21",
       "names": [
@@ -106,6 +157,57 @@
         "code": "S",
         "shares": 14997,
         "price": 8.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001960987-26-000009:form4-12222026_021230.xml",
+      "filed": "2026-12-19",
+      "names": [
+        "Martinez Magdalena  (CIK 0001960987)",
+        "Sensus Healthcare, Inc.  (SRTS)  (CIK 0001494891)"
+      ],
+      "trade": {
+        "owner": "Martinez Magdalena",
+        "ticker": "SRTS",
+        "code": "F",
+        "shares": 742,
+        "price": 2.04,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001699193-26-000018:edgardoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Phipps Jason  (CIK 0001699193)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Phipps Jason",
+        "ticker": "CIEN",
+        "code": "F",
+        "shares": 10988.34,
+        "price": 293.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080792:wk-form4_1797951423.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "PRIOR CORNELIUS B JR  (CIK 0000922147)",
+        "ATN International, Inc.  (ATNI)  (CIK 0000879585)"
+      ],
+      "trade": {
+        "owner": "PRIOR CORNELIUS B JR",
+        "ticker": "ATNI",
+        "code": "S",
+        "shares": 2000,
+        "price": 29.175,
         "acquired": false,
         "form": "4"
       }
@@ -230,6 +332,23 @@
       }
     },
     {
+      "id": "0001444157-26-000045:edgardoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Rothenstein David M  (CIK 0001444157)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Rothenstein David M",
+        "ticker": "CIEN",
+        "code": "F",
+        "shares": 10375.57,
+        "price": 293.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001437749-26-040530:rdgdoc.xml",
       "filed": "2026-12-20",
       "names": [
@@ -311,125 +430,6 @@
         "shares": 30000,
         "price": 23.66,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000021:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Clark Jonathan CHASE  (CIK 0002133795)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "Clark Jonathan CHASE",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 2171,
-        "price": 14.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000020:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Ball Erin S  (CIK 0002131458)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "Ball Erin S",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 950,
-        "price": 14.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000019:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "EVERSON SCOTT A  (CIK 0001199051)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "EVERSON SCOTT A",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 1659,
-        "price": 14.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000018:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Branstetter Matthew Fredrick  (CIK 0001608355)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "Branstetter Matthew Fredrick",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 154,
-        "price": 14.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000017:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Glessner Gary W  (CIK 0001355961)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "Glessner Gary W",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 3953,
-        "price": 14.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000016:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "HOOPINGARNER JOHN M  (CIK 0001203247)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "HOOPINGARNER JOHN M",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 698,
-        "price": 14.75,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001199012-26-000015:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "GREENWOOD RANDALL M  (CIK 0001199012)",
-        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
-      ],
-      "trade": {
-        "owner": "GREENWOOD RANDALL M",
-        "ticker": "UBCP",
-        "code": "P",
-        "shares": 949,
-        "price": 14.75,
-        "acquired": true,
         "form": "4"
       }
     }
