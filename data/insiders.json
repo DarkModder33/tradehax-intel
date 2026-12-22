@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T12:17:57.153Z",
+    "asOf": "2026-12-22T12:48:04.622Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002141057-26-000004:primary_doc.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Pereira Ignacio Jose  (CIK 0002141057)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Pereira Ignacio Jose",
+        "ticker": "BSP",
+        "code": "M",
+        "shares": 21920,
+        "price": 0.0599,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000067:section16.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 9200,
+        "price": 2.8423,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002042355-26-000012:wk-form4_1797937543.xml",
       "filed": "2026-12-18",
@@ -22,6 +56,57 @@
         "shares": 1000,
         "price": 333,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002011929-26-000011:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Karellis Nikolaos  (CIK 0002011929)",
+        "Star Bulk Carriers Corp.  (SBLK)  (CIK 0001386716)"
+      ],
+      "trade": {
+        "owner": "Karellis Nikolaos",
+        "ticker": "SBLK",
+        "code": "S",
+        "shares": 2000,
+        "price": 56340,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057778:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Zhang Jun  (CIK 0001975996)",
+        "FinVolution Group  (FINV, FVGPY)  (CIK 0001691445)"
+      ],
+      "trade": {
+        "owner": "Zhang Jun",
+        "ticker": "FINV",
+        "code": "S",
+        "shares": 425000,
+        "price": 0.64,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-040530:rdgdoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "WHELAN MELANIE ANYA  (CIK 0001777980)",
+        "CHEGG, INC  (CHGG)  (CIK 0001364954)"
+      ],
+      "trade": {
+        "owner": "WHELAN MELANIE ANYA",
+        "ticker": "CHGG",
+        "code": "A",
+        "shares": 421053,
+        "price": 0.475,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -344,91 +429,6 @@
         "code": "M",
         "shares": 5118,
         "price": 0.01,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111999-26-000014:wk-form4_1797886884.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "BALDEW RUBEN  (CIK 0002111999)",
-        "Nomad Foods Ltd  (NOMD)  (CIK 0001651717)"
-      ],
-      "trade": {
-        "owner": "BALDEW RUBEN",
-        "ticker": "NOMD",
-        "code": "A",
-        "shares": 47962,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111580-26-000014:wk-form4_1797886876.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "BRISBY DOMINIC  (CIK 0002111580)",
-        "Nomad Foods Ltd  (NOMD)  (CIK 0001651717)"
-      ],
-      "trade": {
-        "owner": "BRISBY DOMINIC",
-        "ticker": "NOMD",
-        "code": "A",
-        "shares": 120000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111103-26-000051:wk-form4_1797876112.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Villanueva Rodriguez Alfonso  (CIK 0002111103)",
-        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Villanueva Rodriguez Alfonso",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 125.622,
-        "price": 13.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002109627-26-000009:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Harrison Bret V.  (CIK 0002109627)",
-        "F&M BANK CORP  (FMBM)  (CIK 0000740806)"
-      ],
-      "trade": {
-        "owner": "Harrison Bret V.",
-        "ticker": "FMBM",
-        "code": "A",
-        "shares": 194,
-        "price": 42.41,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002108318-26-000002:wk-form4_1797892647.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Bondy Jeremy N.  (CIK 0002108318)",
-        "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)"
-      ],
-      "trade": {
-        "owner": "Bondy Jeremy N.",
-        "ticker": "LFTO",
-        "code": "M",
-        "shares": 29781,
-        "price": 4.84,
         "acquired": true,
         "form": "4"
       }
