@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T20:22:24.959Z",
+    "asOf": "2026-12-22T20:48:02.777Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -20,6 +20,23 @@
         "ticker": "KEQU",
         "code": "A",
         "shares": 4222,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002170634-26-000003:primarydocument.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Keating John Jeffrey  (CIK 0002170634)",
+        "ASTEC INDUSTRIES INC  (ASTE)  (CIK 0000792987)"
+      ],
+      "trade": {
+        "owner": "Keating John Jeffrey",
+        "ticker": "ASTE",
+        "code": "A",
+        "shares": 1450,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -412,23 +429,6 @@
         "code": "S",
         "shares": 14997,
         "price": 8.35,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001963781-26-000018:edgardoc.xml",
-      "filed": "2026-12-20",
-      "names": [
-        "Kosaraju Sheela  (CIK 0001963781)",
-        "CIENA CORP  (CIEN)  (CIK 0000936395)"
-      ],
-      "trade": {
-        "owner": "Kosaraju Sheela",
-        "ticker": "CIEN",
-        "code": "F",
-        "shares": 6892.42,
-        "price": 293.31,
         "acquired": false,
         "form": "4"
       }
