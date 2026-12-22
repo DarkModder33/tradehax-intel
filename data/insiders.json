@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T21:48:07.292Z",
+    "asOf": "2026-12-22T22:18:13.643Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -111,6 +111,23 @@
       }
     },
     {
+      "id": "0002159306-26-000002:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Hirsch Natalie Marie  (CIK 0002159306)",
+        "TruGolf Holdings, Inc.  (TRUG)  (CIK 0001857086)"
+      ],
+      "trade": {
+        "owner": "Hirsch Natalie Marie",
+        "ticker": "TRUG",
+        "code": "A",
+        "shares": 26666,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002150747-26-000003:wk-form4_1797973630.xml",
       "filed": "2026-12-20",
       "names": [
@@ -141,6 +158,23 @@
         "shares": 88,
         "price": 22.75,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002143460-26-000007:wk-form4_1797976844.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Arcuri Rocco F Sr.  (CIK 0002143460)",
+        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
+      ],
+      "trade": {
+        "owner": "Arcuri Rocco F Sr.",
+        "ticker": "AROW",
+        "code": "J",
+        "shares": 206,
+        "price": 33.45,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -298,6 +332,23 @@
       }
     },
     {
+      "id": "0002099655-26-000010:wk-form4_1797976413.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Jahnel Darrin  (CIK 0002099655)",
+        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
+      ],
+      "trade": {
+        "owner": "Jahnel Darrin",
+        "ticker": "AROW",
+        "code": "J",
+        "shares": 329,
+        "price": 33.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002089237-26-000013:form4-12222026_041207.xml",
       "filed": "2026-12-18",
       "names": [
@@ -377,57 +428,6 @@
         "ticker": "STNE",
         "code": "F",
         "shares": 37987,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070979-26-000336:wk-form4_1797973931.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Vieira Kapitanovas Fabio  (CIK 0002113021)",
-        "StoneCo Ltd.  (STNE)  (CIK 0001745431)"
-      ],
-      "trade": {
-        "owner": "Vieira Kapitanovas Fabio",
-        "ticker": "STNE",
-        "code": "F",
-        "shares": 6888,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070979-26-000334:wk-form4_1797973868.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "de Oliveira Bassili Sandro  (CIK 0002111667)",
-        "StoneCo Ltd.  (STNE)  (CIK 0001745431)"
-      ],
-      "trade": {
-        "owner": "de Oliveira Bassili Sandro",
-        "ticker": "STNE",
-        "code": "F",
-        "shares": 34184,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002070979-26-000332:wk-form4_1797973796.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Ventura Salgado Diego  (CIK 0002111665)",
-        "StoneCo Ltd.  (STNE)  (CIK 0001745431)"
-      ],
-      "trade": {
-        "owner": "Ventura Salgado Diego",
-        "ticker": "STNE",
-        "code": "F",
-        "shares": 28546,
         "price": 0,
         "acquired": false,
         "form": "4"
