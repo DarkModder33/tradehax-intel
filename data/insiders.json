@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-22T13:47:59.686Z",
+    "asOf": "2026-12-22T14:17:59.725Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -60,6 +60,23 @@
       }
     },
     {
+      "id": "0002011929-26-000012:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Karellis Nikolaos  (CIK 0002011929)",
+        "Star Bulk Carriers Corp.  (SBLK)  (CIK 0001386716)"
+      ],
+      "trade": {
+        "owner": "Karellis Nikolaos",
+        "ticker": "SBLK",
+        "code": "S",
+        "shares": 2000,
+        "price": 28.17,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002011929-26-000011:primary_doc.xml",
       "filed": "2026-12-21",
       "names": [
@@ -89,6 +106,91 @@
         "code": "S",
         "shares": 14997,
         "price": 8.35,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080780:wk-form4_1797947959.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Troim Tor Olav  (CIK 0001709630)",
+        "Borr Drilling Ltd  (BORR)  (CIK 0001715497)"
+      ],
+      "trade": {
+        "owner": "Troim Tor Olav",
+        "ticker": "BORR",
+        "code": "P",
+        "shares": 500000,
+        "price": 4.9985,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057807:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Malek Mark R.  (CIK 0002165296)",
+        "Sidus Space Inc.  (SIDU)  (CIK 0001879726)"
+      ],
+      "trade": {
+        "owner": "Malek Mark R.",
+        "ticker": "SIDU",
+        "code": "A",
+        "shares": 32522,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057806:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Manz Erich  (CIK 0002087323)",
+        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
+      ],
+      "trade": {
+        "owner": "Manz Erich",
+        "ticker": "KOPN",
+        "code": "F",
+        "shares": 29350,
+        "price": 2.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057801:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Murray Michael Andrew  (CIK 0001943119)",
+        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
+      ],
+      "trade": {
+        "owner": "Murray Michael Andrew",
+        "ticker": "KOPN",
+        "code": "F",
+        "shares": 77018,
+        "price": 2.78,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057799:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Baker Paul Christopher  (CIK 0001765672)",
+        "KOPIN CORP  (KOPN)  (CIK 0000771266)"
+      ],
+      "trade": {
+        "owner": "Baker Paul Christopher",
+        "ticker": "KOPN",
+        "code": "F",
+        "shares": 14382,
+        "price": 2.78,
         "acquired": false,
         "form": "4"
       }
@@ -128,6 +230,23 @@
       }
     },
     {
+      "id": "0001435109-26-000179:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Monte Mark David  (CIK 0001910629)",
+        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
+      ],
+      "trade": {
+        "owner": "Monte Mark David",
+        "ticker": "NONE",
+        "code": "P",
+        "shares": 17.8539,
+        "price": 11.91,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-131649:ownership.xml",
       "filed": "2026-12-21",
       "names": [
@@ -140,6 +259,142 @@
         "code": "S",
         "shares": 30000,
         "price": 23.66,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000020:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Ball Erin S  (CIK 0002131458)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "Ball Erin S",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 950,
+        "price": 14.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000019:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "EVERSON SCOTT A  (CIK 0001199051)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "EVERSON SCOTT A",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 1659,
+        "price": 14.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000018:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Branstetter Matthew Fredrick  (CIK 0001608355)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "Branstetter Matthew Fredrick",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 154,
+        "price": 14.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000017:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Glessner Gary W  (CIK 0001355961)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "Glessner Gary W",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 3953,
+        "price": 14.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000016:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "HOOPINGARNER JOHN M  (CIK 0001203247)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "HOOPINGARNER JOHN M",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 698,
+        "price": 14.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001199012-26-000015:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "GREENWOOD RANDALL M  (CIK 0001199012)",
+        "UNITED BANCORP INC /OH/  (UBCP)  (CIK 0000731653)"
+      ],
+      "trade": {
+        "owner": "GREENWOOD RANDALL M",
+        "ticker": "UBCP",
+        "code": "P",
+        "shares": 949,
+        "price": 14.75,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-506228:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Sutherland Paul Howard  (CIK 0001552487)",
+        "GAIA, INC  (GAIA)  (CIK 0001089872)"
+      ],
+      "trade": {
+        "owner": "Sutherland Paul Howard",
+        "ticker": "GAIA",
+        "code": "P",
+        "shares": 1000,
+        "price": 1.24,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-506221:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Kerr, II James Y  (CIK 0001601624)",
+        "SOUTHERN CO  (SO, SOJC, SOJD, SOJE, SOJF, SOMN, SONN)  (CIK 0000092122)"
+      ],
+      "trade": {
+        "owner": "Kerr, II James Y",
+        "ticker": "SO",
+        "code": "G",
+        "shares": 3300,
+        "price": 0,
         "acquired": false,
         "form": "4"
       }
@@ -174,261 +429,6 @@
         "code": "S",
         "shares": 2611,
         "price": 185.2976,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002171198-26-000004:primarydocument.xml",
-      "filed": "2026-12-07",
-      "names": [
-        "Someson Mandi  (CIK 0002171198)",
-        "CRACKER BARREL OLD COUNTRY STORE, INC  (CBRL)  (CIK 0001067294)"
-      ],
-      "trade": {
-        "owner": "Someson Mandi",
-        "ticker": "CBRL",
-        "code": "A",
-        "shares": 1108,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002154844-26-000006:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Ibbotson Mark R.  (CIK 0002154844)",
-        "KROGER CO  (KR)  (CIK 0000056873)"
-      ],
-      "trade": {
-        "owner": "Ibbotson Mark R.",
-        "ticker": "KR",
-        "code": "A",
-        "shares": 18180,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002151717-26-000004:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Faust Nathan T.  (CIK 0002151717)",
-        "KROGER CO  (KR)  (CIK 0000056873)"
-      ],
-      "trade": {
-        "owner": "Faust Nathan T.",
-        "ticker": "KR",
-        "code": "A",
-        "shares": 9454,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150557-26-000004:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Truban Erica N.  (CIK 0002150557)",
-        "F&M BANK CORP  (FMBM)  (CIK 0000740806)"
-      ],
-      "trade": {
-        "owner": "Truban Erica N.",
-        "ticker": "FMBM",
-        "code": "A",
-        "shares": 145,
-        "price": 42.41,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002148161-26-000019:wk-form4_1797889288.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Thauberger Matthew  (CIK 0002148161)",
-        "Super Micro Computer, Inc.  (SMCI, SMCIP)  (CIK 0001375365)"
-      ],
-      "trade": {
-        "owner": "Thauberger Matthew",
-        "ticker": "SMCI",
-        "code": "M",
-        "shares": 7500,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002147651-26-000001:primary_doc.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Rizzotti Elisabeth  (CIK 0002147651)",
-        "newcleo plc  (NWCL, NWCLW)  (CIK 0002131813)"
-      ],
-      "trade": {
-        "owner": "Rizzotti Elisabeth",
-        "ticker": "NWCL",
-        "code": "M",
-        "shares": 240350,
-        "price": 0.0229,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002146790-26-000041:wk-form4_1797887452.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Narayanadas Vivek  (CIK 0002146790)",
-        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
-      ],
-      "trade": {
-        "owner": "Narayanadas Vivek",
-        "ticker": "OKLO",
-        "code": "M",
-        "shares": 367,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002145960-26-000006:form4-12212026_091241.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Furlong David G  (CIK 0002145960)",
-        "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)"
-      ],
-      "trade": {
-        "owner": "Furlong David G",
-        "ticker": "MOD",
-        "code": "F",
-        "shares": 458,
-        "price": 252,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002143073-26-000011:form4-12212026_091250.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Mahan Michael Bernard  (CIK 0002143073)",
-        "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)"
-      ],
-      "trade": {
-        "owner": "Mahan Michael Bernard",
-        "ticker": "MOD",
-        "code": "A",
-        "shares": 5203,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141314-26-000006:wk-form4_1797906875.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Cohen Matthew Gregory  (CIK 0002141314)",
-        "ARROWHEAD PHARMACEUTICALS, INC.  (ARWR)  (CIK 0000879407)"
-      ],
-      "trade": {
-        "owner": "Cohen Matthew Gregory",
-        "ticker": "ARWR",
-        "code": "A",
-        "shares": 8833,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002140078-26-000006:wk-form4_1797871742.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "LaRocca James E  (CIK 0002140078)",
-        "TFS Financial CORP  (TFSL)  (CIK 0001381668)"
-      ],
-      "trade": {
-        "owner": "LaRocca James E",
-        "ticker": "TFSL",
-        "code": "A",
-        "shares": 9400,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002135314-26-000021:wk-form4_1797889357.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Malyala Vikranth  (CIK 0002135314)",
-        "Super Micro Computer, Inc.  (SMCI, SMCIP)  (CIK 0001375365)"
-      ],
-      "trade": {
-        "owner": "Malyala Vikranth",
-        "ticker": "SMCI",
-        "code": "M",
-        "shares": 7500,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002125533-26-000023:primarydocument.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Lee Tae  (CIK 0002125533)",
-        "Playtika Holding Corp.  (PLTK)  (CIK 0001828016)"
-      ],
-      "trade": {
-        "owner": "Lee Tae",
-        "ticker": "PLTK",
-        "code": "F",
-        "shares": 4674,
-        "price": 1.8,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002116938-26-000006:wk-form4_1797866402.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Ferraris Franco  (CIK 0002116938)",
-        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
-      ],
-      "trade": {
-        "owner": "Ferraris Franco",
-        "ticker": "ZGN",
-        "code": "J",
-        "shares": 149734550,
-        "price": null,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002116899-26-000004:wk-form4_1797866503.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Zegna di Monte Rubello Paolo  (CIK 0002116899)",
-        "Ermenegildo Zegna N.V.  (ZGN)  (CIK 0001877787)"
-      ],
-      "trade": {
-        "owner": "Zegna di Monte Rubello Paolo",
-        "ticker": "ZGN",
-        "code": "J",
-        "shares": 149734550,
-        "price": null,
         "acquired": false,
         "form": "4"
       }
