@@ -7,7 +7,7 @@ import { DEFAULT_UNIVERSE } from "../../src/lib/live/universe.ts";
 import { appendIvHistory } from "../../src/lib/options/ivrank.ts";
 import { averageAbsMove, candidateExpiries, candidateStrikes, mergeEarningsRows, occSymbol, parseSurprise, parseUpcoming, straddleFromBars, straddleImplied, windowMove } from "../../src/lib/datasets/earnings-history.ts";
 import { appendOptionsDays, optionsDay, sessionDate, toDayContracts } from "../../src/lib/datasets/options-day.ts";
-import { oiChanges } from "../../src/lib/datasets/oi.ts";
+import { observedContracts, oiCollectionDay, updateOiState } from "../../src/lib/datasets/oi-session.ts";
 import { readFile } from "node:fs/promises";
 import { loadOptionChain, nearestIv30 } from "./option-chain.mjs";
 
@@ -319,39 +319,31 @@ export async function institutions() {
 }
 
 export async function oiChange() {
-  const priorFile = await readPrior("oi-snapshot.json");
-  const previous = priorFile?.snapshot && typeof priorFile.snapshot === "object" ? priorFile.snapshot : {};
-  const current = [];
-  const snapshot = {};
-  const sources = new Set();
-  let fetched = 0;
+  const prior = await readPrior("oi-snapshot.json");
+  const day = oiCollectionDay(new Date());
+  const observations = [];
   for (const symbol of UNIVERSE) {
     try {
       const body = await loadOptionChain(symbol, { fetcher: fetch, sleep: () => Promise.resolve() });
-      fetched += 1;
-      if (body?.source) sources.add(body.source);
-      for (const option of body?.data?.options ?? []) {
-        const occ = option?.option;
-        const openInterest = Number(option?.open_interest);
-        if (!occ || !Number.isFinite(openInterest)) continue;
-        snapshot[occ] = openInterest;
-        current.push({ symbol: occ, openInterest });
-      }
+      const contracts = observedContracts(body?.data?.options ?? []);
+      if (Object.keys(contracts).length) observations.push({ symbol, source: body.source ?? "Cboe delayed", contracts });
     } catch {
-      // A missing chain stays out of the snapshot. It is not filled with zero.
+      // Missing chains or missing OI fields never become zero.
     }
     await new Promise((resolve) => setTimeout(resolve, 200));
   }
-  const priorRows = Object.entries(previous).map(([symbol, openInterest]) => ({ symbol, openInterest: Number(openInterest) }));
-  const rows = priorRows.length ? oiChanges(priorRows, current).slice(0, 500) : [];
-  const feed = sources.size ? [...sources].join(", ") : "Cboe delayed";
-  const packed = pack(`${feed} open interest`, rows, {
-    delay: "daily",
-    note: priorRows.length ? `${rows.length} contracts changed.` : "Baseline stored. A change is computed on the next run.",
-  });
-  packed.snapshot = snapshot;
-  packed.meta.coverage = UNIVERSE.length ? fetched / UNIVERSE.length : 0;
-  packed.meta.unavailable = fetched === 0;
+  const result = updateOiState(prior, observations, day);
+  if (!result.fetched) return failed("Options open interest", new Error("No chains with observed open interest."));
+  const feed = result.sources.join(", ");
+  const note = result.compared
+    ? `${result.changed} contracts changed across ${result.compared.toLocaleString("en-US")} comparable contracts in ${result.comparedSymbols}/${UNIVERSE.length} tickers. Compared with the prior available ET session from the same source. Showing up to 500 changes.`
+    : "Collecting a dated baseline; no same-source earlier-session comparison is available yet. This does not mean open interest is unchanged.";
+  const packed = pack(`${feed} open interest`, result.rows, { delay: "daily", note });
+  packed.meta.coverage = result.fetched / UNIVERSE.length;
+  packed.meta.comparisonCoverage = result.comparedSymbols / UNIVERSE.length;
+  packed.meta.compared = result.compared;
+  packed.meta.comparisonDay = day;
+  packed.files = { "oi-snapshot.json": result.state };
   return packed;
 }
 

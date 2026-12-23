@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { PanelState } from "@/components/panel-state";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol } from "@/components/options/use-chain";
+import { useOptionSymbol } from "@/components/options/use-chain";
 import { fetchChainSummary } from "@/lib/options/load-summary";
 import { summarizeChain } from "@/lib/options/summary";
 import { fetchChain } from "@/lib/sources/cboe";
@@ -25,7 +25,10 @@ function money(value: number): string {
 }
 
 export function GexBoard({ initial, compact = false }: { initial?: string; compact?: boolean }) {
-  const [symbol, setSymbol] = useState(initial ?? readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol(initial);
+  return <GexPanels key={symbol} symbol={symbol} setSymbol={setSymbol} compact={compact} />;
+}
+function GexPanels({ symbol, setSymbol, compact }: { symbol: string; setSymbol: (symbol: string) => void; compact: boolean }) {
   const [summary, setSummary] = useState<ChainSummary | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);

@@ -44,7 +44,7 @@ export function DatasetView({ file, title }: { file: string; title: string }) {
   return (
     <div className="flex flex-col gap-3">
       {meta ? (
-        <DataBadge source={meta.source} asOf={meta.asOf} delay={meta.delay} unavailable={meta.unavailable} stale={meta.stale} />
+        <DataBadge source={meta.source} asOf={meta.asOf} delay={meta.delay} unavailable={meta.unavailable} stale={meta.stale} coverage={meta.coverage} />
       ) : (
         error ? <PanelState kind="unavailable" detail={error} /> : <PanelState kind="loading" detail="Loading the precomputed file." />
       )}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CBOE_BROWSER_HEADERS, fromAlpacaSnapshots, loadOptionChain, nearestIv30 } from "../../../scripts/data/option-chain.mjs";
+import { CBOE_BROWSER_HEADERS, fromAlpacaSnapshots, fromYahooOptions, loadOptionChain, nearestIv30 } from "../../../scripts/data/option-chain.mjs";
 
 function jsonResponse(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
@@ -35,6 +35,13 @@ describe("nightly option chain fallback", () => {
     expect(body.data.current_price).toBe(420);
     expect(body.data.options[0].open_interest).toBe(40);
     expect(hits.some((href) => href.includes("BRK.B"))).toBe(true);
+  });
+
+  it("keeps missing open interest null and explicit zero observable across fallback feeds", () => {
+    const alpaca = fromAlpacaSnapshots({ snapshots: { A: {}, B: { openInterest: 0 } } }, "SPY", 500);
+    expect(alpaca?.data.options.map((row) => row.open_interest)).toEqual([null, 0]);
+    const yahoo = fromYahooOptions({ optionChain: { result: [{ options: [{ calls: [{ contractSymbol: "A" }, { contractSymbol: "B", openInterest: 0 }] }] }] } }, "SPY");
+    expect(yahoo?.data.options.map((row) => row.open_interest)).toEqual([null, 0]);
   });
 
   it("derives a 30-day IV from the mapped chain", () => {

@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol } from "@/components/options/use-chain";
+import { useOptionSymbol } from "@/components/options/use-chain";
 import { useLiveQuotes } from "@/components/live/use-live-quotes";
 import { fetchChainSummary } from "@/lib/options/load-summary";
 import { evaluateScalpSetups, SCALP_FEED_LABELS, type ScalpFeed } from "@/lib/options/scalp-setups";
@@ -77,7 +77,10 @@ function PriceMap({ summary, price, priceLabel }: { summary: ChainSummary; price
 }
 
 export function ScalpSetupsBoard() {
-  const [symbol, setSymbol] = useState(readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol();
+  return <ScalpPanels key={symbol} symbol={symbol} setSymbol={setSymbol} />;
+}
+function ScalpPanels({ symbol, setSymbol }: { symbol: string; setSymbol: (symbol: string) => void }) {
   const [summary, setSummary] = useState<ChainSummary | null>(null);
   const [chainError, setChainError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);

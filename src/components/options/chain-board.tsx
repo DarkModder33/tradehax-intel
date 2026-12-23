@@ -4,11 +4,14 @@ import { formatDigits } from "@/lib/format";
 import { useMemo, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol, useChain } from "@/components/options/use-chain";
+import { useOptionSymbol, useChain } from "@/components/options/use-chain";
 import type { ChainContract } from "@/lib/sources/cboe";
 
 export function ChainBoard() {
-  const [symbol, setSymbol] = useState(readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol();
+  return <ChainPanels key={symbol} symbol={symbol} setSymbol={setSymbol} />;
+}
+function ChainPanels({ symbol, setSymbol }: { symbol: string; setSymbol: (symbol: string) => void }) {
   const { chain, error, loading } = useChain(symbol);
   const expiries = useMemo(() => [...new Set(chain?.contracts.map((contract) => contract.expiry) ?? [])], [chain]);
   const [expiry, setExpiry] = useState<string | null>(null);

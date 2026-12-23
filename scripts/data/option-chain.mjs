@@ -1,3 +1,5 @@
+import { observedOi } from "../../src/lib/datasets/oi-session.ts";
+
 /** Nightly chain loader. Same fallback order as the worker: Cboe with browser headers, then Alpaca indicative, then Yahoo. */
 
 export const CBOE_BROWSER_HEADERS = {
@@ -57,7 +59,7 @@ export function fromAlpacaSnapshots(payload, symbol, spot) {
     bid: num(row?.latestQuote?.bp),
     ask: num(row?.latestQuote?.ap),
     iv: num(row?.impliedVolatility),
-    open_interest: num(row?.openInterest ?? row?.open_interest),
+    open_interest: observedOi(row?.openInterest ?? row?.open_interest),
     volume: num(row?.latestTrade?.s),
     last_trade_price: num(row?.latestTrade?.p),
     delta: num(row?.greeks?.delta),
@@ -82,7 +84,7 @@ export function fromYahooOptions(payload, symbol) {
         bid: num(row.bid),
         ask: num(row.ask),
         iv: num(row.impliedVolatility),
-        open_interest: num(row.openInterest),
+        open_interest: observedOi(row.openInterest),
         volume: num(row.volume),
         last_trade_price: num(row.lastPrice),
       });

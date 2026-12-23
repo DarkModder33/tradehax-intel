@@ -4,7 +4,7 @@ import { formatDigits } from "@/lib/format";
 import { useEffect, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol, useChain } from "@/components/options/use-chain";
+import { useOptionSymbol, useChain } from "@/components/options/use-chain";
 import { datasetUrl } from "@/lib/sources/manifest";
 import { expectedMove } from "@/lib/options/expectedMove";
 import { skew25, smile, termStructure, volSurface } from "@/lib/options/iv";
@@ -13,7 +13,7 @@ import { fetchWorkerChart } from "@/lib/market/worker-bars";
 import { parseYahooChart, yahooChartRequestUrl } from "@/lib/market/yahoo";
 
 export function VolBoard() {
-  const [symbol, setSymbol] = useState(readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol();
   const { chain, error, loading } = useChain(symbol);
   const asOf = new Date();
   const term = chain ? termStructure(chain.contracts, chain.spot, asOf).filter((point) => point.dte >= 0).slice(0, 12) : [];
@@ -21,7 +21,8 @@ export function VolBoard() {
   const points = chain && expiry ? smile(chain.contracts, expiry).filter((point) => Math.abs(point.strike - chain.spot) / chain.spot < 0.08) : [];
   const surface = chain ? volSurface(chain.contracts, chain.spot).filter((cell) => term.slice(0, 6).some((point) => point.expiry === cell.expiry)) : [];
   const [history, setHistory] = useState<Record<string, IvPoint[]>>({});
-  const [hv, setHv] = useState<number | null>(null);
+  const [hvResult, setHv] = useState<{ symbol: string; value: number | null } | null>(null);
+  const hv = hvResult?.symbol === symbol ? hvResult.value : null;
   useEffect(() => {
     let stopped = false;
     fetch(datasetUrl("iv-history.json"))
@@ -42,9 +43,9 @@ export function VolBoard() {
       try {
         const viaWorker = await fetchWorkerChart(symbol, "1d", "1y");
         const bars = viaWorker?.bars ?? parseYahooChart(await (await fetch(yahooChartRequestUrl(symbol, "1d", "1y"))).json(), symbol).bars;
-        if (!stopped) setHv(closeToCloseVol(bars.map((bar) => bar.close), 20));
+        if (!stopped) setHv({ symbol, value: closeToCloseVol(bars.map((bar) => bar.close), 20) });
       } catch {
-        if (!stopped) setHv(null);
+        if (!stopped) setHv({ symbol, value: null });
       }
     })();
     return () => {

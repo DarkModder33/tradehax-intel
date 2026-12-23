@@ -11,6 +11,9 @@ export interface DatasetMeta {
   unavailable?: boolean;
   error?: string;
   coverage?: number;
+  comparisonCoverage?: number;
+  compared?: number;
+  comparisonDay?: string;
 }
 
 export interface DataManifest {
