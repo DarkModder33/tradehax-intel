@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T19:54:00.798Z",
+    "asOf": "2026-12-23T20:48:02.308Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -61,6 +61,23 @@
         "code": "P",
         "shares": 10000,
         "price": 0.5211,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002044126-26-000022:wk-form4_1798057173.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Morris Philip C  (CIK 0002044126)",
+        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
+      ],
+      "trade": {
+        "owner": "Morris Philip C",
+        "ticker": "AROW",
+        "code": "J",
+        "shares": 224,
+        "price": 33.45,
         "acquired": true,
         "form": "4"
       }
@@ -418,26 +435,6 @@
         "code": "P",
         "shares": 113781,
         "price": 3.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058023:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Rapaport Mordechai  (CIK 0002167437)",
-        "A-6684 Ltd.  (CIK 0001994334)",
-        "A-6684 Capital Ltd.  (CIK 0002167852)",
-        "HNA (Noise & Vibration Control) Ltd.  (CIK 0002167631)",
-        "TOFUTTI BRANDS INC  (TOFB)  (CIK 0000730349)"
-      ],
-      "trade": {
-        "owner": "A-6684 Ltd.",
-        "ticker": "TOFB",
-        "code": "P",
-        "shares": 27000,
-        "price": 0.23,
         "acquired": true,
         "form": "4"
       }
