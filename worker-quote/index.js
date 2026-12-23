@@ -23,6 +23,7 @@ const CRYPTO_TTL = 8;
 const MAX_CRYPTO = 12; // Preserve the deployed API contract; the site uses smaller batches.
 const SCHWAB = "https://api.schwabapi.com/marketdata/v1";
 const CHAIN_API = "https://tradehax-intel-worker-bf2f623ce81a.herokuapp.com";
+const NY_DAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
 // Free-plan Workers allow 50 subrequests per request; each symbol uses up to 5 (cache, sources, cache writes).
 const MAX_SYMBOLS = 8;
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
@@ -449,27 +450,28 @@ async function delayedSnapshot(symbol) {
   return snapshot;
 }
 function daysToExpiry(expiry, asOf) {
-  const etDay = new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(asOf));
+  const etDay = NY_DAY.format(new Date(asOf));
   return Math.round((Date.parse(expiry) - Date.parse(etDay)) / 86400000);
 }
 export function delayedExpirations(snapshot, symbol) {
-  const expirations = [...new Set(snapshot.contracts.filter(c=>dateKey(c.expiry)).map(c=>c.expiry))].sort().map(date=>({date,dte:daysToExpiry(date,snapshot.asOf),type:null,settlement:null,standard:null,roots:null})).filter(e=>e.dte>=0);
+  const expirations = [...new Set(snapshot.contracts.map(c=>c.expiry))].filter(dateKey).sort().map(date=>({date,dte:daysToExpiry(date,snapshot.asOf),type:null,settlement:null,standard:null,roots:null})).filter(e=>e.dte>=0);
   return {source:snapshot.source||"Delayed options",delay:snapshot.delay||"delayed",delayed:true,symbol,count:expirations.length,expirations,asOf:snapshot.asOf};
 }
 export function delayedChain(snapshot, symbol, params) {
   // Do not silently interpret unsupported Schwab strike-selection modes.
   if (!["ALL","NTM","ITM","OTM"].includes(params.range)) return null;
+  const expiryDtes = new Map(delayedExpirations(snapshot,symbol).expirations.map(e=>[e.date,e.dte]));
   const side = (right) => {
     if (params.contractType !== "ALL" && params.contractType.toLowerCase() !== right) return [];
     const byExpiry = new Map();
     for (const c of snapshot.contracts) {
-      if (c.right !== right || !dateKey(c.expiry) || !Number.isFinite(c.strike) || c.strike <= 0 || params.fromDate && c.expiry < params.fromDate || params.toDate && c.expiry > params.toDate || daysToExpiry(c.expiry,snapshot.asOf)<0) continue;
+      if (c.right !== right || !expiryDtes.has(c.expiry) || !Number.isFinite(c.strike) || c.strike <= 0 || params.fromDate && c.expiry < params.fromDate || params.toDate && c.expiry > params.toDate) continue;
       const itm = right === "call" ? c.strike < snapshot.spot : c.strike > snapshot.spot;
       if (params.range === "ITM" && !itm || params.range === "OTM" && itm) continue;
       if (!byExpiry.has(c.expiry)) byExpiry.set(c.expiry,[]);
       byExpiry.get(c.expiry).push({strike:c.strike,bid:num(c.bid),ask:num(c.ask),last:num(c.last),mark:null,vol:num(c.volume),oi:num(c.openInterest),delta:num(c.delta),gamma:num(c.gamma),theta:num(c.theta),vega:num(c.vega),iv:num(c.iv)==null?null:num(c.iv)*100,inTheMoney:itm,symbol:c.symbol});
     }
-    return [...byExpiry.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([expiration,rows])=>({expiration,dte:daysToExpiry(expiration,snapshot.asOf),contracts:rows.sort((a,b)=>Math.abs(a.strike-snapshot.spot)-Math.abs(b.strike-snapshot.spot)||a.strike-b.strike).slice(0,params.strikeCount).sort((a,b)=>a.strike-b.strike)}));
+    return [...byExpiry.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([expiration,rows])=>({expiration,dte:expiryDtes.get(expiration),contracts:rows.sort((a,b)=>Math.abs(a.strike-snapshot.spot)-Math.abs(b.strike-snapshot.spot)||a.strike-b.strike).slice(0,params.strikeCount).sort((a,b)=>a.strike-b.strike)}));
   };
   return {source:snapshot.source||"Delayed options",delay:snapshot.delay||"delayed",delayed:true,symbol,status:"SUCCESS",strategy:"SINGLE",underlying:{symbol,last:snapshot.spot,mark:null,bid:null,ask:null,change:null,percentChange:null,high:null,low:null,close:null,volume:null},calls:side("call"),puts:side("put"),asOf:snapshot.asOf};
 }
