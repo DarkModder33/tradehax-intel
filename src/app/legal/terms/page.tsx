@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { TRIAL_DAYS } from "@/lib/account/plans";
 import { LegalPage, SUPPORT_EMAIL } from "@/components/legal/legal-page";
 
 export const metadata: Metadata = { title: "Terms of Service", description: "The terms for using TradeHax AI and the TradeHax AI Pro subscription, including the free trial, automatic renewal and cancellation." };
@@ -22,7 +23,7 @@ export default function Page() {
       <h2>5. Pro subscription, free trial and automatic renewal</h2>
       <ul>
         <li><b>Price.</b> Pro costs $29 per month or $249 per year (US dollars), plus any applicable taxes. The price and billing period are shown before you confirm checkout.</li>
-        <li><b>Free trial.</b> New Pro members get a 7-day free trial. A payment card is required to start it. <b>Unless you cancel before the trial ends, your card is automatically charged the plan price when the trial ends</b>, and the trial converts into a paid subscription. One trial per person.</li>
+        <li><b>Free trial.</b> New Pro members get a {TRIAL_DAYS}-day free trial. A payment card is required to start it. <b>Unless you cancel before the trial ends, your card is automatically charged the plan price when the trial ends</b>, and the trial converts into a paid subscription. One trial per person.</li>
         <li><b>Automatic renewal.</b> After the trial, your subscription renews automatically at the end of each billing period (monthly or yearly) and your card is charged the then-current price until you cancel.</li>
         <li><b>Reminder.</b> Before your trial ends we (through Stripe) send a reminder with a cancel link. Your account page always shows the trial end date and the next charge.</li>
         <li><b>Payments</b> are processed by Stripe. We never see or store your full card number.</li>

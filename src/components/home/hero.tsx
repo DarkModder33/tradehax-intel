@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PRICE, TRIAL_DAYS } from "@/lib/account/plans";
 import { ArrowRight, Activity, Crosshair, EyeOff, Landmark, Sparkles } from "lucide-react";
 import { AlertsStrip } from "@/components/alerts/feed";
 import { GammaModule, NetPremiumModule } from "@/components/home/modules";
@@ -51,7 +52,7 @@ export function HomeHero({ stories, pulse, board, track, generatedAt, datasets, 
               <Link href="#my-desk" className="btn-primary">Start Free <ArrowRight className="size-4" /></Link>
               <Link href="/alerts/" className="btn-ghost">View Smart Money Flow</Link>
             </div>
-            <p className="mt-3 text-[12px] text-muted-foreground">Free needs no account or card. <Link href="/plans/" className="text-gold hover:underline">Pro: live tape, full gamma tools, unlimited AI, no ads. 7-day free trial · $29/mo or $249/yr.</Link> Delayed public data, clearly labeled. Not investment advice.</p>
+            <p className="mt-3 text-[12px] text-muted-foreground">Free needs no account or card. <Link href="/plans/" className="text-gold hover:underline">Pro: live tape, full gamma tools, unlimited AI, no ads. {TRIAL_DAYS}-day free trial · ${PRICE.month}/mo or ${PRICE.year}/yr.</Link> Delayed public data, clearly labeled. Not investment advice.</p>
             <p className="mt-2 text-[12px]">
               <a href="https://tradehax.net" className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">
                 Looking for repairs, builds or Web3 consulting? → tradehax.net

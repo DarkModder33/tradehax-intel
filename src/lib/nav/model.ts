@@ -1,3 +1,5 @@
+import { TRIAL_DAYS } from "@/lib/account/plans";
+
 export interface NavItem {
   href: string;
   label: string;
@@ -90,7 +92,7 @@ export const NAV_GROUPS: (NavGroup & { items: NavItemHint[] })[] = [
       { href: "/learn/", label: "Education", hint: "Flow, gamma and dark pools in plain English" },
     ],
   },
-  { label: "Pricing", items: [{ href: "/plans/", label: "Plans and pricing", hint: "Free, or Pro with a 3-day free trial" }, { href: "/account/", label: "Your account", hint: "Plan, billing, cancel" }] },
+  { label: "Pricing", items: [{ href: "/plans/", label: "Plans and pricing", hint: `Free, or Pro with a ${TRIAL_DAYS}-day free trial` }, { href: "/account/", label: "Your account", hint: "Plan, billing, cancel" }] },
 ];
 
 export const NAV_RIGHT: NavItem[] = [
