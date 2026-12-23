@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T21:48:01.889Z",
+    "asOf": "2026-12-23T22:18:04.239Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -83,6 +83,23 @@
       }
     },
     {
+      "id": "0002119764-26-000073:section16.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 13381,
+        "price": 2.8246,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002117905-26-000067:primary_doc.xml",
       "filed": "2026-12-22",
       "names": [
@@ -129,6 +146,23 @@
         "code": "P",
         "shares": 10000,
         "price": 0.5211,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002111813-26-000015:form4-12232026_101242.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Parikh Anand Kiran  (CIK 0002111813)",
+        "Faeth Therapeutics, Inc.  (FTH)  (CIK 0001829802)"
+      ],
+      "trade": {
+        "owner": "Parikh Anand Kiran",
+        "ticker": "FTH",
+        "code": "A",
+        "shares": 1239305,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -270,6 +304,23 @@
       }
     },
     {
+      "id": "0002038400-26-000006:form4-12232026_091213.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Craver Josiah  (CIK 0002038400)",
+        "Faeth Therapeutics, Inc.  (FTH)  (CIK 0001829802)"
+      ],
+      "trade": {
+        "owner": "Craver Josiah",
+        "ticker": "FTH",
+        "code": "A",
+        "shares": 4000,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002035847-26-000008:section16.xml",
       "filed": "2026-12-21",
       "names": [
@@ -383,57 +434,6 @@
         "ticker": "RGA",
         "code": "M",
         "shares": 519,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001929980-26-000673:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Yu Peizhong  (CIK 0002149406)",
-        "Southern Cross Acquisition II Corp.  (SCAT, SCATR, SCATU, SCATW)  (CIK 0002133239)"
-      ],
-      "trade": {
-        "owner": "Yu Peizhong",
-        "ticker": "SCAT",
-        "code": "J",
-        "shares": 2701677,
-        "price": null,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001929980-26-000672:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Wang Xin Bob  (CIK 0002149642)",
-        "Southern Cross Acquisition II Corp.  (SCAT, SCATR, SCATU, SCATW)  (CIK 0002133239)"
-      ],
-      "trade": {
-        "owner": "Wang Xin Bob",
-        "ticker": "SCAT",
-        "code": "J",
-        "shares": 10000,
-        "price": 0.0087,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001927648-26-000007:wk-form4_1798062015.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Burkhart Erin  (CIK 0001927648)",
-        "GILEAD SCIENCES, INC.  (GILD)  (CIK 0000882095)"
-      ],
-      "trade": {
-        "owner": "Burkhart Erin",
-        "ticker": "GILD",
-        "code": "M",
-        "shares": 555,
         "price": null,
         "acquired": true,
         "form": "4"
