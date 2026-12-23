@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T14:18:01.662Z",
+    "asOf": "2026-12-23T14:48:09.577Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002117905-26-000067:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "S",
+        "shares": 2000,
+        "price": 22.306,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002114118-26-000002:primary_doc.xml",
       "filed": "2026-12-21",
@@ -90,6 +107,26 @@
         "shares": 1294,
         "price": 49.84,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-058023:ownership.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Rapaport Mordechai  (CIK 0002167437)",
+        "A-6684 Ltd.  (CIK 0001994334)",
+        "A-6684 Capital Ltd.  (CIK 0002167852)",
+        "HNA (Noise & Vibration Control) Ltd.  (CIK 0002167631)",
+        "TOFUTTI BRANDS INC  (TOFB)  (CIK 0000730349)"
+      ],
+      "trade": {
+        "owner": "A-6684 Ltd.",
+        "ticker": "TOFB",
+        "code": "P",
+        "shares": 27000,
+        "price": 0.23,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -396,40 +433,6 @@
         "shares": 10000,
         "price": 2.3285,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000883:wk-form4_1798023635.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Yuan Lipen  (CIK 0002114024)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Yuan Lipen",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 1000,
-        "price": 62.85,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000882:wk-form4_1798023628.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Hsu Kuo-Chin  (CIK 0002114031)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Hsu Kuo-Chin",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 300,
-        "price": 359,
-        "acquired": true,
         "form": "4"
       }
     }
