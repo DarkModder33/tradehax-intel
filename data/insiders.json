@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T13:48:02.938Z",
+    "asOf": "2026-12-23T14:18:01.662Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,74 @@
         "shares": 10000,
         "price": 0.5211,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001829126-26-013755:ownership.xml",
+      "filed": "2026-04-24",
+      "names": [
+        "Wollney Scott D  (CIK 0001544008)",
+        "Greenland Energy Co  (GLND, GLNDW)  (CIK 0002093507)"
+      ],
+      "trade": {
+        "owner": "Wollney Scott D",
+        "ticker": "GLND",
+        "code": "A",
+        "shares": 10000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001829126-26-013754:ownership.xml",
+      "filed": "2026-04-29",
+      "names": [
+        "Furlan Melanie Sue  (CIK 0002124613)",
+        "Greenland Energy Co  (GLND, GLNDW)  (CIK 0002093507)"
+      ],
+      "trade": {
+        "owner": "Furlan Melanie Sue",
+        "ticker": "GLND",
+        "code": "A",
+        "shares": 10000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001829126-26-013753:ownership.xml",
+      "filed": "2026-04-24",
+      "names": [
+        "Merchant Ashiq Abbas  (CIK 0002124023)",
+        "Greenland Energy Co  (GLND, GLNDW)  (CIK 0002093507)"
+      ],
+      "trade": {
+        "owner": "Merchant Ashiq Abbas",
+        "ticker": "GLND",
+        "code": "A",
+        "shares": 25000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081042:wk-form4_1798034871.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Madaus Martin D  (CIK 0001310268)",
+        "Azenta, Inc.  (AZTA)  (CIK 0000933974)"
+      ],
+      "trade": {
+        "owner": "Madaus Martin D",
+        "ticker": "AZTA",
+        "code": "F",
+        "shares": 1294,
+        "price": 49.84,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -94,6 +162,23 @@
       }
     },
     {
+      "id": "0001193125-26-507472:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Kerr, II James Y  (CIK 0001601624)",
+        "SOUTHERN CO  (SO, SOJC, SOJD, SOJE, SOJF, SOMN, SONN)  (CIK 0000092122)"
+      ],
+      "trade": {
+        "owner": "Kerr, II James Y",
+        "ticker": "SO",
+        "code": "G",
+        "shares": 13165,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-507330:ownership.xml",
       "filed": "2026-12-21",
       "names": [
@@ -158,6 +243,40 @@
         "shares": 644,
         "price": 5.15,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-140343:tm2632658-7_4seq1.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Yue Ying  (CIK 0002113850)",
+        "Yuanbao Inc.  (YB)  (CIK 0001995520)"
+      ],
+      "trade": {
+        "owner": "Yue Ying",
+        "ticker": "YB",
+        "code": "M",
+        "shares": 7794,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-140340:tm2632658-6_4seq1.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "WAN HUI RUI  (CIK 0002115589)",
+        "Yuanbao Inc.  (YB)  (CIK 0001995520)"
+      ],
+      "trade": {
+        "owner": "WAN HUI RUI",
+        "ticker": "YB",
+        "code": "M",
+        "shares": 9000,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -311,125 +430,6 @@
         "shares": 300,
         "price": 359,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002171641-26-000005:wk-form4_1797962752.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Raub Summer Leticia  (CIK 0002171641)",
-        "KEWAUNEE SCIENTIFIC CORP /DE/  (KEQU)  (CIK 0000055529)"
-      ],
-      "trade": {
-        "owner": "Raub Summer Leticia",
-        "ticker": "KEQU",
-        "code": "A",
-        "shares": 4222,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002170826-26-000004:wk-form4_1797978873.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Kaufmann Jeffrey A  (CIK 0002170826)",
-        "FEDERAL AGRICULTURAL MORTGAGE CORP  (AGM, AGM-A, AGM-PD, AGM-PE, AGM-PF, AGM-PG, AGM-PH, AGM-PI)  (CIK 0000845877)"
-      ],
-      "trade": {
-        "owner": "Kaufmann Jeffrey A",
-        "ticker": "AGM",
-        "code": "A",
-        "shares": 123,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002170750-26-000004:form4-12222026_091228.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "La Morte Tara  (CIK 0002170750)",
-        "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604)"
-      ],
-      "trade": {
-        "owner": "La Morte Tara",
-        "ticker": "BTGO",
-        "code": "A",
-        "shares": 415000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002170634-26-000003:primarydocument.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Keating John Jeffrey  (CIK 0002170634)",
-        "ASTEC INDUSTRIES INC  (ASTE)  (CIK 0000792987)"
-      ],
-      "trade": {
-        "owner": "Keating John Jeffrey",
-        "ticker": "ASTE",
-        "code": "A",
-        "shares": 1450,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002169121-26-000007:primarydocument.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Jackson James Mark  (CIK 0002169121)",
-        "Evommune, Inc.  (EVMN)  (CIK 0002044725)"
-      ],
-      "trade": {
-        "owner": "Jackson James Mark",
-        "ticker": "EVMN",
-        "code": "A",
-        "shares": 70000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002164619-26-000008:form4-12222026_091243.xml",
-      "filed": "2026-12-19",
-      "names": [
-        "Grover Catherine Colomba  (CIK 0002164619)",
-        "Cboe Global Markets, Inc.  (CBOE)  (CIK 0001374310)"
-      ],
-      "trade": {
-        "owner": "Grover Catherine Colomba",
-        "ticker": "CBOE",
-        "code": "A",
-        "shares": 927,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002163031-26-000007:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Mckinney Shannon J  (CIK 0002163031)",
-        "JACK IN THE BOX INC  (JACK)  (CIK 0000807882)"
-      ],
-      "trade": {
-        "owner": "Mckinney Shannon J",
-        "ticker": "JACK",
-        "code": "S",
-        "shares": 2999,
-        "price": 14.02,
-        "acquired": false,
         "form": "4"
       }
     }
