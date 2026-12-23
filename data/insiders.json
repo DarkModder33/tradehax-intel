@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T02:56:37.481Z",
+    "asOf": "2026-12-23T12:17:55.641Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,210 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002114118-26-000002:primary_doc.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "WANG HSIANG CHIH  (CIK 0002114118)",
+        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
+      ],
+      "trade": {
+        "owner": "WANG HSIANG CHIH",
+        "ticker": "OWLS",
+        "code": "P",
+        "shares": 10000,
+        "price": 0.5211,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057973:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Patel Snehal  (CIK 0001806920)",
+        "Greenwich LifeSciences, Inc.  (GLSI)  (CIK 0001799788)"
+      ],
+      "trade": {
+        "owner": "Patel Snehal",
+        "ticker": "GLSI",
+        "code": "A",
+        "shares": 500000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-057972:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Hallock Kenneth  (CIK 0001806925)",
+        "Greenwich LifeSciences, Inc.  (GLSI)  (CIK 0001799788)"
+      ],
+      "trade": {
+        "owner": "Hallock Kenneth",
+        "ticker": "GLSI",
+        "code": "P",
+        "shares": 62305,
+        "price": 16.05,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001418953-26-000011:wk-form4_1798023806.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Nersesian Ronald S.  (CIK 0001418953)",
+        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
+      ],
+      "trade": {
+        "owner": "Nersesian Ronald S.",
+        "ticker": "KEYS",
+        "code": "S",
+        "shares": 9533,
+        "price": 333.84,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-507330:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 706640,
+        "price": 0.1255,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-507316:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Cai Simon Chong  (CIK 0001976449)",
+        "Full Truck Alliance Co. Ltd.  (YMM)  (CIK 0001838413)"
+      ],
+      "trade": {
+        "owner": "Cai Simon Chong",
+        "ticker": "YMM",
+        "code": "S",
+        "shares": 100000,
+        "price": 9.34,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-507226:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Wang Yanjun  (CIK 0002113214)",
+        "Sea Ltd  (SE)  (CIK 0001703399)"
+      ],
+      "trade": {
+        "owner": "Wang Yanjun",
+        "ticker": "SE",
+        "code": "S",
+        "shares": 631,
+        "price": 75.72,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005854:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Nissan Yitzhak  (CIK 0001970576)",
+        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
+      ],
+      "trade": {
+        "owner": "Nissan Yitzhak",
+        "ticker": "ELTK",
+        "code": "P",
+        "shares": 644,
+        "price": 5.15,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-140274:tm2632575-1_4seq1.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Chen Yu (Kang)  (CIK 0002123823)",
+        "Canadian Solar Inc.  (CSIQ)  (CIK 0001375877)"
+      ],
+      "trade": {
+        "owner": "Chen Yu (Kang)",
+        "ticker": "CSIQ",
+        "code": "M",
+        "shares": 1907,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-140272:tm2632641-1_4seq1.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Yu Pengtao  (CIK 0002113111)",
+        "Zepp Health Corp  (ZEPP)  (CIK 0001720446)"
+      ],
+      "trade": {
+        "owner": "Yu Pengtao",
+        "ticker": "ZEPP",
+        "code": "S",
+        "shares": 10000,
+        "price": 2.3285,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001046179-26-000883:wk-form4_1798023635.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Yuan Lipen  (CIK 0002114024)",
+        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
+      ],
+      "trade": {
+        "owner": "Yuan Lipen",
+        "ticker": "TSM",
+        "code": "P",
+        "shares": 1000,
+        "price": 62.85,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001046179-26-000882:wk-form4_1798023628.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Hsu Kuo-Chin  (CIK 0002114031)",
+        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
+      ],
+      "trade": {
+        "owner": "Hsu Kuo-Chin",
+        "ticker": "TSM",
+        "code": "P",
+        "shares": 300,
+        "price": 359,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002171641-26-000005:wk-form4_1797962752.xml",
       "filed": "2026-12-18",
@@ -226,210 +430,6 @@
         "shares": 206,
         "price": 33.45,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141720-26-000006:edgardoc.xml",
-      "filed": "2026-12-20",
-      "names": [
-        "Hoffman Grant  (CIK 0002141720)",
-        "CIENA CORP  (CIEN)  (CIK 0000936395)"
-      ],
-      "trade": {
-        "owner": "Hoffman Grant",
-        "ticker": "CIEN",
-        "code": "F",
-        "shares": 159.1,
-        "price": 293.31,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002141057-26-000004:primary_doc.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Pereira Ignacio Jose  (CIK 0002141057)",
-        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
-      ],
-      "trade": {
-        "owner": "Pereira Ignacio Jose",
-        "ticker": "BSP",
-        "code": "M",
-        "shares": 21920,
-        "price": 0.0599,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002126704-26-000009:form4-12222026_111218.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "White Timothy Ogden  (CIK 0002126704)",
-        "Alamar Biosciences, Inc.  (ALMR)  (CIK 0002104204)"
-      ],
-      "trade": {
-        "owner": "White Timothy Ogden",
-        "ticker": "ALMR",
-        "code": "S",
-        "shares": 3150,
-        "price": 35.09,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000071:section16.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 15189,
-        "price": 2.8257,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000069:section16.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "CRESUD INC  (CRESY)  (CIK 0001034957)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "CRESY",
-        "code": "P",
-        "shares": 11700,
-        "price": 8.51,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000067:section16.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 9200,
-        "price": 2.8423,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115578-26-000009:wk-form4_1797985643.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Merkley Jesse Don  (CIK 0002115578)",
-        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
-      ],
-      "trade": {
-        "owner": "Merkley Jesse Don",
-        "ticker": "VREX",
-        "code": "G",
-        "shares": 3820,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115578-26-000007:wk-form4a_1797985464.xml",
-      "filed": "2026-12-15",
-      "names": [
-        "Merkley Jesse Don  (CIK 0002115578)",
-        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
-      ],
-      "trade": {
-        "owner": "Merkley Jesse Don",
-        "ticker": "VREX",
-        "code": "M",
-        "shares": 3446,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002115493-26-000004:form4-12222026_091221.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Doubre Philippe Raymond Louis  (CIK 0002115493)",
-        "WISeQey Corp.  (WQEY, WSKEF)  (CIK 0001738699)"
-      ],
-      "trade": {
-        "owner": "Doubre Philippe Raymond Louis",
-        "ticker": "WQEY",
-        "code": "M",
-        "shares": 2992,
-        "price": 0.115,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114881-26-000006:form4-12222026_091224.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Monnier Philippe Diego  (CIK 0002114881)",
-        "WISeQey Corp.  (WQEY, WSKEF)  (CIK 0001738699)"
-      ],
-      "trade": {
-        "owner": "Monnier Philippe Diego",
-        "ticker": "WQEY",
-        "code": "M",
-        "shares": 4894,
-        "price": 0.115,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002108014-26-000007:wk-form4_1797974101.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Roberts Mark Lawrence  (CIK 0002108014)",
-        "COMPASS MINERALS INTERNATIONAL INC  (CMP)  (CIK 0001227654)"
-      ],
-      "trade": {
-        "owner": "Roberts Mark Lawrence",
-        "ticker": "CMP",
-        "code": "M",
-        "shares": 1348,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002106873-26-000017:wk-form4_1797973593.xml",
-      "filed": "2026-12-20",
-      "names": [
-        "Brown Claude Leonard  (CIK 0002106873)",
-        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
-      ],
-      "trade": {
-        "owner": "Brown Claude Leonard",
-        "ticker": "PINS",
-        "code": "F",
-        "shares": 67233,
-        "price": 19.77,
-        "acquired": false,
         "form": "4"
       }
     }
