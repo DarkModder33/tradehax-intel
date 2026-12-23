@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { formatDigits, formatPrice, formatSignedPercent } from "@/lib/format";
 
 const NAMES = ["SPY", "QQQ", "DIA", "IWM", "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "JPM", "XOM", "GLD", "TLT", "UVXY"] as const;
-const ENDPOINT = "https://tradehax-signal.mike-flaherty.workers.dev/v1/desk";
+const ENDPOINT = "https://signals.tradehaxai.tech/v1/desk";
 
 type Point = { date: string; close: number };
 type Cone = { date: string; mid: number; lo: number; hi: number };

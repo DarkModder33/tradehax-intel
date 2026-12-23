@@ -28,6 +28,7 @@ const NAMES = Object.fromEntries(UNIVERSE.map((row) => [row.symbol, row.name]));
 const ORIGINS = new Set(["https://tradehaxai.tech", "https://www.tradehaxai.tech"]);
 const KEYS = ["momentum", "reversion", "factor", "residual"];
 const UA = "Mozilla/5.0";
+const NY_DATE_FORMAT = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
 
 function cors(origin) {
   return ORIGINS.has(origin)
@@ -43,11 +44,11 @@ function json(body, status, origin, maxAge = 600) {
 }
 
 function nyDate(sec) {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(sec * 1000));
+  return NY_DATE_FORMAT.format(new Date(sec * 1000));
 }
 
 function nyToday() {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  return NY_DATE_FORMAT.format(new Date());
 }
 
 const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
@@ -135,7 +136,7 @@ async function loadBars(symbol) {
   const adj = result?.indicators?.adjclose?.[0]?.adjclose;
   const byDate = new Map();
   for (let i = 0; i < times.length; i++) {
-    const close = adj?.[i] ?? quote?.close?.[i];
+    const close = quote?.close?.[i] ?? adj?.[i];
     if (close == null || !(close > 0)) continue;
     byDate.set(nyDate(times[i]), close);
   }
@@ -159,32 +160,39 @@ async function loadBars(symbol) {
   return { symbol, bars, price, prevClose };
 }
 
-function featuresAt(book, spyClose, i) {
+export function featuresAt(book, spyClose, i) {
   if (i < 40) return null;
   const closes = [];
   for (let k = 0; k <= i; k++) closes.push(book.bars[k].close);
   const rets = logRets(closes);
   if (rets.length < 30) return null;
-  const spyRets = [];
-  let prev = null;
-  for (let k = 0; k <= i; k++) {
-    const px = spyClose.get(book.bars[k].date);
-    if (px == null) continue;
-    if (prev != null && prev > 0 && px > 0) spyRets.push(Math.log(px / prev));
-    prev = px;
+  const alignedRets = [];
+  for (let k = 1; k <= i; k++) {
+    const priorSpy = spyClose.get(book.bars[k - 1].date);
+    const currentSpy = spyClose.get(book.bars[k].date);
+    if (priorSpy > 0 && currentSpy > 0) {
+      alignedRets.push({
+        asset: rets[k - 1],
+        index: k,
+        market: Math.log(currentSpy / priorSpy),
+      });
+    }
   }
   const isSpy = book.symbol === "SPY";
-  const y = rets.slice(-60);
-  const fit = isSpy ? { alpha: 0, beta: 1, r2: 1 } : ols(y, spyRets.slice(-y.length));
+  const regression = alignedRets.slice(-60);
+  const fit = isSpy
+    ? { alpha: 0, beta: 1, r2: 1 }
+    : ols(regression.map((row) => row.asset), regression.map((row) => row.market));
   const lastRet = rets[rets.length - 1] ?? 0;
-  const spyLast = spyRets[spyRets.length - 1] ?? 0;
+  const lastAligned = alignedRets[alignedRets.length - 1];
+  const spyLast = lastAligned?.index === i ? lastAligned.market : null;
   return {
     mom20: rets.slice(-20).reduce((a, b) => a + b, 0),
     rev5: mean(rets.slice(-5)),
     beta: fit.beta,
     r2: fit.r2,
-    lastResid: isSpy ? 0 : lastRet - (fit.alpha + fit.beta * spyLast),
-    mktDrift: mean(spyRets.slice(-5)),
+    lastResid: isSpy ? 0 : spyLast == null ? null : lastRet - (fit.alpha + fit.beta * spyLast),
+    mktDrift: mean(alignedRets.slice(-5).map((row) => row.market)),
     vol: ewmaVol(rets),
     rsi: rsi(closes),
   };
@@ -195,14 +203,14 @@ function partsOf(f) {
     momentum: clamp(0.035 * f.mom20, -0.03, 0.03),
     reversion: clamp(-0.35 * f.rev5, -0.03, 0.03),
     factor: clamp(0.45 * f.beta * f.mktDrift, -0.03, 0.03),
-    residual: clamp(-0.2 * f.lastResid, -0.025, 0.025),
+    residual: f.lastResid == null ? null : clamp(-0.2 * f.lastResid, -0.025, 0.025),
   };
 }
 
 function combine(parts, weights) {
-  let s = 0;
-  for (const key of KEYS) s += weights[key] * parts[key];
-  return finite(s);
+  let s = 0, total = 0;
+  for (const key of KEYS) if (parts[key] != null) { s += weights[key] * parts[key]; total += weights[key]; }
+  return total ? finite(s/total) : 0;
 }
 
 function updateWeights(weights, loss) {
@@ -258,7 +266,7 @@ export async function buildDesk(symbol) {
       const nextIdx = index[name].get(next);
       if (idx == null || nextIdx == null) continue;
       const features = featuresAt(books[name], spyClose, idx);
-      if (!features) continue;
+      if (!features || features.lastResid == null) continue;
       const parts = partsOf(features);
       const realized = Math.log(books[name].bars[nextIdx].close / books[name].bars[idx].close);
       for (const key of KEYS) loss[key] += (parts[key] - realized) ** 2;
@@ -329,6 +337,7 @@ export async function buildDesk(symbol) {
     history,
     cone,
     quality: "delayed",
+    residualAvailable: features?.lastResid != null,
     disclaimer: "Not investment advice. Delayed bars. The hit rate is this name's replay, not a promise about the next bar.",
     fetchedAt: new Date().toISOString(),
   };
@@ -346,15 +355,25 @@ export default {
     if (url.pathname !== "/v1/desk") return json({ error: "not found" }, 404, origin, 60);
     const symbol = (url.searchParams.get("symbol") ?? "NVDA").toUpperCase();
     if (!SYMBOLS.has(symbol)) return json({ error: "symbol is outside the desk universe" }, 400, origin, 60);
-    const cache = caches.default;
-    const key = new Request(`https://signal.cache/v1/${symbol}`);
-    const hit = await cache.match(key);
-    if (hit) return json(await hit.json(), 200, origin, 600);
+    const key = new Request(`https://signal.cache/v3/${symbol}`);
+    let cache;
+    try {
+      cache = caches.default;
+    } catch {
+      // Continue without the optional Workers cache.
+    }
+    let hit;
+    try {
+      hit = await cache?.match(key);
+      if (hit) return json(await hit.json(), 200, origin, 600);
+    } catch {
+      // Continue without the optional Workers cache.
+    }
     try {
       const desk = await buildDesk(symbol);
       const body = JSON.stringify(desk);
       try {
-        await cache.put(key, new Response(body, { headers: { "Cache-Control": "public, max-age=600" } }));
+        await cache?.put(key, new Response(body, { headers: { "Cache-Control": "public, max-age=600" } }));
       } catch {
         // caches.default is unavailable outside the Workers runtime
       }

@@ -7,7 +7,7 @@ export const AI_URL = (process.env.NEXT_PUBLIC_AI_URL ?? "https://tradehax-ai.mi
 export interface AiAnswer {
   answer: string;
   fallback: boolean;
-  reason?: "rate" | "quota" | "model" | "offline" | "unavailable" | "free-cap" | "fair-use";
+  reason?: "rate" | "quota" | "model" | "offline" | "unavailable" | "free-cap" | "fair-use" | "quota-unavailable" | "limiter-unavailable";
   plan?: "free" | "pro";
   limit?: number;
   remaining?: number;

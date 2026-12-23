@@ -9,7 +9,8 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:workers": "node worker-quote/test.mjs && node worker-ai/test.mjs && node worker-signal/regression.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

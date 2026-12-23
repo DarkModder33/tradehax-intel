@@ -7,6 +7,7 @@ name = "tradehax-api"
 main = "src/index.js"
 compatibility_date = "2026-11-30"
 workers_dev = true
+routes = [{ pattern = "api.tradehaxai.tech", custom_domain = true }]
 
 [[d1_databases]]
 binding = "DB"

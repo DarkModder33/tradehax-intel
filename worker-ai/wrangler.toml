@@ -12,7 +12,12 @@ name = "LIMITER"
 namespace_id = "3301"
 simple = { limit = 6, period = 60 }
 
-# Daily answer counter (one write per AI answer, capped at 300/day).
+# Legacy daily counter read during migration to atomic D1 accounting.
 [[kv_namespaces]]
 binding = "USAGE"
 id = "f173a2ad2bad4975be38889c7c143fea"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tradehax-accounts"
+database_id = "01518679-f1e2-4160-bfcb-d324b9d7d7a8"

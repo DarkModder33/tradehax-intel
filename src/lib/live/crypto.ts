@@ -6,7 +6,7 @@
 import { QUOTE_URL } from "./quote";
 
 export const CRYPTO_POLL_MS = 8_000;
-export const CRYPTO_BATCH = 12;
+export const CRYPTO_BATCH = 8;
 
 export const CRYPTO_UNIVERSE = [
   "BTC",
@@ -95,7 +95,7 @@ export function cryptoView(quote: CryptoQuote) {
     price: quote.regularClose,
     change: quote.regularChange,
     changePct: quote.regularChangePct,
-    label: quote.source === "Polygon" ? "Polygon live" : "Coinbase live",
+    label: quote.stale ? `${quote.source} · stale` : quote.realtime === true ? `${quote.source} live` : `${quote.source} · timing unverified`,
     time: quote.regularCloseTime,
     bid: quote.bid ?? null,
     ask: quote.ask ?? null,

@@ -6,7 +6,7 @@
  */
 import type { Plan } from "./plans";
 
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "https://tradehax-api.mike-flaherty.workers.dev").replace(/\/+$/, "");
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "https://api.tradehaxai.tech").replace(/\/+$/, "");
 const TOKEN_KEY = "tradehax.session";
 const PLAN_KEY = "tradehax.plan";
 const COOKIE_TOKEN = "tradehax_session";
