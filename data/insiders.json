@@ -1,12 +1,438 @@
 {
   "meta": {
-    "asOf": "2026-12-23T00:42:52.913Z",
+    "asOf": "2026-12-23T02:56:37.481Z",
     "source": "SEC EDGAR Form 4",
-    "rows": 0,
+    "rows": 25,
     "delay": "hours",
     "stale": false,
     "unavailable": false
   },
-  "rows": [],
+  "rows": [
+    {
+      "id": "0002171641-26-000005:wk-form4_1797962752.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Raub Summer Leticia  (CIK 0002171641)",
+        "KEWAUNEE SCIENTIFIC CORP /DE/  (KEQU)  (CIK 0000055529)"
+      ],
+      "trade": {
+        "owner": "Raub Summer Leticia",
+        "ticker": "KEQU",
+        "code": "A",
+        "shares": 4222,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002170826-26-000004:wk-form4_1797978873.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Kaufmann Jeffrey A  (CIK 0002170826)",
+        "FEDERAL AGRICULTURAL MORTGAGE CORP  (AGM, AGM-A, AGM-PD, AGM-PE, AGM-PF, AGM-PG, AGM-PH, AGM-PI)  (CIK 0000845877)"
+      ],
+      "trade": {
+        "owner": "Kaufmann Jeffrey A",
+        "ticker": "AGM",
+        "code": "A",
+        "shares": 123,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002170750-26-000004:form4-12222026_091228.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "La Morte Tara  (CIK 0002170750)",
+        "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604)"
+      ],
+      "trade": {
+        "owner": "La Morte Tara",
+        "ticker": "BTGO",
+        "code": "A",
+        "shares": 415000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002170634-26-000003:primarydocument.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Keating John Jeffrey  (CIK 0002170634)",
+        "ASTEC INDUSTRIES INC  (ASTE)  (CIK 0000792987)"
+      ],
+      "trade": {
+        "owner": "Keating John Jeffrey",
+        "ticker": "ASTE",
+        "code": "A",
+        "shares": 1450,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002169121-26-000007:primarydocument.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Jackson James Mark  (CIK 0002169121)",
+        "Evommune, Inc.  (EVMN)  (CIK 0002044725)"
+      ],
+      "trade": {
+        "owner": "Jackson James Mark",
+        "ticker": "EVMN",
+        "code": "A",
+        "shares": 70000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002164619-26-000008:form4-12222026_091243.xml",
+      "filed": "2026-12-19",
+      "names": [
+        "Grover Catherine Colomba  (CIK 0002164619)",
+        "Cboe Global Markets, Inc.  (CBOE)  (CIK 0001374310)"
+      ],
+      "trade": {
+        "owner": "Grover Catherine Colomba",
+        "ticker": "CBOE",
+        "code": "A",
+        "shares": 927,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002163031-26-000007:form4.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Mckinney Shannon J  (CIK 0002163031)",
+        "JACK IN THE BOX INC  (JACK)  (CIK 0000807882)"
+      ],
+      "trade": {
+        "owner": "Mckinney Shannon J",
+        "ticker": "JACK",
+        "code": "S",
+        "shares": 2999,
+        "price": 14.02,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002162291-26-000005:wk-form4_1797973615.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Dibbo James  (CIK 0002162291)",
+        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
+      ],
+      "trade": {
+        "owner": "Dibbo James",
+        "ticker": "PINS",
+        "code": "F",
+        "shares": 53689,
+        "price": 19.77,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002159306-26-000002:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Hirsch Natalie Marie  (CIK 0002159306)",
+        "TruGolf Holdings, Inc.  (TRUG)  (CIK 0001857086)"
+      ],
+      "trade": {
+        "owner": "Hirsch Natalie Marie",
+        "ticker": "TRUG",
+        "code": "A",
+        "shares": 26666,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002150747-26-000003:wk-form4_1797973630.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Jewell Renee Marie-Bentley  (CIK 0002150747)",
+        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
+      ],
+      "trade": {
+        "owner": "Jewell Renee Marie-Bentley",
+        "ticker": "PINS",
+        "code": "F",
+        "shares": 7450,
+        "price": 19.77,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002146790-26-000043:wk-form4_1797974386.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Narayanadas Vivek  (CIK 0002146790)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
+      ],
+      "trade": {
+        "owner": "Narayanadas Vivek",
+        "ticker": "OKLO",
+        "code": "S",
+        "shares": 88,
+        "price": 22.75,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002144320-26-000004:form4-12232026_021215.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Oxnard Geoffrey Raymond  (CIK 0002144320)",
+        "BlossomHill Therapeutics, Inc.  (BLSM)  (CIK 0001839970)"
+      ],
+      "trade": {
+        "owner": "Oxnard Geoffrey Raymond",
+        "ticker": "BLSM",
+        "code": "M",
+        "shares": 17783,
+        "price": 5.63,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002143460-26-000007:wk-form4_1797976844.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Arcuri Rocco F Sr.  (CIK 0002143460)",
+        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
+      ],
+      "trade": {
+        "owner": "Arcuri Rocco F Sr.",
+        "ticker": "AROW",
+        "code": "J",
+        "shares": 206,
+        "price": 33.45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141720-26-000006:edgardoc.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Hoffman Grant  (CIK 0002141720)",
+        "CIENA CORP  (CIEN)  (CIK 0000936395)"
+      ],
+      "trade": {
+        "owner": "Hoffman Grant",
+        "ticker": "CIEN",
+        "code": "F",
+        "shares": 159.1,
+        "price": 293.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002141057-26-000004:primary_doc.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Pereira Ignacio Jose  (CIK 0002141057)",
+        "Bending Spoons S.p.A.  (BSP)  (CIK 0002004711)"
+      ],
+      "trade": {
+        "owner": "Pereira Ignacio Jose",
+        "ticker": "BSP",
+        "code": "M",
+        "shares": 21920,
+        "price": 0.0599,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002126704-26-000009:form4-12222026_111218.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "White Timothy Ogden  (CIK 0002126704)",
+        "Alamar Biosciences, Inc.  (ALMR)  (CIK 0002104204)"
+      ],
+      "trade": {
+        "owner": "White Timothy Ogden",
+        "ticker": "ALMR",
+        "code": "S",
+        "shares": 3150,
+        "price": 35.09,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000071:section16.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 15189,
+        "price": 2.8257,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000069:section16.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "CRESUD INC  (CRESY)  (CIK 0001034957)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "CRESY",
+        "code": "P",
+        "shares": 11700,
+        "price": 8.51,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002119764-26-000067:section16.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
+        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
+      ],
+      "trade": {
+        "owner": "Elsztain Alejandro Gustavo",
+        "ticker": "LND",
+        "code": "P",
+        "shares": 9200,
+        "price": 2.8423,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115578-26-000009:wk-form4_1797985643.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Merkley Jesse Don  (CIK 0002115578)",
+        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
+      ],
+      "trade": {
+        "owner": "Merkley Jesse Don",
+        "ticker": "VREX",
+        "code": "G",
+        "shares": 3820,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115578-26-000007:wk-form4a_1797985464.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Merkley Jesse Don  (CIK 0002115578)",
+        "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
+      ],
+      "trade": {
+        "owner": "Merkley Jesse Don",
+        "ticker": "VREX",
+        "code": "M",
+        "shares": 3446,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002115493-26-000004:form4-12222026_091221.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Doubre Philippe Raymond Louis  (CIK 0002115493)",
+        "WISeQey Corp.  (WQEY, WSKEF)  (CIK 0001738699)"
+      ],
+      "trade": {
+        "owner": "Doubre Philippe Raymond Louis",
+        "ticker": "WQEY",
+        "code": "M",
+        "shares": 2992,
+        "price": 0.115,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002114881-26-000006:form4-12222026_091224.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Monnier Philippe Diego  (CIK 0002114881)",
+        "WISeQey Corp.  (WQEY, WSKEF)  (CIK 0001738699)"
+      ],
+      "trade": {
+        "owner": "Monnier Philippe Diego",
+        "ticker": "WQEY",
+        "code": "M",
+        "shares": 4894,
+        "price": 0.115,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108014-26-000007:wk-form4_1797974101.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Roberts Mark Lawrence  (CIK 0002108014)",
+        "COMPASS MINERALS INTERNATIONAL INC  (CMP)  (CIK 0001227654)"
+      ],
+      "trade": {
+        "owner": "Roberts Mark Lawrence",
+        "ticker": "CMP",
+        "code": "M",
+        "shares": 1348,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002106873-26-000017:wk-form4_1797973593.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Brown Claude Leonard  (CIK 0002106873)",
+        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
+      ],
+      "trade": {
+        "owner": "Brown Claude Leonard",
+        "ticker": "PINS",
+        "code": "F",
+        "shares": 67233,
+        "price": 19.77,
+        "acquired": false,
+        "form": "4"
+      }
+    }
+  ],
   "note": "Fair-access User-Agent. XML parse is best effort."
 }
