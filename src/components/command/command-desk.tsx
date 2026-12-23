@@ -8,7 +8,7 @@ import { DataBadge } from "@/components/data-badge";
 import { useLiveQuotes } from "@/components/live/use-live-quotes";
 import { PanelState } from "@/components/panel-state";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol } from "@/components/options/use-chain";
+import { useOptionSymbol } from "@/components/options/use-chain";
 import { quoteView } from "@/lib/live/quote";
 import { fetchChainSummary } from "@/lib/options/load-summary";
 import type { ChainSummary } from "@/lib/options/summary";
@@ -60,7 +60,7 @@ function LevelCard({
 }
 
 export function CommandDesk({ initial }: { initial?: string } = {}) {
-  const [symbol, setSymbol] = useState(initial ?? readSymbol() ?? "SPY");
+  const [symbol, setSymbol] = useOptionSymbol(initial);
   const openPopout = () => {
     const url = `/command/?t=${encodeURIComponent(symbol)}&pop=1`;
     window.open(url, `tradehax-command-${symbol}`, "popup=yes,width=1100,height=800");

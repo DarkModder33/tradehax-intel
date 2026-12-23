@@ -3,17 +3,17 @@
 import { useEffect, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { PanelState } from "@/components/panel-state";
-import { workerUrl } from "@/lib/live/worker";
+import { workerConnected, workerUrl } from "@/lib/live/worker";
 import { manifestUrl, type DataManifest } from "@/lib/sources/manifest";
 
 export function StatusBoard() {
   const [manifest, setManifest] = useState<DataManifest | null>(null);
-  const [health, setHealth] = useState<string>("Worker health has not loaded.");
+  const [health, setHealth] = useState<string>(workerConnected() ? "Worker health has not loaded." : "Live worker is disabled.");
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     let stopped = false;
-    fetch(manifestUrl())
+    fetch(manifestUrl(), { cache: "no-cache", signal: AbortSignal.timeout(10_000) })
       .then((response) => (response.ok ? response.json() : Promise.reject(new Error(`manifest ${response.status}`))))
       .then((body: DataManifest) => {
         if (!stopped) setManifest(body);
@@ -21,9 +21,10 @@ export function StatusBoard() {
       .catch((err: unknown) => {
         if (!stopped) setError(err instanceof Error ? err.message : "Manifest did not load.");
       });
-    fetch(`${workerUrl()}/v1/health`)
-      .then((response) => response.json())
+    if (workerConnected()) fetch(`${workerUrl()}/v1/health`, { cache: "no-cache", signal: AbortSignal.timeout(10_000) })
+      .then((response) => response.ok ? response.json() : Promise.reject(new Error(`health ${response.status}`)))
       .then((body) => {
+        if (!body || body.ok !== true) throw new Error("Unhealthy worker");
         if (!stopped) setHealth(`Last poll ${body.lastPoll ?? body.lastChainPoll ?? "n/a"}. Universe ${body.universeSize ?? body.symbols?.length ?? "n/a"}. ${body.message ?? ""}`);
       })
       .catch(() => {
@@ -58,8 +59,8 @@ export function StatusBoard() {
                 <td className="p-2 font-mono">{name}</td>
                 <td className="p-2">{meta.asOf ?? "n/a"}</td>
                 <td className="p-2">{meta.rows}</td>
-                <td className="p-2">{meta.coverage == null ? "n/a" : `${Math.round(meta.coverage * 100)}%`}</td>
-                <td className="p-2">{meta.unavailable ? meta.error ?? "unavailable" : ""}</td>
+                <td className="p-2">{meta.coverage == null ? "n/a" : `${Math.round(meta.coverage * 100)}%`}{meta.comparisonCoverage != null ? <span className="block text-xs text-muted-foreground">{Math.round(meta.comparisonCoverage * 100)}% comparable</span> : null}</td>
+                <td className="p-2">{meta.unavailable ? meta.error ?? "unavailable" : meta.stale ? meta.error ?? "stale" : ""}</td>
               </tr>
             ))}
           </tbody>

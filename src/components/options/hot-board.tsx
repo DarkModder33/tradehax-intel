@@ -1,14 +1,13 @@
 "use client";
 import { formatDigits } from "@/lib/format";
 
-import { useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol, useChain } from "@/components/options/use-chain";
+import { useOptionSymbol, useChain } from "@/components/options/use-chain";
 import { contractPremium, hotContracts } from "@/lib/options/hot";
 
 export function HotBoard() {
-  const [symbol, setSymbol] = useState(readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol();
   const { chain, error, loading } = useChain(symbol);
   const rows = chain ? hotContracts(chain.contracts).slice(0, 40) : [];
 

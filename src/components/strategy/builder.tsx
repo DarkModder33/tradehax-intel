@@ -7,11 +7,11 @@ import { ChainPicker } from "@/components/strategy/chain-picker";
 import { PnlChart } from "@/components/strategy/pnl-chart";
 import { PnlHeatmap } from "@/components/strategy/pnl-heatmap";
 import { StrategySummary } from "@/components/strategy/summary";
-import { readSymbol, useChain } from "@/components/options/use-chain";
+import { useOptionSymbol, useChain } from "@/components/options/use-chain";
 import { PAPER_INBOX_KEY, PRESETS, decodeLegs, encodeLegs, presetLegs, type PresetKind, type StockHedge, type StrategyLeg } from "@/lib/options/strategy";
 
 export function StrategyBuilder() {
-  const [symbol, setSymbol] = useState(readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol();
   const { chain, error, loading } = useChain(symbol);
   const [expiry, setExpiry] = useState("");
   const [legs, setLegs] = useState<StrategyLeg[]>([]);
@@ -67,7 +67,7 @@ export function StrategyBuilder() {
           setHedge(null);
         }}
       >
-        <input name="symbol" defaultValue={symbol} aria-label="Symbol" className="h-10 w-28 rounded-md border border-border bg-card px-2 font-mono text-sm" />
+        <input key={symbol} name="symbol" defaultValue={symbol} aria-label="Symbol" className="h-10 w-28 rounded-md border border-border bg-card px-2 font-mono text-sm" />
         <button type="submit" className="h-10 rounded-full px-3 text-xs">Load chain</button>
       </form>
       {loading ? <p className="text-sm text-muted-foreground">Reading the delayed chain.</p> : null}

@@ -16,6 +16,7 @@ const REASON: Record<string, string> = {
   rate: "You hit the per-minute limit, so this is the rules-based answer.",
   quota: "Today's free AI budget is used up, so this is the rules-based answer. It resets at 7 PM ET.",
   model: "The model did not answer, so this is the rules-based answer.",
+  unavailable: "Neither the AI service nor the published digest could provide a usable answer.",
   offline: "The AI service was unreachable, so this answer was built in your browser from the site's data.",
   "free-cap": `That's your ${FREE_AI_DAILY} free AI answers for today, so this is the rules-based answer. More tomorrow, or go Pro for unlimited.`,
   "fair-use": "You've reached today's fair-use limit, so this is the rules-based answer. It resets at 7 PM ET.",
@@ -31,21 +32,29 @@ export function Terminal() {
   const end = useRef<HTMLDivElement>(null);
   const started = useRef(false);
   const history = useRef<Turn[]>([]);
+  const inFlight = useRef(false);
   const plan = usePlan();
   const [left, setLeft] = useState<number | null>(null);
 
   const send = async (text: string, hint = ticker) => {
     const question = text.trim();
-    if (!question || busy) return;
+    if (!question || inFlight.current) return;
+    inFlight.current = true;
     setInput("");
     setMessages((current) => [...current, { role: "user", content: question }]);
     setBusy(true);
-    const answer = await ask(question, history.current.slice(-4), hint);
-    if (typeof answer.remaining === "number" && answer.plan !== "pro") setLeft(answer.remaining);
-    if (answer.reason === "free-cap") setLeft(0);
-    history.current = [...history.current, { role: "user" as const, content: question }, { role: "assistant" as const, content: answer.answer }].slice(-8);
-    setMessages((current) => [...current, { role: "assistant", content: answer.answer, meta: answer }]);
-    setBusy(false);
+    try {
+      const answer = await ask(question, history.current.slice(-4), hint);
+      if (typeof answer.remaining === "number" && answer.plan !== "pro") setLeft(answer.remaining);
+      if (answer.reason === "free-cap") setLeft(0);
+      history.current = [...history.current, { role: "user" as const, content: question }, { role: "assistant" as const, content: answer.answer }].slice(-8);
+      setMessages((current) => [...current, { role: "assistant", content: answer.answer, meta: answer }]);
+    } catch {
+      setMessages((current) => [...current, { role: "assistant", content: "The analyst could not complete this request. Please try again." }]);
+    } finally {
+      inFlight.current = false;
+      setBusy(false);
+    }
   };
 
   useEffect(() => {

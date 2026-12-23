@@ -7,7 +7,7 @@ export const AI_URL = (process.env.NEXT_PUBLIC_AI_URL ?? "https://tradehax-ai.mi
 export interface AiAnswer {
   answer: string;
   fallback: boolean;
-  reason?: "rate" | "quota" | "model" | "offline" | "free-cap" | "fair-use";
+  reason?: "rate" | "quota" | "model" | "offline" | "unavailable" | "free-cap" | "fair-use";
   plan?: "free" | "pro";
   limit?: number;
   remaining?: number;
@@ -43,19 +43,52 @@ export function localAnswer(digest: Digest, question: string, hint?: string): Ai
   return { answer, fallback: true, reason: "offline", model: null, asOf: digest.generatedAt, tickers: symbols };
 }
 
+/** Bound both the network request and body read; the terminal must recover from a stalled service. */
+async function fetchJson(url: string, init: RequestInit, timeoutMs: number): Promise<unknown> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const response = await fetch(url, { ...init, signal: controller.signal });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return await response.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function isAnswer(value: unknown): value is AiAnswer {
+  if (!value || typeof value !== "object") return false;
+  const answer = value as Partial<AiAnswer>;
+  return typeof answer.answer === "string" && answer.answer.trim().length > 0 &&
+    typeof answer.fallback === "boolean" &&
+    (answer.model === null || typeof answer.model === "string") &&
+    (answer.asOf === null || typeof answer.asOf === "string") &&
+    Array.isArray(answer.tickers) && answer.tickers.every((ticker) => typeof ticker === "string");
+}
+
+const unavailable = (): AiAnswer => ({
+  answer: "The analyst and the site data are both unreachable right now. Try again shortly, or open /alerts/ and /outlook/.",
+  fallback: true, reason: "unavailable", model: null, asOf: null, tickers: [],
+});
+
 export async function ask(question: string, history: Turn[], ticker?: string): Promise<AiAnswer> {
   try {
-    const response = await fetch(`${AI_URL}/v1/chat`, { method: "POST", headers: { "Content-Type": "application/json", ...authHeaders() }, body: JSON.stringify({ question, history, ticker }) });
-    if (response.ok) {
-      const body = (await response.json()) as AiAnswer;
-      return { ...body, answer: body.answer.replace(/^DATA[:\s]*/i, "") };
+    const body = await fetchJson(`${AI_URL}/v1/chat`, {
+      method: "POST", headers: { "Content-Type": "application/json", ...authHeaders() }, body: JSON.stringify({ question, history, ticker }),
+    }, 25_000);
+    if (isAnswer(body)) {
+      const answer = body.answer.replace(/^DATA[:\s]*/i, "").trim();
+      if (answer) return { ...body, answer };
     }
   } catch {
-    // Offline or blocked: answer from the digest below.
+    // Offline, invalid response or timeout: use the published digest instead.
   }
-  const digest = await fetch(datasetUrl("ai-context.json"))
-    .then((response) => (response.ok ? (response.json() as Promise<Digest>) : null))
-    .catch(() => null);
-  if (!digest) return { answer: "The analyst and the site data are both unreachable right now. Try again shortly, or open /alerts/ and /outlook/.", fallback: true, reason: "offline", model: null, asOf: null, tickers: [] };
-  return localAnswer(digest, question, ticker);
+  try {
+    const digest = await fetchJson(datasetUrl("ai-context.json"), { cache: "no-cache" }, 8_000) as Digest;
+    if (!digest || typeof digest.generatedAt !== "string" || !digest.tickers || typeof digest.tickers !== "object" || Array.isArray(digest.tickers)) return unavailable();
+    return localAnswer(digest, question, ticker);
+  } catch {
+    // A corrupt or unavailable digest must not leave the terminal waiting forever.
+    return unavailable();
+  }
 }

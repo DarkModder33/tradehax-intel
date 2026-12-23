@@ -4,7 +4,7 @@ import { formatDigits } from "@/lib/format";
 import { useEffect, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { SymbolForm } from "@/components/options/symbol-form";
-import { readSymbol } from "@/components/options/use-chain";
+import { useOptionSymbol } from "@/components/options/use-chain";
 import { finraShortVolumeUrl, parseFinraShortVolume, shortVolumeRatio, type ShortVolumeRow } from "@/lib/sources/finra";
 
 function candidateDates(from = new Date()): string[] {
@@ -23,7 +23,10 @@ function candidateDates(from = new Date()): string[] {
 }
 
 export function ShortsBoard() {
-  const [symbol, setSymbol] = useState(readSymbol);
+  const [symbol, setSymbol] = useOptionSymbol();
+  return <ShortsPanels key={symbol} symbol={symbol} setSymbol={setSymbol} />;
+}
+function ShortsPanels({ symbol, setSymbol }: { symbol: string; setSymbol: (symbol: string) => void }) {
   const [rows, setRows] = useState<ShortVolumeRow[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [asOf, setAsOf] = useState<string | null>(null);

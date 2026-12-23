@@ -11,7 +11,7 @@ import { journalLine } from "@/lib/journal";
 import { regimeNote, SYMBOL_SECTOR } from "@/lib/market/context";
 import { formatDigits, formatAge, formatEt } from "@/lib/format";
 import { usEquitySession } from "@/lib/market/session";
-import { MAX_SYMBOLS, sanitizeSymbols } from "@/lib/market/symbols";
+import { sanitizeSymbols } from "@/lib/market/symbols";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";

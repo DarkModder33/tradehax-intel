@@ -987,7 +987,7 @@ export function validateStory(story, now = new Date()) {
 /** An input file is usable when it loaded, is not flagged unavailable, and is recent. */
 export function usableInput(file, now = new Date(), maxAgeHours = THRESHOLDS.inputMaxAgeHours) {
   if (!file || typeof file !== "object") return false;
-  if (file.meta?.unavailable) return false;
+  if (file.meta?.unavailable || file.meta?.stale) return false;
   const stamp = Date.parse(String(file.meta?.asOf ?? file.asOf ?? file.generatedAt ?? ""));
   if (!Number.isFinite(stamp)) return false;
   return now.getTime() - stamp <= maxAgeHours * 3_600_000;

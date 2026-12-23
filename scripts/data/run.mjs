@@ -18,10 +18,14 @@ function metaOf(payload) {
   return payload.meta;
 }
 
-export async function buildDatasets(dir = root) {
+/** @param {string} dir
+ * @param {Record<string, () => Promise<object>>} jobs
+ */
+export async function buildDatasets(dir = root, jobs = JOBS) {
   await mkdir(dir, { recursive: true });
+  /** @type {Record<string, unknown>} */
   const datasets = {};
-  for (const [name, job] of Object.entries(JOBS)) {
+  for (const [name, job] of Object.entries(jobs)) {
     const payload = await job();
     datasets[name] = metaOf(payload);
     const file = path.join(dir, `${name}.json`);
@@ -33,11 +37,19 @@ export async function buildDatasets(dir = root) {
       const hasRows = Array.isArray(priorRows) ? priorRows.length > 0 : priorRows && typeof priorRows === "object" ? Object.keys(priorRows).length > 0 : false;
       if (hasRows && !prior?.meta?.unavailable) {
         datasets[name] = { ...prior.meta, stale: true, error: datasets[name].error ?? "source failed; kept the last good file" };
+        // The dataset page reads the file directly, and must see the same stale state as /status.
+        // Do not discard valid rows, timestamps or secondary snapshots on a failed fetch.
+        const retained = { ...prior, meta: datasets[name] };
+        if (name === "oi-change") { delete retained.snapshot; delete retained.files; }
+        await writeFile(file, JSON.stringify(retained, null, 2));
         console.log(`${name}: unavailable, kept last good file from ${prior.meta?.asOf ?? "unknown"}`);
         continue;
       }
     }
-    await writeFile(file, JSON.stringify(payload, null, 2));
+    // Sidecar files are stored separately; never duplicate the large label-free OI baseline
+    // inside the small public change table fetched by browsers and the news job.
+    const published = name === "oi-change" ? { meta: payload.meta, rows: payload.rows, note: payload.note } : payload;
+    await writeFile(file, JSON.stringify(published, null, 2));
     if (payload.history) await writeFile(path.join(dir, "iv-history.json"), JSON.stringify(payload.history, null, 2));
     if (payload.snapshot) await writeFile(path.join(dir, "oi-snapshot.json"), JSON.stringify({ snapshot: payload.snapshot }));
     for (const [extra, body] of Object.entries(payload.files ?? {})) await writeFile(path.join(dir, extra), JSON.stringify(body));
