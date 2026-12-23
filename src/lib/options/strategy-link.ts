@@ -17,7 +17,6 @@ export function strategyFromHash(hash: string, symbol: string, allowLegacy = fal
     if (!leg || typeof leg !== "object" || !["call", "put"].includes(leg.right) ||
       ![1, -1].includes(leg.side) || !Number.isFinite(leg.strike) || leg.strike <= 0 ||
       !Number.isFinite(leg.premium) || leg.premium < 0 || !Number.isSafeInteger(leg.quantity) || leg.quantity <= 0) return true;
-    if (leg.symbol == null) return !tagged;
     if (typeof leg.symbol !== "string") return true;
     const root = parseOcc(leg.symbol.replace(/\s/g, ""))?.root;
     return root !== symbol.replace(/^_/, "").replace(/\./g, "");

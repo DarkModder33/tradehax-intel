@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "SPX" };
 export default function Page() {
   return (
     <ModuleFrame title="SPX gamma and net flow" lede="Index gamma comes from the worker chain summary, so the 13 MB Cboe file stays on the server. Net flow below is the equity tape, not Cboe open/close dealer positioning.">
-      <GexBoard initial="_SPX" />
+      <GexBoard initial="_SPX" fixed />
       <SymbolFlow initial="SPY" title="Equity net flow" />
     </ModuleFrame>
   );

@@ -19,5 +19,6 @@ describe("symbol-scoped positions", () => {
   });
   it("rejects malformed contracts instead of crashing", () => {
     expect(strategyFromHash("#" + strategyHash("SPY", [{ ...leg, symbol: 4 } as unknown as StrategyLeg], null), "SPY")).toBeNull();
+    expect(strategyFromHash("#" + strategyHash("QQQ", [{ ...leg, symbol: undefined }], null), "QQQ")).toBeNull();
   });
 });

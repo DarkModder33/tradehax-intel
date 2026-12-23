@@ -85,7 +85,7 @@ export function congressCounts(bundle: Bundle, symbol: string, now: Date, days =
 export function computeSnapshot(bundle: Bundle): Snapshot {
   const universeRows: UniverseRow[] = bundle.universe?.rows ?? [];
   const bySymbol = new Map(universeRows.map((row) => [row.symbol.toUpperCase(), row]));
-  const series: Record<string, OptionsDay[]> = bundle.options?.series ?? {};
+  const series: Record<string, OptionsDay[]> = bundle.options?.stale ? {} : bundle.options?.series ?? {};
   const technicals = bundle.technicals?.rows ?? {};
   const spots: Record<string, number> = {};
   for (const symbol of DEFAULT_UNIVERSE) {
@@ -133,14 +133,14 @@ export function computeSnapshot(bundle: Bundle): Snapshot {
     });
   }
 
-  const spyIv = bundle.iv?.rows.find((row) => row.symbol === "SPY")?.iv30 ?? null;
+  const spyIv = bundle.iv?.meta?.stale || bundle.iv?.meta?.unavailable ? null : bundle.iv?.rows.find((row) => row.symbol === "SPY")?.iv30 ?? null;
   const weeks = (bundle.ats?.rows ?? []).map((row) => row.weekStartDate).filter((value): value is string => Boolean(value)).sort();
   const pulse = marketPulse(
     [
       flowComponent(series),
       breadthComponent(universeRows, technicals, spots),
       gammaComponent(latestFull(series.SPY)),
-      volatilityComponent(spyIv, bundle.ivHistory?.series?.SPY),
+      volatilityComponent(spyIv, bundle.ivHistory?.stale ? undefined : bundle.ivHistory?.series?.SPY),
       darkPoolComponent(weeks.at(-1) ?? null),
     ],
     bundle.manifest?.generatedAt ?? null,

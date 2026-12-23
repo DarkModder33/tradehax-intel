@@ -42,7 +42,8 @@ export function observedContracts(options: unknown[]): Contracts {
 
 // Scheduled full-day NYSE US-equity holidays, 2026–28. Early closes remain sessions.
 // Source: https://www.nyse.com/trade/hours-calendars (calendar checked Dec 23, 2026).
-// Outside this published range we fall back to weekday dates; update this list before 2029.
+// Refuse to advance a baseline beyond the published range until the calendar is extended.
+// The data runner retains the last good dataset and marks it stale on this error.
 const CLOSED = new Set([
   "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
   "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
@@ -53,6 +54,7 @@ const CLOSED = new Set([
 export function oiCollectionDay(now: Date): string {
   for (let days = 0; days <= 7; days += 1) {
     const day = sessionDate(new Date(now.getTime() - days * 86_400_000));
+    if (day && (day < "2026-01-01" || day > "2028-12-31")) throw new Error("OI exchange calendar unavailable for " + day + "; update NYSE trading holidays.");
     if (day && !CLOSED.has(day)) return day;
   }
   throw new Error("Could not determine OI collection date.");

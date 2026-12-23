@@ -94,13 +94,14 @@ const GAMMA_NAMES = ["SPY", "QQQ", "IWM", "NVDA", "TSLA"];
 
 /** Dealer gamma regime for the index ETFs and two single names, from the daily options history. */
 export function GammaModule() {
-  const [series, setSeries] = useState<Record<string, OptionsDay[]> | null>(null);
+  const [history, setHistory] = useState<{ series: Record<string, OptionsDay[]>; stale: boolean; asOf?: string } | null>(null);
   useEffect(() => {
     fetch(datasetUrl("options-history.json"), { cache: "no-store" })
       .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
-      .then((body: { series?: Record<string, OptionsDay[]> }) => setSeries(body.series ?? {}))
-      .catch(() => setSeries({}));
+      .then((body: { series?: Record<string, OptionsDay[]>; stale?: boolean; asOf?: string }) => setHistory({ series: body.series ?? {}, stale: body.stale === true, asOf: body.asOf }))
+      .catch(() => setHistory({ series: {}, stale: false }));
   }, []);
+  const series = history?.series;
   const rows = GAMMA_NAMES.map((symbol) => ({ symbol, day: series?.[symbol]?.at(-1) })).filter((row) => row.day && row.day.netGex != null);
   return (
     <section>
@@ -130,6 +131,7 @@ export function GammaModule() {
         ) : (
           <p className="text-xs text-muted-foreground">{series ? "No gamma history yet." : "Loading…"}</p>
         )}
+        {history?.stale ? <p role="status" className="mt-2 text-xs text-gold">Retained gamma history — stale{history.asOf ? ` (last collection ${history.asOf.slice(0, 10)})` : ""}.</p> : null}
         <p className="mt-3 text-[11px] text-muted-foreground">Open-interest gamma per 1% move, last stored session. Negative means dealers chase price.</p>
       </div>
     </section>

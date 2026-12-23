@@ -94,7 +94,7 @@ export async function generate({ dataDir, base, now = new Date(), log = console.
     sources[name] = list.length;
     fresh.push(...list);
   };
-  add("options-history", optionsAlerts(options?.series ?? {}));
+  add("options-history", optionsAlerts(options?.stale ? {} : options?.series ?? {}));
   add("insiders", insiderAlerts(insiders?.rows ?? [], today));
   add("shorts", shortAlerts(shorts?.rows ?? [], today));
   add("congress", congressAlerts(congress?.rows ?? [], today));

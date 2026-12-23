@@ -14,17 +14,22 @@ describe("cron webhook posting", () => {
   });
   it("retains the scheduled post behavior, with all outbound calls mocked", async () => {
     const webhook = "https://example.invalid/webhook";
-    const fetcher = vi.fn(async (url) => {
+    const fetcher = vi.fn(async (url, init) => {
       if (String(url).includes("api.github.com")) return Response.json({ workflow_runs: [{ id: 1, status: "in_progress", created_at: new Date().toISOString() }] });
       if (String(url).includes("/v1/chain-summary/")) return Response.json({ spot: 6000, levels: {} });
       if (String(url).includes("/data/alerts.json")) return Response.json({ alerts: [] });
-      if (url === webhook) return new Response(null, { status: 204 });
+      if (url === webhook) return new Response(null, { status: init?.method === "POST" ? 204 : 405 });
       throw new Error("unexpected external call");
     });
     vi.stubGlobal("fetch", fetcher);
     let pending;
     await worker.scheduled({ cron: "test" }, { GH_TOKEN: "fixture-only", DISCORD_WEBHOOK_URL: webhook }, { waitUntil: promise => { pending = promise; } });
     await pending;
-    expect(fetcher.mock.calls.filter(([url]) => url === webhook)).toHaveLength(1);
+    const calls = fetcher.mock.calls.filter(([url]) => url === webhook);
+    expect(calls).toHaveLength(1);
+    const [, init] = calls[0];
+    expect(init.method).toBe("POST");
+    expect(init.headers["content-type"]).toBe("application/json");
+    expect(JSON.parse(init.body)).toMatchObject({ username: "TradeHax Signal Desk", content: expect.stringContaining("**SPX GEX** spot **6000.00**") });
   });
 });

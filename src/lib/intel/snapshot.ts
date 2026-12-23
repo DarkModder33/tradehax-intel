@@ -32,7 +32,7 @@ export interface BoardRowData {
 export function boardRows(): Record<string, BoardRowData> {
   const { info, ratings, bundle } = snapshot();
   const out: Record<string, BoardRowData> = {};
-  const series = bundle.options?.series ?? {};
+  const series = bundle.options?.stale ? {} : bundle.options?.series ?? {};
   for (const [symbol, rating] of Object.entries(ratings)) {
     const row = info[symbol];
     const days = (series[symbol] ?? []).filter((day) => typeof day.spot === "number" && day.spot > 0);

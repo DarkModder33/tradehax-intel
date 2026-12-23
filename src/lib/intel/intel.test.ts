@@ -52,3 +52,20 @@ describe("Track record", () => {
     expect(record.hitRate).toBeNull();
   });
 });
+
+describe("retained market history", () => {
+  it("excludes stale options and IV inputs from new scores and uses the universe quote", async () => {
+    const { computeSnapshot } = await import("./snapshot-core");
+    const { flowComponent, gammaComponent } = await import("./pulse");
+    const day = { date: "2026-12-21", spot: 600, callPremium: 60, putPremium: 40, netGex: 1, flip: 590 };
+    expect(flowComponent({ SPY: [day] }).score).not.toBeNull();
+    expect(gammaComponent(day).score).not.toBeNull();
+    const snap = computeSnapshot({
+      technicals: null, options: { stale: true, series: { SPY: [day] } }, universe: { rows: [{ symbol: "SPY", price: 610 }] },
+      iv: { meta: { stale: true }, rows: [{ symbol: "SPY", iv30: 0.2 }] }, ivHistory: { stale: true, series: { SPY: [] } },
+      insiders: null, congress: null, earnings: null, shorts: null, ats: null, alerts: null, manifest: null,
+    });
+    expect(snap.spots.SPY).toBe(610);
+    expect(snap.pulse.components.filter((part) => ["flow", "gamma", "volatility"].includes(part.key)).map((part) => part.score)).toEqual([null, null, null]);
+  });
+});

@@ -64,6 +64,10 @@ describe("daily open-interest comparisons", () => {
     expect(next.state.symbols.NVDA).toBeUndefined();
   });
 
+  it("fails closed for dates beyond the published exchange calendar", () => {
+    expect(() => oiCollectionDay(new Date("2029-01-01T15:00:00Z"))).toThrow(/calendar unavailable/);
+  });
+
   it("distinguishes a valid zero-change comparison from insufficient coverage", () => {
     const first = updateOiState(null, [observe(100)], "2026-12-21");
     const same = updateOiState(first.state, [observe(100)], "2026-12-22");
