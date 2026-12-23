@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T15:48:33.993Z",
+    "asOf": "2026-12-23T16:18:01.141Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -216,6 +216,23 @@
       }
     },
     {
+      "id": "0001193125-26-507827:ownership.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Gu Brian Hongdi  (CIK 0001976174)",
+        "XPENG INC.  (XPEV, XPNGF)  (CIK 0001810997)"
+      ],
+      "trade": {
+        "owner": "Gu Brian Hongdi",
+        "ticker": "XPEV",
+        "code": "S",
+        "shares": 1000000,
+        "price": 5.05,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-507472:ownership.xml",
       "filed": "2026-12-21",
       "names": [
@@ -296,6 +313,23 @@
         "code": "P",
         "shares": 644,
         "price": 5.15,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001134835-26-000009:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "HACKETT DAVID  (CIK 0001134835)",
+        "TruGolf Holdings, Inc.  (TRUG)  (CIK 0001857086)"
+      ],
+      "trade": {
+        "owner": "HACKETT DAVID",
+        "ticker": "TRUG",
+        "code": "A",
+        "shares": 9333,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -399,40 +433,6 @@
         "shares": 19800,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-140299:tm2632658-1_4seq1.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Fang Rui  (CIK 0002081380)",
-        "Yuanbao Inc.  (YB)  (CIK 0001995520)"
-      ],
-      "trade": {
-        "owner": "Fang Rui",
-        "ticker": "YB",
-        "code": "M",
-        "shares": 49500,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-140274:tm2632575-1_4seq1.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Chen Yu (Kang)  (CIK 0002123823)",
-        "Canadian Solar Inc.  (CSIQ)  (CIK 0001375877)"
-      ],
-      "trade": {
-        "owner": "Chen Yu (Kang)",
-        "ticker": "CSIQ",
-        "code": "M",
-        "shares": 1907,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
