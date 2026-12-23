@@ -3,6 +3,8 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   workflow_run:
     workflows: ["data"]
@@ -10,24 +12,27 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
   cancel-in-progress: false
 
 jobs:
   build:
     # A data-branch push uses the default token and does not start this workflow.
-    # workflow_run does, and only after that job succeeds. The site itself is always built from main.
+    # workflow_run does, and only after that job succeeds. Production always builds main;
+    # pull requests validate their merge ref without publishing or taking the production concurrency slot.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
-      - name: Checkout main
+      - name: Checkout source
         uses: actions/checkout@v7
         with:
-          ref: main
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+          persist-credentials: false
 
       - name: Setup Node
         uses: actions/setup-node@v7
@@ -36,6 +41,7 @@ jobs:
           cache: npm
 
       - name: Setup Pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
         with:
           static_site_generator: next
@@ -55,6 +61,7 @@ jobs:
         with:
           ref: data
           path: data-branch
+          persist-credentials: false
 
       - name: Overlay published stories
         run: |
@@ -90,12 +97,19 @@ jobs:
           fi
 
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: out
 
   deploy:
+    # Never publish a pull request or a manual run selected on a non-production branch.
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_run')
     needs: build
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     environment:
       name: github-pages

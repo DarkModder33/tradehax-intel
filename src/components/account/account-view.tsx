@@ -121,7 +121,7 @@ export function AccountView() {
               ) : null}
               {plan !== "pro" ? <Link href="/plans/" className="btn-primary h-11 px-5">See Pro</Link> : null}
             </div>
-            <p className="mt-3 text-[12px] text-muted-foreground">Manage billing opens Stripe's secure portal: cancel in one click, switch monthly/annual, update your card or download invoices.</p>
+            <p className="mt-3 text-[12px] text-muted-foreground">Manage billing opens Stripe&apos;s secure portal: cancel in one click, switch monthly/annual, update your card or download invoices.</p>
           </section>
           <section className="surface grid content-start gap-4 p-5 md:p-6 text-[14px]">
             <div>
@@ -142,7 +142,7 @@ export function AccountView() {
                 <button type="button" onClick={signOutLocal} className="btn-ghost h-10 px-4 text-[13px]">Sign out on this device</button>
                 <button type="button" onClick={() => void signOutEverywhere()} className="btn-ghost h-10 px-4 text-[13px]">Sign out everywhere</button>
               </div>
-              <p className="mt-2 text-[12px] text-muted-foreground">Signing out doesn't cancel Pro. To cancel, use Manage billing.</p>
+              <p className="mt-2 text-[12px] text-muted-foreground">Signing out doesn&apos;t cancel Pro. To cancel, use Manage billing.</p>
             </div>
           </section>
           <SchwabTrading />
@@ -150,7 +150,7 @@ export function AccountView() {
       ) : busy !== "signin" ? (
         <>
           <section className="surface p-5 md:p-6 text-[14px]" data-testid="account-signed-out">
-            <h2 className="section-title">You're using TradeHax AI free</h2>
+            <h2 className="section-title">You&apos;re using TradeHax AI free</h2>
             <p className="mt-2 text-muted-foreground">No account is needed for the free plan. Pro members are signed in automatically after checkout.</p>
             <div className="mt-4 flex flex-wrap gap-2"><Link href="/plans/" className="btn-primary h-11 px-5">Try Pro free for {TRIAL_DAYS} days</Link></div>
           </section>

@@ -27,7 +27,9 @@ describe("navigation", () => {
     expect(chart).not.toBeNull();
     expect(flow).toBeNull();
     expect(fuzzyScore("chart", "Chart") ?? 0).toBeGreaterThan(fuzzyScore("chart", "Backtest chart notes") ?? 0);
-    expect(matchShortcut([{ key: "g", at: 0 }, { key: "c", at: 400 }], 400)).toBe("/chart/");
+    expect(matchShortcut([{ key: "g", at: 0 }, { key: "c", at: 400 }], 400)).toBe("/command/");
+    expect(matchShortcut([{ key: "g", at: 0 }, { key: "h", at: 400 }], 400)).toBe("/chart/");
+    expect(matchShortcut([{ key: "g", at: 0 }, { key: "d", at: 400 }], 400)).toBe("/desk/");
     expect(matchShortcut([{ key: "g", at: 0 }, { key: "c", at: 1400 }], 1400)).toBeNull();
   });
 });

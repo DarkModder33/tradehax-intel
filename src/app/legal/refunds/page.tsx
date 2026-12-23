@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { TRIAL_DAYS } from "@/lib/account/plans";
 import { LegalPage, SUPPORT_EMAIL } from "@/components/legal/legal-page";
 
 export const metadata: Metadata = { title: "Refund and cancellation policy", description: "How to cancel TradeHax AI Pro online, what happens to the free trial, and when you can get a refund." };
@@ -15,7 +16,7 @@ export default function Page() {
       </ul>
 
       <h2>Free trial</h2>
-      <p>Pro starts with a 7-day free trial. If you cancel at any point during the trial, you are never charged. If you don&apos;t cancel, the plan price ($29/month or $249/year) is charged when the trial ends, and the date is shown at checkout and on your account page. Stripe sends a reminder email before the trial ends.</p>
+      <p>Pro starts with a {TRIAL_DAYS}-day free trial. If you cancel at any point during the trial, you are never charged. If you don&apos;t cancel, the plan price ($29/month or $249/year) is charged when the trial ends, and the date is shown at checkout and on your account page. Stripe sends a reminder email before the trial ends.</p>
 
       <h2>Refunds</h2>
       <ul>

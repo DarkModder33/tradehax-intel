@@ -236,7 +236,7 @@ function HedgeSimulator({ summary }: { summary: ChainSummary }) {
   return (
     <section className="surface p-3 md:p-4">
       <h2 className="section-title">What happens if price moves?</h2>
-      <p className="mb-3 mt-1 text-[12px] text-muted-foreground">Estimated dealer hedging as {summary.symbol} moves, from the chain's net gamma repriced at each price.</p>
+      <p className="mb-3 mt-1 text-[12px] text-muted-foreground">Estimated dealer hedging as {summary.symbol} moves, from the chain&apos;s net gamma repriced at each price.</p>
       {profile.length < 3 ? (
         <div className="grid gap-2 text-[13px] text-muted-foreground">
           <p>The simulation reprices every contract in the chain across ±15% of spot. That needs the full chain, a larger download.</p>

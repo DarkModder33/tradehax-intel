@@ -50,7 +50,7 @@ describe("tradehax-api", () => {
 
   it("reports billing off and refuses checkout until Stripe secrets are set", async () => {
     env = { DB: createD1(), SESSION_SECRET: "s" };
-    expect(await (await call("/v1/config")).json()).toMatchObject({ billing: false, trialDays: 7, prices: { month: 29, year: 249 } });
+    expect(await (await call("/v1/config")).json()).toMatchObject({ billing: false, trialDays: 3, prices: { month: 29, year: 249 } });
     expect((await call("/v1/checkout", { method: "POST", body: { interval: "month" } })).status).toBe(503);
   });
 
@@ -67,9 +67,9 @@ describe("tradehax-api", () => {
     const created = stripe.calls.find((c) => c.path === "/v1/checkout/sessions" && c.method === "POST").params;
     expect(created.get("mode")).toBe("subscription");
     expect(created.get("payment_method_collection")).toBe("always");
-    expect(created.get("subscription_data[trial_period_days]")).toBe("7");
+    expect(created.get("subscription_data[trial_period_days]")).toBe("3");
     expect(created.get("line_items[0][price]")).toBe("price_tradehax_pro_annual");
-    expect(created.get("custom_text[submit][message]")).toMatch(/Free for 7 days, then \$249\/year/);
+    expect(created.get("custom_text[submit][message]")).toMatch(/Free for 3 days, then \$249\/year/);
     expect(created.get("success_url")).toBe("https://tradehaxai.tech/account/?checkout={CHECKOUT_SESSION_ID}");
 
     const signedIn = await (await call("/v1/auth/checkout", { method: "POST", body: { session_id: "cs_test_a1" } })).json();

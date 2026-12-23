@@ -61,17 +61,50 @@ function LevelCard({
 
 export function CommandDesk({ initial }: { initial?: string } = {}) {
   const [symbol, setSymbol] = useState(initial ?? readSymbol() ?? "SPY");
+  const openPopout = () => {
+    const url = `/command/?t=${encodeURIComponent(symbol)}&pop=1`;
+    window.open(url, `tradehax-command-${symbol}`, "popup=yes,width=1100,height=800");
+  };
+
+  return (
+    <div className="grid gap-4">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <SymbolForm symbol={symbol} onSubmit={setSymbol} />
+        <div className="flex flex-wrap items-center gap-2">
+          <button type="button" className="chip" onClick={openPopout}>
+            <ExternalLink className="mr-1 size-3.5" />
+            Pop out
+          </button>
+          <Link href={bestTickerPath(symbol)} className="chip">
+            Ticker page →
+          </Link>
+          <Link href={`/desk/`} className="chip">
+            Signal desk →
+          </Link>
+          <Link href={`/gex/?t=${encodeURIComponent(symbol)}`} className="chip">
+            Full GEX →
+          </Link>
+        </div>
+      </div>
+
+      {/* Reset ticker-specific state on selection, not in an effect. */}
+      <CommandPanels key={symbol} symbol={symbol} />
+    </div>
+  );
+}
+
+function CommandPanels({ symbol }: { symbol: string }) {
   const [summary, setSummary] = useState<ChainSummary | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [tide, setTide] = useState<TideRow | null>(null);
   const [tideError, setTideError] = useState<string | null>(null);
+  const tideMessage = workerConnected() ? tideError : "Flow worker offline — tide unavailable.";
   const live = useLiveQuotes([symbol]);
   const view = live.quotes[symbol] && live.session ? quoteView(live.quotes[symbol], live.session) : null;
 
   useEffect(() => {
     let stopped = false;
-    setLoading(true);
     fetchChainSummary(symbol)
       .then((next) => {
         if (stopped) return;
@@ -93,16 +126,13 @@ export function CommandDesk({ initial }: { initial?: string } = {}) {
 
   // Net premium for this ticker from the flow worker (UW Market Tide style, single name).
   useEffect(() => {
-    if (!workerConnected()) {
-      setTide(null);
-      setTideError("Flow worker offline — tide unavailable.");
-      return;
-    }
+    if (!workerConnected()) return;
     let stopped = false;
+    const controller = new AbortController();
     const load = async () => {
       try {
         const query = new URLSearchParams({ symbol, minPremium: "1000", limit: "400" });
-        const res = await fetch(`${workerUrl()}/v1/flow?${query}`, { cache: "no-store" });
+        const res = await fetch(`${workerUrl()}/v1/flow?${query}`, { cache: "no-store", signal: controller.signal });
         if (!res.ok) throw new Error(`flow ${res.status}`);
         const body = (await res.json()) as {
           prints?: { side?: string; premium?: number; sentiment?: string; callPut?: string; right?: string }[];
@@ -148,6 +178,7 @@ export function CommandDesk({ initial }: { initial?: string } = {}) {
     const timer = window.setInterval(load, 45_000);
     return () => {
       stopped = true;
+      controller.abort();
       window.clearInterval(timer);
     };
   }, [symbol]);
@@ -170,32 +201,8 @@ export function CommandDesk({ initial }: { initial?: string } = {}) {
     };
   }, [summary]);
 
-  const openPopout = () => {
-    const url = `/command/?t=${encodeURIComponent(symbol)}&pop=1`;
-    window.open(url, `tradehax-command-${symbol}`, "popup=yes,width=1100,height=800");
-  };
-
   return (
-    <div className="grid gap-4">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <SymbolForm symbol={symbol} onSubmit={setSymbol} />
-        <div className="flex flex-wrap items-center gap-2">
-          <button type="button" className="chip" onClick={openPopout}>
-            <ExternalLink className="mr-1 size-3.5" />
-            Pop out
-          </button>
-          <Link href={bestTickerPath(symbol)} className="chip">
-            Ticker page →
-          </Link>
-          <Link href={`/desk/`} className="chip">
-            Signal desk →
-          </Link>
-          <Link href={`/gex/?t=${encodeURIComponent(symbol)}`} className="chip">
-            Full GEX →
-          </Link>
-        </div>
-      </div>
-
+    <>
       {/* Live mark + regime */}
       <section className="grid gap-3 md:grid-cols-[1.2fr_1fr]">
         <div className="rounded-2xl px-4 py-3 ring-1 ring-foreground/10">
@@ -230,7 +237,7 @@ export function CommandDesk({ initial }: { initial?: string } = {}) {
             <p className="text-[11px] tracking-wide text-muted-foreground uppercase">Net premium (this ticker)</p>
             <RefreshCw className="size-3.5 text-muted-foreground" aria-hidden />
           </div>
-          {tideError && !tide ? <p className="mt-2 text-[12px] text-muted-foreground">{tideError}</p> : null}
+          {tideMessage && !tide ? <p className="mt-2 text-[12px] text-muted-foreground">{tideMessage}</p> : null}
           {tide ? (
             <div className="mt-2 grid grid-cols-3 gap-2">
               <div>
@@ -252,7 +259,7 @@ export function CommandDesk({ initial }: { initial?: string } = {}) {
           <p className="mt-2 text-[11px] text-muted-foreground">
             {tide
               ? `${tide.prints} recent prints · ${tide.net >= 0 ? "Call premium leads" : "Put premium leads"}. Not the full market.`
-              : "Loading premium tide…"}
+              : tideMessage ? "Premium tide unavailable." : "Loading premium tide…"}
           </p>
         </div>
       </section>
@@ -325,6 +332,6 @@ export function CommandDesk({ initial }: { initial?: string } = {}) {
         dealer key levels (SpotGamma walls/flip), and a single flow+dark-pool read (Cheddar Flow / FlowAlgo). Not financial
         advice. Levels and tide use delayed or polled data.
       </p>
-    </div>
+    </>
   );
 }

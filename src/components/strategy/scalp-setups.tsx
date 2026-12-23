@@ -11,6 +11,7 @@ import type { ChainSummary } from "@/lib/options/summary";
 import { usEquitySession } from "@/lib/market/session";
 import { cn } from "@/lib/utils";
 import { quoteEnabled } from "@/lib/live/quote";
+import { formatDigits } from "@/lib/format";
 
 function minutesToClose(now: Date): number | null {
   const parts = new Intl.DateTimeFormat("en-US", {
@@ -175,7 +176,7 @@ export function ScalpSetupsBoard() {
           <Metric label="Underlying" value={symbol} />
           <Metric label="Estimated gamma" value={summary ? summary.levels.regime : loading ? "Loading" : "Unavailable"} />
           <Metric label="Net GEX / 1%" value={summary ? summary.levels.netGex.toLocaleString("en-US", { maximumFractionDigits: 0 }) : "—"} />
-          <Metric label="Live quote" value={quoteFresh && quote ? `${currentPrice.toFixed(2)} · ${quote.source}` : "Unavailable / stale"} />
+          <Metric label="Live quote" value={quoteFresh && quote ? `${formatDigits(currentPrice, 2)} · ${quote.source}` : "Unavailable / stale"} />
         </div>
       </section>
 
