@@ -318,9 +318,14 @@ export async function institutions() {
   }
 }
 
-export async function oiChange() {
+export async function oiChange(now = new Date()) {
+  let day;
+  try {
+    day = oiCollectionDay(now);
+  } catch (error) {
+    return failed("Options open interest", error);
+  }
   const prior = await readPrior("oi-snapshot.json");
-  const day = oiCollectionDay(new Date());
   const observations = [];
   for (const symbol of UNIVERSE) {
     try {

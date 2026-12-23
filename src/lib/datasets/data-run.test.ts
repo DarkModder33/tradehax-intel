@@ -3,6 +3,7 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { buildDatasets } from "../../../scripts/data/run.mjs";
+import { oiChange } from "../../../scripts/data/jobs.mjs";
 
 const dirs: string[] = [];
 async function temp() {
@@ -14,6 +15,17 @@ async function read(dir: string, file: string) { return JSON.parse(await readFil
 afterEach(async () => { await Promise.all(dirs.splice(0).map((dir) => rm(dir, { recursive: true, force: true }))); });
 
 describe("published dataset integrity", () => {
+  it("preserves the last OI publication and continues other jobs when the calendar needs updating", async () => {
+    const dir = await temp();
+    const meta = { source: "test", rows: 0, asOf: "2028-12-29T13:00:00Z", stale: false, unavailable: false };
+    const baseline = { version: 2, symbols: {} };
+    await writeFile(path.join(dir, "oi-change.json"), JSON.stringify({ meta, rows: [] }));
+    await writeFile(path.join(dir, "oi-snapshot.json"), JSON.stringify(baseline));
+    const manifest = await buildDatasets(dir, { "oi-change": () => oiChange(new Date("2029-01-01T15:00:00Z")), downstream: async () => ({ meta, rows: [] }) });
+    expect(manifest.datasets["oi-change"]).toMatchObject({ stale: true, unavailable: false, error: expect.stringContaining("calendar unavailable") });
+    expect(await read(dir, "oi-snapshot.json")).toEqual(baseline);
+    expect(manifest.datasets.downstream).toEqual(meta);
+  });
   it("keeps last-good rows and timestamp while displaying the same stale state in file and manifest", async () => {
     const dir = await temp();
     const meta = { source: "test", rows: 1, asOf: "2026-12-22T13:00:00Z", stale: false, unavailable: false };
