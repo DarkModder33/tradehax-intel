@@ -25,7 +25,7 @@ function money(value: number): string {
 }
 
 export function GexBoard({ initial, compact = false }: { initial?: string; compact?: boolean }) {
-  const [symbol, setSymbol] = useOptionSymbol(initial);
+  const [symbol, setSymbol] = useOptionSymbol(initial, compact);
   return <GexPanels key={symbol} symbol={symbol} setSymbol={setSymbol} compact={compact} />;
 }
 function GexPanels({ symbol, setSymbol, compact }: { symbol: string; setSymbol: (symbol: string) => void; compact: boolean }) {

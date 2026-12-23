@@ -2,23 +2,29 @@ import { describe, it, expect, vi, afterEach } from "vitest";
 import worker from "./index.js";
 const endpoint = "https://tradehax-cron.example/v1/discord-test";
 afterEach(() => vi.unstubAllGlobals());
-describe("cron manual webhook test", () => {
-  it("does not make requests if disabled, unauthorized or using the wrong method", async () => {
+describe("cron webhook posting", () => {
+  it("never makes outgoing requests for retired HTTP test requests, even with a legacy token", async () => {
     const fetcher = vi.fn();
     vi.stubGlobal("fetch", fetcher);
-    const env = { DISCORD_WEBHOOK_URL: "https://example.invalid/webhook" };
-    expect((await worker.fetch(new Request(endpoint, { method: "POST" }), env)).status).toBe(404);
-    expect((await worker.fetch(new Request(endpoint, { method: "POST" }), { ...env, DISCORD_TEST_TOKEN: "test-only" })).status).toBe(401);
-    expect((await worker.fetch(new Request(endpoint, { method: "POST", headers: { Authorization: "Bearer wrong" } }), { ...env, DISCORD_TEST_TOKEN: "test-only" })).status).toBe(401);
-    expect((await worker.fetch(new Request(endpoint), { ...env, DISCORD_TEST_TOKEN: "test-only" })).status).toBe(404);
+    const env = { DISCORD_WEBHOOK_URL: "https://example.invalid/webhook", DISCORD_TEST_TOKEN: "test-only" };
+    for(const request of [new Request(endpoint), new Request(endpoint, { method: "POST" }), new Request(endpoint, { method: "POST", headers: { Authorization: "Bearer test-only" } })]) {
+      expect((await worker.fetch(request, env)).status).toBe(404);
+    }
     expect(fetcher).not.toHaveBeenCalled();
   });
-  it("allows only an authorized test and preserves the no-webhook behavior", async () => {
-    const fetcher = vi.fn();
+  it("retains the scheduled post behavior, with all outbound calls mocked", async () => {
+    const webhook = "https://example.invalid/webhook";
+    const fetcher = vi.fn(async (url) => {
+      if (String(url).includes("api.github.com")) return Response.json({ workflow_runs: [{ id: 1, status: "in_progress", created_at: new Date().toISOString() }] });
+      if (String(url).includes("/v1/chain-summary/")) return Response.json({ spot: 6000, levels: {} });
+      if (String(url).includes("/data/alerts.json")) return Response.json({ alerts: [] });
+      if (url === webhook) return new Response(null, { status: 204 });
+      throw new Error("unexpected external call");
+    });
     vi.stubGlobal("fetch", fetcher);
-    const response = await worker.fetch(new Request(endpoint, { method: "POST", headers: { Authorization: "Bearer test-only" } }), { DISCORD_TEST_TOKEN: "test-only" });
-    expect(response.status).toBe(200);
-    expect(await response.json()).toEqual({ discord: "skipped-no-webhook" });
-    expect(fetcher).not.toHaveBeenCalled();
+    let pending;
+    await worker.scheduled({ cron: "test" }, { GH_TOKEN: "fixture-only", DISCORD_WEBHOOK_URL: webhook }, { waitUntil: promise => { pending = promise; } });
+    await pending;
+    expect(fetcher.mock.calls.filter(([url]) => url === webhook)).toHaveLength(1);
   });
 });

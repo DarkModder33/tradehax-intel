@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import { SymbolNavigationObserver } from "@/components/options/symbol-navigation-observer";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import { FloatingAi } from "@/components/floating-ai";
@@ -100,6 +102,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {/* Pro members: hide ad slots before paint from the cached plan (24 h); the API re-checks after load. */}
         <script dangerouslySetInnerHTML={{ __html: "try{var p=JSON.parse(localStorage.getItem('tradehax.plan')||'null');if(p&&p.plan==='pro'&&p.until>Date.now())document.documentElement.dataset.plan='pro'}catch(e){}" }} />
         <RegisterSw />
+        <Suspense fallback={null}><SymbolNavigationObserver /></Suspense>
         <FloatingAi />
         <script
           type="application/ld+json"

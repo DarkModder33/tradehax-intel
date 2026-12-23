@@ -1,6 +1,5 @@
 // tradehax-cron: backup trigger for the data workflow + optional Discord alerts.
-// Secrets: GH_TOKEN (actions:write). Optional: DISCORD_WEBHOOK_URL for alert posts,
-// DISCORD_TEST_TOKEN for an authenticated manual test.
+// Secrets: GH_TOKEN (actions:write). Optional: DISCORD_WEBHOOK_URL for alert posts.
 const REPO = "DarkModder33/tradehax-intel";
 const WORKFLOW = "data.yml";
 const RECENT_MIN = 25;
@@ -108,16 +107,8 @@ const handler = {
         discord: Boolean(env.DISCORD_WEBHOOK_URL),
       });
     }
-    if (url.pathname === "/v1/discord-test" && request.method === "POST") {
-      // CORS is not authentication. Never let a public caller trigger a webhook post.
-      // With no dedicated test token configured, disable only the manual route.
-      if (!env.DISCORD_TEST_TOKEN) return Response.json({ error: "not found" }, { status: 404 });
-      if (request.headers.get("Authorization") !== `Bearer ${env.DISCORD_TEST_TOKEN}`) {
-        return Response.json({ error: "unauthorized" }, { status: 401 });
-      }
-      const result = await postDiscord(env);
-      return Response.json(result);
-    }
+    // Manual HTTP webhook tests are intentionally retired: a retried request could
+    // duplicate externally visible alerts. Only the scheduled handler may post.
     return new Response("tradehax-cron", { status: 404 });
   },
 };

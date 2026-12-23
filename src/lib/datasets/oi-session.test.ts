@@ -46,7 +46,22 @@ describe("daily open-interest comparisons", () => {
 
   it("keeps the ET trading date across UTC midnight and Saturday", () => {
     expect(oiCollectionDay(new Date("2026-12-23T02:00:00Z"))).toBe("2026-12-22");
-    expect(oiCollectionDay(new Date("2026-12-26T18:00:00Z"))).toBe("2026-12-25");
+    expect(oiCollectionDay(new Date("2026-12-26T18:00:00Z"))).toBe("2026-12-24");
+  });
+
+  it("does not use exchange holidays as new baseline dates", () => {
+    expect(oiCollectionDay(new Date("2026-12-25T15:00:00Z"))).toBe("2026-12-24");
+    expect(oiCollectionDay(new Date("2027-03-26T15:00:00Z"))).toBe("2027-03-25");
+    expect(oiCollectionDay(new Date("2027-12-31T15:00:00Z"))).toBe("2027-12-31");
+  });
+
+  it("recovers from malformed persisted history without losing valid symbols", () => {
+    const first = updateOiState(null, [observe(100)], "2026-12-21");
+    const mixed = { version: 2, symbols: { ...first.state.symbols, QQQ: { latest: null }, NVDA: { latest: { day: "not a date" } } } };
+    const next = updateOiState(mixed, [observe(120), { symbol: "QQQ", source: "Cboe delayed", contracts: { QQQ261231C00500000: 10 } }], "2026-12-22");
+    expect(next.rows[0]).toMatchObject({ previous: 100, current: 120 });
+    expect(next.state.symbols.QQQ.latest.day).toBe("2026-12-22");
+    expect(next.state.symbols.NVDA).toBeUndefined();
   });
 
   it("distinguishes a valid zero-change comparison from insufficient coverage", () => {

@@ -25,6 +25,29 @@ describe("published dataset integrity", () => {
     expect(file.meta).toMatchObject({ ...meta, stale: true, error: "upstream unavailable" });
   });
 
+  it("retains a successfully published empty OI result on collection failure", async () => {
+    const dir = await temp();
+    const meta = { source: "test", rows: 0, asOf: "2026-12-22T13:00:00Z", stale: false, unavailable: false };
+    await buildDatasets(dir, { "oi-change": async () => ({ meta, rows: [], note: "baseline warming" }) });
+    await buildDatasets(dir, { "oi-change": async () => ({ meta: { ...meta, asOf: null, unavailable: true, error: "offline" }, rows: [] }) });
+    expect(await read(dir, "oi-change.json")).toMatchObject({ meta: { ...meta, stale: true, error: "offline" }, rows: [], note: "baseline warming" });
+  });
+
+  it("marks retained IV sidecars stale, then clears the flag on successful refresh", async () => {
+    const dir = await temp();
+    const meta = { source: "test", rows: 1, asOf: "2026-12-22T13:00:00Z", stale: false, unavailable: false };
+    const history = { series: { SPY: [] } };
+    const options = { asOf: meta.asOf, series: { SPY: [] } };
+    const jobs = { iv: async () => ({ meta, rows: [{ symbol: "SPY" }], history, files: { "options-history.json": options } }) };
+    await buildDatasets(dir, jobs);
+    await buildDatasets(dir, { iv: async () => ({ meta: { ...meta, rows: 0, unavailable: true, error: "offline" }, rows: [] }) });
+    expect(await read(dir, "iv-history.json")).toMatchObject({ ...history, stale: true });
+    expect(await read(dir, "options-history.json")).toMatchObject({ ...options, stale: true });
+    await buildDatasets(dir, jobs);
+    expect(await read(dir, "iv-history.json")).toEqual(history);
+    expect(await read(dir, "options-history.json")).toEqual(options);
+  });
+
   it("publishes a small OI table and stores its baseline separately, retaining it after failure", async () => {
     const dir = await temp();
     const meta = { source: "test", rows: 1, asOf: "2026-12-22T13:00:00Z", stale: false, unavailable: false };
