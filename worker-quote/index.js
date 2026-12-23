@@ -20,7 +20,7 @@ const ETFS = new Set(UNIVERSE.slice(0, 18));
 const ORIGINS = new Set(["https://tradehaxai.tech", "https://www.tradehaxai.tech"]);
 const TTL = 15;
 const CRYPTO_TTL = 8;
-const MAX_CRYPTO = 12; // Preserve the deployed API contract; the site uses smaller batches.
+const MAX_CRYPTO = 8; // Worst case five subrequests per symbol; keep headroom for rate limiting.
 const SCHWAB = "https://api.schwabapi.com/marketdata/v1";
 const CHAIN_API = "https://tradehax-intel-worker-bf2f623ce81a.herokuapp.com";
 const NY_DAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
@@ -237,7 +237,7 @@ async function fromYahoo(symbol) {
   const regularClose = meta.regularMarketPrice;
   const base = {
     source: "Yahoo",
-    marketStatus: null,
+    marketStatus: yahooMarketStatus(meta, new Date()),
     regularClose,
     regularCloseTime: regularTime ? new Date(regularTime * 1000).toISOString() : null,
     regularChange: prevClose != null ? round(regularClose - prevClose) : null,
@@ -256,12 +256,22 @@ async function fromYahoo(symbol) {
   return base;
 }
 
+export function yahooMarketStatus(meta, now) {
+  const period = meta?.currentTradingPeriod;
+  const currentDay = NY_DAY.format(now);
+  const valid = p => Number.isFinite(p?.start) && Number.isFinite(p?.end) && p.start < p.end &&
+    NY_DAY.format(new Date(p.start * 1000)) === currentDay;
+  if (!valid(period?.regular)) return "closed"; // no verified session for today
+  const inside = p => valid(p) && now.getTime() / 1000 >= p.start && now.getTime() / 1000 < p.end;
+  return inside(period.regular) ? "regular" : inside(period.pre) ? "pre" : inside(period.post) ? "post" : "closed";
+}
+
 /** Session by the clock, except a weekday the exchange reports closed (a holiday) is closed. */
 export function marketSession(now, quotes) {
   const clock = sessionAt(now);
   const reported = quotes.filter(q => !q.stale).map((q) => q.marketStatus).filter(Boolean);
-  if (clock !== "closed" && reported.length && reported.every((s) => s === "closed")) return "closed";
-  return clock;
+  if (clock === "closed" || !reported.length || reported.every(s => s === "closed")) return "closed";
+  return reported.includes(clock) ? clock : "closed";
 }
 
 async function quoteFor(symbol, ctx, token) {
@@ -326,6 +336,13 @@ async function fromCoinbase(symbol){
     ext: null, live: true, realtime: true, product,
   };
 }
+export function polygonTimestamp(value) {
+  const n = Number(value);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  const ms = n >= 1e17 ? n / 1e6 : n >= 1e14 ? n / 1000 : n >= 1e11 ? n : n * 1000;
+  const date = new Date(ms);
+  return Number.isFinite(date.getTime()) ? date.toISOString() : null;
+}
 async function fromPolygonCrypto(symbol, apiKey){
   if(!apiKey) throw new Error("polygon no key");
   const ticker = CRYPTO_POLYGON[symbol];
@@ -346,7 +363,7 @@ async function fromPolygonCrypto(symbol, apiKey){
   const changePct = prevClose ? round((price/prevClose-1)*100,3) : null;
   return {
     symbol, asset:"crypto", source:"Polygon", marketStatus:"regular",
-    regularClose: price, regularCloseTime: last.t ? new Date(last.t).toISOString() : new Date().toISOString(),
+    regularClose: price, regularCloseTime: polygonTimestamp(last.t ?? t.updated),
     regularChange: change, regularChangePct: changePct, prevClose,
     bid: num(t.lastQuote?.bp), ask: num(t.lastQuote?.ap),
     volume: num(day.v), mark: price, high: num(day.h), low: num(day.l), open: num(day.o),
@@ -459,7 +476,7 @@ export function delayedExpirations(snapshot, symbol) {
 }
 export function delayedChain(snapshot, symbol, params) {
   // Do not silently interpret unsupported Schwab strike-selection modes.
-  if (!["ALL","NTM","ITM","OTM"].includes(params.range)) return null;
+  if (!["NTM","ITM","OTM"].includes(params.range)) return null;
   const expiryDtes = new Map(delayedExpirations(snapshot,symbol).expirations.map(e=>[e.date,e.dte]));
   const side = (right) => {
     if (params.contractType !== "ALL" && params.contractType.toLowerCase() !== right) return [];
@@ -469,7 +486,7 @@ export function delayedChain(snapshot, symbol, params) {
       const itm = right === "call" ? c.strike < snapshot.spot : c.strike > snapshot.spot;
       if (params.range === "ITM" && !itm || params.range === "OTM" && itm) continue;
       if (!byExpiry.has(c.expiry)) byExpiry.set(c.expiry,[]);
-      byExpiry.get(c.expiry).push({strike:c.strike,bid:num(c.bid),ask:num(c.ask),last:num(c.last),mark:null,vol:num(c.volume),oi:num(c.openInterest),delta:num(c.delta),gamma:num(c.gamma),theta:num(c.theta),vega:num(c.vega),iv:num(c.iv)==null?null:num(c.iv)*100,inTheMoney:itm,symbol:c.symbol});
+      byExpiry.get(c.expiry).push({strike:c.strike,bid:num(c.bid),ask:num(c.ask),last:num(c.last),mark:null,vol:num(c.volume),oi:num(c.openInterest),delta:num(c.delta),gamma:num(c.gamma),theta:num(c.theta),vega:num(c.vega),iv:num(c.iv),inTheMoney:itm,symbol:c.symbol});
     }
     return [...byExpiry.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([expiration,rows])=>({expiration,dte:expiryDtes.get(expiration),contracts:rows.sort((a,b)=>Math.abs(a.strike-snapshot.spot)-Math.abs(b.strike-snapshot.spot)||a.strike-b.strike).slice(0,params.strikeCount).sort((a,b)=>a.strike-b.strike)}));
   };
@@ -478,7 +495,7 @@ export function delayedChain(snapshot, symbol, params) {
 async function sessionHours(token){const body=await schwabGet("/markets/equity",token,5000);const eq=body?.equity?.EQ;if(!eq)throw new Error("no equity hours");return{source:"Schwab",date:eq.date,isOpen:eq.isOpen===true,marketType:eq.marketType,sessionHours:eq.sessionHours,clockSession:sessionAt(new Date()),asOf:new Date().toISOString()};}
 async function expirationChain(symbol,token){const q=symbol==="BRKB"?"BRK.B":symbol;const body=await schwabGet("/expirationchain?symbol="+encodeURIComponent(q),token,8000);const list=body?.expirationList??[];return{source:"Schwab",symbol:q,count:list.length,expirations:list.map(e=>({date:e.expirationDate,dte:e.daysToExpiration,type:e.expirationType,settlement:e.settlementType,standard:e.standard===true,roots:e.optionRoots})),asOf:new Date().toISOString()};}
 async function instrument(symbol,token){const q=symbol==="BRKB"?"BRK.B":symbol;const body=await schwabGet("/instruments?symbol="+encodeURIComponent(q)+"&projection=symbol-search",token,5000);const row=body?.instruments?.[0];if(!row)throw new Error("instrument not found");return{source:"Schwab",...row,asOf:new Date().toISOString()};}
-async function optionChain(symbol,token,params){const q=symbol==="BRKB"?"BRK.B":symbol;const search=new URLSearchParams({symbol:q,strategy:"SINGLE",includeUnderlyingQuote:"true"});if(params.fromDate)search.set("fromDate",params.fromDate);if(params.toDate)search.set("toDate",params.toDate);if(params.contractType)search.set("contractType",params.contractType);if(params.strikeCount)search.set("strikeCount",String(params.strikeCount));if(params.range)search.set("range",params.range);const body=await schwabGet("/chains?"+search.toString(),token,12000);const underlying=body?.underlying||{};const callMap=body?.callExpDateMap||{};const putMap=body?.putExpDateMap||{};const summarize=map=>{const out=[];for(const[expKey,strikes]of Object.entries(map)){const parts=expKey.split(":");const date=parts[0];const dte=parts[1];const rows=[];for(const[strike,arr]of Object.entries(strikes)){const c=Array.isArray(arr)?arr[0]:arr;if(!c)continue;rows.push({strike:Number(strike),bid:num(c.bidPrice),ask:num(c.askPrice),last:num(c.lastPrice),mark:num(c.markPrice),vol:num(c.totalVolume),oi:num(c.openInterest),delta:num(c.delta),gamma:num(c.gamma),theta:num(c.theta),vega:num(c.vega),iv:num(c.volatility),inTheMoney:c.isInTheMoney===true,symbol:c.symbol});}rows.sort((a,b)=>a.strike-b.strike);out.push({expiration:date,dte:dte==null||!Number.isFinite(Number(dte))?null:Number(dte),contracts:rows});}out.sort((a,b)=>(a.dte??999)-(b.dte??999));return out;};return{source:"Schwab",symbol:q,status:body?.status,strategy:body?.strategy,underlying:{symbol:underlying.symbol||q,last:num(underlying.last),mark:num(underlying.mark),bid:num(underlying.bid),ask:num(underlying.ask),change:num(underlying.change??underlying.markChange),percentChange:num(underlying.percentChange??underlying.markPercentChange),high:num(underlying.highPrice),low:num(underlying.lowPrice),close:num(underlying.close),volume:num(underlying.totalVolume)},calls:summarize(callMap),puts:summarize(putMap),asOf:new Date().toISOString()};}
+async function optionChain(symbol,token,params){const q=symbol==="BRKB"?"BRK.B":symbol;const search=new URLSearchParams({symbol:q,strategy:"SINGLE",includeUnderlyingQuote:"true"});if(params.fromDate)search.set("fromDate",params.fromDate);if(params.toDate)search.set("toDate",params.toDate);if(params.contractType)search.set("contractType",params.contractType);if(params.strikeCount)search.set("strikeCount",String(params.strikeCount));if(params.range)search.set("range",params.range);const body=await schwabGet("/chains?"+search.toString(),token,12000);const underlying=body?.underlying||{};const callMap=body?.callExpDateMap||{};const putMap=body?.putExpDateMap||{};const summarize=map=>{const out=[];for(const[expKey,strikes]of Object.entries(map)){const parts=expKey.split(":");const date=parts[0];const dte=parts[1];const rows=[];for(const[strike,arr]of Object.entries(strikes)){const c=Array.isArray(arr)?arr[0]:arr;if(!c)continue;rows.push({strike:Number(strike),bid:num(c.bidPrice),ask:num(c.askPrice),last:num(c.lastPrice),mark:num(c.markPrice),vol:num(c.totalVolume),oi:num(c.openInterest),delta:num(c.delta),gamma:num(c.gamma),theta:num(c.theta),vega:num(c.vega),iv:num(c.volatility)==null?null:num(c.volatility)/100,inTheMoney:c.isInTheMoney===true,symbol:c.symbol});}rows.sort((a,b)=>a.strike-b.strike);out.push({expiration:date,dte:dte==null||!Number.isFinite(Number(dte))?null:Number(dte),contracts:rows});}out.sort((a,b)=>(a.dte??999)-(b.dte??999));return out;};return{source:"Schwab",symbol:q,status:body?.status,strategy:body?.strategy,underlying:{symbol:underlying.symbol||q,last:num(underlying.last),mark:num(underlying.mark),bid:num(underlying.bid),ask:num(underlying.ask),change:num(underlying.change??underlying.markChange),percentChange:num(underlying.percentChange??underlying.markPercentChange),high:num(underlying.highPrice),low:num(underlying.lowPrice),close:num(underlying.close),volume:num(underlying.totalVolume)},calls:summarize(callMap),puts:summarize(putMap),asOf:new Date().toISOString()};}
 
 
 export default {
@@ -490,6 +507,14 @@ export default {
     const token = env.SCHWAB_ACCESS_TOKEN || null;
     const polygonKey = env.POLYGON_API_KEY || null;
     const path = url.pathname;
+    const expensive = path.startsWith("/v1/") && path !== "/v1/crypto/universe" || (path === "/health" || path === "/") && url.searchParams.has("probe");
+    if (expensive) {
+      if (!env.LIMITER) return json({error:"rate_limiter_unavailable"},503,origin,0);
+      let allowed;
+      try { allowed = (await env.LIMITER.limit({key:request.headers.get("CF-Connecting-IP") || "unknown"})).success; }
+      catch { return json({error:"rate_limiter_unavailable"},503,origin,0); }
+      if (!allowed) return json({error:"rate_limited"},429,origin,0);
+    }
     if (url.pathname === "/health" || url.pathname === "/") {
       const body = { ok: true, session: sessionAt(new Date()), asOf: new Date().toISOString(), schwab: !!token, schwabConfigured: !!token, polygon: !!polygonKey, polygonConfigured: !!polygonKey, crypto: true };
       // ?probe=1 checks upstream sources live (uncached).
@@ -531,13 +556,20 @@ export default {
       if (!UNIVERSE.includes(symbol)) return json({error:"symbol not in covered universe"},400,origin,0);
       const params = chainParams(url.searchParams);
       if (!params) return json({error:"invalid option-chain parameters"},400,origin,0);
+      const cacheKey = new Request("https://quote.cache/options/v1/" + symbol + "/" + (path === "/v1/expirations" ? "expirations" : encodeURIComponent(JSON.stringify(params))));
+      const hit = await caches.default.match(cacheKey).catch(()=>null);
+      if (hit) return json(await hit.json(),200,origin,30);
+      const respond = result => {
+        ctx.waitUntil(caches.default.put(cacheKey,new Response(JSON.stringify(result),{headers:{"Cache-Control":"public, max-age=30"}})).catch(()=>{}));
+        return json(result,200,origin,30);
+      };
       if (token) {
-        try { return json(path === "/v1/expirations" ? await expirationChain(symbol,token) : await optionChain(symbol,token,params),200,origin,30); } catch { /* Delayed fallback preserves source and observation time. */ }
+        try { return respond(path === "/v1/expirations" ? await expirationChain(symbol,token) : await optionChain(symbol,token,params)); } catch { /* Delayed fallback preserves source and observation time. */ }
       }
       try {
         const snapshot = await delayedSnapshot(symbol);
         const result = path === "/v1/expirations" ? delayedExpirations(snapshot,symbol) : delayedChain(snapshot,symbol,params);
-        if (result) return json(result,200,origin,30);
+        if (result) return respond(result);
         return json({error:"range not supported by delayed source",source:snapshot.source},400,origin,0);
       } catch { return json({error:"option_chain_unavailable",source:"Schwab or delayed chain"},503,origin,0); }
     }
@@ -547,17 +579,16 @@ export default {
       const wanted = [...new Set(raw.split(",").map(s=>s.trim().replace(/USDT$|USD$/,"")).filter(s=>CRYPTO.includes(s)))].slice(0,MAX_CRYPTO);
       if (!wanted.length) return json({error:"symbols must be covered crypto",covered:CRYPTO},400,origin,0);
       const getQuote = (symbol,key) => cryptoQuoteFor(symbol,ctx,key).catch(()=>({symbol,asset:"crypto",error:"upstream unavailable"}));
-      const first = await getQuote(wanted[0],polygonKey);
-      const results = [first,...await Promise.all(wanted.slice(1).map(symbol=>getQuote(symbol,first.source === "Polygon" ? polygonKey : null)))];
-      return json({asOf:new Date().toISOString(),session:"regular",asset:"crypto",source:polygonKey?"Polygon|Coinbase":"Coinbase",quotes:Object.fromEntries(results.map(q=>[q.symbol,q]))},200,origin,CRYPTO_TTL);
+      const results = await Promise.all(wanted.map(symbol=>getQuote(symbol,polygonKey)));
+      const sources = [...new Set(results.map(q=>q.source).filter(Boolean))].sort();
+      return json({asOf:new Date().toISOString(),session:"regular",asset:"crypto",source:sources.join("|") || "unavailable",quotes:Object.fromEntries(results.map(q=>[q.symbol,q]))},200,origin,CRYPTO_TTL);
     }
     if (url.pathname !== "/v1/quote") return json({ error: "not found" }, 404, origin, 60);
     const wanted = [...new Set((url.searchParams.get("symbols") ?? "").toUpperCase().split(",").map((s) => s.trim().replace("BRK.B", "BRKB")).filter((s) => UNIVERSE.includes(s)))].slice(0, MAX_SYMBOLS);
     if (!wanted.length) return json({ error: "symbols must be covered tickers" }, 400, origin, 60);
     const now = new Date();
     const getQuote = (symbol, accessToken) => quoteFor(symbol,ctx,accessToken).catch(error=>({symbol,error:safeUpstreamError(error)}));
-    const first = await getQuote(wanted[0],token);
-    const results = [first,...await Promise.all(wanted.slice(1).map(symbol=>getQuote(symbol,first.source === "Schwab" ? token : null)))];
+    const results = await Promise.all(wanted.map(symbol=>getQuote(symbol,token)));
     const quotes = {};
     for (const quote of results) quotes[quote.symbol] = quote;
     return json({ asOf: now.toISOString(), session: marketSession(now, results), quotes }, 200, origin);

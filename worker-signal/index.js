@@ -191,7 +191,7 @@ export function featuresAt(book, spyClose, i) {
     rev5: mean(rets.slice(-5)),
     beta: fit.beta,
     r2: fit.r2,
-    lastResid: isSpy || spyLast == null ? 0 : lastRet - (fit.alpha + fit.beta * spyLast),
+    lastResid: isSpy ? 0 : spyLast == null ? null : lastRet - (fit.alpha + fit.beta * spyLast),
     mktDrift: mean(alignedRets.slice(-5).map((row) => row.market)),
     vol: ewmaVol(rets),
     rsi: rsi(closes),
@@ -203,14 +203,14 @@ function partsOf(f) {
     momentum: clamp(0.035 * f.mom20, -0.03, 0.03),
     reversion: clamp(-0.35 * f.rev5, -0.03, 0.03),
     factor: clamp(0.45 * f.beta * f.mktDrift, -0.03, 0.03),
-    residual: clamp(-0.2 * f.lastResid, -0.025, 0.025),
+    residual: f.lastResid == null ? null : clamp(-0.2 * f.lastResid, -0.025, 0.025),
   };
 }
 
 function combine(parts, weights) {
-  let s = 0;
-  for (const key of KEYS) s += weights[key] * parts[key];
-  return finite(s);
+  let s = 0, total = 0;
+  for (const key of KEYS) if (parts[key] != null) { s += weights[key] * parts[key]; total += weights[key]; }
+  return total ? finite(s/total) : 0;
 }
 
 function updateWeights(weights, loss) {
@@ -266,7 +266,7 @@ export async function buildDesk(symbol) {
       const nextIdx = index[name].get(next);
       if (idx == null || nextIdx == null) continue;
       const features = featuresAt(books[name], spyClose, idx);
-      if (!features) continue;
+      if (!features || features.lastResid == null) continue;
       const parts = partsOf(features);
       const realized = Math.log(books[name].bars[nextIdx].close / books[name].bars[idx].close);
       for (const key of KEYS) loss[key] += (parts[key] - realized) ** 2;
@@ -337,6 +337,7 @@ export async function buildDesk(symbol) {
     history,
     cone,
     quality: "delayed",
+    residualAvailable: features?.lastResid != null,
     disclaimer: "Not investment advice. Delayed bars. The hit rate is this name's replay, not a promise about the next bar.",
     fetchedAt: new Date().toISOString(),
   };
@@ -354,7 +355,7 @@ export default {
     if (url.pathname !== "/v1/desk") return json({ error: "not found" }, 404, origin, 60);
     const symbol = (url.searchParams.get("symbol") ?? "NVDA").toUpperCase();
     if (!SYMBOLS.has(symbol)) return json({ error: "symbol is outside the desk universe" }, 400, origin, 60);
-    const key = new Request(`https://signal.cache/v2/${symbol}`);
+    const key = new Request(`https://signal.cache/v3/${symbol}`);
     let cache;
     try {
       cache = caches.default;

@@ -122,9 +122,9 @@ async function handle(request, env) {
     if (await limited(env, request, "schwab")) return reply({ error: "Too many Schwab requests. Try again in a minute." }, 429);
     try {
       if (path === "/v1/schwab/status" && request.method === "GET") return reply(await schwabStatus(env, auth.user.id));
+      if (path === "/v1/schwab/disconnect" && request.method === "POST") return reply(await disconnectSchwab(env, auth.user.id));
       if (!schwabConfigured(env)) return reply({error:"Schwab account access is not configured."},503);
       if (path === "/v1/schwab/connect" && request.method === "POST") return reply(await beginSchwabConnect(env, auth.user.id));
-      if (path === "/v1/schwab/disconnect" && request.method === "POST") return reply(await disconnectSchwab(env, auth.user.id));
       if (path === "/v1/schwab/accounts" && request.method === "GET") return reply(await schwabAccounts(env, auth.user.id));
       if (path === "/v1/schwab/orders" && request.method === "GET") return reply(await schwabOrders(env, auth.user.id, url.searchParams.get("accountHash"), url.searchParams.get("from"), url.searchParams.get("to")));
       if (path === "/v1/schwab/orders/preview" && request.method === "POST") return reply(await previewSchwabOrder(env, auth.user.id, await readJson(request)));

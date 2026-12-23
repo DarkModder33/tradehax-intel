@@ -4,3 +4,8 @@ name = "tradehax-quote"
 main = "index.js"
 compatibility_date = "2026-11-30"
 workers_dev = true
+
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "3303"
+simple = { limit = 60, period = 60 }

@@ -9,10 +9,18 @@ export function createD1() {
     bind: (...values) => statement(sql, values.map((value) => (value === undefined ? null : value))),
     first: async () => sqlite.prepare(sql).get(...params) ?? null,
     all: async () => ({ results: sqlite.prepare(sql).all(...params) }),
+    syncRun: () => {
+      const info = sqlite.prepare(sql).run(...params);
+      return { success: true, meta: { changes: Number(info.changes) } };
+    },
     run: async () => {
       const info = sqlite.prepare(sql).run(...params);
       return { success: true, meta: { changes: Number(info.changes) } };
     },
   });
-  return { prepare: (sql) => statement(sql), sqlite };
+  return { prepare: (sql) => statement(sql), sqlite, batch: async (statements) => {
+    sqlite.exec("BEGIN");
+    try { const result = statements.map(s => s.syncRun()); sqlite.exec("COMMIT"); return result; }
+    catch (error) { sqlite.exec("ROLLBACK"); throw error; }
+  } };
 }

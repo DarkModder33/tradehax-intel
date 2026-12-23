@@ -211,15 +211,17 @@ async function schwabFetch(env, userId, path, init = {}) {
 }
 
 export async function schwabStatus(env, userId) {
-  if (!schwabConfigured(env)) return { configured: false, connected: false, ordersEnabled: false, linkedAt: null };
-  const row = await env.DB.prepare("SELECT updated_at FROM schwab_connections WHERE user_id = ?").bind(userId).first();
-  return { configured: true, connected: Boolean(row), ordersEnabled: env.SCHWAB_TRADING_ENABLED === "true", linkedAt: row?.updated_at ?? null };
+  const configured = schwabConfigured(env);
+  const table = await env.DB.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='schwab_connections'").first();
+  const row = table ? await env.DB.prepare("SELECT updated_at FROM schwab_connections WHERE user_id = ?").bind(userId).first() : null;
+  return { configured, connected: Boolean(row), ordersEnabled: configured && env.SCHWAB_TRADING_ENABLED === "true", linkedAt: row?.updated_at ?? null };
 }
 
 export async function disconnectSchwab(env, userId) {
-  await env.DB.prepare("DELETE FROM schwab_connections WHERE user_id = ?").bind(userId).run();
-  await env.DB.prepare("DELETE FROM schwab_order_approvals WHERE user_id = ?").bind(userId).run();
-  await env.DB.prepare("DELETE FROM schwab_oauth_states WHERE user_id = ?").bind(userId).run();
+  for (const table of ["schwab_connections","schwab_order_approvals","schwab_oauth_states"]) {
+    if (await env.DB.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name=?").bind(table).first())
+      await env.DB.prepare("DELETE FROM " + table + " WHERE user_id = ?").bind(userId).run();
+  }
   return { ok: true };
 }
 

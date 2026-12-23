@@ -122,14 +122,28 @@ export async function allowance(env, ip, auth) {
 export async function reserveAnswer(env, quota) {
   if (!env.DB) return { ok: false, reason: "quota-unavailable" };
   const global = `global:${quota.day}`;
-  // Migrate today's legacy KV count exactly once; preserve the existing daily budget.
-  const prior = await env.DB.prepare("SELECT n FROM ai_usage WHERE key = ?").bind(global).first();
-  if (!prior) {
-    if (!env.USAGE) return { ok: false, reason: "quota-unavailable" };
-    const raw = await env.USAGE.get(`day:${quota.day}`);
-    const count = raw == null ? 0 : Number(raw);
-    if (!Number.isSafeInteger(count) || count < 0) return { ok:false, reason:"quota-unavailable" };
-    await env.DB.prepare("INSERT INTO ai_usage (key,day,n) VALUES (?,?,?) ON CONFLICT(key) DO NOTHING").bind(global,quota.day,count).run();
+  // Reconcile the legacy global KV count with a monotonic D1 watermark, including
+  // late old-version writes during the 100% cutover. D1 batch is transactional.
+  // KV is eventually consistent; never deliberately split traffic with the old version.
+  if (!env.USAGE) return {ok:false,reason:"quota-unavailable"};
+  const raw = await env.USAGE.get(`day:${quota.day}`);
+  const count = raw == null ? 0 : Number(raw);
+  if (!Number.isSafeInteger(count) || count < 0) return {ok:false,reason:"quota-unavailable"};
+  const watermark = `legacy-global:${quota.day}`;
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO ai_usage(key,day,n) VALUES(?,?,0) ON CONFLICT(key) DO NOTHING").bind(global,quota.day),
+    env.DB.prepare("UPDATE ai_usage SET n=n+MAX(0,?-COALESCE((SELECT n FROM ai_usage WHERE key=?),0)) WHERE key=?").bind(count,watermark,global),
+    env.DB.prepare("INSERT INTO ai_usage(key,day,n) VALUES(?,?,?) ON CONFLICT(key) DO UPDATE SET n=MAX(ai_usage.n,excluded.n)").bind(watermark,quota.day,count),
+  ]);
+  // Earlier D1-enabled deployments already persisted per-user counts; import a legacy
+  // KV-only allowance only when no row exists, without overwriting current usage.
+  if (!(await env.DB.prepare("SELECT n FROM ai_usage WHERE key = ?").bind(quota.key).first()) && env.USAGE) {
+    const raw = await env.USAGE.get(quota.key);
+    if (raw != null) {
+      const count=Number(raw);
+      if (!Number.isSafeInteger(count) || count < 0) return {ok:false,reason:"quota-unavailable"};
+      await env.DB.prepare("INSERT INTO ai_usage (key,day,n) VALUES (?,?,?) ON CONFLICT(key) DO NOTHING").bind(quota.key,quota.day,count).run();
+    }
   }
   const result = await env.DB.prepare(`
     WITH eligible AS MATERIALIZED (
@@ -155,7 +169,7 @@ export async function reserveAnswer(env, quota) {
   return {ok:false,reason:"quota"};
 }
 async function underIpLimit(env, ip) {
-  if (!env.LIMITER) return false;
+  if (!env.LIMITER) throw new Error("limiter binding unavailable");
   return (await env.LIMITER.limit({key:ip})).success === true;
 }
 async function readQuestion(request) {
@@ -209,7 +223,10 @@ const worker = {
     const base = { asOf: ctx.generatedAt, tickers: symbols, model: null, fallback: false };
 
     const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
-    if (!(await underIpLimit(env, ip).catch(()=>false))) return json({ ...base, fallback: true, reason: "rate", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+    let allowed;
+    try { allowed = await underIpLimit(env, ip); }
+    catch { console.warn("AI limiter unavailable"); return json({...base,fallback:true,reason:"limiter-unavailable",answer:fallbackAnswer(ctx,symbols)},200,origin); }
+    if (!allowed) return json({ ...base, fallback: true, reason: "rate", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     const auth = await authenticate(request, env).catch(() => null);
     const quota = await allowance(env, ip, auth);
     const plan = quota.pro ? "pro" : "free";
@@ -229,7 +246,7 @@ const worker = {
       if (!answer) throw new Error("empty");
       return json({ ...base, model, answer, plan, limit: quota.limit, remaining: reservation.remaining }, 200, origin);
     } catch {
-      return json({ ...base, fallback: true, reason: "model", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+      return json({ ...base, fallback: true, reason: "model", plan, limit: quota.limit, remaining: reservation.remaining, answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     }
   },
 };

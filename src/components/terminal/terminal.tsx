@@ -14,12 +14,14 @@ type Message = Turn & { meta?: AiAnswer };
 
 const REASON: Record<string, string> = {
   rate: "You hit the per-minute limit, so this is the rules-based answer.",
-  quota: "Today's free AI budget is used up, so this is the rules-based answer. It resets at 7 PM ET.",
-  model: "The model did not answer, so this is the rules-based answer.",
+  quota: "Today's free AI budget is used up, so this is the rules-based answer. It resets at midnight UTC.",
+  model: "The model did not answer, so this is the rules-based answer. The inference attempt counts toward the daily allowance.",
+  "quota-unavailable": "Usage accounting is temporarily unavailable, so this answer is rules-based.",
+  "limiter-unavailable": "The rate limiting service is temporarily unavailable, so this answer is rules-based.",
   unavailable: "Neither the AI service nor the published digest could provide a usable answer.",
   offline: "The AI service was unreachable, so this answer was built in your browser from the site's data.",
-  "free-cap": `That's your ${FREE_AI_DAILY} free AI answers for today, so this is the rules-based answer. More tomorrow, or go Pro for unlimited.`,
-  "fair-use": "You've reached today's fair-use limit, so this is the rules-based answer. It resets at 7 PM ET.",
+  "free-cap": `That's your ${FREE_AI_DAILY} free AI answers for today, so this is the rules-based answer. More tomorrow, or go Pro for a higher allowance.`,
+  "fair-use": "You've reached today's fair-use limit, so this is the rules-based answer. It resets at midnight UTC.",
 };
 
 const etTime = (iso: string | null) => (iso ? `${new Date(iso).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET` : "n/a");
