@@ -24,7 +24,7 @@ describe("scalp setup gates", () => {
     expect(SCALP_SETUPS).toHaveLength(10);
     const results = evaluateScalpSetups(ready);
     expect(results).toHaveLength(10);
-    expect(results.every((result) => result.status !== "ENTRY CONFIRMED")).toBe(true);
+    expect(results.map((result) => result.status)).not.toContain("ENTRY CONFIRMED");
     expect(results[0].status).toBe("ENTRY UNCONFIRMED");
     expect(results[1].status).toBe("BLOCKED");
   });

@@ -483,7 +483,7 @@ function ScoreLegend() {
         ))}
       </ul>
       <p className="mt-2 text-xs text-muted-foreground">
-        Neutral band {NEUTRAL_NET}. Blend {SCORE_BLEND}. Bars still load from the research feed; marks on the desk prefer Schwab live when available.
+        Neutral band {NEUTRAL_NET}. Blend {Math.round(SCORE_BLEND.strength * 100)}% signal strength and {Math.round(SCORE_BLEND.agreement * 100)}% factor agreement. Bars still load from the research feed; marks on the desk prefer Schwab live when available.
       </p>
     </details>
   );
