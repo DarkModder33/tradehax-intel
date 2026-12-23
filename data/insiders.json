@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T18:57:29.711Z",
+    "asOf": "2026-12-23T19:40:50.674Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -389,6 +389,40 @@
       }
     },
     {
+      "id": "0001493152-26-058094:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Kunz Hans Rudolf  (CIK 0002070779)",
+        "RedCloud Holdings plc  (RCT)  (CIK 0002027360)"
+      ],
+      "trade": {
+        "owner": "Kunz Hans Rudolf",
+        "ticker": "RCT",
+        "code": "P",
+        "shares": 13682,
+        "price": 3.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-058093:ownership.xml",
+      "filed": "2026-12-10",
+      "names": [
+        "Senn Nikolaus Beat  (CIK 0002070908)",
+        "RedCloud Holdings plc  (RCT)  (CIK 0002027360)"
+      ],
+      "trade": {
+        "owner": "Senn Nikolaus Beat",
+        "ticker": "RCT",
+        "code": "P",
+        "shares": 113781,
+        "price": 3.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-058023:ownership.xml",
       "filed": "2026-12-22",
       "names": [
@@ -404,40 +438,6 @@
         "code": "P",
         "shares": 27000,
         "price": 0.23,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057973:ownership.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Patel Snehal  (CIK 0001806920)",
-        "Greenwich LifeSciences, Inc.  (GLSI)  (CIK 0001799788)"
-      ],
-      "trade": {
-        "owner": "Patel Snehal",
-        "ticker": "GLSI",
-        "code": "A",
-        "shares": 500000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-057972:ownership.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Hallock Kenneth  (CIK 0001806925)",
-        "Greenwich LifeSciences, Inc.  (GLSI)  (CIK 0001799788)"
-      ],
-      "trade": {
-        "owner": "Hallock Kenneth",
-        "ticker": "GLSI",
-        "code": "P",
-        "shares": 62305,
-        "price": 16.05,
         "acquired": true,
         "form": "4"
       }
