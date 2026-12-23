@@ -76,8 +76,14 @@ const eq=await (await call("/v1/quote?symbols=SPY,QQQ")).json();assert.equal(eq.
 const crypto=await (await call("/v1/crypto?symbols=BTC,ETH,SOL")).json();assert.equal(crypto.quotes.ETH.source,"Coinbase");assert.equal(Object.keys(crypto.quotes).length,3);assert.equal(crypto.source,"Coinbase");assert.equal(urls.filter(u=>u.includes("polygon.io")).length,3);
 assert.ok((await (await call("/v1/crypto/universe")).json()).symbols.includes("BTC"));
 assert.equal(delayedChain(snapshot,"SPY",{contractType:"ALL",strikeCount:1,range:"ALL"}),null);
-const {polygonTimestamp,yahooMarketStatus}=await import("./index.js");
+const {polygonTimestamp,yahooMarketStatus,schwabMarketSession}=await import("./index.js");
+assert.equal(schwabMarketSession({date:"2026-12-23",isOpen:false,sessionHours:{regularMarket:[{start:"2026-12-23T14:30:00Z",end:"2026-12-23T18:00:00Z"}]}},new Date("2026-12-23T19:00:00Z")),"closed");
 assert.equal(polygonTimestamp(1798038000000000000),"2026-12-23T15:00:00.000Z");
 assert.equal(yahooMarketStatus({currentTradingPeriod:{regular:{start:1798038000,end:1798059600}}},new Date("2026-12-24T15:00:00Z")),"closed");
 assert.equal((await worker.fetch(new Request("https://quote.example/v1/quote?symbols=SPY"),{...env,LIMITER:{limit:async()=>({success:false})}},ctx)).status,429);
 console.log("Worker quote integration tests passed (fallback, validation, cache, provider degradation)");
+// A successful Schwab response uses these documented chain aliases.
+global.fetch=async()=>Response.json({status:"SUCCESS",underlying:{last:600},callExpDateMap:{"2026-12-23:0":{"600":[{strikePrice:600,bid:1,ask:2,last:1.5,mark:1.5,volatility:25,inTheMoney:true}]}}});
+const primary=await (await call("/v1/chain?symbol=SPY&strikeCount=2&contractType=CALL")).json();
+assert.equal(primary.source,"Schwab");
+assert.deepEqual([primary.calls[0].contracts[0].bid,primary.calls[0].contracts[0].ask,primary.calls[0].contracts[0].last,primary.calls[0].contracts[0].mark,primary.calls[0].contracts[0].iv,primary.calls[0].contracts[0].inTheMoney],[1,2,1.5,1.5,.25,true]);
