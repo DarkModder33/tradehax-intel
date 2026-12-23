@@ -83,6 +83,7 @@ describe("validation gate", () => {
     expect(usableInput({ meta: { asOf: "2026-11-20T00:00:00Z" } }, new Date(NOW))).toBe(false);
     expect(usableInput({ meta: { asOf, unavailable: true } }, new Date(NOW))).toBe(false);
     expect(usableInput({ meta: { asOf, stale: true } }, new Date(NOW))).toBe(false);
+    expect(usableInput({ asOf, stale: true }, new Date(NOW))).toBe(false);
     expect(usableInput(null, new Date(NOW))).toBe(false);
     const stale = { meta: { asOf: "2026-11-10T00:00:00Z", source: "x" }, rows: { NVDA: { ret5d: -0.2, rvol20: 2 } } };
     expect(buildStories({ technicals: stale }, { now: NOW })).toEqual([]);

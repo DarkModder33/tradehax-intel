@@ -32,10 +32,21 @@ export async function buildDatasets(dir = root, jobs = JOBS) {
     // A failed source keeps the last good file instead of blanking the page. The manifest
     // still records the failure so /status shows it.
     if (datasets[name]?.unavailable) {
+      // IV and options-history are both read independently of iv.json by downstream consumers.
+      if (name === "iv") {
+        for (const extra of ["iv-history.json", "options-history.json"]) {
+          const dest = path.join(dir, extra);
+          const priorExtra = await readFile(dest, "utf8").then(JSON.parse).catch(() => null);
+          if (priorExtra && typeof priorExtra === "object" && !Array.isArray(priorExtra)) {
+            await writeFile(dest, JSON.stringify({ ...priorExtra, stale: true, error: datasets[name].error ?? "IV source failed" }));
+          }
+        }
+      }
       const prior = await readFile(file, "utf8").then(JSON.parse).catch(() => null);
       const priorRows = prior?.rows;
-      const hasRows = Array.isArray(priorRows) ? priorRows.length > 0 : priorRows && typeof priorRows === "object" ? Object.keys(priorRows).length > 0 : false;
-      if (hasRows && !prior?.meta?.unavailable) {
+      const validRows = Array.isArray(priorRows) || Boolean(priorRows && typeof priorRows === "object");
+      // An observed empty result is a valid publication, not a failed source.
+      if (validRows && prior?.meta?.unavailable === false && typeof prior.meta.asOf === "string" && Number.isFinite(Date.parse(prior.meta.asOf))) {
         datasets[name] = { ...prior.meta, stale: true, error: datasets[name].error ?? "source failed; kept the last good file" };
         // The dataset page reads the file directly, and must see the same stale state as /status.
         // Do not discard valid rows, timestamps or secondary snapshots on a failed fetch.

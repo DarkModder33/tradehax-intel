@@ -1,3 +1,5 @@
+export const SYMBOL_EVENT = "tradehax:option-symbol";
+
 /** Cboe index roots may use a leading underscore (e.g. _SPX). */
 export function normalizeOptionSymbol(input: string): string | null {
   const symbol = input.trim().toUpperCase();
@@ -14,9 +16,10 @@ export function symbolFromSearch(search: string): string | null {
   return null;
 }
 
-export function symbolUrl(url: URL, symbol: string): URL {
+export function symbolUrl(url: URL, symbol: string, previousSymbol = symbolFromSearch(url.search) ?? "SPY"): URL {
   const next = new URL(url.href);
   next.searchParams.set("s", symbol);
   next.searchParams.delete("t");
+  if (previousSymbol !== symbol && next.hash.startsWith("#legs=")) next.hash = "";
   return next;
 }

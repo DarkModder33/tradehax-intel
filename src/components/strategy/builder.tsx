@@ -1,17 +1,24 @@
 "use client";
 import { formatDigits } from "@/lib/format";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { DataBadge } from "@/components/data-badge";
 import { ChainPicker } from "@/components/strategy/chain-picker";
 import { PnlChart } from "@/components/strategy/pnl-chart";
 import { PnlHeatmap } from "@/components/strategy/pnl-heatmap";
 import { StrategySummary } from "@/components/strategy/summary";
 import { useOptionSymbol, useChain } from "@/components/options/use-chain";
-import { PAPER_INBOX_KEY, PRESETS, decodeLegs, encodeLegs, presetLegs, type PresetKind, type StockHedge, type StrategyLeg } from "@/lib/options/strategy";
+import { PAPER_INBOX_KEY, PRESETS, presetLegs, type PresetKind, type StockHedge, type StrategyLeg } from "@/lib/options/strategy";
+
+import { strategyFromHash, strategyHash } from "@/lib/options/strategy-link";
+import { symbolFromSearch } from "@/lib/options/symbol-selection";
 
 export function StrategyBuilder() {
   const [symbol, setSymbol] = useOptionSymbol();
+  const initialHashRead = useRef(false);
+  return <StrategyPanels key={symbol} symbol={symbol} setSymbol={setSymbol} initialHashRead={initialHashRead} />;
+}
+function StrategyPanels({ symbol, setSymbol, initialHashRead }: { symbol: string; setSymbol: (symbol: string) => void; initialHashRead: { current: boolean } }) {
   const { chain, error, loading } = useChain(symbol);
   const [expiry, setExpiry] = useState("");
   const [legs, setLegs] = useState<StrategyLeg[]>([]);
@@ -28,16 +35,17 @@ export function StrategyBuilder() {
   }, [expiry, expiries]);
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const raw = window.location.hash.replace(/^#legs=/, "");
-      if (!raw || window.location.hash.indexOf("#legs=") !== 0) return;
-      const book = decodeLegs(raw);
+      if ((symbolFromSearch(window.location.search) ?? "SPY") !== symbol) return;
+      const allowLegacy = !initialHashRead.current;
+      initialHashRead.current = true;
+      const book = strategyFromHash(window.location.hash, symbol, allowLegacy);
       if (book) {
         setLegs(book.legs);
         setHedge(book.hedge);
       }
     }, 0);
     return () => window.clearTimeout(timer);
-  }, []);
+  }, [symbol, initialHashRead]);
 
   const priced = legs.map((leg) => {
     if (leg.bid == null || leg.ask == null || leg.bid <= 0 || leg.ask <= 0) return leg;
@@ -51,7 +59,7 @@ export function StrategyBuilder() {
     const book = presetLegs(chain, expiry, kind);
     setLegs(book.legs);
     setHedge(book.hedge);
-    const hash = `legs=${encodeLegs(book.legs, book.hedge)}`;
+    const hash = strategyHash(symbol, book.legs, book.hedge);
     window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#${hash}`);
   };
 
@@ -65,6 +73,7 @@ export function StrategyBuilder() {
           setSymbol(String(data.get("symbol") ?? symbol).toUpperCase());
           setLegs([]);
           setHedge(null);
+          setExpiry("");
         }}
       >
         <input key={symbol} name="symbol" defaultValue={symbol} aria-label="Symbol" className="h-10 w-28 rounded-md border border-border bg-card px-2 font-mono text-sm" />
@@ -110,7 +119,7 @@ export function StrategyBuilder() {
           type="button"
           className="h-8 rounded-full px-3"
           onClick={() => {
-            window.location.hash = `legs=${encodeLegs(legs, hedge)}`;
+            window.location.hash = strategyHash(symbol, legs, hedge);
             void navigator.clipboard.writeText(window.location.href);
           }}
         >
@@ -118,7 +127,8 @@ export function StrategyBuilder() {
         </button>
         <button
           type="button"
-          className="h-8 rounded-full bg-foreground px-3 text-background"
+          disabled={!chain || !legs.length}
+          className="h-8 rounded-full bg-foreground px-3 text-background disabled:opacity-40"
           onClick={() => {
             const current = JSON.parse(localStorage.getItem(PAPER_INBOX_KEY) || "[]") as unknown[];
             current.push({ legs, hedge, symbol, at: Date.now() });

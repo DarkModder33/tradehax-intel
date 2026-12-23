@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { fetchChain, type ChainSnapshot } from "@/lib/sources/cboe";
-import { normalizeOptionSymbol, symbolFromSearch, symbolUrl } from "@/lib/options/symbol-selection";
+import { normalizeOptionSymbol, symbolFromSearch, symbolUrl, SYMBOL_EVENT } from "@/lib/options/symbol-selection";
 
 export function useChain(symbol: string) {
   const [result, setResult] = useState<{ symbol: string; chain: ChainSnapshot | null; error: string | null } | null>(null);
@@ -23,7 +23,6 @@ export function useChain(symbol: string) {
   return { chain: current?.chain ?? null, error: current?.error ?? null, loading: current == null };
 }
 
-const SYMBOL_EVENT = "tradehax:option-symbol";
 const readQuery = () => symbolFromSearch(window.location.search);
 const readServerQuery = () => null;
 function subscribeQuery(listener: () => void) {
@@ -36,16 +35,14 @@ function subscribeQuery(listener: () => void) {
 }
 
 /** Identical server and initial client snapshots prevent static-export hydration mismatches. */
-export function useOptionSymbol(initial?: string) {
+export function useOptionSymbol(initial?: string, fixedSymbol = false) {
   const query = useSyncExternalStore(subscribeQuery, readQuery, readServerQuery);
-  const [override, setOverride] = useState<string | null>(null);
-  const symbol = initial ? override ?? initial : query ?? "SPY";
+  const symbol = fixedSymbol ? initial ?? "SPY" : query ?? initial ?? "SPY";
   function setSymbol(input: string) {
     const next = normalizeOptionSymbol(input);
-    if (!next) return;
-    if (initial) setOverride(next);
-    const url = symbolUrl(new URL(window.location.href), next);
-    window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
+    if (!next || fixedSymbol) return;
+    const url = symbolUrl(new URL(window.location.href), next, symbol);
+    window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
     window.dispatchEvent(new Event(SYMBOL_EVENT));
   }
   return [symbol, setSymbol] as const;

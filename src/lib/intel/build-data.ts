@@ -36,6 +36,8 @@ export interface Meta {
   asOf?: string | null;
   source?: string;
   delay?: string;
+  stale?: boolean;
+  unavailable?: boolean;
 }
 
 export interface TechnicalRow {
@@ -76,10 +78,10 @@ export interface UniverseRow {
 
 export interface Bundle {
   technicals: { meta?: Meta; rows: Record<string, TechnicalRow> } | null;
-  options: { asOf?: string; series: Record<string, OptionsDay[]> } | null;
+  options: { asOf?: string; stale?: boolean; series: Record<string, OptionsDay[]> } | null;
   universe: { meta?: Meta; rows: UniverseRow[] } | null;
   iv: { meta?: Meta; rows: { symbol: string; iv30: number | null; close?: number | null; asOf?: string }[] } | null;
-  ivHistory: { series: Record<string, [string, number, number][]> } | null;
+  ivHistory: { stale?: boolean; series: Record<string, [string, number, number][]> } | null;
   insiders: { meta?: Meta; rows: { filed?: string; trade?: { owner?: string; ticker?: string; code?: string; shares?: number; price?: number; acquired?: boolean } }[] } | null;
   congress: { meta?: Meta; rows: { ticker?: string; member?: string; party?: string; type?: string; amount?: string; transactionDate?: string; filed?: string; url?: string }[] } | null;
   earnings: { meta?: Meta; rows: { sym: string; reportDate: string; realized?: number | null; implied?: number | null; surprisePct?: number | null }[]; upcoming?: { sym: string; reportDate: string; implied?: number | null; avgMove?: number | null; samples?: number }[] } | null;

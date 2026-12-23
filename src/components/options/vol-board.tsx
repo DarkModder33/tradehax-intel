@@ -20,18 +20,18 @@ export function VolBoard() {
   const expiry = term[0]?.expiry;
   const points = chain && expiry ? smile(chain.contracts, expiry).filter((point) => Math.abs(point.strike - chain.spot) / chain.spot < 0.08) : [];
   const surface = chain ? volSurface(chain.contracts, chain.spot).filter((cell) => term.slice(0, 6).some((point) => point.expiry === cell.expiry)) : [];
-  const [history, setHistory] = useState<Record<string, IvPoint[]>>({});
+  const [history, setHistory] = useState<{ series: Record<string, IvPoint[]>; stale: boolean }>({ series: {}, stale: false });
   const [hvResult, setHv] = useState<{ symbol: string; value: number | null } | null>(null);
   const hv = hvResult?.symbol === symbol ? hvResult.value : null;
   useEffect(() => {
     let stopped = false;
-    fetch(datasetUrl("iv-history.json"))
+    fetch(datasetUrl("iv-history.json"), { cache: "no-store" })
       .then((response) => (response.ok ? response.json() : { series: {} }))
-      .then((body: { series?: Record<string, IvPoint[]> }) => {
-        if (!stopped) setHistory(body.series ?? {});
+      .then((body: { series?: Record<string, IvPoint[]>; stale?: boolean }) => {
+        if (!stopped) setHistory({ series: body.series ?? {}, stale: body.stale === true });
       })
       .catch(() => {
-        if (!stopped) setHistory({});
+        if (!stopped) setHistory({ series: {}, stale: false });
       });
     return () => {
       stopped = true;
@@ -52,7 +52,7 @@ export function VolBoard() {
       stopped = true;
     };
   }, [symbol]);
-  const series = history[symbol] ?? [];
+  const series = history.series[symbol] ?? [];
   const ivSeries = series.map((point) => point[1]);
   const iv30 = chain?.iv30 == null ? null : asDecimalVol(chain.iv30);
   const vrp = varianceRiskPremium(iv30, hv);
@@ -65,6 +65,7 @@ export function VolBoard() {
       <SymbolForm symbol={symbol} onSubmit={setSymbol} />
       {loading ? <p className="text-sm text-muted-foreground">Reading the delayed chain.</p> : null}
       {error ? <p className="rounded-xl border border-bearish/40 bg-bearish/10 px-4 py-3 text-sm">{error}</p> : null}
+      {history.stale ? <p role="status" className="text-sm text-gold">Retained IV history — stale. Rank and percentile are based on the last successful collection.</p> : null}
       {chain ? (
         <>
           <DataBadge source={chain.source} asOf={chain.asOf} delay={chain.delay} />

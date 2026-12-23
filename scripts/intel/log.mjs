@@ -27,7 +27,7 @@ export function aiContext({ snap, alerts, earnings, stories, now }) {
   for (const [symbol, info] of Object.entries(snap.info)) {
     const rating = snap.ratings[symbol];
     const tech = bundle.technicals?.rows?.[symbol] ?? {};
-    const days = (bundle.options?.series?.[symbol] ?? []).filter((day) => day.netGex != null);
+    const days = (bundle.options?.stale ? [] : bundle.options?.series?.[symbol] ?? []).filter((day) => day.netGex != null);
     const last = days.at(-1);
     if (!rating && !last) continue;
     tickers[symbol] = {

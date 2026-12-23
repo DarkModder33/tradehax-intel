@@ -7,7 +7,7 @@ Backup scheduler for `.github/workflows/data.yml`. GitHub's scheduled runs are d
 - Deploy: `npx wrangler deploy` from this folder, then `npx wrangler secret put GH_TOKEN`. It was first deployed through the Cloudflare API on 2026-11-23.
 
 
-Manual Discord test: `POST /v1/discord-test` is disabled unless a separate `DISCORD_TEST_TOKEN`
-secret is configured. If enabled, send that token in the Authorization Bearer header; do not
-reuse the GitHub token or webhook URL. Scheduled alerts are unaffected. Deploy this Worker
+The old `POST /v1/discord-test` HTTP endpoint is retired to avoid public or retried
+webhook requests causing duplicate external alerts. Use mocked tests for manual
+verification; scheduled webhook posts are unaffected. Deploy this Worker
 separately from GitHub Pages; the source change is not live until deployed through Cloudflare.

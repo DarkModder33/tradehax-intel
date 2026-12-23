@@ -40,21 +40,54 @@ export function observedContracts(options: unknown[]): Contracts {
   return contracts;
 }
 
-/** Keep Saturday's after-hours collection on Friday's ET date. */
+// Scheduled full-day NYSE US-equity holidays, 2026–28. Early closes remain sessions.
+// Source: https://www.nyse.com/trade/hours-calendars (calendar checked Dec 23, 2026).
+// Refuse to advance a baseline beyond the published range until the calendar is extended.
+// The data runner retains the last good dataset and marks it stale on this error.
+const CLOSED = new Set([
+  "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+  "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
+  "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29", "2028-06-19", "2028-07-04", "2028-09-04", "2028-11-23", "2028-12-25",
+]);
+
+/** Keep non-trading-day observations on the last open ET date. */
 export function oiCollectionDay(now: Date): string {
-  for (let days = 0; days <= 2; days += 1) {
+  for (let days = 0; days <= 7; days += 1) {
     const day = sessionDate(new Date(now.getTime() - days * 86_400_000));
-    if (day) return day;
+    if (day && (day < "2026-01-01" || day > "2028-12-31")) throw new Error("OI exchange calendar unavailable for " + day + "; update NYSE trading holidays.");
+    if (day && !CLOSED.has(day)) return day;
   }
   throw new Error("Could not determine OI collection date.");
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return Boolean(value && typeof value === "object" && !Array.isArray(value));
+}
+function validSample(value: unknown): value is Sample {
+  if (!isRecord(value)) return false;
+  return typeof value.day === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value.day) &&
+    Number.isFinite(Date.parse(value.day)) && new Date(value.day).toISOString().slice(0, 10) === value.day &&
+    typeof value.source === "string" && value.source.length > 0 && isRecord(value.contracts);
+}
+function validHistory(value: unknown): SymbolHistory | null {
+  if (!isRecord(value) || !validSample(value.latest)) return null;
+  const latest = value.latest;
+  const baseline = validSample(value.baseline) && value.baseline.day < latest.day &&
+    value.baseline.source === latest.source ? value.baseline : undefined;
+  return { latest, ...(baseline ? { baseline } : {}) };
 }
 
 /** Compare the latest observation to a frozen earlier-session sample from the same source.
  * Intraday polls must never replace the comparison baseline. Missing symbols leave their
  * history intact. A source change or legacy undated snapshot starts a new baseline. */
 export function updateOiState(prior: unknown, observations: OiObservation[], day: string) {
-  const old = prior as Partial<OiState> | null;
-  const symbols: OiState["symbols"] = old?.version === 2 && old.symbols ? { ...old.symbols } : {};
+  const symbols: OiState["symbols"] = Object.create(null);
+  if (isRecord(prior) && prior.version === 2 && isRecord(prior.symbols)) {
+    for (const [key, value] of Object.entries(prior.symbols)) {
+      const history = validHistory(value);
+      if (history) symbols[key] = history;
+    }
+  }
   const rows: (OiPoint & { baselineDay: string; source: string })[] = [];
   let compared = 0;
   let comparedSymbols = 0;
@@ -63,11 +96,11 @@ export function updateOiState(prior: unknown, observations: OiObservation[], day
   for (const observation of observations) {
     const { symbol, source, contracts } = observation;
     if (!Object.keys(contracts).length) continue;
-    fetched += 1;
-    sources.add(source);
     const history = symbols[symbol];
     // Ignore a delayed/out-of-order poll rather than rolling the stored state back.
     if (history && day < history.latest.day) continue;
+    fetched += 1;
+    sources.add(source);
     const sameSource = history?.latest.source === source;
     const baseline = sameSource
       ? history.latest.day < day ? history.latest : history.baseline

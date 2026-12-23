@@ -24,11 +24,11 @@ function money(value: number): string {
   return `${sign}$${formatDigits(abs, 0)}`;
 }
 
-export function GexBoard({ initial, compact = false }: { initial?: string; compact?: boolean }) {
-  const [symbol, setSymbol] = useOptionSymbol(initial);
-  return <GexPanels key={symbol} symbol={symbol} setSymbol={setSymbol} compact={compact} />;
+export function GexBoard({ initial, compact = false, fixed = false }: { initial?: string; compact?: boolean; fixed?: boolean }) {
+  const [symbol, setSymbol] = useOptionSymbol(initial, compact || fixed);
+  return <GexPanels key={symbol} symbol={symbol} setSymbol={setSymbol} compact={compact} fixed={fixed} />;
 }
-function GexPanels({ symbol, setSymbol, compact }: { symbol: string; setSymbol: (symbol: string) => void; compact: boolean }) {
+function GexPanels({ symbol, setSymbol, compact, fixed }: { symbol: string; setSymbol: (symbol: string) => void; compact: boolean; fixed: boolean }) {
   const [summary, setSummary] = useState<ChainSummary | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -69,7 +69,7 @@ function GexPanels({ symbol, setSymbol, compact }: { symbol: string; setSymbol: 
 
   return (
     <div className="flex flex-col gap-4">
-      {compact ? null : <SymbolForm symbol={symbol} onSubmit={setSymbol} />}
+      {compact || fixed ? null : <SymbolForm symbol={symbol} onSubmit={setSymbol} />}
       {loading && !summary ? <PanelState kind="loading" detail="Reading the delayed chain." /> : null}
       {error ? <PanelState kind="error" detail={error} /> : null}
       {summary ? (
