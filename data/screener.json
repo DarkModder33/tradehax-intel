@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T12:19:46.865Z",
+    "asOf": "2026-12-23T12:49:53.414Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -114,6 +114,13 @@
       "name": "Ondas Inc"
     },
     {
+      "symbol": "AMZN",
+      "price": 272.83,
+      "change": 1.19056,
+      "volume": 39931937,
+      "name": "Amazon.com, Inc."
+    },
+    {
       "symbol": "BMNR",
       "price": 12.73,
       "change": 0,
@@ -128,18 +135,18 @@
       "name": "TeraWulf Inc."
     },
     {
-      "symbol": "AMZN",
-      "price": 272.83,
-      "change": 1.19056,
-      "volume": 39931937,
-      "name": "Amazon.com, Inc."
-    },
-    {
       "symbol": "NOK",
       "price": 8.16,
       "change": -2.50896,
       "volume": 36187074,
       "name": "Nokia Corporation Sponsored"
+    },
+    {
+      "symbol": "MSTR",
+      "price": 61.51,
+      "change": 6.0883,
+      "volume": 37245170,
+      "name": "Strategy Inc"
     },
     {
       "symbol": "CIFR",
@@ -175,13 +182,6 @@
       "change": -0.987653,
       "volume": 33842285,
       "name": "American Airlines Group, Inc."
-    },
-    {
-      "symbol": "CRWV",
-      "price": 52.27,
-      "change": -4.72111,
-      "volume": 32878181,
-      "name": "CoreWeave, Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."

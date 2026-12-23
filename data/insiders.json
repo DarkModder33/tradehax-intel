@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T12:17:55.641Z",
+    "asOf": "2026-12-23T12:48:00.760Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -141,6 +141,23 @@
         "shares": 644,
         "price": 5.15,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-140299:tm2632658-1_4seq1.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Fang Rui  (CIK 0002081380)",
+        "Yuanbao Inc.  (YB)  (CIK 0001995520)"
+      ],
+      "trade": {
+        "owner": "Fang Rui",
+        "ticker": "YB",
+        "code": "M",
+        "shares": 49500,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -412,23 +429,6 @@
         "code": "M",
         "shares": 17783,
         "price": 5.63,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002143460-26-000007:wk-form4_1797976844.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Arcuri Rocco F Sr.  (CIK 0002143460)",
-        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
-      ],
-      "trade": {
-        "owner": "Arcuri Rocco F Sr.",
-        "ticker": "AROW",
-        "code": "J",
-        "shares": 206,
-        "price": 33.45,
         "acquired": true,
         "form": "4"
       }
