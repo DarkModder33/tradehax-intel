@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-23T21:18:28.267Z",
+    "asOf": "2026-12-23T21:48:01.889Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002169531-26-000002:wk-form4_1798061341.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Oshana Robert  (CIK 0002169531)",
+        "ANALOG DEVICES INC  (ADI)  (CIK 0000006281)"
+      ],
+      "trade": {
+        "owner": "Oshana Robert",
+        "ticker": "ADI",
+        "code": "P",
+        "shares": 15.856,
+        "price": 364.096,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002169442-26-000004:ownership.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Powell Deborah Williams  (CIK 0002169442)",
+        "PORTLAND GENERAL ELECTRIC CO /OR/  (POR)  (CIK 0000784977)"
+      ],
+      "trade": {
+        "owner": "Powell Deborah Williams",
+        "ticker": "POR",
+        "code": "S",
+        "shares": 325,
+        "price": 44.1,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0002162082-26-000010:form4.xml",
       "filed": "2026-12-21",
@@ -32,6 +66,23 @@
       }
     },
     {
+      "id": "0002150747-26-000005:wk-form4_1798060204.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Jewell Renee Marie-Bentley  (CIK 0002150747)",
+        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
+      ],
+      "trade": {
+        "owner": "Jewell Renee Marie-Bentley",
+        "ticker": "PINS",
+        "code": "S",
+        "shares": 2042,
+        "price": 20.65,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002117905-26-000067:primary_doc.xml",
       "filed": "2026-12-22",
       "names": [
@@ -49,6 +100,23 @@
       }
     },
     {
+      "id": "0002117342-26-000004:wk-form4_1798060315.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Staubo Karl Fredrik  (CIK 0002117342)",
+        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
+      ],
+      "trade": {
+        "owner": "Staubo Karl Fredrik",
+        "ticker": "GLNG",
+        "code": "P",
+        "shares": 15000,
+        "price": 45,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002114118-26-000002:primary_doc.xml",
       "filed": "2026-12-21",
       "names": [
@@ -61,6 +129,125 @@
         "code": "P",
         "shares": 10000,
         "price": 0.5211,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002106873-26-000019:wk-form4_1798060182.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Brown Claude Leonard  (CIK 0002106873)",
+        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
+      ],
+      "trade": {
+        "owner": "Brown Claude Leonard",
+        "ticker": "PINS",
+        "code": "S",
+        "shares": 12893,
+        "price": 20.6445,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002099916-26-000016:wk-form4_1798061977.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Colendich Katie Marie  (CIK 0002099916)",
+        "Asana, Inc.  (ASAN)  (CIK 0001477720)"
+      ],
+      "trade": {
+        "owner": "Colendich Katie Marie",
+        "ticker": "ASAN",
+        "code": "S",
+        "shares": 7436,
+        "price": 7.4231,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002098061-26-000003:section16.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "STEVENSON JON  (CIK 0002098061)",
+        "PTC INC.  (PTC)  (CIK 0000857005)"
+      ],
+      "trade": {
+        "owner": "STEVENSON JON",
+        "ticker": "PTC",
+        "code": "M",
+        "shares": 23428,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082930-26-000028:wk-form4_1798059761.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Rogers Chris  (CIK 0002082930)",
+        "Maplebear Inc.  (CART)  (CIK 0001579091)"
+      ],
+      "trade": {
+        "owner": "Rogers Chris",
+        "ticker": "CART",
+        "code": "S",
+        "shares": 8987,
+        "price": 56.3,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002075006-26-000012:wk-form4_1798062084.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Rogers Daniel Mark  (CIK 0002075006)",
+        "Asana, Inc.  (ASAN)  (CIK 0001477720)"
+      ],
+      "trade": {
+        "owner": "Rogers Daniel Mark",
+        "ticker": "ASAN",
+        "code": "S",
+        "shares": 75519,
+        "price": 7.4231,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002050530-26-000012:wk-form4_1798061847.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Holt Michael  (CIK 0002050530)",
+        "Morningstar, Inc.  (MORN)  (CIK 0001289419)"
+      ],
+      "trade": {
+        "owner": "Holt Michael",
+        "ticker": "MORN",
+        "code": "G",
+        "shares": 137,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002048497-26-000042:primarydocument.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Hopman Mark  (CIK 0002048497)",
+        "Beta Bionics, Inc.  (BBNX)  (CIK 0001674632)"
+      ],
+      "trade": {
+        "owner": "Hopman Mark",
+        "ticker": "BBNX",
+        "code": "M",
+        "shares": 1203,
+        "price": 5.1,
         "acquired": true,
         "form": "4"
       }
@@ -83,6 +270,74 @@
       }
     },
     {
+      "id": "0002035847-26-000008:section16.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "DiRico Jennifer Leigh  (CIK 0002035847)",
+        "PTC INC.  (PTC)  (CIK 0000857005)"
+      ],
+      "trade": {
+        "owner": "DiRico Jennifer Leigh",
+        "ticker": "PTC",
+        "code": "M",
+        "shares": 5262,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002029836-26-000004:wk-form4_1798060312.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Rhine Michael D.  (CIK 0002029836)",
+        "Concentra Group Holdings Parent, Inc.  (CON)  (CIK 0002014596)"
+      ],
+      "trade": {
+        "owner": "Rhine Michael D.",
+        "ticker": "CON",
+        "code": "G",
+        "shares": 6065,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001990106-26-000033:wk-form4_1798059822.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Fong Morgan  (CIK 0001990106)",
+        "Maplebear Inc.  (CART)  (CIK 0001579091)"
+      ],
+      "trade": {
+        "owner": "Fong Morgan",
+        "ticker": "CART",
+        "code": "M",
+        "shares": 18390,
+        "price": 7.32,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001983112-26-000014:wk-form4_1798060702.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Zugelder Dan  (CIK 0001983112)",
+        "Dynatrace, Inc.  (DT)  (CIK 0001773383)"
+      ],
+      "trade": {
+        "owner": "Zugelder Dan",
+        "ticker": "DT",
+        "code": "S",
+        "shares": 5153,
+        "price": 51.45,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001068:primary_doc.xml",
       "filed": "2026-12-22",
       "names": [
@@ -100,341 +355,86 @@
       }
     },
     {
-      "id": "0001829126-26-013755:ownership.xml",
-      "filed": "2026-04-24",
+      "id": "0001967575-26-000020:form4-12232026_041201.xml",
+      "filed": "2026-12-22",
       "names": [
-        "Wollney Scott D  (CIK 0001544008)",
-        "Greenland Energy Co  (GLND, GLNDW)  (CIK 0002093507)"
+        "Scott Jacob  (CIK 0001967575)",
+        "Sprinklr, Inc.  (CXM)  (CIK 0001569345)"
       ],
       "trade": {
-        "owner": "Wollney Scott D",
-        "ticker": "GLND",
-        "code": "A",
-        "shares": 10000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001829126-26-013754:ownership.xml",
-      "filed": "2026-04-29",
-      "names": [
-        "Furlan Melanie Sue  (CIK 0002124613)",
-        "Greenland Energy Co  (GLND, GLNDW)  (CIK 0002093507)"
-      ],
-      "trade": {
-        "owner": "Furlan Melanie Sue",
-        "ticker": "GLND",
-        "code": "A",
-        "shares": 10000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001829126-26-013753:ownership.xml",
-      "filed": "2026-04-24",
-      "names": [
-        "Merchant Ashiq Abbas  (CIK 0002124023)",
-        "Greenland Energy Co  (GLND, GLNDW)  (CIK 0002093507)"
-      ],
-      "trade": {
-        "owner": "Merchant Ashiq Abbas",
-        "ticker": "GLND",
-        "code": "A",
-        "shares": 25000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001785329-26-000019:wk-form4_1798048340.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "KELLOGG CLARK C  (CIK 0001785329)",
-        "FIRST MERCHANTS CORP  (FRME, FRMEP)  (CIK 0000712534)"
-      ],
-      "trade": {
-        "owner": "KELLOGG CLARK C",
-        "ticker": "FRME",
-        "code": "P",
-        "shares": 450,
-        "price": 32.84,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081094:wk-form4_1798049266.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Eu Alexander Zai De  (CIK 0002134179)",
-        "Teamshares Inc  (TMS, TMSWW)  (CIK 0002048951)"
-      ],
-      "trade": {
-        "owner": "Eu Alexander Zai De",
-        "ticker": "TMS",
-        "code": "M",
-        "shares": 25500,
-        "price": 0.77,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081091:wk-form4_1798046534.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "JANEY GREGORY S  (CIK 0001796389)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "JANEY GREGORY S",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 888,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081084:wk-form4_1798044230.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Funk Edric C  (CIK 0001952093)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Funk Edric C",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 1870,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081083:wk-form4_1798044204.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Drake Angela C  (CIK 0001807854)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Drake Angela C",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 1402,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081082:wk-form4_1798044177.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Riley Lori  (CIK 0001757076)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Riley Lori",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 678,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081081:wk-form4_1798044144.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Totsky Joanna M.  (CIK 0001780696)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Totsky Joanna M.",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 911,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081080:wk-form4_1798044118.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Young Grant  (CIK 0002094434)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Young Grant",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 583,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081079:wk-form4_1798044090.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "MOELLER PETER D  (CIK 0001796513)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "MOELLER PETER D",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 888,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081078:wk-form4_1798044064.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Lackritz Neal Matthew  (CIK 0002161759)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Lackritz Neal Matthew",
-        "ticker": "TTC",
-        "code": "A",
-        "shares": 2133,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081077:wk-form4_1798044035.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Svendsen Kurt D  (CIK 0001581944)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Svendsen Kurt D",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 396,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081076:wk-form4_1798043988.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Olson Richard M  (CIK 0001545408)",
-        "TORO CO  (TTC)  (CIK 0000737758)"
-      ],
-      "trade": {
-        "owner": "Olson Richard M",
-        "ticker": "TTC",
-        "code": "M",
-        "shares": 5705,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081042:wk-form4_1798034871.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Madaus Martin D  (CIK 0001310268)",
-        "Azenta, Inc.  (AZTA)  (CIK 0000933974)"
-      ],
-      "trade": {
-        "owner": "Madaus Martin D",
-        "ticker": "AZTA",
-        "code": "F",
-        "shares": 1294,
-        "price": 49.84,
+        "owner": "Scott Jacob",
+        "ticker": "CXM",
+        "code": "S",
+        "shares": 685,
+        "price": 5.88,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001510281-26-000571:primary_doc.xml",
+      "id": "0001947475-26-000002:wk-form4_1798061342.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "To My Chi  (CIK 0001947475)",
+        "REINSURANCE GROUP OF AMERICA INC  (RGA, RZC)  (CIK 0000898174)"
+      ],
+      "trade": {
+        "owner": "To My Chi",
+        "ticker": "RGA",
+        "code": "M",
+        "shares": 519,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001929980-26-000673:form4.xml",
       "filed": "2026-12-22",
       "names": [
-        "Saba Capital Management, L.P.  (CIK 0001510281)",
-        "NEW GERMANY FUND INC  (GF)  (CIK 0000858706)"
+        "Yu Peizhong  (CIK 0002149406)",
+        "Southern Cross Acquisition II Corp.  (SCAT, SCATR, SCATU, SCATW)  (CIK 0002133239)"
       ],
       "trade": {
-        "owner": "Saba Capital Management, L.P.",
-        "ticker": "GF",
-        "code": "P",
-        "shares": 10268,
-        "price": 9.9,
-        "acquired": true,
+        "owner": "Yu Peizhong",
+        "ticker": "SCAT",
+        "code": "J",
+        "shares": 2701677,
+        "price": null,
+        "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001510281-26-000570:primary_doc.xml",
+      "id": "0001929980-26-000672:form4.xml",
       "filed": "2026-12-22",
       "names": [
-        "Saba Capital Management, L.P.  (CIK 0001510281)",
-        "MEXICO FUND INC  (MXF)  (CIK 0000065433)"
+        "Wang Xin Bob  (CIK 0002149642)",
+        "Southern Cross Acquisition II Corp.  (SCAT, SCATR, SCATU, SCATW)  (CIK 0002133239)"
       ],
       "trade": {
-        "owner": "Saba Capital Management, L.P.",
-        "ticker": "MXF",
-        "code": "P",
-        "shares": 34963,
-        "price": 19.86,
-        "acquired": true,
+        "owner": "Wang Xin Bob",
+        "ticker": "SCAT",
+        "code": "J",
+        "shares": 10000,
+        "price": 0.0087,
+        "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001493152-26-058094:ownership.xml",
-      "filed": "2026-12-10",
+      "id": "0001927648-26-000007:wk-form4_1798062015.xml",
+      "filed": "2026-12-22",
       "names": [
-        "Kunz Hans Rudolf  (CIK 0002070779)",
-        "RedCloud Holdings plc  (RCT)  (CIK 0002027360)"
+        "Burkhart Erin  (CIK 0001927648)",
+        "GILEAD SCIENCES, INC.  (GILD)  (CIK 0000882095)"
       ],
       "trade": {
-        "owner": "Kunz Hans Rudolf",
-        "ticker": "RCT",
-        "code": "P",
-        "shares": 13682,
-        "price": 3.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058093:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "Senn Nikolaus Beat  (CIK 0002070908)",
-        "RedCloud Holdings plc  (RCT)  (CIK 0002027360)"
-      ],
-      "trade": {
-        "owner": "Senn Nikolaus Beat",
-        "ticker": "RCT",
-        "code": "P",
-        "shares": 113781,
-        "price": 3.5,
+        "owner": "Burkhart Erin",
+        "ticker": "GILD",
+        "code": "M",
+        "shares": 555,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
