@@ -4,8 +4,9 @@
     "source": "SEC 13F-HR index",
     "rows": 20,
     "delay": "quarterly",
-    "stale": false,
-    "unavailable": false
+    "stale": true,
+    "unavailable": false,
+    "error": "500 https://efts.sec.gov/LATEST/search-index?forms=13F-HR&dateRange=custom&startdt=2026-08-01&enddt=2026-12-23"
   },
   "rows": [
     {
