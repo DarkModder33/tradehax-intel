@@ -8,7 +8,7 @@ import { bumpSessionVersion, linkCustomer, recentLoginTokens, redeemLoginToken, 
 import { emailEnabled, loginEmail, sendEmail, trialEndingEmail } from "./email.js";
 import { accountView, PRICES, TRIAL_DAYS, usedTrial } from "./entitlements.js";
 import { randomToken, sessionPayload, sha256Hex, signToken, verifyPassword } from "./session.js";
-import { beginSchwabConnect, completeSchwabConnect, disconnectSchwab, previewSchwabOrder, SchwabError, schwabAccounts, schwabOrders, schwabStatus, submitSchwabOrder } from "./schwab.js";
+import { beginSchwabConnect, completeSchwabConnect, disconnectSchwab, previewSchwabOrder, SchwabError, schwabAccounts, schwabConfigured, schwabOrders, schwabStatus, submitSchwabOrder } from "./schwab.js";
 import { checkoutParams, ensureCatalog, stripeClient, verifyStripeSignature } from "./stripe.js";
 import { processEvent } from "./webhook.js";
 
@@ -113,7 +113,7 @@ async function handle(request, env) {
   if (!origins(env).has(origin)) return reply({ error: "This API only answers tradehaxai.tech." }, 403);
 
   if (path === "/v1/config" && request.method === "GET") {
-    return reply({ billing: billingReady(env), emailLogin: emailEnabled(env) && Boolean(env.DB), passwordLogin: Boolean(env.DB && env.SESSION_SECRET), trialDays: TRIAL_DAYS, prices: { month: PRICES.month.amount / 100, year: PRICES.year.amount / 100 }, portalLoginUrl: env.STRIPE_PORTAL_LOGIN_URL || null });
+    return reply({ billing: billingReady(env), emailLogin: emailEnabled(env) && Boolean(env.DB), passwordLogin: Boolean(env.DB && env.SESSION_SECRET), schwabConfigured: schwabConfigured(env), trialDays: TRIAL_DAYS, prices: { month: PRICES.month.amount / 100, year: PRICES.year.amount / 100 }, portalLoginUrl: env.STRIPE_PORTAL_LOGIN_URL || null });
   }
 
   if (path.startsWith("/v1/schwab/")) {
@@ -122,6 +122,7 @@ async function handle(request, env) {
     if (await limited(env, request, "schwab")) return reply({ error: "Too many Schwab requests. Try again in a minute." }, 429);
     try {
       if (path === "/v1/schwab/status" && request.method === "GET") return reply(await schwabStatus(env, auth.user.id));
+      if (!schwabConfigured(env)) return reply({error:"Schwab account access is not configured."},503);
       if (path === "/v1/schwab/connect" && request.method === "POST") return reply(await beginSchwabConnect(env, auth.user.id));
       if (path === "/v1/schwab/disconnect" && request.method === "POST") return reply(await disconnectSchwab(env, auth.user.id));
       if (path === "/v1/schwab/accounts" && request.method === "GET") return reply(await schwabAccounts(env, auth.user.id));

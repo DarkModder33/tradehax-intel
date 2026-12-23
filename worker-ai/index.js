@@ -16,7 +16,6 @@ const CONTEXT_URL = "https://tradehaxai.tech/data/ai-context.json";
 // ~25 neurons per answer, so 300 a day stays well inside the 10,000 free neurons on any plan.
 const DAILY_CAP = 300;
 const MAX_QUESTION = 600;
-const memoryHits = new Map();
 
 function cors(origin) {
   return ORIGINS.has(origin)
@@ -107,54 +106,74 @@ export function fallbackAnswer(ctx, symbols) {
   return `Market Pulse ${ctx.pulse?.score ?? "n/a"}/100 (${ctx.pulse?.label ?? "n/a"}). ${(ctx.pulse?.components ?? []).filter((c) => c.score != null).map((c) => `${c.label} ${c.score}`).join(", ")}.${flow ? ` Largest recent prints: ${flow}.` : ""}`;
 }
 
-/** Counts today's answers. Returns the number already used, or null when the daily cap is reached. */
-// The last PRO_RESERVE answers of the daily budget are kept for Pro members.
+// Both counters are reserved atomically before inference. D1 is required so parallel
+// requests cannot race the service cap or an individual's allowance. A failed model
+// attempt still consumes the reserved slot: it may already have consumed AI resources.
 const PRO_RESERVE = 60;
+const MAX_REQUEST_BYTES = 16_384;
 
-async function claimDailyAnswer(env, pro = false) {
-  if (!env.USAGE) return 0;
-  const key = `day:${new Date().toISOString().slice(0, 10)}`;
-  const used = Number((await env.USAGE.get(key)) ?? 0);
-  if (used >= (pro ? DAILY_CAP : DAILY_CAP - PRO_RESERVE)) return null;
-  await env.USAGE.put(key, String(used + 1), { expirationTtl: 172800 });
-  return used;
-}
-
-/**
- * Per-person daily allowance: 5 for free visitors (by hashed IP), a fair-use 200 for Pro members.
- * Counted in D1 when bound (strongly consistent, 100k free writes a day); KV is the fallback.
- */
 export async function allowance(env, ip, auth) {
   const pro = auth?.plan === "pro";
   const limit = pro ? PRO_AI_DAILY : FREE_AI_DAILY;
   const day = utcDay();
   const who = pro ? `pro:${auth.user.id}` : `free:${(await sha256Hex(`tradehax:${ip}`)).slice(0, 24)}`;
-  const key = `${who}:${day}`;
-  let used = 0;
-  if (env.DB) used = Number((await env.DB.prepare("SELECT n FROM ai_usage WHERE key = ?").bind(key).first().catch(() => null))?.n ?? 0);
-  else if (env.USAGE) used = Number((await env.USAGE.get(key)) ?? 0);
-  else return { pro, limit, used: 0, key: null, day };
-  return { pro, limit, used, key, day };
+  return { pro, limit, key: `${who}:${day}`, day };
 }
-
-async function spendAllowance(env, quota) {
-  if (!quota.key) return;
-  if (env.DB) {
-    await env.DB.prepare("INSERT INTO ai_usage (key, day, n) VALUES (?, ?, 1) ON CONFLICT(key) DO UPDATE SET n = n + 1").bind(quota.key, quota.day).run().catch(() => null);
-    if (Math.random() < 0.02) await env.DB.prepare("DELETE FROM ai_usage WHERE day < ?").bind(utcDay(Date.now() - 2 * 86400000)).run().catch(() => null);
-  } else if (env.USAGE) await env.USAGE.put(quota.key, String(quota.used + 1), { expirationTtl: 172800 });
-}
-
-async function underIpLimit(env, ip) {
-  if (env.LIMITER) {
-    const { success } = await env.LIMITER.limit({ key: ip });
-    return success;
+export async function reserveAnswer(env, quota) {
+  if (!env.DB) return { ok: false, reason: "quota-unavailable" };
+  const global = `global:${quota.day}`;
+  // Migrate today's legacy KV count exactly once; preserve the existing daily budget.
+  const prior = await env.DB.prepare("SELECT n FROM ai_usage WHERE key = ?").bind(global).first();
+  if (!prior) {
+    if (!env.USAGE) return { ok: false, reason: "quota-unavailable" };
+    const raw = await env.USAGE.get(`day:${quota.day}`);
+    const count = raw == null ? 0 : Number(raw);
+    if (!Number.isSafeInteger(count) || count < 0) return { ok:false, reason:"quota-unavailable" };
+    await env.DB.prepare("INSERT INTO ai_usage (key,day,n) VALUES (?,?,?) ON CONFLICT(key) DO NOTHING").bind(global,quota.day,count).run();
   }
-  const now = Date.now();
-  const hits = (memoryHits.get(ip) ?? []).filter((at) => now - at < 60000);
-  hits.push(now);
-  memoryHits.set(ip, hits);
-  return hits.length <= 6;
+  const result = await env.DB.prepare(`
+    WITH eligible AS MATERIALIZED (
+      SELECT 1 WHERE
+        COALESCE((SELECT n FROM ai_usage WHERE key = ?), 0) < ?
+        AND COALESCE((SELECT n FROM ai_usage WHERE key = ?), 0) < ?
+    ), keys(key) AS (SELECT ? UNION ALL SELECT ?)
+    INSERT INTO ai_usage(key,day,n) SELECT keys.key,?,1 FROM keys CROSS JOIN eligible WHERE 1
+    ON CONFLICT(key) DO UPDATE SET n = ai_usage.n + 1
+    RETURNING key,n
+  `).bind(global,quota.pro?DAILY_CAP:DAILY_CAP-PRO_RESERVE,quota.key,quota.limit,global,quota.key,quota.day).all();
+  const rows = result.results ?? [];
+  if (rows.length === 2) {
+    const dayUsed = rows.find(r=>r.key===global)?.n;
+    const userUsed = rows.find(r=>r.key===quota.key)?.n;
+    if (!Number.isSafeInteger(dayUsed) || !Number.isSafeInteger(userUsed)) return {ok:false,reason:"quota-unavailable"};
+    // Retention is opportunistic and never affects admission or the reserved counter.
+    if (Math.random() < 0.02) await env.DB.prepare("DELETE FROM ai_usage WHERE day < ?").bind(utcDay(Date.now()-2*86400000)).run().catch(()=>null);
+    return {ok:true,used:dayUsed-1,remaining:Math.max(0,quota.limit-userUsed)};
+  }
+  const user = await env.DB.prepare("SELECT n FROM ai_usage WHERE key = ?").bind(quota.key).first();
+  if (Number(user?.n ?? 0) >= quota.limit) return {ok:false,reason:quota.pro?"fair-use":"free-cap",remaining:0};
+  return {ok:false,reason:"quota"};
+}
+async function underIpLimit(env, ip) {
+  if (!env.LIMITER) return false;
+  return (await env.LIMITER.limit({key:ip})).success === true;
+}
+async function readQuestion(request) {
+  const size = Number(request.headers.get("content-length") || 0);
+  if (size > MAX_REQUEST_BYTES) throw new RangeError("body too large");
+  const reader=request.body?.getReader();
+  if(!reader) throw new Error("missing body");
+  const decoder=new TextDecoder();let bytes=0,text="";
+  try {
+    while(true) {
+      const {value,done}=await reader.read();
+      if(done)break;
+      bytes+=value.byteLength;
+      if(bytes>MAX_REQUEST_BYTES){await reader.cancel();throw new RangeError("body too large");}
+      text+=decoder.decode(value,{stream:true});
+    }
+    return JSON.parse(text+decoder.decode());
+  } finally {reader.releaseLock();}
 }
 
 const worker = {
@@ -168,11 +187,12 @@ const worker = {
 
     let body;
     try {
-      body = await request.json();
-    } catch {
+      body = await readQuestion(request);
+    } catch (error) {
+      if (error instanceof RangeError) return json({error:"Request too large."},413,origin);
       return json({ error: "Send JSON: {\"question\": \"...\"}" }, 400, origin);
     }
-    const question = String(body?.question ?? "").trim().slice(0, MAX_QUESTION);
+    const question = typeof body?.question === "string" ? body.question.trim().slice(0,MAX_QUESTION) : "";
     if (!question) return json({ error: "Ask a question." }, 400, origin);
     const hint = typeof body?.ticker === "string" ? body.ticker.toUpperCase().slice(0, 6) : null;
     const history = Array.isArray(body?.history)
@@ -189,14 +209,15 @@ const worker = {
     const base = { asOf: ctx.generatedAt, tickers: symbols, model: null, fallback: false };
 
     const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
-    if (!(await underIpLimit(env, ip))) return json({ ...base, fallback: true, reason: "rate", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+    if (!(await underIpLimit(env, ip).catch(()=>false))) return json({ ...base, fallback: true, reason: "rate", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     const auth = await authenticate(request, env).catch(() => null);
     const quota = await allowance(env, ip, auth);
     const plan = quota.pro ? "pro" : "free";
-    if (quota.used >= quota.limit) return json({ ...base, plan, limit: quota.limit, remaining: 0, fallback: true, reason: quota.pro ? "fair-use" : "free-cap", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
-    const used = env.AI ? await claimDailyAnswer(env, quota.pro) : null;
-    if (used == null) return json({ ...base, plan, fallback: true, reason: "quota", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
-    const model = used < LARGE_CAP ? MODEL_LARGE : MODEL;
+    const reservation = env.AI
+      ? await reserveAnswer(env,quota).catch(()=>({ok:false,reason:"quota-unavailable"}))
+      : {ok:false,reason:"quota"};
+    if (!reservation.ok) return json({...base,plan,limit:quota.limit,remaining:reservation.remaining??null,fallback:true,reason:reservation.reason,answer:fallbackAnswer(ctx,symbols)},200,origin);
+    const model = reservation.used < LARGE_CAP ? MODEL_LARGE : MODEL;
 
     try {
       const result = await env.AI.run(model, {
@@ -206,10 +227,9 @@ const worker = {
       });
       const answer = String(result?.response ?? "").trim().replace(/^DATA[:\s]*/i, "");
       if (!answer) throw new Error("empty");
-      await spendAllowance(env, quota);
-      return json({ ...base, model, answer, plan, limit: quota.limit, remaining: Math.max(0, quota.limit - quota.used - 1) }, 200, origin);
-    } catch (error) {
-      return json({ ...base, fallback: true, reason: "model", detail: String(error).slice(0, 200), answer: fallbackAnswer(ctx, symbols) }, 200, origin);
+      return json({ ...base, model, answer, plan, limit: quota.limit, remaining: reservation.remaining }, 200, origin);
+    } catch {
+      return json({ ...base, fallback: true, reason: "model", answer: fallbackAnswer(ctx, symbols) }, 200, origin);
     }
   },
 };

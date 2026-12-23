@@ -55,6 +55,9 @@ jobs:
       - name: Test
         run: npm test
 
+      - name: Test Worker endpoints offline
+        run: npm run test:workers
+
       - name: Checkout data branch
         continue-on-error: true
         uses: actions/checkout@v7

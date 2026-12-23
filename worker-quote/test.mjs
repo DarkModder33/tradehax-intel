@@ -43,3 +43,36 @@ assert.equal(nasdaqSession("Pre-Market"), "pre");
 assert.equal(nasdaqSession("After-Hours"), "post");
 assert.equal(marketSession(new Date("2026-11-26T15:00:00Z"), [{ marketStatus: "closed" }]), "closed");
 console.log("worker-quote tests passed");
+
+// Exercise the restored production routes without contacting real upstreams.
+const {default:worker, delayedChain, delayedExpirations} = await import("./index.js");
+const snapshot={symbol:"SPY",source:"Cboe delayed",delay:"about 15 min",spot:600,asOf:"2026-12-23T15:00:00Z",contracts:[
+  {expiry:"2026-12-23",right:"call",strike:599,bid:0,ask:2,iv:0.2,openInterest:0,volume:0,symbol:"SPY261223C00599000"},
+  {expiry:"2026-12-23",right:"call",strike:605,bid:1,ask:3,iv:0.3,symbol:"SPY261223C00605000"},
+  {expiry:"2026-12-24",right:"put",strike:600,bid:1,ask:2,iv:0.4,symbol:"SPY261224P00600000"},
+]};
+assert.deepEqual(delayedExpirations(snapshot,"SPY").expirations.map(x=>x.dte),[0,1]);
+const c=delayedChain(snapshot,"SPY",{contractType:"CALL",strikeCount:1,range:"NTM"});
+assert.equal(c.delayed,true);assert.equal(c.calls[0].contracts[0].oi,0);assert.equal(c.calls[0].contracts[0].iv,20);assert.equal(c.calls[0].dte,0);assert.equal(c.puts.length,0);
+assert.equal(delayedChain(snapshot,"SPY",{contractType:"ALL",strikeCount:1,range:"SAK"}),null);
+const urls=[];const cache=new Map();
+global.caches={default:{match:async req=>cache.get(req.url)?.clone(),put:async(req,res)=>cache.set(req.url,res.clone())}};
+global.fetch=async url=>{
+ const u=String(url);urls.push(u.includes("apiKey=")?u.split("apiKey=")[0]:u);
+ if(u.startsWith("https://api.schwabapi.com"))return new Response("",{status:401});
+ if(u.includes("/v1/chain/SPY"))return Response.json({snapshot});
+ if(u.includes("polygon.io"))return new Response("",{status:403});
+ if(u.includes("coinbase.com")&&u.endsWith("/ticker"))return Response.json({price:"100",time:"2026-12-23T15:00:00Z",volume:"10"});
+ if(u.includes("coinbase.com")&&u.endsWith("/stats"))return Response.json({open:"90",high:"110",low:"80",volume:"40"});
+ if(u.includes("finance.yahoo.com")) return Response.json({chart:{result:[{meta:{regularMarketPrice:600,previousClose:590,regularMarketTime:1734966000}}]}});
+ throw new Error("unexpected upstream");
+};
+const ctx={waitUntil:p=>void p.catch(()=>{})},env={SCHWAB_ACCESS_TOKEN:"test-token",POLYGON_API_KEY:"test-key"};
+const call=async path=>worker.fetch(new Request("https://quote.example"+path,{headers:{Origin:"https://tradehaxai.tech"}}),env,ctx);
+const exp=await call("/v1/expirations?symbol=SPY");assert.equal(exp.status,200);assert.equal((await exp.json()).source,"Cboe delayed");
+const invalid=await call("/v1/chain?symbol=SPY&strikeCount=999");assert.equal(invalid.status,400);
+const inst=await call("/v1/instrument?symbol=SPY");assert.equal(inst.status,503);assert.equal(inst.headers.get("Cache-Control"),"no-store");
+const eq=await (await call("/v1/quote?symbols=SPY,QQQ")).json();assert.equal(eq.quotes.SPY.source,"Yahoo");assert.equal(eq.quotes.QQQ.source,"Yahoo");assert.equal(urls.filter(u=>u.includes("/QQQ/quotes")).length,0);
+const crypto=await (await call("/v1/crypto?symbols=BTC,ETH,SOL")).json();assert.equal(crypto.quotes.ETH.source,"Coinbase");assert.equal(Object.keys(crypto.quotes).length,3);assert.equal(urls.filter(u=>u.includes("polygon.io")).length,1);
+assert.ok((await (await call("/v1/crypto/universe")).json()).symbols.includes("BTC"));
+console.log("Worker quote integration tests passed (fallback, validation, cache, provider degradation)");

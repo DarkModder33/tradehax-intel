@@ -54,6 +54,18 @@ describe("tradehax-api", () => {
     expect((await call("/v1/checkout", { method: "POST", body: { interval: "month" } })).status).toBe(503);
   });
 
+  it("reports the unconfigured Schwab integration without touching missing broker tables or upstreams", async () => {
+    const user = { id: "not-linked", session_version: 1 };
+    await env.DB.prepare("INSERT INTO users (id, session_version, created_at, updated_at) VALUES (?,1,1,1)").bind(user.id).run();
+    env.DB.sqlite.exec("DROP TABLE schwab_connections; DROP TABLE schwab_oauth_states; DROP TABLE schwab_order_approvals;");
+    const token = await signToken(sessionPayload(user), env.SESSION_SECRET);
+    expect(await (await call("/v1/config")).json()).toMatchObject({passwordLogin:true,schwabConfigured:false});
+    expect(await (await call("/v1/schwab/status",{token})).json()).toEqual({configured:false,connected:false,ordersEnabled:false,linkedAt:null});
+    expect((await call("/v1/schwab/connect",{method:"POST",token})).status).toBe(503);
+    expect((await call("/v1/schwab/orders",{method:"POST",token,body:{approvalToken:"never-submit"}})).status).toBe(503);
+    expect(stripe.calls).toHaveLength(0);
+  });
+
   it("locks CORS to the site", async () => {
     expect((await call("/v1/config", { origin: "https://evil.example" })).status).toBe(403);
     const pre = await call("/v1/me", { method: "OPTIONS" });

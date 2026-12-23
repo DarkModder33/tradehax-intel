@@ -14,12 +14,12 @@ export class SchwabError extends Error {
   }
 }
 
-function configured(env) {
+export function schwabConfigured(env) {
   return Boolean(env.SCHWAB_APP_KEY && env.SCHWAB_APP_SECRET && env.SCHWAB_REDIRECT_URI && env.SCHWAB_TOKEN_ENCRYPTION_KEY);
 }
 
 function requireConfigured(env) {
-  if (!configured(env)) throw new SchwabError("Schwab account access is not configured.", 503);
+  if (!schwabConfigured(env)) throw new SchwabError("Schwab account access is not configured.", 503);
 }
 
 function encryptionKey(env) {
@@ -211,8 +211,9 @@ async function schwabFetch(env, userId, path, init = {}) {
 }
 
 export async function schwabStatus(env, userId) {
+  if (!schwabConfigured(env)) return { configured: false, connected: false, ordersEnabled: false, linkedAt: null };
   const row = await env.DB.prepare("SELECT updated_at FROM schwab_connections WHERE user_id = ?").bind(userId).first();
-  return { connected: Boolean(row), ordersEnabled: env.SCHWAB_TRADING_ENABLED === "true", linkedAt: row?.updated_at ?? null };
+  return { configured: true, connected: Boolean(row), ordersEnabled: env.SCHWAB_TRADING_ENABLED === "true", linkedAt: row?.updated_at ?? null };
 }
 
 export async function disconnectSchwab(env, userId) {
