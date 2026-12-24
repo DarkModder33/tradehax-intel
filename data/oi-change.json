@@ -1,16 +1,4017 @@
 {
   "meta": {
-    "asOf": "2026-12-24T02:56:36.681Z",
+    "asOf": "2026-12-24T12:18:34.372Z",
     "source": "Cboe delayed open interest",
-    "rows": 0,
+    "rows": 500,
     "delay": "daily",
     "stale": false,
     "unavailable": false,
     "coverage": 0.9803921568627451,
-    "comparisonCoverage": 0,
-    "compared": 0,
-    "comparisonDay": "2026-12-23"
+    "comparisonCoverage": 0.9803921568627451,
+    "compared": 155652,
+    "comparisonDay": "2026-12-24"
   },
-  "rows": [],
-  "note": "Collecting a dated baseline; no same-source earlier-session comparison is available yet. This does not mean open interest is unchanged."
+  "rows": [
+    {
+      "symbol": "NVDA270617P00070000",
+      "previous": 81861,
+      "current": 228107,
+      "change": 146246,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270319P00100000",
+      "previous": 188121,
+      "current": 284773,
+      "change": 96652,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270319P00650000",
+      "previous": 63398,
+      "current": 116134,
+      "change": 52736,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270319P00038000",
+      "previous": 6677,
+      "current": 56521,
+      "change": 49844,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270319P00050000",
+      "previous": 147236,
+      "current": 196130,
+      "change": 48894,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLI270319P00150000",
+      "previous": 50370,
+      "current": 2901,
+      "change": -47469,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLI270319P00160000",
+      "previous": 14118,
+      "current": 42678,
+      "change": 28560,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SMH261230P00315000",
+      "previous": 0,
+      "current": 26000,
+      "change": 26000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00698000",
+      "previous": 1538,
+      "current": 26878,
+      "change": 25340,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270716P00070000",
+      "previous": 69789,
+      "current": 89797,
+      "change": 20008,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SMH261231P00320000",
+      "previous": 1082,
+      "current": 18209,
+      "change": 17127,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF271217C00065000",
+      "previous": 23137,
+      "current": 40135,
+      "change": 16998,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270319P00690000",
+      "previous": 27839,
+      "current": 44189,
+      "change": 16350,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00138000",
+      "previous": 3689,
+      "current": 19623,
+      "change": 15934,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270319C00165000",
+      "previous": 102270,
+      "current": 118091,
+      "change": 15821,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00144000",
+      "previous": 1936,
+      "current": 17302,
+      "change": 15366,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT280121P00080000",
+      "previous": 119425,
+      "current": 104427,
+      "change": -14998,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00697000",
+      "previous": 22969,
+      "current": 8056,
+      "change": -14913,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270319C00130000",
+      "previous": 36250,
+      "current": 51139,
+      "change": 14889,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00145000",
+      "previous": 42034,
+      "current": 28765,
+      "change": -13269,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270617C00065000",
+      "previous": 7941,
+      "current": 21056,
+      "change": 13115,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224P00264000",
+      "previous": 8350,
+      "current": 21052,
+      "change": 12702,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00139000",
+      "previous": 25228,
+      "current": 12728,
+      "change": -12500,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00737000",
+      "previous": 7841,
+      "current": 19818,
+      "change": 11977,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLE270115C00065000",
+      "previous": 74536,
+      "current": 62821,
+      "change": -11715,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00066000",
+      "previous": 300,
+      "current": 11685,
+      "change": 11385,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261231P00260000",
+      "previous": 46294,
+      "current": 35022,
+      "change": -11272,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00729000",
+      "previous": 2331,
+      "current": 13436,
+      "change": 11105,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00740000",
+      "previous": 16206,
+      "current": 26959,
+      "change": 10753,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SMH270115P00400000",
+      "previous": 46108,
+      "current": 35686,
+      "change": -10422,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR261231C00210000",
+      "previous": 3628,
+      "current": 13993,
+      "change": 10365,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "BAC261231C00047500",
+      "previous": 2044,
+      "current": 12310,
+      "change": 10266,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "BAC261231C00048000",
+      "previous": 2086,
+      "current": 12258,
+      "change": 10172,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00736000",
+      "previous": 348,
+      "current": 10381,
+      "change": 10033,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLE270115P00060000",
+      "previous": 73111,
+      "current": 63163,
+      "change": -9948,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270108P00710000",
+      "previous": 1481,
+      "current": 11381,
+      "change": 9900,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF261224P00056000",
+      "previous": 10411,
+      "current": 527,
+      "change": -9884,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270108P00252000",
+      "previous": 346,
+      "current": 10026,
+      "change": 9680,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00062000",
+      "previous": 1027,
+      "current": 10673,
+      "change": 9646,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270108P00070000",
+      "previous": 1051,
+      "current": 10661,
+      "change": 9610,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00712000",
+      "previous": 3837,
+      "current": 13342,
+      "change": 9505,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR261231C00215000",
+      "previous": 2410,
+      "current": 11900,
+      "change": 9490,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00730000",
+      "previous": 5376,
+      "current": 14858,
+      "change": 9482,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00135000",
+      "previous": 8969,
+      "current": 18435,
+      "change": 9466,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270108P00262500",
+      "previous": 420,
+      "current": 9601,
+      "change": 9181,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270219C00086000",
+      "previous": 17794,
+      "current": 26751,
+      "change": 8957,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GLD261224C00336000",
+      "previous": 512,
+      "current": 9387,
+      "change": 8875,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00707000",
+      "previous": 722,
+      "current": 9549,
+      "change": 8827,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270416C00210000",
+      "previous": 6870,
+      "current": 15641,
+      "change": 8771,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00699000",
+      "previous": 923,
+      "current": 9603,
+      "change": 8680,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231C00098000",
+      "previous": 201,
+      "current": 8796,
+      "change": 8595,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270617P00055000",
+      "previous": 50714,
+      "current": 59301,
+      "change": 8587,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270219C00077000",
+      "previous": 77800,
+      "current": 86301,
+      "change": 8501,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270319P00250000",
+      "previous": 96579,
+      "current": 88100,
+      "change": -8479,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270115P00083000",
+      "previous": 12540,
+      "current": 4200,
+      "change": -8340,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224C00059000",
+      "previous": 17539,
+      "current": 9205,
+      "change": -8334,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270716P00075000",
+      "previous": 41251,
+      "current": 49544,
+      "change": 8293,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00739000",
+      "previous": 3924,
+      "current": 12205,
+      "change": 8281,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00733000",
+      "previous": 699,
+      "current": 8900,
+      "change": 8201,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270115P00051000",
+      "previous": 130359,
+      "current": 138552,
+      "change": 8193,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261228P00670000",
+      "previous": 1238,
+      "current": 9364,
+      "change": 8126,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00733000",
+      "previous": 5786,
+      "current": 13850,
+      "change": 8064,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270104P00250000",
+      "previous": 0,
+      "current": 8001,
+      "change": 8001,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261230P00530000",
+      "previous": 26,
+      "current": 8014,
+      "change": 7988,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00140000",
+      "previous": 26908,
+      "current": 34777,
+      "change": 7869,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00142000",
+      "previous": 8081,
+      "current": 15937,
+      "change": 7856,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00680000",
+      "previous": 10184,
+      "current": 17968,
+      "change": 7784,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00720000",
+      "previous": 44072,
+      "current": 51804,
+      "change": 7732,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00253000",
+      "previous": 66950,
+      "current": 74601,
+      "change": 7651,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270319C00145000",
+      "previous": 34927,
+      "current": 27302,
+      "change": -7625,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00142000",
+      "previous": 3824,
+      "current": 11412,
+      "change": 7588,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270106C00690000",
+      "previous": 0,
+      "current": 7587,
+      "change": 7587,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SMH270115P00350000",
+      "previous": 39221,
+      "current": 31647,
+      "change": -7574,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00741000",
+      "previous": 3919,
+      "current": 11473,
+      "change": 7554,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231C00749000",
+      "previous": 1445,
+      "current": 8941,
+      "change": 7496,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00066500",
+      "previous": 128,
+      "current": 7612,
+      "change": 7484,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00734000",
+      "previous": 326,
+      "current": 7804,
+      "change": 7478,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00732000",
+      "previous": 1417,
+      "current": 8883,
+      "change": 7466,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00063000",
+      "previous": 1801,
+      "current": 9231,
+      "change": 7430,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231P00070000",
+      "previous": 16313,
+      "current": 23589,
+      "change": 7276,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270219C00175000",
+      "previous": 46587,
+      "current": 53862,
+      "change": 7275,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00124000",
+      "previous": 5878,
+      "current": 13146,
+      "change": 7268,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270416C00077000",
+      "previous": 34488,
+      "current": 27293,
+      "change": -7195,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00134000",
+      "previous": 4758,
+      "current": 11734,
+      "change": 6976,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00738000",
+      "previous": 4939,
+      "current": 11903,
+      "change": 6964,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00729000",
+      "previous": 1833,
+      "current": 8737,
+      "change": 6904,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270617C00081000",
+      "previous": 1740,
+      "current": 8629,
+      "change": 6889,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270115P00150000",
+      "previous": 14817,
+      "current": 21666,
+      "change": 6849,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00734000",
+      "previous": 12850,
+      "current": 19599,
+      "change": 6749,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00255000",
+      "previous": 120176,
+      "current": 113516,
+      "change": -6660,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00280000",
+      "previous": 21660,
+      "current": 15040,
+      "change": -6620,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224C00380000",
+      "previous": 13503,
+      "current": 6973,
+      "change": -6530,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224C00058000",
+      "previous": 11491,
+      "current": 5004,
+      "change": -6487,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00695000",
+      "previous": 35940,
+      "current": 29455,
+      "change": -6485,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00677000",
+      "previous": 1078,
+      "current": 7470,
+      "change": 6392,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00137000",
+      "previous": 11362,
+      "current": 17740,
+      "change": 6378,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM281215C00285000",
+      "previous": 301,
+      "current": 6653,
+      "change": 6352,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270108P00115000",
+      "previous": 4613,
+      "current": 10937,
+      "change": 6324,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SMH261224C00460000",
+      "previous": 546,
+      "current": 6802,
+      "change": 6256,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA270115P00465000",
+      "previous": 7181,
+      "current": 1123,
+      "change": -6058,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231C00096500",
+      "previous": 70,
+      "current": 6041,
+      "change": 5971,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00736000",
+      "previous": 3951,
+      "current": 9858,
+      "change": 5907,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231P00120000",
+      "previous": 12721,
+      "current": 18615,
+      "change": 5894,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270115C00077000",
+      "previous": 209850,
+      "current": 215669,
+      "change": 5819,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224C00065000",
+      "previous": 9196,
+      "current": 14935,
+      "change": 5739,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261228C00295000",
+      "previous": 357,
+      "current": 6056,
+      "change": 5699,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261231P00140000",
+      "previous": 22,
+      "current": 5702,
+      "change": 5680,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00745000",
+      "previous": 9001,
+      "current": 14681,
+      "change": 5680,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231C00100000",
+      "previous": 1730,
+      "current": 7409,
+      "change": 5679,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00676000",
+      "previous": 1310,
+      "current": 6957,
+      "change": 5647,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00065000",
+      "previous": 14938,
+      "current": 20531,
+      "change": 5593,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270219P00076000",
+      "previous": 176225,
+      "current": 181812,
+      "change": 5587,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00705000",
+      "previous": 16449,
+      "current": 22001,
+      "change": 5552,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00137000",
+      "previous": 11996,
+      "current": 6489,
+      "change": -5507,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270115P00078000",
+      "previous": 11063,
+      "current": 5560,
+      "change": -5503,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD270108P00270000",
+      "previous": 126,
+      "current": 5610,
+      "change": 5484,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00143000",
+      "previous": 13125,
+      "current": 18556,
+      "change": 5431,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00731000",
+      "previous": 1394,
+      "current": 6788,
+      "change": 5394,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115P00725000",
+      "previous": 5587,
+      "current": 271,
+      "change": -5316,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270617C00083000",
+      "previous": 5186,
+      "current": 10481,
+      "change": 5295,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270129C00695000",
+      "previous": 768,
+      "current": 6053,
+      "change": 5285,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231P00056500",
+      "previous": 27,
+      "current": 5304,
+      "change": 5277,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00141000",
+      "previous": 8049,
+      "current": 13318,
+      "change": 5269,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00147000",
+      "previous": 2517,
+      "current": 7759,
+      "change": 5242,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00670000",
+      "previous": 7694,
+      "current": 12893,
+      "change": 5199,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224P00052000",
+      "previous": 6627,
+      "current": 1435,
+      "change": -5192,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261229P00724000",
+      "previous": 395,
+      "current": 5586,
+      "change": 5191,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00673000",
+      "previous": 1259,
+      "current": 6438,
+      "change": 5179,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00145000",
+      "previous": 16901,
+      "current": 22058,
+      "change": 5157,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270319P00660000",
+      "previous": 15386,
+      "current": 20535,
+      "change": 5149,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00730000",
+      "previous": 11475,
+      "current": 16621,
+      "change": 5146,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270219P00670000",
+      "previous": 66635,
+      "current": 61524,
+      "change": -5111,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270416C00170000",
+      "previous": 13876,
+      "current": 18972,
+      "change": 5096,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00062500",
+      "previous": 208,
+      "current": 5268,
+      "change": 5060,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231P00095000",
+      "previous": 336,
+      "current": 5369,
+      "change": 5033,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231P00057500",
+      "previous": 3552,
+      "current": 8578,
+      "change": 5026,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231P00054000",
+      "previous": 6465,
+      "current": 11489,
+      "change": 5024,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00678000",
+      "previous": 1140,
+      "current": 6162,
+      "change": 5022,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261228C00137000",
+      "previous": 10736,
+      "current": 5735,
+      "change": -5001,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270617P00077000",
+      "previous": 9050,
+      "current": 14051,
+      "change": 5001,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270917P00260000",
+      "previous": 10730,
+      "current": 15730,
+      "change": 5000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270917P00280000",
+      "previous": 30156,
+      "current": 25156,
+      "change": -5000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ280317P00660000",
+      "previous": 469,
+      "current": 5466,
+      "change": 4997,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00136000",
+      "previous": 3322,
+      "current": 8310,
+      "change": 4988,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231C00061500",
+      "previous": 897,
+      "current": 5872,
+      "change": 4975,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270115C00400000",
+      "previous": 35787,
+      "current": 30823,
+      "change": -4964,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00724000",
+      "previous": 1226,
+      "current": 6159,
+      "change": 4933,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261228P00650000",
+      "previous": 1496,
+      "current": 6407,
+      "change": 4911,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00731000",
+      "previous": 684,
+      "current": 5583,
+      "change": 4899,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270219P00670000",
+      "previous": 16622,
+      "current": 11729,
+      "change": -4893,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270129C00752000",
+      "previous": 415,
+      "current": 5301,
+      "change": 4886,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GLD270115P00370000",
+      "previous": 10481,
+      "current": 5601,
+      "change": -4880,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00685000",
+      "previous": 15750,
+      "current": 20614,
+      "change": 4864,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231P00091000",
+      "previous": 542,
+      "current": 5391,
+      "change": 4849,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224C00062000",
+      "previous": 9956,
+      "current": 5116,
+      "change": -4840,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00674000",
+      "previous": 847,
+      "current": 5669,
+      "change": 4822,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270319C00275000",
+      "previous": 40191,
+      "current": 35385,
+      "change": -4806,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270219P00650000",
+      "previous": 22240,
+      "current": 17447,
+      "change": -4793,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00150000",
+      "previous": 4926,
+      "current": 140,
+      "change": -4786,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00684000",
+      "previous": 1692,
+      "current": 6476,
+      "change": 4784,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261230P00729000",
+      "previous": 325,
+      "current": 5053,
+      "change": 4728,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261228C00690000",
+      "previous": 2002,
+      "current": 6723,
+      "change": 4721,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00735000",
+      "previous": 12667,
+      "current": 17387,
+      "change": 4720,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115P00190000",
+      "previous": 39084,
+      "current": 34377,
+      "change": -4707,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261229P00719000",
+      "previous": 321,
+      "current": 5025,
+      "change": 4704,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270319C00700000",
+      "previous": 24164,
+      "current": 28848,
+      "change": 4684,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00731000",
+      "previous": 2202,
+      "current": 6861,
+      "change": 4659,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231C00102000",
+      "previous": 194,
+      "current": 4846,
+      "change": 4652,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR270115C00500000",
+      "previous": 19341,
+      "current": 23972,
+      "change": 4631,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00729000",
+      "previous": 1231,
+      "current": 5859,
+      "change": 4628,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270108P00722000",
+      "previous": 757,
+      "current": 5370,
+      "change": 4613,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA270115P00520000",
+      "previous": 4817,
+      "current": 210,
+      "change": -4607,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00672000",
+      "previous": 1368,
+      "current": 5970,
+      "change": 4602,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270219C00170000",
+      "previous": 49746,
+      "current": 45160,
+      "change": -4586,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261230P00724000",
+      "previous": 320,
+      "current": 4904,
+      "change": 4584,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231P00058500",
+      "previous": 74,
+      "current": 4652,
+      "change": 4578,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00670000",
+      "previous": 13016,
+      "current": 8472,
+      "change": -4544,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270219P00078000",
+      "previous": 138751,
+      "current": 143284,
+      "change": 4533,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261224C00065000",
+      "previous": 9769,
+      "current": 14277,
+      "change": 4508,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115P00070000",
+      "previous": 18944,
+      "current": 23444,
+      "change": 4500,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00675000",
+      "previous": 5050,
+      "current": 9547,
+      "change": 4497,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR270319P00210000",
+      "previous": 1411,
+      "current": 5860,
+      "change": 4449,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GLD261224C00340000",
+      "previous": 15462,
+      "current": 11024,
+      "change": -4438,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261231P00250000",
+      "previous": 38805,
+      "current": 34368,
+      "change": -4437,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270219P00650000",
+      "previous": 44706,
+      "current": 40276,
+      "change": -4430,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270115C00079000",
+      "previous": 3269,
+      "current": 7692,
+      "change": 4423,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270617C00085000",
+      "previous": 80506,
+      "current": 84917,
+      "change": 4411,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270219C00078000",
+      "previous": 117324,
+      "current": 112936,
+      "change": -4388,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231P00055000",
+      "previous": 5409,
+      "current": 9755,
+      "change": 4346,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261231C00350000",
+      "previous": 5944,
+      "current": 10270,
+      "change": 4326,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLE270331P00051000",
+      "previous": 1739,
+      "current": 6065,
+      "change": 4326,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261231C00300000",
+      "previous": 10326,
+      "current": 14640,
+      "change": 4314,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270319P00385000",
+      "previous": 5934,
+      "current": 10248,
+      "change": 4314,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270319C00080000",
+      "previous": 27263,
+      "current": 31557,
+      "change": 4294,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00698000",
+      "previous": 20326,
+      "current": 16055,
+      "change": -4271,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270416C00250000",
+      "previous": 13169,
+      "current": 17420,
+      "change": 4251,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270219P00057500",
+      "previous": 6869,
+      "current": 11118,
+      "change": 4249,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00630000",
+      "previous": 3351,
+      "current": 7574,
+      "change": 4223,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00731000",
+      "previous": 3993,
+      "current": 8215,
+      "change": 4222,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115C00672000",
+      "previous": 161,
+      "current": 4365,
+      "change": 4204,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00138000",
+      "previous": 28390,
+      "current": 32593,
+      "change": 4203,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00683000",
+      "previous": 2477,
+      "current": 6676,
+      "change": 4199,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261228C00145000",
+      "previous": 3093,
+      "current": 7283,
+      "change": 4190,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115C00755000",
+      "previous": 42873,
+      "current": 47006,
+      "change": 4133,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224P00055000",
+      "previous": 12817,
+      "current": 8706,
+      "change": -4111,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261231C00292500",
+      "previous": 737,
+      "current": 4846,
+      "change": 4109,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00679000",
+      "previous": 2587,
+      "current": 6688,
+      "change": 4101,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00735000",
+      "previous": 1873,
+      "current": 5974,
+      "change": 4101,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00750000",
+      "previous": 19169,
+      "current": 23264,
+      "change": 4095,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00600000",
+      "previous": 3358,
+      "current": 7435,
+      "change": 4077,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00685000",
+      "previous": 92,
+      "current": 4162,
+      "change": 4070,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR261224C00205000",
+      "previous": 11707,
+      "current": 7645,
+      "change": -4062,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270319P00675000",
+      "previous": 27380,
+      "current": 23326,
+      "change": -4054,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261231C00101000",
+      "previous": 290,
+      "current": 4340,
+      "change": 4050,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00724000",
+      "previous": 1821,
+      "current": 5865,
+      "change": 4044,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270115C00081000",
+      "previous": 43123,
+      "current": 39097,
+      "change": -4026,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA261231C00508000",
+      "previous": 113,
+      "current": 4130,
+      "change": 4017,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270219C00076000",
+      "previous": 77161,
+      "current": 81166,
+      "change": 4005,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270917C00880000",
+      "previous": 16869,
+      "current": 20874,
+      "change": 4005,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270115P00087000",
+      "previous": 10521,
+      "current": 6516,
+      "change": -4005,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM281215C00425000",
+      "previous": 6087,
+      "current": 10091,
+      "change": 4004,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM271217P00240000",
+      "previous": 38598,
+      "current": 42598,
+      "change": 4000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM281215P00165000",
+      "previous": 923,
+      "current": 4923,
+      "change": 4000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270917C00830000",
+      "previous": 12809,
+      "current": 16808,
+      "change": 3999,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00681000",
+      "previous": 8505,
+      "current": 12497,
+      "change": 3992,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270108P00693000",
+      "previous": 484,
+      "current": 4460,
+      "change": 3976,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00735000",
+      "previous": 3732,
+      "current": 7643,
+      "change": 3911,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261228P00663000",
+      "previous": 231,
+      "current": 4130,
+      "change": 3899,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00736000",
+      "previous": 335,
+      "current": 4204,
+      "change": 3869,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMZN261228P00272500",
+      "previous": 200,
+      "current": 4047,
+      "change": 3847,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231P00137000",
+      "previous": 3742,
+      "current": 7583,
+      "change": 3841,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00133000",
+      "previous": 4308,
+      "current": 8125,
+      "change": 3817,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261231P00600000",
+      "previous": 27603,
+      "current": 23792,
+      "change": -3811,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00741000",
+      "previous": 561,
+      "current": 4372,
+      "change": 3811,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00680000",
+      "previous": 9285,
+      "current": 13076,
+      "change": 3791,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115P00730000",
+      "previous": 5293,
+      "current": 1505,
+      "change": -3788,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR261224C00200000",
+      "previous": 18275,
+      "current": 14495,
+      "change": -3780,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231C00750000",
+      "previous": 27926,
+      "current": 31681,
+      "change": 3755,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261231P00060000",
+      "previous": 3801,
+      "current": 7546,
+      "change": 3745,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00671000",
+      "previous": 543,
+      "current": 4277,
+      "change": 3734,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270115C00076500",
+      "previous": 2704,
+      "current": 6411,
+      "change": 3707,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00170000",
+      "previous": 18594,
+      "current": 22280,
+      "change": 3686,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00130000",
+      "previous": 15916,
+      "current": 19601,
+      "change": 3685,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA261231P00491000",
+      "previous": 132,
+      "current": 3804,
+      "change": 3672,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA261231C00510000",
+      "previous": 460,
+      "current": 4131,
+      "change": 3671,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231P00125000",
+      "previous": 17100,
+      "current": 20763,
+      "change": 3663,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115C00750000",
+      "previous": 38274,
+      "current": 41937,
+      "change": 3663,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261231P00640000",
+      "previous": 40947,
+      "current": 37321,
+      "change": -3626,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00123000",
+      "previous": 1599,
+      "current": 5220,
+      "change": 3621,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231P00130000",
+      "previous": 13383,
+      "current": 16999,
+      "change": 3616,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270115P00195000",
+      "previous": 3427,
+      "current": 7028,
+      "change": 3601,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA261231P00489000",
+      "previous": 242,
+      "current": 3834,
+      "change": 3592,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR270319C00220000",
+      "previous": 8798,
+      "current": 12363,
+      "change": 3565,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261224P00285000",
+      "previous": 3469,
+      "current": 7030,
+      "change": 3561,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00728000",
+      "previous": 8109,
+      "current": 11650,
+      "change": 3541,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270115P00080000",
+      "previous": 4168,
+      "current": 628,
+      "change": -3540,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00662000",
+      "previous": 361,
+      "current": 3889,
+      "change": 3528,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL271217C00405000",
+      "previous": 1484,
+      "current": 4988,
+      "change": 3504,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00146000",
+      "previous": 5374,
+      "current": 8875,
+      "change": 3501,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF271217P00045000",
+      "previous": 47786,
+      "current": 44315,
+      "change": -3471,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT261224C00080000",
+      "previous": 4793,
+      "current": 8254,
+      "change": 3461,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261224C00066000",
+      "previous": 5011,
+      "current": 8454,
+      "change": 3443,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261231C00400000",
+      "previous": 8966,
+      "current": 12389,
+      "change": 3423,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00740000",
+      "previous": 3092,
+      "current": 6506,
+      "change": 3414,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270617C00170000",
+      "previous": 61252,
+      "current": 57846,
+      "change": -3406,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261224C00347500",
+      "previous": 5694,
+      "current": 9080,
+      "change": 3386,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270416P00245000",
+      "previous": 14078,
+      "current": 17421,
+      "change": 3343,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115P00200000",
+      "previous": 20277,
+      "current": 16970,
+      "change": -3307,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261231C00680000",
+      "previous": 25211,
+      "current": 21910,
+      "change": -3301,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT261224P00080500",
+      "previous": 4253,
+      "current": 968,
+      "change": -3285,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00709000",
+      "previous": 1148,
+      "current": 4425,
+      "change": 3277,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR270219P00030000",
+      "previous": 345,
+      "current": 3601,
+      "change": 3256,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270219P00600000",
+      "previous": 42531,
+      "current": 39280,
+      "change": -3251,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261231P00065000",
+      "previous": 226,
+      "current": 3474,
+      "change": 3248,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT261230P00078000",
+      "previous": 784,
+      "current": 4030,
+      "change": 3246,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GLD270319C00390000",
+      "previous": 5684,
+      "current": 8907,
+      "change": 3223,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00125000",
+      "previous": 10065,
+      "current": 13284,
+      "change": 3219,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00635000",
+      "previous": 2354,
+      "current": 5569,
+      "change": 3215,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224C00266000",
+      "previous": 2462,
+      "current": 5635,
+      "change": 3173,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261228P00135000",
+      "previous": 1621,
+      "current": 4790,
+      "change": 3169,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261228C00150000",
+      "previous": 4064,
+      "current": 7232,
+      "change": 3168,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00140000",
+      "previous": 33853,
+      "current": 37007,
+      "change": 3154,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261231C00065000",
+      "previous": 6505,
+      "current": 9649,
+      "change": 3144,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261231C00345000",
+      "previous": 3672,
+      "current": 6805,
+      "change": 3133,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270115P00076500",
+      "previous": 1969,
+      "current": 5097,
+      "change": 3128,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261224C00095000",
+      "previous": 8547,
+      "current": 5422,
+      "change": -3125,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00676000",
+      "previous": 584,
+      "current": 3698,
+      "change": 3114,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT280121C00135000",
+      "previous": 70670,
+      "current": 67557,
+      "change": -3113,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270108P00718000",
+      "previous": 2283,
+      "current": 5392,
+      "change": 3109,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00728000",
+      "previous": 6270,
+      "current": 9370,
+      "change": 3100,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00742000",
+      "previous": 3576,
+      "current": 6654,
+      "change": 3078,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270115P00460000",
+      "previous": 4055,
+      "current": 1016,
+      "change": -3039,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00682000",
+      "previous": 2224,
+      "current": 5233,
+      "change": 3009,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270917C00085000",
+      "previous": 3366,
+      "current": 6371,
+      "change": 3005,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00785000",
+      "previous": 3016,
+      "current": 13,
+      "change": -3003,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT290119P00095000",
+      "previous": 1479,
+      "current": 4479,
+      "change": 3000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG261224P00076000",
+      "previous": 16736,
+      "current": 13746,
+      "change": -2990,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00677000",
+      "previous": 3301,
+      "current": 6289,
+      "change": 2988,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270617C00080000",
+      "previous": 15592,
+      "current": 18571,
+      "change": 2979,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261229C00743000",
+      "previous": 376,
+      "current": 3354,
+      "change": 2978,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224C00268000",
+      "previous": 2640,
+      "current": 5606,
+      "change": 2966,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00137000",
+      "previous": 2641,
+      "current": 5596,
+      "change": 2955,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270617C00800000",
+      "previous": 34290,
+      "current": 37236,
+      "change": 2946,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270319P00695000",
+      "previous": 9146,
+      "current": 12089,
+      "change": 2943,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261231C00700000",
+      "previous": 29160,
+      "current": 26220,
+      "change": -2940,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115C00190000",
+      "previous": 105638,
+      "current": 108570,
+      "change": 2932,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLE281215P00042000",
+      "previous": 241,
+      "current": 3169,
+      "change": 2928,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00143000",
+      "previous": 8402,
+      "current": 11327,
+      "change": 2925,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270617C00090000",
+      "previous": 114498,
+      "current": 117417,
+      "change": 2919,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00737000",
+      "previous": 363,
+      "current": 3273,
+      "change": 2910,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261231C00066000",
+      "previous": 2079,
+      "current": 4985,
+      "change": 2906,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00700000",
+      "previous": 13989,
+      "current": 16882,
+      "change": 2893,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270617P00130000",
+      "previous": 45685,
+      "current": 42810,
+      "change": -2875,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224P00266000",
+      "previous": 5477,
+      "current": 8321,
+      "change": 2844,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00716000",
+      "previous": 6448,
+      "current": 3624,
+      "change": -2824,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261231C00402500",
+      "previous": 806,
+      "current": 3628,
+      "change": 2822,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270115C00082000",
+      "previous": 4969,
+      "current": 7781,
+      "change": 2812,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ280317C00760000",
+      "previous": 116,
+      "current": 2926,
+      "change": 2810,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224P00056000",
+      "previous": 5948,
+      "current": 3142,
+      "change": -2806,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00139000",
+      "previous": 2020,
+      "current": 4823,
+      "change": 2803,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00698000",
+      "previous": 1754,
+      "current": 4545,
+      "change": 2791,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270115P00380000",
+      "previous": 10715,
+      "current": 13501,
+      "change": 2786,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270104C00140000",
+      "previous": 1282,
+      "current": 4055,
+      "change": 2773,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00725000",
+      "previous": 11199,
+      "current": 13958,
+      "change": 2759,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261229C00739000",
+      "previous": 297,
+      "current": 3052,
+      "change": 2755,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AVGO261228C00405000",
+      "previous": 83,
+      "current": 2837,
+      "change": 2754,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270115P00080000",
+      "previous": 133652,
+      "current": 136406,
+      "change": 2754,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00720000",
+      "previous": 23426,
+      "current": 26176,
+      "change": 2750,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270319C00720000",
+      "previous": 16681,
+      "current": 19430,
+      "change": 2749,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00690000",
+      "previous": 53780,
+      "current": 51031,
+      "change": -2749,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261228C00680000",
+      "previous": 2000,
+      "current": 4743,
+      "change": 2743,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224C00061500",
+      "previous": 7107,
+      "current": 4368,
+      "change": -2739,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261224P00064000",
+      "previous": 652,
+      "current": 3380,
+      "change": 2728,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00703000",
+      "previous": 1286,
+      "current": 4008,
+      "change": 2722,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261231C00694000",
+      "previous": 929,
+      "current": 3647,
+      "change": 2718,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231C00745000",
+      "previous": 67358,
+      "current": 64648,
+      "change": -2710,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00693000",
+      "previous": 9427,
+      "current": 6728,
+      "change": -2699,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115C00145000",
+      "previous": 38032,
+      "current": 40728,
+      "change": 2696,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "COIN261224C00099000",
+      "previous": 8100,
+      "current": 5406,
+      "change": -2694,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224P00050000",
+      "previous": 14111,
+      "current": 11435,
+      "change": -2676,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00716000",
+      "previous": 1452,
+      "current": 4124,
+      "change": 2672,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ271217C00730000",
+      "previous": 8032,
+      "current": 10703,
+      "change": 2671,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270219P00450000",
+      "previous": 961,
+      "current": 3625,
+      "change": 2664,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GLD261228C00340000",
+      "previous": 5482,
+      "current": 8145,
+      "change": 2663,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMZN270115C00275000",
+      "previous": 77865,
+      "current": 75203,
+      "change": -2662,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00701000",
+      "previous": 2071,
+      "current": 4727,
+      "change": 2656,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261231C00395000",
+      "previous": 5467,
+      "current": 8111,
+      "change": 2644,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA290119C00200000",
+      "previous": 39083,
+      "current": 41714,
+      "change": 2631,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270219C00084000",
+      "previous": 61664,
+      "current": 59040,
+      "change": -2624,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224C00743000",
+      "previous": 2979,
+      "current": 5602,
+      "change": 2623,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AVGO261224C00410000",
+      "previous": 1568,
+      "current": 4174,
+      "change": 2606,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224C00267000",
+      "previous": 3786,
+      "current": 6373,
+      "change": 2587,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00260000",
+      "previous": 79358,
+      "current": 81938,
+      "change": 2580,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261230P00400000",
+      "previous": 78,
+      "current": 2653,
+      "change": 2575,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00254000",
+      "previous": 58604,
+      "current": 61175,
+      "change": 2571,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231C00747000",
+      "previous": 2064,
+      "current": 4632,
+      "change": 2568,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261228P00134000",
+      "previous": 803,
+      "current": 3366,
+      "change": 2563,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "BAC270319P00045000",
+      "previous": 7127,
+      "current": 9684,
+      "change": 2557,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GLD270319P00400000",
+      "previous": 6761,
+      "current": 4212,
+      "change": -2549,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00726000",
+      "previous": 4593,
+      "current": 7140,
+      "change": 2547,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "META270115C00900000",
+      "previous": 14343,
+      "current": 11800,
+      "change": -2543,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM271217P00260000",
+      "previous": 31191,
+      "current": 28661,
+      "change": -2530,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "META270108P00600000",
+      "previous": 163,
+      "current": 2671,
+      "change": 2508,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270115C00061000",
+      "previous": 9857,
+      "current": 12343,
+      "change": 2486,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00674000",
+      "previous": 3536,
+      "current": 6009,
+      "change": 2473,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115C00760000",
+      "previous": 23470,
+      "current": 25940,
+      "change": 2470,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT290119C00080000",
+      "previous": 9226,
+      "current": 11685,
+      "change": 2459,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ271217C00850000",
+      "previous": 6061,
+      "current": 8511,
+      "change": 2450,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM281215P00285000",
+      "previous": 3229,
+      "current": 5676,
+      "change": 2447,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA290119P00075000",
+      "previous": 3442,
+      "current": 5888,
+      "change": 2446,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261231C00347500",
+      "previous": 1189,
+      "current": 3619,
+      "change": 2430,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270219C00785000",
+      "previous": 7973,
+      "current": 10401,
+      "change": 2428,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270219C00150000",
+      "previous": 109508,
+      "current": 111927,
+      "change": 2419,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224C00265000",
+      "previous": 1917,
+      "current": 4328,
+      "change": 2411,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSFT270319P00460000",
+      "previous": 4882,
+      "current": 7289,
+      "change": 2407,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00686000",
+      "previous": 1334,
+      "current": 3736,
+      "change": 2402,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261231C00352500",
+      "previous": 1044,
+      "current": 3433,
+      "change": 2389,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00147000",
+      "previous": 4724,
+      "current": 7106,
+      "change": 2382,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR261224P00057000",
+      "previous": 7931,
+      "current": 5558,
+      "change": -2373,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270617P00780000",
+      "previous": 4761,
+      "current": 2396,
+      "change": -2365,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00764000",
+      "previous": 106,
+      "current": 2468,
+      "change": 2362,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00144000",
+      "previous": 34985,
+      "current": 37345,
+      "change": 2360,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224P00138000",
+      "previous": 2780,
+      "current": 5140,
+      "change": 2360,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224C00405000",
+      "previous": 6249,
+      "current": 8607,
+      "change": 2358,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00135000",
+      "previous": 16985,
+      "current": 19341,
+      "change": 2356,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224P00375000",
+      "previous": 3617,
+      "current": 5967,
+      "change": 2350,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115P00625000",
+      "previous": 49309,
+      "current": 46964,
+      "change": -2345,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270319C00065000",
+      "previous": 16265,
+      "current": 18573,
+      "change": 2308,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261224C00152500",
+      "previous": 4520,
+      "current": 6824,
+      "change": 2304,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261231C00355000",
+      "previous": 14576,
+      "current": 16875,
+      "change": 2299,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "CRM270115P00185000",
+      "previous": 4469,
+      "current": 2173,
+      "change": -2296,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261224C00485000",
+      "previous": 421,
+      "current": 2710,
+      "change": 2289,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX290119P00100000",
+      "previous": 852,
+      "current": 3134,
+      "change": 2282,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270617P00110000",
+      "previous": 22032,
+      "current": 24307,
+      "change": 2275,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX270115C00081000",
+      "previous": 2599,
+      "current": 4855,
+      "change": 2256,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00250000",
+      "previous": 141993,
+      "current": 139738,
+      "change": -2255,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270319C00280000",
+      "previous": 40618,
+      "current": 42851,
+      "change": 2233,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224C00402500",
+      "previous": 4228,
+      "current": 6455,
+      "change": 2227,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261230C00675000",
+      "previous": 1135,
+      "current": 3361,
+      "change": 2226,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231P00110000",
+      "previous": 9167,
+      "current": 11388,
+      "change": 2221,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261229P00660000",
+      "previous": 5943,
+      "current": 8158,
+      "change": 2215,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224P00380000",
+      "previous": 3371,
+      "current": 5561,
+      "change": 2190,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00667000",
+      "previous": 1160,
+      "current": 3341,
+      "change": 2181,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261224P00280000",
+      "previous": 2797,
+      "current": 4973,
+      "change": 2176,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270617P00640000",
+      "previous": 20955,
+      "current": 23128,
+      "change": 2173,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224C00400000",
+      "previous": 12467,
+      "current": 14640,
+      "change": 2173,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00673000",
+      "previous": 969,
+      "current": 3141,
+      "change": 2172,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261231C00500000",
+      "previous": 2527,
+      "current": 4693,
+      "change": 2166,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00660000",
+      "previous": 8495,
+      "current": 10655,
+      "change": 2160,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AVGO261231C00415000",
+      "previous": 463,
+      "current": 2616,
+      "change": 2153,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF280121P00051000",
+      "previous": 8920,
+      "current": 6770,
+      "change": -2150,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00708000",
+      "previous": 3088,
+      "current": 5235,
+      "change": 2147,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270106C00160000",
+      "previous": 58,
+      "current": 2204,
+      "change": 2146,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00713000",
+      "previous": 1594,
+      "current": 3740,
+      "change": 2146,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270319P00090000",
+      "previous": 10202,
+      "current": 12335,
+      "change": 2133,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115C00268000",
+      "previous": 3000,
+      "current": 5130,
+      "change": 2130,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270219C00710000",
+      "previous": 6657,
+      "current": 8779,
+      "change": 2122,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL270129C00365000",
+      "previous": 1327,
+      "current": 3448,
+      "change": 2121,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX290119C00100000",
+      "previous": 3099,
+      "current": 5212,
+      "change": 2113,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261228P00130000",
+      "previous": 1993,
+      "current": 4106,
+      "change": 2113,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSFT270129P00395000",
+      "previous": 111,
+      "current": 2221,
+      "change": 2110,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261231C00674000",
+      "previous": 725,
+      "current": 2827,
+      "change": 2102,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115C00135000",
+      "previous": 36672,
+      "current": 34577,
+      "change": -2095,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224P00260000",
+      "previous": 15543,
+      "current": 13462,
+      "change": -2081,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT261230C00081500",
+      "previous": 1100,
+      "current": 3178,
+      "change": 2078,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261231C00480000",
+      "previous": 2241,
+      "current": 4306,
+      "change": 2065,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115P00195000",
+      "previous": 10426,
+      "current": 8365,
+      "change": -2061,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261231C00485000",
+      "previous": 789,
+      "current": 2848,
+      "change": 2059,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270416C00830000",
+      "previous": 9140,
+      "current": 11195,
+      "change": 2055,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00727000",
+      "previous": 1908,
+      "current": 3962,
+      "change": 2054,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261224P00475000",
+      "previous": 618,
+      "current": 2671,
+      "change": 2053,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMZN261231P00272500",
+      "previous": 342,
+      "current": 2392,
+      "change": 2050,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA270617P00475000",
+      "previous": 144,
+      "current": 2184,
+      "change": 2040,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261230P00138000",
+      "previous": 172,
+      "current": 2212,
+      "change": 2040,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261231C00390000",
+      "previous": 3432,
+      "current": 5466,
+      "change": 2034,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "GOOGL261224C00280000",
+      "previous": 4120,
+      "current": 2088,
+      "change": -2032,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115C00680000",
+      "previous": 66288,
+      "current": 68318,
+      "change": 2030,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "DIA270617P00500000",
+      "previous": 238,
+      "current": 2260,
+      "change": 2022,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "META270617C00750000",
+      "previous": 1720,
+      "current": 3735,
+      "change": 2015,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL261224P00337500",
+      "previous": 2361,
+      "current": 4375,
+      "change": 2014,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261231C00495000",
+      "previous": 3159,
+      "current": 5172,
+      "change": 2013,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270115C00080000",
+      "previous": 91660,
+      "current": 93673,
+      "change": 2013,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270115P00668000",
+      "previous": 1071,
+      "current": 3080,
+      "change": 2009,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSFT270108C00500000",
+      "previous": 7515,
+      "current": 5507,
+      "change": -2008,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270617C00800000",
+      "previous": 22881,
+      "current": 24889,
+      "change": 2008,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLI270219P00160000",
+      "previous": 0,
+      "current": 2006,
+      "change": 2006,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270617P00075000",
+      "previous": 83308,
+      "current": 85313,
+      "change": 2005,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA261231C00200000",
+      "previous": 41704,
+      "current": 43708,
+      "change": 2004,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "BAC270115P00062500",
+      "previous": 4051,
+      "current": 2051,
+      "change": -2000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "HYG270115P00077000",
+      "previous": 117022,
+      "current": 115022,
+      "change": -2000,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224P00678000",
+      "previous": 210,
+      "current": 2209,
+      "change": 1999,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM270115P00290000",
+      "previous": 20745,
+      "current": 18752,
+      "change": -1993,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270108P00080000",
+      "previous": 30373,
+      "current": 32365,
+      "change": 1992,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261228C00742000",
+      "previous": 818,
+      "current": 2806,
+      "change": 1988,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261224C00477500",
+      "previous": 122,
+      "current": 2108,
+      "change": 1986,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261229C00685000",
+      "previous": 2089,
+      "current": 4074,
+      "change": 1985,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115C00800000",
+      "previous": 48772,
+      "current": 46788,
+      "change": -1984,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT270115C00080500",
+      "previous": 3129,
+      "current": 5102,
+      "change": 1973,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "MSTR280616C00240000",
+      "previous": 204,
+      "current": 2172,
+      "change": 1968,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00686000",
+      "previous": 12582,
+      "current": 14541,
+      "change": 1959,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108P00625000",
+      "previous": 9122,
+      "current": 11078,
+      "change": 1956,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261231C00407500",
+      "previous": 2478,
+      "current": 4424,
+      "change": 1946,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TLT261230P00079000",
+      "previous": 385,
+      "current": 2308,
+      "change": 1923,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AVGO261224C00405000",
+      "previous": 920,
+      "current": 2838,
+      "change": 1918,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115C00150000",
+      "previous": 92142,
+      "current": 94060,
+      "change": 1918,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270108P00280000",
+      "previous": 274,
+      "current": 2190,
+      "change": 1916,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261229P00259000",
+      "previous": 103,
+      "current": 2015,
+      "change": 1912,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR270617P00165000",
+      "previous": 1812,
+      "current": 3720,
+      "change": 1908,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115C00745000",
+      "previous": 16893,
+      "current": 18800,
+      "change": 1907,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00700000",
+      "previous": 55681,
+      "current": 57573,
+      "change": 1892,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NFLX261224P00065000",
+      "previous": 210,
+      "current": 2101,
+      "change": 1891,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261229C00750000",
+      "previous": 2010,
+      "current": 3883,
+      "change": 1873,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261224C00672000",
+      "previous": 1751,
+      "current": 3622,
+      "change": 1871,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA270115P00350000",
+      "previous": 21298,
+      "current": 19431,
+      "change": -1867,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231P00687000",
+      "previous": 1193,
+      "current": 3046,
+      "change": 1853,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261224P00702000",
+      "previous": 776,
+      "current": 2628,
+      "change": 1852,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR261231P00192500",
+      "previous": 702,
+      "current": 2541,
+      "change": 1839,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AVGO261231C00405000",
+      "previous": 1100,
+      "current": 2932,
+      "change": 1832,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261228C00700000",
+      "previous": 3171,
+      "current": 5001,
+      "change": 1830,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270416P00670000",
+      "previous": 1993,
+      "current": 3810,
+      "change": 1817,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270115P00693000",
+      "previous": 18280,
+      "current": 16463,
+      "change": -1817,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261230C00687000",
+      "previous": 30,
+      "current": 1836,
+      "change": 1806,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261230C00735000",
+      "previous": 1462,
+      "current": 3265,
+      "change": 1803,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "XLF270319P00053000",
+      "previous": 34064,
+      "current": 35865,
+      "change": 1801,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "PLTR270115C00240000",
+      "previous": 10746,
+      "current": 12545,
+      "change": 1799,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "TSLA261224P00370000",
+      "previous": 4892,
+      "current": 6685,
+      "change": 1793,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270129C00135000",
+      "previous": 2164,
+      "current": 3952,
+      "change": 1788,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ261229P00645000",
+      "previous": 654,
+      "current": 2434,
+      "change": 1780,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AMD261231C00482500",
+      "previous": 1544,
+      "current": 3323,
+      "change": 1779,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270108P00100000",
+      "previous": 8119,
+      "current": 6350,
+      "change": -1769,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231C00730000",
+      "previous": 19789,
+      "current": 21556,
+      "change": 1767,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "CRM270115P00190000",
+      "previous": 2397,
+      "current": 632,
+      "change": -1765,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270115C00170000",
+      "previous": 183009,
+      "current": 184766,
+      "change": 1757,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "AAPL270108P00200000",
+      "previous": 40,
+      "current": 1793,
+      "change": 1753,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY261231C00735000",
+      "previous": 23538,
+      "current": 25291,
+      "change": 1753,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "SPY270122P00730000",
+      "previous": 2806,
+      "current": 4559,
+      "change": 1753,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "NVDA270416P00100000",
+      "previous": 8154,
+      "current": 9904,
+      "change": 1750,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270416P00635000",
+      "previous": 2077,
+      "current": 3827,
+      "change": 1750,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "QQQ270108C00674000",
+      "previous": 266,
+      "current": 2011,
+      "change": 1745,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    },
+    {
+      "symbol": "IWM261224P00265000",
+      "previous": 5650,
+      "current": 7389,
+      "change": 1739,
+      "baselineDay": "2026-12-23",
+      "source": "Cboe delayed"
+    }
+  ],
+  "note": "36654 contracts changed across 155,652 comparable contracts in 50/51 tickers. Compared with the prior available ET session from the same source. Showing up to 500 changes."
 }
