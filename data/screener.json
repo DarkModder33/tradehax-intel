@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-24T15:19:25.047Z",
+    "asOf": "2026-12-24T15:50:03.902Z",
     "source": "Yahoo most actives",
-    "rows": 22,
+    "rows": 25,
     "delay": "delayed",
     "stale": false,
     "unavailable": false
@@ -10,52 +10,73 @@
   "rows": [
     {
       "symbol": "NVDA",
-      "price": 142.65,
-      "change": 1.3067228,
-      "volume": 42813739,
+      "price": 142.2405,
+      "change": 1.0159053,
+      "volume": 54136593,
       "name": "NVIDIA Corporation"
     },
     {
       "symbol": "ANT",
-      "price": 159.035,
-      "change": 4.0056243,
-      "volume": 39503101,
+      "price": 159.625,
+      "change": 4.390752,
+      "volume": 53064271,
       "name": "Anthropic, PBC"
     },
     {
+      "symbol": "IREN",
+      "price": 13.805,
+      "change": 9.130441,
+      "volume": 29948697,
+      "name": "IREN LIMITED"
+    },
+    {
       "symbol": "SNDK",
-      "price": 89.605,
-      "change": 2.622689,
-      "volume": 22438250,
+      "price": 89.47,
+      "change": 2.4677913,
+      "volume": 27847702,
       "name": "Sandisk Corporation"
     },
     {
       "symbol": "USAR",
-      "price": 5.6914,
-      "change": -2.209624,
-      "volume": 21308389,
+      "price": 5.715,
+      "change": -1.804124,
+      "volume": 27056204,
       "name": "USA Rare Earth, Inc."
     },
     {
-      "symbol": "IREN",
-      "price": 13.325,
-      "change": 5.33597,
-      "volume": 19467274,
-      "name": "IREN LIMITED"
-    },
-    {
       "symbol": "SPCX",
-      "price": 155.84,
-      "change": 0.6002857,
-      "volume": 19250194,
+      "price": 156.05,
+      "change": 0.7359108,
+      "volume": 23751125,
       "name": "Space Exploration Technologies "
     },
     {
       "symbol": "MSTR",
-      "price": 64.54,
-      "change": 5.096892,
-      "volume": 12648795,
+      "price": 64.84,
+      "change": 5.586313,
+      "volume": 16023572,
       "name": "Strategy Inc"
+    },
+    {
+      "symbol": "INTC",
+      "price": 57.895,
+      "change": -0.1810337,
+      "volume": 13798713,
+      "name": "Intel Corporation"
+    },
+    {
+      "symbol": "BMNR",
+      "price": 13.63,
+      "change": 2.8679254,
+      "volume": 13048082,
+      "name": "BitMine Immersion Technologies,"
+    },
+    {
+      "symbol": "ONDS",
+      "price": 4.8195,
+      "change": 2.5425568,
+      "volume": 12787444,
+      "name": "Ondas Inc"
     },
     {
       "symbol": "IRDM",
@@ -65,101 +86,101 @@
       "name": "Iridium Communications Inc"
     },
     {
-      "symbol": "BMNR",
-      "price": 13.595,
-      "change": 2.6037755,
-      "volume": 10511432,
-      "name": "BitMine Immersion Technologies,"
-    },
-    {
-      "symbol": "INTC",
-      "price": 57.8,
-      "change": -0.3448289,
-      "volume": 10479158,
-      "name": "Intel Corporation"
-    },
-    {
-      "symbol": "ONDS",
-      "price": 4.8277,
-      "change": 2.7170284,
-      "volume": 9807201,
-      "name": "Ondas Inc"
-    },
-    {
-      "symbol": "CRWV",
-      "price": 56.58,
-      "change": 1.506997,
-      "volume": 8236231,
-      "name": "CoreWeave, Inc."
-    },
-    {
-      "symbol": "HOOD",
-      "price": 76.65,
-      "change": 1.1747615,
-      "volume": 8102562,
-      "name": "Robinhood Markets, Inc."
-    },
-    {
       "symbol": "GRAB",
-      "price": 2.725,
-      "change": 1.6790984,
-      "volume": 7975534,
+      "price": 2.72,
+      "change": 1.4925358,
+      "volume": 10892250,
       "name": "Grab Holdings Limited"
     },
     {
-      "symbol": "MP",
-      "price": 39.29,
-      "change": -1.97106,
-      "volume": 7673747,
-      "name": "MP Materials Corp."
+      "symbol": "CRWV",
+      "price": 56.9991,
+      "change": 2.2588406,
+      "volume": 10793470,
+      "name": "CoreWeave, Inc."
     },
     {
       "symbol": "AMC",
-      "price": 3.9002,
-      "change": 3.4537616,
-      "volume": 7153983,
+      "price": 3.925,
+      "change": 4.111405,
+      "volume": 9967739,
       "name": "AMC Entertainment Holdings, Inc"
     },
     {
+      "symbol": "MP",
+      "price": 39.925,
+      "change": -0.386733,
+      "volume": 9745844,
+      "name": "MP Materials Corp."
+    },
+    {
+      "symbol": "HOOD",
+      "price": 76.485,
+      "change": 0.95696735,
+      "volume": 9515223,
+      "name": "Robinhood Markets, Inc."
+    },
+    {
       "symbol": "CIFR",
-      "price": 6.865,
-      "change": -0.5072511,
-      "volume": 5906932,
+      "price": 6.972,
+      "change": 1.0434786,
+      "volume": 7927921,
       "name": "Cipher Digital Inc."
     },
     {
+      "symbol": "SOFI",
+      "price": 13.3964,
+      "change": 0.6869609,
+      "volume": 7701660,
+      "name": "SoFi Technologies, Inc."
+    },
+    {
       "symbol": "MU",
-      "price": 775.6401,
-      "change": 0.5979075,
-      "volume": 5771689,
+      "price": 772.56,
+      "change": 0.19843173,
+      "volume": 7327553,
       "name": "Micron Technology, Inc."
     },
     {
       "symbol": "TSLA",
-      "price": 395.865,
-      "change": 0.46825066,
-      "volume": 5570378,
+      "price": 394.305,
+      "change": 0.072332285,
+      "volume": 7084494,
       "name": "Tesla, Inc."
     },
     {
-      "symbol": "SOFI",
-      "price": 13.445,
-      "change": 1.0522314,
-      "volume": 5333926,
-      "name": "SoFi Technologies, Inc."
+      "symbol": "SMCI",
+      "price": 27.935,
+      "change": 1.9525542,
+      "volume": 7010224,
+      "name": "Super Micro Computer, Inc."
+    },
+    {
+      "symbol": "STLA",
+      "price": 3.2,
+      "change": 0.9463713,
+      "volume": 7222228,
+      "name": "Stellantis N.V."
     },
     {
       "symbol": "AGLT",
-      "price": 17.5488,
-      "change": 20.693256,
-      "volume": 5336965,
+      "price": 17.52,
+      "change": 20.49519,
+      "volume": 6950179,
       "name": "Agility Robotics, Inc."
     },
     {
+      "symbol": "NFLX",
+      "price": 65.37,
+      "change": 0.9575332,
+      "volume": 6293557,
+      "name": "Netflix, Inc."
+    },
+    {
       "symbol": "BB",
-      "price": 13.4648,
-      "change": 2.3939185,
-      "volume": 5103616,
+      "price": 13.345,
+      "change": 1.4828947,
+      "volume": 6151385,
       "name": "BlackBerry Limited"
     }
   ],
