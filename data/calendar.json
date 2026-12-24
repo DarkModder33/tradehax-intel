@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-24T13:19:40.102Z",
+    "asOf": "2026-12-24T13:49:56.776Z",
     "source": "Nasdaq calendars",
-    "rows": 51,
+    "rows": 50,
     "delay": "daily",
     "unavailable": false
   },
@@ -44,7 +44,7 @@
       "marketCap": "$177,909,040",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -57,7 +57,7 @@
       "marketCap": "$142,523,824",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -83,7 +83,7 @@
       "marketCap": "$16,152,319",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "kind": "earnings",
@@ -96,7 +96,7 @@
       "marketCap": "$11,557,445",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "kind": "earnings",
@@ -109,20 +109,7 @@
       "marketCap": "$11,151,876",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
-    },
-    {
-      "kind": "earnings",
-      "date": "2026-12-24",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.03)",
-      "time": "time-not-supplied",
-      "symbol": "BLIN",
-      "name": "Bridgeline Digital, Inc.",
-      "marketCap": "$6,924,893",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -135,7 +122,7 @@
       "marketCap": "$4,677,611",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -148,7 +135,7 @@
       "marketCap": "$1,257,931",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "kind": "economic",
@@ -593,15 +580,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-24T13:19:40.102Z",
+      "asOf": "2026-12-24T13:49:56.776Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 11,
+      "rows": 10,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-24T13:19:40.162Z",
+      "asOf": "2026-12-24T13:49:56.802Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 40,
       "delay": "daily",
