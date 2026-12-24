@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-24T20:48:09.260Z",
+    "asOf": "2026-12-24T21:18:31.940Z",
     "source": "House Clerk periodic transaction reports",
     "rows": 4114,
     "delay": "daily",
@@ -1033,25 +1033,6 @@
       "filed": "2026-12-18",
       "docId": "20038037",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
-    },
-    {
-      "ticker": "NVDA",
-      "asset": "NVIDIA Corporation - Common Stock (NVDA)",
-      "assetType": "ST",
-      "type": "Sale",
-      "owner": "Self",
-      "transactionDate": "2026-12-11",
-      "notifiedDate": "2026-12-14",
-      "amount": "$1,001 - $15,000",
-      "amountLow": 1001,
-      "amountHigh": 15000,
-      "member": "Dwight Evans",
-      "party": "Democrat",
-      "chamber": "House",
-      "district": "PA03",
-      "filed": "2026-12-23",
-      "docId": "20038106",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
     },
     {
       "ticker": "INTC",
@@ -18779,6 +18760,25 @@
       "filed": "2026-09-10",
       "docId": "20035390",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+    },
+    {
+      "ticker": "VSAT",
+      "asset": "ViaSat, Inc. - Common Stock (VSAT)",
+      "assetType": "ST",
+      "type": "Partial sale",
+      "owner": "JT",
+      "transactionDate": "2026-08-28",
+      "notifiedDate": "2026-09-02",
+      "amount": "$1,001 - $15,000",
+      "amountLow": 1001,
+      "amountHigh": 15000,
+      "member": "Jonathan Jackson",
+      "party": "Democrat",
+      "chamber": "House",
+      "district": "IL01",
+      "filed": "2026-09-03",
+      "docId": "20035370",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035370.pdf"
     },
     {
       "ticker": "ETN",
@@ -78184,10 +78184,6 @@
   },
   "docs": [
     {
-      "docId": "20038106",
-      "status": "parsed"
-    },
-    {
       "docId": "20035402",
       "status": "parsed"
     },
@@ -78822,16 +78818,13 @@
     {
       "docId": "20035190",
       "status": "parsed"
+    },
+    {
+      "docId": "20035370",
+      "status": "parsed"
     }
   ],
   "filings": [
-    {
-      "name": "Hon. Dwight Evans",
-      "state": "PA03",
-      "filed": "2026-12-23",
-      "docId": "20038106",
-      "year": 2026
-    },
     {
       "name": "Hon. Lucia Kay Ms McBath",
       "state": "GA07",
@@ -79944,10 +79937,17 @@
       "filed": "2026-09-04",
       "docId": "20035190",
       "year": 2026
+    },
+    {
+      "name": "Hon. Jonathan Jackson",
+      "state": "IL01",
+      "filed": "2026-09-03",
+      "docId": "20035370",
+      "year": 2026
     }
   ],
   "senate": {
     "unavailable": true,
-    "error": "403 https://efdsearch.senate.gov/search/"
+    "error": "Senate eFD answered, but the report table needs the agreement cookie. Rows were not parsed."
   }
 }
