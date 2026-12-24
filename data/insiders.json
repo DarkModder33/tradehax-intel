@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-24T00:11:39.761Z",
+    "asOf": "2026-12-24T02:56:09.650Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002169876-26-000004:form4-12242026_021242.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Winn Denise Andrea  (CIK 0002169876)",
+        "ALUMIS INC.  (ALMS)  (CIK 0001847367)"
+      ],
+      "trade": {
+        "owner": "Winn Denise Andrea",
+        "ticker": "ALMS",
+        "code": "A",
+        "shares": 16952,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002169531-26-000002:wk-form4_1798061341.xml",
       "filed": "2026-12-21",
@@ -406,36 +423,19 @@
       }
     },
     {
-      "id": "0001990106-26-000033:wk-form4_1798059822.xml",
-      "filed": "2026-12-22",
+      "id": "0002023806-26-000011:form4-12242026_021237.xml",
+      "filed": "2026-12-23",
       "names": [
-        "Fong Morgan  (CIK 0001990106)",
-        "Maplebear Inc.  (CART)  (CIK 0001579091)"
+        "Pangali Sanam  (CIK 0002023806)",
+        "ALUMIS INC.  (ALMS)  (CIK 0001847367)"
       ],
       "trade": {
-        "owner": "Fong Morgan",
-        "ticker": "CART",
-        "code": "M",
-        "shares": 18390,
-        "price": 7.32,
+        "owner": "Pangali Sanam",
+        "ticker": "ALMS",
+        "code": "A",
+        "shares": 57000,
+        "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001983112-26-000014:wk-form4_1798060702.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Zugelder Dan  (CIK 0001983112)",
-        "Dynatrace, Inc.  (DT)  (CIK 0001773383)"
-      ],
-      "trade": {
-        "owner": "Zugelder Dan",
-        "ticker": "DT",
-        "code": "S",
-        "shares": 5153,
-        "price": 51.45,
-        "acquired": false,
         "form": "4"
       }
     }
