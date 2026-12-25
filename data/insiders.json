@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-25T00:05:22.925Z",
+    "asOf": "2026-12-25T02:46:54.714Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -9,433 +9,427 @@
   },
   "rows": [
     {
-      "id": "0002169876-26-000004:form4-12242026_021242.xml",
-      "filed": "2026-12-23",
+      "id": "0001976408-26-001063:primary_doc.xml",
+      "filed": "2026-12-17",
       "names": [
-        "Winn Denise Andrea  (CIK 0002169876)",
-        "ALUMIS INC.  (ALMS)  (CIK 0001847367)"
+        "Erel Tami  (CIK 0002081586)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
       ],
       "trade": {
-        "owner": "Winn Denise Andrea",
-        "ticker": "ALMS",
+        "owner": "Erel Tami",
+        "ticker": "NYAX",
+        "code": "M",
+        "shares": 2619,
+        "price": 38.739,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001062:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Makov Efrat  (CIK 0001728659)",
+        "Allot Ltd.  (ALLT)  (CIK 0001365767)"
+      ],
+      "trade": {
+        "owner": "Makov Efrat",
+        "ticker": "ALLT",
+        "code": "S",
+        "shares": 6000,
+        "price": 9.1,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001061:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Offer Or  (CIK 0001910424)",
+        "SIMILARWEB LTD.  (SMWB)  (CIK 0001842731)"
+      ],
+      "trade": {
+        "owner": "Offer Or",
+        "ticker": "SMWB",
+        "code": "M",
+        "shares": 104283,
+        "price": 0.4,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000274:wk-form4_1797859582.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "THOMPSON WESTLEY V  (CIK 0001228941)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "THOMPSON WESTLEY V",
+        "ticker": "ACT",
         "code": "A",
-        "shares": 16952,
+        "shares": 210,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002169531-26-000002:wk-form4_1798061341.xml",
-      "filed": "2026-12-21",
+      "id": "0001823529-26-000273:wk-form4_1797859576.xml",
+      "filed": "2026-12-17",
       "names": [
-        "Oshana Robert  (CIK 0002169531)",
-        "ANALOG DEVICES INC  (ADI)  (CIK 0000006281)"
+        "STILL DEBRA  (CIK 0001733953)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
       ],
       "trade": {
-        "owner": "Oshana Robert",
-        "ticker": "ADI",
-        "code": "P",
-        "shares": 15.856,
-        "price": 364.096,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002169442-26-000004:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Powell Deborah Williams  (CIK 0002169442)",
-        "PORTLAND GENERAL ELECTRIC CO /OR/  (POR)  (CIK 0000784977)"
-      ],
-      "trade": {
-        "owner": "Powell Deborah Williams",
-        "ticker": "POR",
-        "code": "S",
-        "shares": 325,
-        "price": 44.1,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002162082-26-000010:form4.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Jeanine M. Carson Living Trust  (CIK 0002165232)",
-        "Carson, LLC  (CIK 0002162082)",
-        "Carson Group, Inc.  (CIK 0002165158)",
-        "Omani R. Carson Living Trust  (CIK 0002165314)",
-        "Momentis, LLC  (CIK 0002165249)",
-        "Carson Jeanine Marie  (CIK 0002165269)",
-        "Carson Omani Rose  (CIK 0002165288)",
-        "GAIA, INC  (GAIA)  (CIK 0001089872)"
-      ],
-      "trade": {
-        "owner": "Carson, LLC",
-        "ticker": "GAIA",
-        "code": "P",
-        "shares": 70000,
-        "price": 1.2312,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002157824-26-000003:form4-12232026_101232.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Leaf Jonathan  (CIK 0002157824)",
-        "BILL Holdings, Inc.  (BILL)  (CIK 0001786352)"
-      ],
-      "trade": {
-        "owner": "Leaf Jonathan",
-        "ticker": "BILL",
-        "code": "M",
-        "shares": 26550,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150747-26-000005:wk-form4_1798060204.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Jewell Renee Marie-Bentley  (CIK 0002150747)",
-        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
-      ],
-      "trade": {
-        "owner": "Jewell Renee Marie-Bentley",
-        "ticker": "PINS",
-        "code": "S",
-        "shares": 2042,
-        "price": 20.65,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002119764-26-000073:section16.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Elsztain Alejandro Gustavo  (CIK 0002119764)",
-        "BrasilAgro - Brazilian Agricultural Real Estate Co  (LND)  (CIK 0001499849)"
-      ],
-      "trade": {
-        "owner": "Elsztain Alejandro Gustavo",
-        "ticker": "LND",
-        "code": "P",
-        "shares": 13381,
-        "price": 2.8246,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117905-26-000067:primary_doc.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Sousa Mauad Bruno  (CIK 0002117905)",
-        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
-      ],
-      "trade": {
-        "owner": "Sousa Mauad Bruno",
-        "ticker": "AUGO",
-        "code": "S",
-        "shares": 2000,
-        "price": 22.306,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117342-26-000004:wk-form4_1798060315.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Staubo Karl Fredrik  (CIK 0002117342)",
-        "GOLAR LNG LTD  (GLNG)  (CIK 0001207179)"
-      ],
-      "trade": {
-        "owner": "Staubo Karl Fredrik",
-        "ticker": "GLNG",
-        "code": "P",
-        "shares": 15000,
-        "price": 45,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002114118-26-000002:primary_doc.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "WANG HSIANG CHIH  (CIK 0002114118)",
-        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
-      ],
-      "trade": {
-        "owner": "WANG HSIANG CHIH",
-        "ticker": "OWLS",
-        "code": "P",
-        "shares": 10000,
-        "price": 0.5211,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002111813-26-000015:form4-12232026_101242.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Parikh Anand Kiran  (CIK 0002111813)",
-        "Faeth Therapeutics, Inc.  (FTH)  (CIK 0001829802)"
-      ],
-      "trade": {
-        "owner": "Parikh Anand Kiran",
-        "ticker": "FTH",
+        "owner": "STILL DEBRA",
+        "ticker": "ACT",
         "code": "A",
-        "shares": 1239305,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002106873-26-000019:wk-form4_1798060182.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Brown Claude Leonard  (CIK 0002106873)",
-        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
-      ],
-      "trade": {
-        "owner": "Brown Claude Leonard",
-        "ticker": "PINS",
-        "code": "S",
-        "shares": 12893,
-        "price": 20.6445,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002099916-26-000016:wk-form4_1798061977.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Colendich Katie Marie  (CIK 0002099916)",
-        "Asana, Inc.  (ASAN)  (CIK 0001477720)"
-      ],
-      "trade": {
-        "owner": "Colendich Katie Marie",
-        "ticker": "ASAN",
-        "code": "S",
-        "shares": 7436,
-        "price": 7.4231,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002098061-26-000003:section16.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "STEVENSON JON  (CIK 0002098061)",
-        "PTC INC.  (PTC)  (CIK 0000857005)"
-      ],
-      "trade": {
-        "owner": "STEVENSON JON",
-        "ticker": "PTC",
-        "code": "M",
-        "shares": 23428,
+        "shares": 210,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002082930-26-000028:wk-form4_1798059761.xml",
-      "filed": "2026-12-21",
+      "id": "0001823529-26-000272:wk-form4_1797859571.xml",
+      "filed": "2026-12-17",
       "names": [
-        "Rogers Chris  (CIK 0002082930)",
-        "Maplebear Inc.  (CART)  (CIK 0001579091)"
+        "Gould Brian  (CIK 0001858568)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
       ],
       "trade": {
-        "owner": "Rogers Chris",
-        "ticker": "CART",
-        "code": "S",
-        "shares": 8987,
-        "price": 56.3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002075006-26-000012:wk-form4_1798062084.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Rogers Daniel Mark  (CIK 0002075006)",
-        "Asana, Inc.  (ASAN)  (CIK 0001477720)"
-      ],
-      "trade": {
-        "owner": "Rogers Daniel Mark",
-        "ticker": "ASAN",
-        "code": "S",
-        "shares": 75519,
-        "price": 7.4231,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002073970-26-000006:form4-12232026_101201.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Jain Rohini  (CIK 0002073970)",
-        "BILL Holdings, Inc.  (BILL)  (CIK 0001786352)"
-      ],
-      "trade": {
-        "owner": "Jain Rohini",
-        "ticker": "BILL",
-        "code": "M",
-        "shares": 49340,
+        "owner": "Gould Brian",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 12,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002067425-26-000008:form4-12232026_101218.xml",
-      "filed": "2026-12-22",
+      "id": "0001823529-26-000271:wk-form4_1797859565.xml",
+      "filed": "2026-12-17",
       "names": [
-        "Cieri Michael  (CIK 0002067425)",
-        "BILL Holdings, Inc.  (BILL)  (CIK 0001786352)"
+        "Hooda Sheila  (CIK 0001691816)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
       ],
       "trade": {
-        "owner": "Cieri Michael",
-        "ticker": "BILL",
-        "code": "M",
-        "shares": 6250,
+        "owner": "Hooda Sheila",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 210,
         "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002050530-26-000012:wk-form4_1798061847.xml",
-      "filed": "2026-12-22",
+      "id": "0001823529-26-000270:wk-form4_1797859560.xml",
+      "filed": "2026-12-17",
       "names": [
-        "Holt Michael  (CIK 0002050530)",
-        "Morningstar, Inc.  (MORN)  (CIK 0001289419)"
+        "FISK JOHN D  (CIK 0001168481)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
       ],
       "trade": {
-        "owner": "Holt Michael",
-        "ticker": "MORN",
+        "owner": "FISK JOHN D",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 210,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000269:wk-form4_1797859554.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Derstine Michael  (CIK 0001858567)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "Derstine Michael",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 15,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000268:wk-form4_1797859549.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Gupta Rohit  (CIK 0001848069)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "Gupta Rohit",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 113,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000267:wk-form4_1797859544.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Mitchell Hardin Dean  (CIK 0001859018)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "Mitchell Hardin Dean",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 38,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000266:wk-form4_1797859538.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Addesso Dominic James  (CIK 0001463920)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "Addesso Dominic James",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 366,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000265:wk-form4_1797859533.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "RESTREPO ROBERT P JR  (CIK 0001227758)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "RESTREPO ROBERT P JR",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 210,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000264:wk-form4_1797859528.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "BLESS MICHAEL A  (CIK 0001204903)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "BLESS MICHAEL A",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 185,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000263:wk-form4_1797859522.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "McMullen James  (CIK 0001856018)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "McMullen James",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 5,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000262:wk-form4_1797859517.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Stolove Evan  (CIK 0001858566)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "Stolove Evan",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 15,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001823529-26-000261:wk-form4_1797859511.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Mitchell H Elizabeth  (CIK 0001295482)",
+        "Enact Holdings, Inc.  (ACT)  (CIK 0001823529)"
+      ],
+      "trade": {
+        "owner": "Mitchell H Elizabeth",
+        "ticker": "ACT",
+        "code": "A",
+        "shares": 59,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001797543-26-000008:wk-form4_1797855909.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Caspari Stefan  (CIK 0001797543)",
+        "AGCO CORP /DE  (AGCO)  (CIK 0000880266)"
+      ],
+      "trade": {
+        "owner": "Caspari Stefan",
+        "ticker": "AGCO",
+        "code": "M",
+        "shares": 4500,
+        "price": 72.74,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001753926-26-002460:form4.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Williams Gregg  (CIK 0001624919)",
+        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
+      ],
+      "trade": {
+        "owner": "Williams Gregg",
+        "ticker": "VANI",
+        "code": "P",
+        "shares": 22420,
+        "price": 1.39,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001712648-26-000019:wk-form4_1797853325.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Dhanasekaran Satish  (CIK 0001712648)",
+        "Keysight Technologies, Inc.  (KEYS)  (CIK 0001601046)"
+      ],
+      "trade": {
+        "owner": "Dhanasekaran Satish",
+        "ticker": "KEYS",
+        "code": "S",
+        "shares": 3000,
+        "price": 325.1882,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-080549:wk-form4_1797860353.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "CRAWFORD MATTHEW V  (CIK 0001132148)",
+        "PARK OHIO HOLDINGS CORP  (PKOH)  (CIK 0000076282)"
+      ],
+      "trade": {
+        "owner": "CRAWFORD MATTHEW V",
+        "ticker": "PKOH",
         "code": "G",
-        "shares": 137,
+        "shares": 23483,
         "price": 0,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0002048497-26-000042:primarydocument.xml",
-      "filed": "2026-12-21",
+      "id": "0001628280-26-080546:wk-form4_1797860285.xml",
+      "filed": "2026-12-18",
       "names": [
-        "Hopman Mark  (CIK 0002048497)",
-        "Beta Bionics, Inc.  (BBNX)  (CIK 0001674632)"
+        "Rosengren Eric S  (CIK 0001973576)",
+        "Beacon Financial Corp  (BBT)  (CIK 0001108134)"
       ],
       "trade": {
-        "owner": "Hopman Mark",
-        "ticker": "BBNX",
-        "code": "M",
-        "shares": 1203,
-        "price": 5.1,
+        "owner": "Rosengren Eric S",
+        "ticker": "BBT",
+        "code": "P",
+        "shares": 1000,
+        "price": 27.075,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002044126-26-000022:wk-form4_1798057173.xml",
-      "filed": "2026-12-21",
+      "id": "0001550550-26-000003:form4-12212026_061202.xml",
+      "filed": "2026-12-18",
       "names": [
-        "Morris Philip C  (CIK 0002044126)",
-        "ARROW FINANCIAL CORP  (AROW)  (CIK 0000717538)"
+        "Conley Gregory A  (CIK 0001550550)",
+        "TTEC Holdings, Inc.  (TTEC)  (CIK 0001013880)"
       ],
       "trade": {
-        "owner": "Morris Philip C",
-        "ticker": "AROW",
-        "code": "J",
-        "shares": 224,
-        "price": 33.45,
+        "owner": "Conley Gregory A",
+        "ticker": "TTEC",
+        "code": "S",
+        "shares": 3142,
+        "price": 4.0622,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-040376:rdgdoc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Abraham Spencer  (CIK 0001326633)",
+        "URANIUM ENERGY CORP  (UEC)  (CIK 0001334933)"
+      ],
+      "trade": {
+        "owner": "Abraham Spencer",
+        "ticker": "UEC",
+        "code": "P",
+        "shares": 19000,
+        "price": 5.2696,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0002038400-26-000006:form4-12232026_091213.xml",
-      "filed": "2026-12-23",
+      "id": "0001215588-26-000006:wk-form4_1797856754.xml",
+      "filed": "2026-12-17",
       "names": [
-        "Craver Josiah  (CIK 0002038400)",
-        "Faeth Therapeutics, Inc.  (FTH)  (CIK 0001829802)"
+        "CLARKE JEFFREY W  (CIK 0001215588)",
+        "Dell Technologies Inc.  (DELL)  (CIK 0001571996)"
       ],
       "trade": {
-        "owner": "Craver Josiah",
-        "ticker": "FTH",
-        "code": "A",
-        "shares": 4000,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002035847-26-000008:section16.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "DiRico Jennifer Leigh  (CIK 0002035847)",
-        "PTC INC.  (PTC)  (CIK 0000857005)"
-      ],
-      "trade": {
-        "owner": "DiRico Jennifer Leigh",
-        "ticker": "PTC",
-        "code": "M",
-        "shares": 5262,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029836-26-000004:wk-form4_1798060312.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Rhine Michael D.  (CIK 0002029836)",
-        "Concentra Group Holdings Parent, Inc.  (CON)  (CIK 0002014596)"
-      ],
-      "trade": {
-        "owner": "Rhine Michael D.",
-        "ticker": "CON",
+        "owner": "CLARKE JEFFREY W",
+        "ticker": "DELL",
         "code": "G",
-        "shares": 6065,
+        "shares": 25500,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002023806-26-000011:form4-12242026_021237.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Pangali Sanam  (CIK 0002023806)",
-        "ALUMIS INC.  (ALMS)  (CIK 0001847367)"
-      ],
-      "trade": {
-        "owner": "Pangali Sanam",
-        "ticker": "ALMS",
-        "code": "A",
-        "shares": 57000,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
