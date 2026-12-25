@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-25T13:23:24.629Z",
+    "asOf": "2026-12-25T18:42:09.531Z",
     "source": "Nasdaq calendars",
-    "rows": 37,
+    "rows": 38,
     "delay": "daily",
     "unavailable": false
   },
@@ -44,7 +44,7 @@
       "marketCap": "$60,390,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -83,7 +83,7 @@
       "marketCap": "$3,358,713",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -109,7 +109,7 @@
       "marketCap": "$668,744",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "economic",
@@ -128,9 +128,9 @@
       "gmt": "24H",
       "country": "Japan",
       "eventName": "Leading Index",
-      "actual": "117.1",
-      "consensus": "117.3",
-      "previous": "116.9",
+      "actual": "0.2%",
+      "consensus": "0.4%",
+      "previous": "-1.5%",
       "description": "The Leading Indicators Index is a composite index based on 12 economic indicators, that is designed to predict the future direction of the economy.&lt;BR/&gt;&lt;BR/&gt;A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY."
     },
     {
@@ -139,10 +139,21 @@
       "gmt": "24H",
       "country": "Japan",
       "eventName": "Leading Index",
-      "actual": "0.2%",
-      "consensus": "0.4%",
-      "previous": "-1.5%",
+      "actual": "117.1",
+      "consensus": "117.3",
+      "previous": "116.9",
       "description": "The Leading Indicators Index is a composite index based on 12 economic indicators, that is designed to predict the future direction of the economy.&lt;BR/&gt;&lt;BR/&gt;A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY."
+    },
+    {
+      "kind": "economic",
+      "date": "2026-12-25",
+      "gmt": "05:15",
+      "country": "Spain",
+      "eventName": "Spanish Consumer Confidence",
+      "actual": "85.3",
+      "consensus": " ",
+      "previous": "78.0",
+      "description": "The Consumer Confidence measures the level of consumer confidence in economic activity.\r\nIt is a leading indicator as it can predict the consumer spending, which is a major\r\npart in the total economic activity. Higher readings point to higher consumer optimism.\r\n&lt;br/&gt;A higher than expected reading should be taken as positive/bullish for the EUR,\r\nwhile a lower than expected reading should be taken as negative/bearish for the EUR."
     },
     {
       "kind": "economic",
@@ -433,7 +444,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-25T13:23:24.629Z",
+      "asOf": "2026-12-25T18:42:09.531Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 8,
       "delay": "daily",
@@ -441,9 +452,9 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-25T13:23:24.778Z",
+      "asOf": "2026-12-25T18:42:09.648Z",
       "source": "Nasdaq calendar/economicevents",
-      "rows": 29,
+      "rows": 30,
       "delay": "daily",
       "stale": false,
       "unavailable": false
