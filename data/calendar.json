@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-26T02:40:23.608Z",
+    "asOf": "2026-12-26T18:02:05.526Z",
     "source": "Nasdaq calendars",
     "rows": 38,
     "delay": "daily",
@@ -10,8 +10,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.24)",
+      "eps": "($0.24)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SIDU",
       "name": "Sidus Space, Inc.",
@@ -23,8 +23,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "12/19/2025",
-      "lastYearEPS": "($0.22)",
+      "eps": "($0.22)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "OTLK",
       "name": "Outlook Therapeutics, Inc.",
@@ -36,21 +36,21 @@
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "PVL",
       "name": "Permianville Royalty Trust",
       "marketCap": "$60,390,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AAME",
       "name": "Atlantic American Corporation",
@@ -62,8 +62,8 @@
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($22.17)",
+      "eps": "($22.17)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SCLX",
       "name": "Scilex Holding Company",
@@ -75,21 +75,21 @@
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
+      "eps": "N/A",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "YCBD",
       "name": "cbdMD, Inc.",
       "marketCap": "$3,358,713",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($21.59)",
+      "eps": "($21.59)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "ENLV",
       "name": "Enlivex Ltd.",
@@ -101,15 +101,15 @@
     {
       "kind": "earnings",
       "date": "2026-12-25",
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
+      "eps": "N/A",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SGRX",
       "name": "SANGRIX INC.",
       "marketCap": "$668,744",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "kind": "economic",
@@ -444,7 +444,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-26T02:40:23.608Z",
+      "asOf": "2026-12-26T18:02:05.526Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 8,
       "delay": "daily",
@@ -452,7 +452,7 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-26T02:40:23.631Z",
+      "asOf": "2026-12-26T18:02:05.615Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 30,
       "delay": "daily",
