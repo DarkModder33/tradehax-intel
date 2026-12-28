@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T12:48:13.845Z",
+    "asOf": "2026-12-28T13:18:02.796Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002117905-26-000068:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Sousa Mauad Bruno  (CIK 0002117905)",
+        "Aura Minerals Inc.  (AUGO)  (CIK 0001468642)"
+      ],
+      "trade": {
+        "owner": "Sousa Mauad Bruno",
+        "ticker": "AUGO",
+        "code": "S",
+        "shares": 2233,
+        "price": 22.3324,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002116299-26-000002:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "YU CHIH CHANG  (CIK 0002116299)",
+        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
+      ],
+      "trade": {
+        "owner": "YU CHIH CHANG",
+        "ticker": "OWLS",
+        "code": "P",
+        "shares": 1000,
+        "price": 0.52,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002109337-26-000026:primary_doc.xml",
       "filed": "2026-12-23",
@@ -21,6 +55,23 @@
         "code": "P",
         "shares": 5387,
         "price": 0.4891,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001858398-26-000016:wk-form4_1798458888.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Mehrotra Parth  (CIK 0001858398)",
+        "Privia Health Group, Inc.  (PRVA)  (CIK 0001759655)"
+      ],
+      "trade": {
+        "owner": "Mehrotra Parth",
+        "ticker": "PRVA",
+        "code": "M",
+        "shares": 11222,
+        "price": 23,
         "acquired": true,
         "form": "4"
       }
@@ -196,6 +247,23 @@
       }
     },
     {
+      "id": "0001477932-26-007731:form4.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Warbington Timothy  (CIK 0001674492)",
+        "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.  (CELZ)  (CIK 0001187953)"
+      ],
+      "trade": {
+        "owner": "Warbington Timothy",
+        "ticker": "CELZ",
+        "code": "P",
+        "shares": 4000,
+        "price": 0.4799,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-132725:ownership.xml",
       "filed": "2026-12-09",
       "names": [
@@ -281,6 +349,23 @@
       }
     },
     {
+      "id": "0001193125-26-509188:ownership.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "AHMED NADIM  (CIK 0001731193)",
+        "Cullinan Therapeutics, Inc.  (CGEM)  (CIK 0001789972)"
+      ],
+      "trade": {
+        "owner": "AHMED NADIM",
+        "ticker": "CGEM",
+        "code": "S",
+        "shares": 14076,
+        "price": 7.41,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-509125:ownership.xml",
       "filed": "2026-12-22",
       "names": [
@@ -344,91 +429,6 @@
         "code": "P",
         "shares": 706640,
         "price": 0.1256,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005880:ownership.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Nissan Yitzhak  (CIK 0001970576)",
-        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
-      ],
-      "trade": {
-        "owner": "Nissan Yitzhak",
-        "ticker": "ELTK",
-        "code": "P",
-        "shares": 1800,
-        "price": 5.206,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001178913-26-005879:ownership.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Hadar Rami  (CIK 0001610314)",
-        "NOVA LTD.  (NVMI)  (CIK 0001109345)"
-      ],
-      "trade": {
-        "owner": "Hadar Rami",
-        "ticker": "NVMI",
-        "code": "S",
-        "shares": 252,
-        "price": 290.66,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-140735:tm2632703-1_4seq1.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "Jang Kurtis  (CIK 0001988478)",
-        "Spark I Acquisition Corp  (SPKLF, SPKUF, SPKWF)  (CIK 0001884046)"
-      ],
-      "trade": {
-        "owner": "Jang Kurtis",
-        "ticker": "SPKLU",
-        "code": "P",
-        "shares": 105,
-        "price": 11.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001046179-26-000886:wk-form4_1798455682.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Yuan Lipen  (CIK 0002114024)",
-        "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD  (TSM, TSMWF)  (CIK 0001046179)"
-      ],
-      "trade": {
-        "owner": "Yuan Lipen",
-        "ticker": "TSM",
-        "code": "P",
-        "shares": 1000,
-        "price": 64.46,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0000950103-26-019796:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "HU MIN  (CIK 0001982498)",
-        "Tencent Music Entertainment Group  (TME, TCMEF)  (CIK 0001744676)"
-      ],
-      "trade": {
-        "owner": "HU MIN",
-        "ticker": "TME",
-        "code": "M",
-        "shares": 53228,
-        "price": 4.65,
         "acquired": true,
         "form": "4"
       }
