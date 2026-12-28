@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T13:48:21.353Z",
+    "asOf": "2026-12-28T14:18:03.376Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -72,6 +72,23 @@
         "code": "D",
         "shares": 1463.89,
         "price": 8.06,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001076:primary_doc.xml",
+      "filed": "2026-11-24",
+      "names": [
+        "Paz Amit  (CIK 0002108367)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Paz Amit",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 25856,
+        "price": 80.4798,
         "acquired": false,
         "form": "4"
       }
@@ -158,6 +175,23 @@
         "shares": 14669,
         "price": 80.4076,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001924613-26-000064:wk-form4_1798465712.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Flees Lori Ann  (CIK 0001924613)",
+        "VALVOLINE INC  (VVV)  (CIK 0001674910)"
+      ],
+      "trade": {
+        "owner": "Flees Lori Ann",
+        "ticker": "VVV",
+        "code": "A",
+        "shares": 26,
+        "price": 37.03,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -366,70 +400,36 @@
       }
     },
     {
-      "id": "0001493152-26-058277:ownership.xml",
-      "filed": "2026-12-10",
-      "names": [
-        "BRADY STEPHANIE  (CIK 0001142323)",
-        "AVAX ONE TECHNOLOGY LTD.  (AVX)  (CIK 0001826397)"
-      ],
-      "trade": {
-        "owner": "BRADY STEPHANIE",
-        "ticker": "AVX",
-        "code": "A",
-        "shares": 1599,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001477932-26-007737:form4.xml",
-      "filed": "2026-01-19",
-      "names": [
-        "MOORE KEITH FORD  (CIK 0001231656)",
-        "UMeWorld Inc.  (UMEW)  (CIK 0001114936)"
-      ],
-      "trade": {
-        "owner": "MOORE KEITH FORD",
-        "ticker": "UMEW",
-        "code": "J",
-        "shares": 196000,
-        "price": 0.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001477932-26-007731:form4.xml",
+      "id": "0001628280-26-081219:wk-form4_1798467104.xml",
       "filed": "2026-12-23",
       "names": [
-        "Warbington Timothy  (CIK 0001674492)",
-        "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.  (CELZ)  (CIK 0001187953)"
+        "Miller William Dawson  (CIK 0002122535)",
+        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
       ],
       "trade": {
-        "owner": "Warbington Timothy",
-        "ticker": "CELZ",
-        "code": "P",
-        "shares": 4000,
-        "price": 0.4799,
+        "owner": "Miller William Dawson",
+        "ticker": "SECZ",
+        "code": "M",
+        "shares": 3500,
+        "price": 0.39,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001225208-26-009845:doc4.xml",
-      "filed": "2026-12-24",
+      "id": "0001493152-26-058353:ownership.xml",
+      "filed": "2026-12-22",
       "names": [
-        "Emery Christina  (CIK 0001521374)",
-        "BARINGS CORPORATE INVESTORS  (MCI)  (CIK 0000275694)"
+        "Zhang Jun  (CIK 0001975996)",
+        "FinVolution Group  (FINV, FVGPY)  (CIK 0001691445)"
       ],
       "trade": {
-        "owner": "Emery Christina",
-        "ticker": "MCI",
-        "code": "J",
-        "shares": 47.4094,
-        "price": 15.85,
-        "acquired": true,
+        "owner": "Zhang Jun",
+        "ticker": "FINV",
+        "code": "S",
+        "shares": 1275000,
+        "price": 0.58,
+        "acquired": false,
         "form": "4"
       }
     }
