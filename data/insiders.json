@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T13:18:02.796Z",
+    "asOf": "2026-12-28T13:48:21.353Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -60,6 +60,108 @@
       }
     },
     {
+      "id": "0002058897-26-000367:wk-form4_1798463882.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Vatnick Silvina  (CIK 0002120729)",
+        "Grupo Cibest S.A.  (CIB)  (CIK 0002058897)"
+      ],
+      "trade": {
+        "owner": "Vatnick Silvina",
+        "ticker": "CIB",
+        "code": "D",
+        "shares": 1463.89,
+        "price": 8.06,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001074:primary_doc.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "SEROUSSI YAIR  (CIK 0001217656)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "SEROUSSI YAIR",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 2465,
+        "price": 80.4504,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001073:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Yehuda Nir  (CIK 0002105559)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Yehuda Nir",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 4151,
+        "price": 80.4356,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001072:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Liposcak Marko  (CIK 0002109975)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Liposcak Marko",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 13715,
+        "price": 80.1022,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001071:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Haimovitz Lisa  (CIK 0002108378)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Haimovitz Lisa",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 12982,
+        "price": 80.4294,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001070:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Goren Ilan  (CIK 0002108844)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Goren Ilan",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 14669,
+        "price": 80.4076,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001858398-26-000016:wk-form4_1798458888.xml",
       "filed": "2026-12-23",
       "names": [
@@ -73,6 +175,40 @@
         "shares": 11222,
         "price": 23,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001753926-26-002502:form4.xml",
+      "filed": "2026-12-21",
+      "names": [
+        "Williams Gregg  (CIK 0001624919)",
+        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
+      ],
+      "trade": {
+        "owner": "Williams Gregg",
+        "ticker": "VANI",
+        "code": "P",
+        "shares": 1032,
+        "price": 1.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001735871-26-000004:ownership.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Gross Daniel Andrew  (CIK 0001735871)",
+        "X-Energy, Inc.  (XE)  (CIK 0002088896)"
+      ],
+      "trade": {
+        "owner": "Gross Daniel Andrew",
+        "ticker": "XE",
+        "code": "S",
+        "shares": 23696,
+        "price": 10.0772,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -247,6 +383,23 @@
       }
     },
     {
+      "id": "0001477932-26-007737:form4.xml",
+      "filed": "2026-01-19",
+      "names": [
+        "MOORE KEITH FORD  (CIK 0001231656)",
+        "UMeWorld Inc.  (UMEW)  (CIK 0001114936)"
+      ],
+      "trade": {
+        "owner": "MOORE KEITH FORD",
+        "ticker": "UMEW",
+        "code": "J",
+        "shares": 196000,
+        "price": 0.25,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001477932-26-007731:form4.xml",
       "filed": "2026-12-23",
       "names": [
@@ -264,171 +417,18 @@
       }
     },
     {
-      "id": "0001213900-26-132725:ownership.xml",
-      "filed": "2026-12-09",
+      "id": "0001225208-26-009845:doc4.xml",
+      "filed": "2026-12-24",
       "names": [
-        "YUEN Poi Lam William  (CIK 0002080760)",
-        "Primech Holdings Ltd  (PMEC)  (CIK 0001891944)"
+        "Emery Christina  (CIK 0001521374)",
+        "BARINGS CORPORATE INVESTORS  (MCI)  (CIK 0000275694)"
       ],
       "trade": {
-        "owner": "YUEN Poi Lam William",
-        "ticker": "PMEC",
-        "code": "A",
-        "shares": 66138,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-132722:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Mirecki William  (CIK 0002113573)",
-        "Primech Holdings Ltd  (PMEC)  (CIK 0001891944)"
-      ],
-      "trade": {
-        "owner": "Mirecki William",
-        "ticker": "PMEC",
-        "code": "A",
-        "shares": 66138,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-132713:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Adams Timothy P.  (CIK 0002035070)",
-        "SS Innovations International, Inc.  (SSII)  (CIK 0001676163)"
-      ],
-      "trade": {
-        "owner": "Adams Timothy P.",
-        "ticker": "SSII",
-        "code": "P",
-        "shares": 1885,
-        "price": 1.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-132711:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Lee Kit Yu  (CIK 0002113592)",
-        "Primech Holdings Ltd  (PMEC)  (CIK 0001891944)"
-      ],
-      "trade": {
-        "owner": "Lee Kit Yu",
-        "ticker": "PMEC",
-        "code": "A",
-        "shares": 300000,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-132703:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Chan Kai Yue Jason  (CIK 0002085082)",
-        "Primech Holdings Ltd  (PMEC)  (CIK 0001891944)"
-      ],
-      "trade": {
-        "owner": "Chan Kai Yue Jason",
-        "ticker": "PMEC",
-        "code": "A",
-        "shares": 66138,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-509188:ownership.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "AHMED NADIM  (CIK 0001731193)",
-        "Cullinan Therapeutics, Inc.  (CGEM)  (CIK 0001789972)"
-      ],
-      "trade": {
-        "owner": "AHMED NADIM",
-        "ticker": "CGEM",
-        "code": "S",
-        "shares": 14076,
-        "price": 7.41,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-509125:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "MITSUBISHI UFJ FINANCIAL GROUP INC  (MUFG, MBFJF)  (CIK 0000067088)",
-        "MORGAN STANLEY  (MS, MS-PA, MS-PE, MS-PF, MS-PI, MS-PK, MS-PL, MS-PO, MS-PP, MS-PQ)  (CIK 0000895421)"
-      ],
-      "trade": {
-        "owner": "MITSUBISHI UFJ FINANCIAL GROUP INC",
-        "ticker": "MS",
-        "code": "D",
-        "shares": 2896417,
-        "price": 170.8837,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-509112:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
-        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
-      ],
-      "trade": {
-        "owner": "HO LAWRENCE YAU LUNG",
-        "ticker": "MSC",
-        "code": "P",
-        "shares": 9564,
-        "price": 0.2636,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-509111:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Shen Kai  (CIK 0001976516)",
-        "Full Truck Alliance Co. Ltd.  (YMM)  (CIK 0001838413)"
-      ],
-      "trade": {
-        "owner": "Shen Kai",
-        "ticker": "YMM",
-        "code": "S",
-        "shares": 125000,
-        "price": 9.1903,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-509106:ownership.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Yang Donghao  (CIK 0001501343)",
-        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
-      ],
-      "trade": {
-        "owner": "Yang Donghao",
-        "ticker": "YSG",
-        "code": "P",
-        "shares": 706640,
-        "price": 0.1256,
+        "owner": "Emery Christina",
+        "ticker": "MCI",
+        "code": "J",
+        "shares": 47.4094,
+        "price": 15.85,
         "acquired": true,
         "form": "4"
       }
