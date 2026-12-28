@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T20:48:02.460Z",
+    "asOf": "2026-12-28T21:18:35.855Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -21,6 +21,23 @@
         "code": "A",
         "shares": 10,
         "price": 71.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002135648-26-000013:form4-12282026_091256.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Research Alliance Holdings III LLC /Cayman  (CIK 0002135648)",
+        "Oak Hill Bio Inc.  (RACC)  (CIK 0002118032)"
+      ],
+      "trade": {
+        "owner": "Research Alliance Holdings III LLC /Cayman",
+        "ticker": "OAKH",
+        "code": "C",
+        "shares": 1245269,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
@@ -77,6 +94,40 @@
       }
     },
     {
+      "id": "0002102086-26-000007:primary_doc.xml",
+      "filed": "2026-12-17",
+      "names": [
+        "Mukhija Manavdeep Singh  (CIK 0002102086)",
+        "Eagle Nuclear Energy Corp.  (NUCL, NUCLW)  (CIK 0002089283)"
+      ],
+      "trade": {
+        "owner": "Mukhija Manavdeep Singh",
+        "ticker": "NUCL",
+        "code": "F",
+        "shares": 93624,
+        "price": 2.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002080703-26-000007:wk-form4_1798492586.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Smollen John  (CIK 0002080703)",
+        "MIAMI INTERNATIONAL HOLDINGS, INC.  (MIAX)  (CIK 0001438472)"
+      ],
+      "trade": {
+        "owner": "Smollen John",
+        "ticker": "MIAX",
+        "code": "S",
+        "shares": 61590,
+        "price": 40.12,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002058897-26-000367:wk-form4_1798463882.xml",
       "filed": "2026-12-22",
       "names": [
@@ -107,6 +158,57 @@
         "shares": 61,
         "price": 71.84,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002031061-26-000003:wk-form4_1798491609.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Scherff George  (CIK 0002031061)",
+        "SIFCO INDUSTRIES INC  (SIF)  (CIK 0000090168)"
+      ],
+      "trade": {
+        "owner": "Scherff George",
+        "ticker": "SIF",
+        "code": "A",
+        "shares": 150000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002004732-26-000003:wk-form4_1798492510.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Bedard Timothy Scott  (CIK 0002004732)",
+        "CNX Resources Corp  (CNX)  (CIK 0001070412)"
+      ],
+      "trade": {
+        "owner": "Bedard Timothy Scott",
+        "ticker": "CNX",
+        "code": "F",
+        "shares": 2832,
+        "price": 34.31,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001082:primary_doc.xml",
+      "filed": "2026-11-24",
+      "names": [
+        "Paz Amit  (CIK 0002108367)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Paz Amit",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 25856,
+        "price": 80.4798,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -247,6 +349,23 @@
       }
     },
     {
+      "id": "0001950232-26-000008:wk-form4_1798492510.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Reardon Andrew  (CIK 0001950232)",
+        "LIGAND PHARMACEUTICALS INC  (LGND, LGNDZ, LGNXZ, LGNYZ, LGNZZ)  (CIK 0000886163)"
+      ],
+      "trade": {
+        "owner": "Reardon Andrew",
+        "ticker": "LGND",
+        "code": "M",
+        "shares": 5000,
+        "price": 52.27,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001924613-26-000064:wk-form4_1798465712.xml",
       "filed": "2026-12-24",
       "names": [
@@ -312,117 +431,6 @@
         "shares": 1064,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001803506-26-000004:form4-12282026_061254.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Swell Michael  (CIK 0001803506)",
-        "TCW Private Asset Income Fund  (CIK 0002036272)"
-      ],
-      "trade": {
-        "owner": "Swell Michael",
-        "ticker": "TPYTX",
-        "code": "P",
-        "shares": 1346.59,
-        "price": 9.9,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001789995-26-000006:wk-form4_1798486499.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Mauer Ryan  (CIK 0001789995)",
-        "WAFD INC  (WAFD, WAFDP)  (CIK 0000936528)"
-      ],
-      "trade": {
-        "owner": "Mauer Ryan",
-        "ticker": "WAFD",
-        "code": "F",
-        "shares": 14083,
-        "price": 23.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753926-26-002502:form4.xml",
-      "filed": "2026-12-21",
-      "names": [
-        "Williams Gregg  (CIK 0001624919)",
-        "Vivani Medical, Inc.  (VANI)  (CIK 0001266806)"
-      ],
-      "trade": {
-        "owner": "Williams Gregg",
-        "ticker": "VANI",
-        "code": "P",
-        "shares": 1032,
-        "price": 1.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001735871-26-000004:ownership.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Gross Daniel Andrew  (CIK 0001735871)",
-        "X-Energy, Inc.  (XE)  (CIK 0002088896)"
-      ],
-      "trade": {
-        "owner": "Gross Daniel Andrew",
-        "ticker": "XE",
-        "code": "S",
-        "shares": 23696,
-        "price": 10.0772,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001702713-26-000009:wk-form4_1798486474.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Robison Kim E  (CIK 0001702713)",
-        "WAFD INC  (WAFD, WAFDP)  (CIK 0000936528)"
-      ],
-      "trade": {
-        "owner": "Robison Kim E",
-        "ticker": "WAFD",
-        "code": "F",
-        "shares": 7897,
-        "price": 23.57,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001683168-26-009791:ownership.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Chiang Richard  (CIK 0001520631)",
-        "Rapid Line Inc.  (RPDL)  (CIK 0001910975)"
-      ],
-      "trade": null
-    },
-    {
-      "id": "0001673358-26-000191:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Lu Xueling  (CIK 0001725927)",
-        "Yum China Holdings, Inc.  (YUMC)  (CIK 0001673358)"
-      ],
-      "trade": {
-        "owner": "Lu Xueling",
-        "ticker": "YUMC",
-        "code": "A",
-        "shares": 8,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
