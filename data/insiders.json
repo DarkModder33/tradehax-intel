@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T14:48:04.787Z",
+    "asOf": "2026-12-28T15:18:06.002Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -73,6 +73,23 @@
         "shares": 1463.89,
         "price": 8.06,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001077:primary_doc.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Sharir Keren  (CIK 0002081580)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Sharir Keren",
+        "ticker": "NYAX",
+        "code": "M",
+        "shares": 23100,
+        "price": 6.7,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -413,23 +430,6 @@
         "shares": 3500,
         "price": 0.39,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058353:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Zhang Jun  (CIK 0001975996)",
-        "FinVolution Group  (FINV, FVGPY)  (CIK 0001691445)"
-      ],
-      "trade": {
-        "owner": "Zhang Jun",
-        "ticker": "FINV",
-        "code": "S",
-        "shares": 1275000,
-        "price": 0.58,
-        "acquired": false,
         "form": "4"
       }
     }
