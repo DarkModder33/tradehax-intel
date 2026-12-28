@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T19:18:01.705Z",
+    "asOf": "2026-12-28T19:48:24.989Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -333,6 +333,23 @@
       }
     },
     {
+      "id": "0001789995-26-000006:wk-form4_1798486499.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Mauer Ryan  (CIK 0001789995)",
+        "WAFD INC  (WAFD, WAFDP)  (CIK 0000936528)"
+      ],
+      "trade": {
+        "owner": "Mauer Ryan",
+        "ticker": "WAFD",
+        "code": "F",
+        "shares": 14083,
+        "price": 23.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001753926-26-002502:form4.xml",
       "filed": "2026-12-21",
       "names": [
@@ -367,6 +384,23 @@
       }
     },
     {
+      "id": "0001702713-26-000009:wk-form4_1798486474.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Robison Kim E  (CIK 0001702713)",
+        "WAFD INC  (WAFD, WAFDP)  (CIK 0000936528)"
+      ],
+      "trade": {
+        "owner": "Robison Kim E",
+        "ticker": "WAFD",
+        "code": "F",
+        "shares": 7897,
+        "price": 23.57,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001673358-26-000191:form4.xml",
       "filed": "2026-12-22",
       "names": [
@@ -395,40 +429,6 @@
         "ticker": "YUMC",
         "code": "A",
         "shares": 2,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001673358-26-000188:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "HUANG Duoduo (Howard)  (CIK 0001968156)",
-        "Yum China Holdings, Inc.  (YUMC)  (CIK 0001673358)"
-      ],
-      "trade": {
-        "owner": "HUANG Duoduo (Howard)",
-        "ticker": "YUMC",
-        "code": "A",
-        "shares": 17,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001673358-26-000185:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Zhang Leila  (CIK 0001804578)",
-        "Yum China Holdings, Inc.  (YUMC)  (CIK 0001673358)"
-      ],
-      "trade": {
-        "owner": "Zhang Leila",
-        "ticker": "YUMC",
-        "code": "A",
-        "shares": 17,
         "price": 0,
         "acquired": true,
         "form": "4"
