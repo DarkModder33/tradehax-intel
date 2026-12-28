@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T21:18:35.855Z",
+    "asOf": "2026-12-28T21:48:03.197Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -124,6 +124,40 @@
         "shares": 61590,
         "price": 40.12,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002061801-26-000025:wk-form4_1798492797.xml",
+      "filed": "2026-12-26",
+      "names": [
+        "Britt Christopher R  (CIK 0002061801)",
+        "Chime Financial, Inc.  (CHYM)  (CIK 0001795586)"
+      ],
+      "trade": {
+        "owner": "Britt Christopher R",
+        "ticker": "CHYM",
+        "code": "M",
+        "shares": 125000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002061219-26-000031:wk-form4_1798492954.xml",
+      "filed": "2026-12-26",
+      "names": [
+        "King Ryan A  (CIK 0002061219)",
+        "Chime Financial, Inc.  (CHYM)  (CIK 0001795586)"
+      ],
+      "trade": {
+        "owner": "King Ryan A",
+        "ticker": "CHYM",
+        "code": "M",
+        "shares": 75000,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -383,53 +417,18 @@
       }
     },
     {
-      "id": "0001887436-26-000007:form4-12282026_041230.xml",
-      "filed": "2026-11-25",
-      "names": [
-        "TRILL AB  (CIK 0001887436)",
-        "STAHLBERG JAN  (CIK 0001983161)",
-        "DiaMedica Therapeutics Inc.  (DMAC)  (CIK 0001401040)"
-      ],
-      "trade": {
-        "owner": "TRILL AB",
-        "ticker": "DMAC",
-        "code": "P",
-        "shares": 1562500,
-        "price": 7.9752,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001858398-26-000016:wk-form4_1798458888.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Mehrotra Parth  (CIK 0001858398)",
-        "Privia Health Group, Inc.  (PRVA)  (CIK 0001759655)"
-      ],
-      "trade": {
-        "owner": "Mehrotra Parth",
-        "ticker": "PRVA",
-        "code": "M",
-        "shares": 11222,
-        "price": 23,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001840036-26-000004:primarydocument.xml",
+      "id": "0001895111-26-000025:form4-12282026_091243.xml",
       "filed": "2026-12-22",
       "names": [
-        "Jackson Stephon A.  (CIK 0001840036)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+        "Biswas Sanjit  (CIK 0001895111)",
+        "Samsara Inc.  (IOT)  (CIK 0001642896)"
       ],
       "trade": {
-        "owner": "Jackson Stephon A.",
-        "ticker": "TROW",
-        "code": "G",
-        "shares": 1064,
-        "price": 0,
+        "owner": "Biswas Sanjit",
+        "ticker": "IOT",
+        "code": "S",
+        "shares": 88178,
+        "price": 42.8764,
         "acquired": false,
         "form": "4"
       }
