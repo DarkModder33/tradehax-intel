@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T18:18:05.383Z",
+    "asOf": "2026-12-28T18:48:03.383Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -316,6 +316,23 @@
       }
     },
     {
+      "id": "0001803506-26-000004:form4-12282026_061254.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Swell Michael  (CIK 0001803506)",
+        "TCW Private Asset Income Fund  (CIK 0002036272)"
+      ],
+      "trade": {
+        "owner": "Swell Michael",
+        "ticker": "TPYTX",
+        "code": "P",
+        "shares": 1346.59,
+        "price": 9.9,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001753926-26-002502:form4.xml",
       "filed": "2026-12-21",
       "names": [
@@ -409,23 +426,6 @@
       ],
       "trade": {
         "owner": "Zhang Leila",
-        "ticker": "YUMC",
-        "code": "A",
-        "shares": 17,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001673358-26-000184:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Ding Adrian  (CIK 0002038817)",
-        "Yum China Holdings, Inc.  (YUMC)  (CIK 0001673358)"
-      ],
-      "trade": {
-        "owner": "Ding Adrian",
         "ticker": "YUMC",
         "code": "A",
         "shares": 17,
