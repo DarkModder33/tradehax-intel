@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T20:18:12.547Z",
+    "asOf": "2026-12-28T20:48:02.460Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -401,6 +401,15 @@
       }
     },
     {
+      "id": "0001683168-26-009791:ownership.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Chiang Richard  (CIK 0001520631)",
+        "Rapid Line Inc.  (RPDL)  (CIK 0001910975)"
+      ],
+      "trade": null
+    },
+    {
       "id": "0001673358-26-000191:form4.xml",
       "filed": "2026-12-22",
       "names": [
@@ -412,23 +421,6 @@
         "ticker": "YUMC",
         "code": "A",
         "shares": 8,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001673358-26-000189:form4.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "DING Jerry  (CIK 0002014042)",
-        "Yum China Holdings, Inc.  (YUMC)  (CIK 0001673358)"
-      ],
-      "trade": {
-        "owner": "DING Jerry",
-        "ticker": "YUMC",
-        "code": "A",
-        "shares": 2,
         "price": 0,
         "acquired": true,
         "form": "4"
