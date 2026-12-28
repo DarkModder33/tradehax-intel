@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T23:29:20.249Z",
+    "asOf": "2026-12-28T23:46:01.868Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -43,6 +43,23 @@
       }
     },
     {
+      "id": "0002127025-26-000011:wk-form4_1798499450.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Beaulier Jonathan Mead  (CIK 0002127025)",
+        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
+      ],
+      "trade": {
+        "owner": "Beaulier Jonathan Mead",
+        "ticker": "SNOW",
+        "code": "S",
+        "shares": 16797,
+        "price": 293.033,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002117905-26-000068:primary_doc.xml",
       "filed": "2026-12-23",
       "names": [
@@ -72,6 +89,57 @@
         "code": "P",
         "shares": 1000,
         "price": 0.52,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002112900-26-000008:wk-form4_1798497263.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "McCann Carl Patrick  (CIK 0002112900)",
+        "Dole plc  (DOLE)  (CIK 0001857475)"
+      ],
+      "trade": {
+        "owner": "McCann Carl Patrick",
+        "ticker": "DOLE",
+        "code": "P",
+        "shares": 947.2716,
+        "price": 13.4069,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002112899-26-000006:wk-form4_1798497418.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Byrne Rory Patrick  (CIK 0002112899)",
+        "Dole plc  (DOLE)  (CIK 0001857475)"
+      ],
+      "trade": {
+        "owner": "Byrne Rory Patrick",
+        "ticker": "DOLE",
+        "code": "P",
+        "shares": 895.0599,
+        "price": 13.4069,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002112895-26-000007:wk-form4_1798497510.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Devine Jacinta Frances  (CIK 0002112895)",
+        "Dole plc  (DOLE)  (CIK 0001857475)"
+      ],
+      "trade": {
+        "owner": "Devine Jacinta Frances",
+        "ticker": "DOLE",
+        "code": "P",
+        "shares": 947.2716,
+        "price": 13.4069,
         "acquired": true,
         "form": "4"
       }
@@ -145,6 +213,42 @@
       }
     },
     {
+      "id": "0002080452-26-000017:wk-form4_1798497280.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Leibrock Robert William  (CIK 0002080452)",
+        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
+      ],
+      "trade": {
+        "owner": "Leibrock Robert William",
+        "ticker": "ACIW",
+        "code": "D",
+        "shares": 3176,
+        "price": 44.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002073679-26-000186:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Cable Car Capital, LP  (CIK 0001699575)",
+        "Funicular Funds, LP  (CIK 0001937147)",
+        "Ma-Weaver Jacob  (CIK 0001922140)",
+        "ABEONA THERAPEUTICS INC.  (ABEO)  (CIK 0000318306)"
+      ],
+      "trade": {
+        "owner": "Funicular Funds, LP",
+        "ticker": "ABEO",
+        "code": "P",
+        "shares": 49234,
+        "price": 2.5396,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002061801-26-000025:wk-form4_1798492797.xml",
       "filed": "2026-12-26",
       "names": [
@@ -213,6 +317,108 @@
       }
     },
     {
+      "id": "0002041385-26-000082:wk-form4_1798499787.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Osben Teo  (CIK 0002069174)",
+        "Ralliant Corp  (RAL)  (CIK 0002041385)"
+      ],
+      "trade": {
+        "owner": "Osben Teo",
+        "ticker": "RAL",
+        "code": "A",
+        "shares": 3.4,
+        "price": 80.55,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002041385-26-000081:wk-form4_1798499721.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Bick Karen M.  (CIK 0002070276)",
+        "Ralliant Corp  (RAL)  (CIK 0002041385)"
+      ],
+      "trade": {
+        "owner": "Bick Karen M.",
+        "ticker": "RAL",
+        "code": "A",
+        "shares": 3.1,
+        "price": 80.55,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002041385-26-000080:wk-form4_1798499689.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Kazmi Amir A.  (CIK 0002070347)",
+        "Ralliant Corp  (RAL)  (CIK 0002041385)"
+      ],
+      "trade": {
+        "owner": "Kazmi Amir A.",
+        "ticker": "RAL",
+        "code": "A",
+        "shares": 1.3,
+        "price": 80.55,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002041385-26-000079:wk-form4_1798499648.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Reynolds Neill  (CIK 0001748095)",
+        "Ralliant Corp  (RAL)  (CIK 0002041385)"
+      ],
+      "trade": {
+        "owner": "Reynolds Neill",
+        "ticker": "RAL",
+        "code": "A",
+        "shares": 1.5,
+        "price": 80.55,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002041385-26-000078:wk-form4_1798499607.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Boatman Jonathon E.  (CIK 0002069605)",
+        "Ralliant Corp  (RAL)  (CIK 0002041385)"
+      ],
+      "trade": {
+        "owner": "Boatman Jonathon E.",
+        "ticker": "RAL",
+        "code": "A",
+        "shares": 1.3,
+        "price": 80.55,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002038740-26-000015:wk-form4_1798499469.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Raghunathan Vivek  (CIK 0002038740)",
+        "Snowflake Inc.  (SNOW)  (CIK 0001640147)"
+      ],
+      "trade": {
+        "owner": "Raghunathan Vivek",
+        "ticker": "SNOW",
+        "code": "S",
+        "shares": 5600,
+        "price": 294.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002031061-26-000003:wk-form4_1798491609.xml",
       "filed": "2026-12-23",
       "names": [
@@ -226,210 +432,6 @@
         "shares": 150000,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002014737-26-000007:primary_doc.xml",
-      "filed": "2026-12-16",
-      "names": [
-        "O'Neil Brian Stephen  (CIK 0002014737)",
-        "Institutional Investment Strategy Fund  (CIK 0001976685)"
-      ],
-      "trade": {
-        "owner": "O'Neil Brian Stephen",
-        "ticker": "XIVYX",
-        "code": "P",
-        "shares": 13470.616,
-        "price": 12.67,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002004732-26-000003:wk-form4_1798492510.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Bedard Timothy Scott  (CIK 0002004732)",
-        "CNX Resources Corp  (CNX)  (CIK 0001070412)"
-      ],
-      "trade": {
-        "owner": "Bedard Timothy Scott",
-        "ticker": "CNX",
-        "code": "F",
-        "shares": 2832,
-        "price": 34.31,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002003768-26-000022:wk-form4_1798495559.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "FLORES JESSICA  (CIK 0002003768)",
-        "Sabra Health Care REIT, Inc.  (SBRA)  (CIK 0001492298)"
-      ],
-      "trade": {
-        "owner": "FLORES JESSICA",
-        "ticker": "SBRA",
-        "code": "A",
-        "shares": 11404,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001082:primary_doc.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Paz Amit  (CIK 0002108367)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "Paz Amit",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 25856,
-        "price": 80.4798,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001081:primary_doc.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "SEROUSSI YAIR  (CIK 0001217656)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "SEROUSSI YAIR",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 2465,
-        "price": 80.4504,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001077:primary_doc.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Sharir Keren  (CIK 0002081580)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Sharir Keren",
-        "ticker": "NYAX",
-        "code": "M",
-        "shares": 23100,
-        "price": 6.7,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001076:primary_doc.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Paz Amit  (CIK 0002108367)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "Paz Amit",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 25856,
-        "price": 80.4798,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001074:primary_doc.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "SEROUSSI YAIR  (CIK 0001217656)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "SEROUSSI YAIR",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 2465,
-        "price": 80.4504,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001073:primary_doc.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Yehuda Nir  (CIK 0002105559)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "Yehuda Nir",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 4151,
-        "price": 80.4356,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001072:primary_doc.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Liposcak Marko  (CIK 0002109975)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "Liposcak Marko",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 13715,
-        "price": 80.1022,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001071:primary_doc.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Haimovitz Lisa  (CIK 0002108378)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "Haimovitz Lisa",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 12982,
-        "price": 80.4294,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001070:primary_doc.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Goren Ilan  (CIK 0002108844)",
-        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
-      ],
-      "trade": {
-        "owner": "Goren Ilan",
-        "ticker": "ENLT",
-        "code": "S",
-        "shares": 14669,
-        "price": 80.4076,
-        "acquired": false,
         "form": "4"
       }
     }
