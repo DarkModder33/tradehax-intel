@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T15:18:06.002Z",
+    "asOf": "2026-12-28T15:47:56.703Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002144594-26-000008:primary_doc.xml",
+      "filed": "2026-12-26",
+      "names": [
+        "Ellerbrook Michael M  (CIK 0002144594)",
+        "UFP INDUSTRIES INC  (UFPI)  (CIK 0000912767)"
+      ],
+      "trade": {
+        "owner": "Ellerbrook Michael M",
+        "ticker": "UFPI",
+        "code": "A",
+        "shares": 10,
+        "price": 71.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002117905-26-000068:primary_doc.xml",
       "filed": "2026-12-23",
@@ -412,23 +429,6 @@
         "code": "A",
         "shares": 249,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081219:wk-form4_1798467104.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Miller William Dawson  (CIK 0002122535)",
-        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
-      ],
-      "trade": {
-        "owner": "Miller William Dawson",
-        "ticker": "SECZ",
-        "code": "M",
-        "shares": 3500,
-        "price": 0.39,
         "acquired": true,
         "form": "4"
       }
