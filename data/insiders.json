@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T22:48:26.934Z",
+    "asOf": "2026-12-28T23:29:20.249Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -77,57 +77,6 @@
       }
     },
     {
-      "id": "0002112900-26-000008:wk-form4_1798497263.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "McCann Carl Patrick  (CIK 0002112900)",
-        "Dole plc  (DOLE)  (CIK 0001857475)"
-      ],
-      "trade": {
-        "owner": "McCann Carl Patrick",
-        "ticker": "DOLE",
-        "code": "P",
-        "shares": 947.2716,
-        "price": 13.4069,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002112899-26-000006:wk-form4_1798497418.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Byrne Rory Patrick  (CIK 0002112899)",
-        "Dole plc  (DOLE)  (CIK 0001857475)"
-      ],
-      "trade": {
-        "owner": "Byrne Rory Patrick",
-        "ticker": "DOLE",
-        "code": "P",
-        "shares": 895.0599,
-        "price": 13.4069,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002112895-26-000007:wk-form4_1798497510.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Devine Jacinta Frances  (CIK 0002112895)",
-        "Dole plc  (DOLE)  (CIK 0001857475)"
-      ],
-      "trade": {
-        "owner": "Devine Jacinta Frances",
-        "ticker": "DOLE",
-        "code": "P",
-        "shares": 947.2716,
-        "price": 13.4069,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
       "id": "0002109337-26-000026:primary_doc.xml",
       "filed": "2026-12-23",
       "names": [
@@ -191,23 +140,6 @@
         "code": "S",
         "shares": 61590,
         "price": 40.12,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002080452-26-000017:wk-form4_1798497280.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Leibrock Robert William  (CIK 0002080452)",
-        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
-      ],
-      "trade": {
-        "owner": "Leibrock Robert William",
-        "ticker": "ACIW",
-        "code": "D",
-        "shares": 3176,
-        "price": 44.08,
         "acquired": false,
         "form": "4"
       }
@@ -429,6 +361,74 @@
         "code": "S",
         "shares": 2465,
         "price": 80.4504,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001073:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Yehuda Nir  (CIK 0002105559)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Yehuda Nir",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 4151,
+        "price": 80.4356,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001072:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Liposcak Marko  (CIK 0002109975)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Liposcak Marko",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 13715,
+        "price": 80.1022,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001071:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Haimovitz Lisa  (CIK 0002108378)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Haimovitz Lisa",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 12982,
+        "price": 80.4294,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001070:primary_doc.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Goren Ilan  (CIK 0002108844)",
+        "Enlight Renewable Energy Ltd.  (ENLT)  (CIK 0001922641)"
+      ],
+      "trade": {
+        "owner": "Goren Ilan",
+        "ticker": "ENLT",
+        "code": "S",
+        "shares": 14669,
+        "price": 80.4076,
         "acquired": false,
         "form": "4"
       }
