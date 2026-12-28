@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-28T21:48:03.197Z",
+    "asOf": "2026-12-28T22:17:55.622Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -89,6 +89,23 @@
         "code": "P",
         "shares": 5387,
         "price": 0.4891,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104848-26-000016:wk-form4_1798495626.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Smith Darrin  (CIK 0002104848)",
+        "Sabra Health Care REIT, Inc.  (SBRA)  (CIK 0001492298)"
+      ],
+      "trade": {
+        "owner": "Smith Darrin",
+        "ticker": "SBRA",
+        "code": "A",
+        "shares": 25343,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -213,6 +230,23 @@
       }
     },
     {
+      "id": "0002014737-26-000007:primary_doc.xml",
+      "filed": "2026-12-16",
+      "names": [
+        "O'Neil Brian Stephen  (CIK 0002014737)",
+        "Institutional Investment Strategy Fund  (CIK 0001976685)"
+      ],
+      "trade": {
+        "owner": "O'Neil Brian Stephen",
+        "ticker": "XIVYX",
+        "code": "P",
+        "shares": 13470.616,
+        "price": 12.67,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002004732-26-000003:wk-form4_1798492510.xml",
       "filed": "2026-12-22",
       "names": [
@@ -226,6 +260,23 @@
         "shares": 2832,
         "price": 34.31,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002003768-26-000022:wk-form4_1798495559.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "FLORES JESSICA  (CIK 0002003768)",
+        "Sabra Health Care REIT, Inc.  (SBRA)  (CIK 0001492298)"
+      ],
+      "trade": {
+        "owner": "FLORES JESSICA",
+        "ticker": "SBRA",
+        "code": "A",
+        "shares": 11404,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -378,57 +429,6 @@
         "code": "S",
         "shares": 14669,
         "price": 80.4076,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001950232-26-000008:wk-form4_1798492510.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Reardon Andrew  (CIK 0001950232)",
-        "LIGAND PHARMACEUTICALS INC  (LGND, LGNDZ, LGNXZ, LGNYZ, LGNZZ)  (CIK 0000886163)"
-      ],
-      "trade": {
-        "owner": "Reardon Andrew",
-        "ticker": "LGND",
-        "code": "M",
-        "shares": 5000,
-        "price": 52.27,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001924613-26-000064:wk-form4_1798465712.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Flees Lori Ann  (CIK 0001924613)",
-        "VALVOLINE INC  (VVV)  (CIK 0001674910)"
-      ],
-      "trade": {
-        "owner": "Flees Lori Ann",
-        "ticker": "VVV",
-        "code": "A",
-        "shares": 26,
-        "price": 37.03,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001895111-26-000025:form4-12282026_091243.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Biswas Sanjit  (CIK 0001895111)",
-        "Samsara Inc.  (IOT)  (CIK 0001642896)"
-      ],
-      "trade": {
-        "owner": "Biswas Sanjit",
-        "ticker": "IOT",
-        "code": "S",
-        "shares": 88178,
-        "price": 42.8764,
         "acquired": false,
         "form": "4"
       }
