@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T22:18:08.188Z",
+    "asOf": "2026-12-29T22:48:00.716Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,23 @@
         "shares": 15000,
         "price": 10.7621,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002131351-26-000018:form4-12292026_101211.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Weeks Brad Allan  (CIK 0002131351)",
+        "VIVOS INC  (RDGL)  (CIK 0001449349)"
+      ],
+      "trade": {
+        "owner": "Weeks Brad Allan",
+        "ticker": "RDGL",
+        "code": "P",
+        "shares": 125000,
+        "price": 0.04,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -400,36 +417,19 @@
       }
     },
     {
-      "id": "0001882764-26-000010:form4-12292026_091253.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Hohl Benjamin  (CIK 0001882764)",
-        "Enliven Therapeutics, Inc.  (ELVN)  (CIK 0001672619)"
-      ],
-      "trade": {
-        "owner": "Hohl Benjamin",
-        "ticker": "ELVN",
-        "code": "S",
-        "shares": 4239,
-        "price": 49.8917,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001876361-26-000011:wk-form4_1798580247.xml",
+      "id": "0001895101-26-000025:form4-12292026_101217.xml",
       "filed": "2026-12-28",
       "names": [
-        "Soroye Olumide  (CIK 0001876361)",
-        "Fortive Corp  (FTV)  (CIK 0001659166)"
+        "Eltoukhy Adam  (CIK 0001895101)",
+        "Samsara Inc.  (IOT)  (CIK 0001642896)"
       ],
       "trade": {
-        "owner": "Soroye Olumide",
-        "ticker": "FTV",
-        "code": "A",
-        "shares": 12.832,
-        "price": 65.04,
-        "acquired": true,
+        "owner": "Eltoukhy Adam",
+        "ticker": "IOT",
+        "code": "S",
+        "shares": 7304,
+        "price": 43.1274,
+        "acquired": false,
         "form": "4"
       }
     }
