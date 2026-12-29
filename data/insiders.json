@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T16:17:54.654Z",
+    "asOf": "2026-12-29T16:48:09.799Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -366,6 +366,23 @@
       }
     },
     {
+      "id": "0001596063-26-000011:form4-12292026_041236.xml",
+      "filed": "2026-11-23",
+      "names": [
+        "Howe Douglas D  (CIK 0001596063)",
+        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
+      ],
+      "trade": {
+        "owner": "Howe Douglas D",
+        "ticker": "BY",
+        "code": "P",
+        "shares": 3000,
+        "price": 37.465,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001582883-26-000010:wk-form4_1798552602.xml",
       "filed": "2026-12-27",
       "names": [
@@ -383,6 +400,23 @@
       }
     },
     {
+      "id": "0001437749-26-040802:rdgdoc.xml",
+      "filed": "2026-12-03",
+      "names": [
+        "St Lawrence William  (CIK 0001701515)",
+        "Elite Health Systems Inc.  (EHSI)  (CIK 0001089815)"
+      ],
+      "trade": {
+        "owner": "St Lawrence William",
+        "ticker": "EHSI",
+        "code": "A",
+        "shares": 75000,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001437749-26-040795:rdgdoc.xml",
       "filed": "2026-12-28",
       "names": [
@@ -395,40 +429,6 @@
         "code": "M",
         "shares": 1276,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040793:rdgdoc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Haas G Hunter IV  (CIK 0001432283)",
-        "Orchid Island Capital, Inc.  (ORC)  (CIK 0001518621)"
-      ],
-      "trade": {
-        "owner": "Haas G Hunter IV",
-        "ticker": "ORC",
-        "code": "M",
-        "shares": 1189,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001435109-26-000182:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Staloch Alison  (CIK 0001867181)",
-        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
-      ],
-      "trade": {
-        "owner": "Staloch Alison",
-        "ticker": "NONE",
-        "code": "P",
-        "shares": 41.9815,
-        "price": 11.91,
         "acquired": true,
         "form": "4"
       }
