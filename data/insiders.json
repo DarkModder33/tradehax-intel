@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T20:48:24.531Z",
+    "asOf": "2026-12-29T21:17:48.466Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,40 @@
         "code": "G",
         "shares": 875,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002052994-26-000007:wk-form4_1798578745.xml",
+      "filed": "2026-12-26",
+      "names": [
+        "Paquette Anthony  (CIK 0002052994)",
+        "Galaxy Digital Inc.  (GLXY)  (CIK 0001859392)"
+      ],
+      "trade": {
+        "owner": "Paquette Anthony",
+        "ticker": "GLXY",
+        "code": "F",
+        "shares": 47860,
+        "price": 10.7,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002016863-26-000015:wk-form4_1798579002.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Losyev Sergey  (CIK 0002016863)",
+        "Armour Residential REIT, Inc.  (ARR, ARR-PC)  (CIK 0001428205)"
+      ],
+      "trade": {
+        "owner": "Losyev Sergey",
+        "ticker": "ARR",
+        "code": "P",
+        "shares": 850,
+        "price": 11.71,
         "acquired": true,
         "form": "4"
       }
@@ -128,6 +162,74 @@
       }
     },
     {
+      "id": "0001955335-26-000015:wk-form4_1798578312.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Kim Sarah E  (CIK 0001955335)",
+        "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)"
+      ],
+      "trade": {
+        "owner": "Kim Sarah E",
+        "ticker": "SPCE",
+        "code": "F",
+        "shares": 17,
+        "price": 1.14,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001955242-26-000014:form4-12292026_091227.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "GARDNER MARK A  (CIK 0001955242)",
+        "GeneDx Holdings Corp.  (WGS)  (CIK 0001818331)"
+      ],
+      "trade": {
+        "owner": "GARDNER MARK A",
+        "ticker": "WGS",
+        "code": "A",
+        "shares": 41161,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001916877-26-000014:wk-form4_1798578363.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Chitale Aparna  (CIK 0001916877)",
+        "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)"
+      ],
+      "trade": {
+        "owner": "Chitale Aparna",
+        "ticker": "SPCE",
+        "code": "M",
+        "shares": 525,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001834679-26-000025:wk-form4_1798578600.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Assaderaghi Fariborz  (CIK 0001834679)",
+        "SITIME Corp  (SITM)  (CIK 0001451809)"
+      ],
+      "trade": {
+        "owner": "Assaderaghi Fariborz",
+        "ticker": "SITM",
+        "code": "S",
+        "shares": 504,
+        "price": 156.6702,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001830165-26-000054:wk-form4_1798556296.xml",
       "filed": "2026-12-28",
       "names": [
@@ -140,6 +242,40 @@
         "code": "A",
         "shares": 14.5,
         "price": 51.72,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001827672-26-000020:wk-form4_1798578191.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Azamian Bobak R.  (CIK 0001827672)",
+        "Tarsus Pharmaceuticals, Inc.  (TARS)  (CIK 0001819790)"
+      ],
+      "trade": {
+        "owner": "Azamian Bobak R.",
+        "ticker": "TARS",
+        "code": "S",
+        "shares": 300,
+        "price": 80.18,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001817756-26-000013:wk-form4_1798578348.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Colglazier Michael A  (CIK 0001817756)",
+        "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)"
+      ],
+      "trade": {
+        "owner": "Colglazier Michael A",
+        "ticker": "SPCE",
+        "code": "M",
+        "shares": 2272,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -179,6 +315,23 @@
       }
     },
     {
+      "id": "0001803599-26-000169:wk-form4_1798578129.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Becker James H  (CIK 0002168717)",
+        "Concentrix Corp  (CNXC)  (CIK 0001803599)"
+      ],
+      "trade": {
+        "owner": "Becker James H",
+        "ticker": "CNXC",
+        "code": "A",
+        "shares": 1966,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001784996-26-000129:wk-form4_1798563913.xml",
       "filed": "2026-12-28",
       "names": [
@@ -213,6 +366,40 @@
       }
     },
     {
+      "id": "0001729897-26-000065:wk-form4_1798577448.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Kemly Thomas J.  (CIK 0001729897)",
+        "Columbia Financial, Inc./MD/  (CLBK)  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Kemly Thomas J.",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 188.0253,
+        "price": 9.88,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001729859-26-000068:wk-form4_1798577419.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Klimowich John  (CIK 0001729859)",
+        "Columbia Financial, Inc./MD/  (CLBK)  (CIK 0002115119)"
+      ],
+      "trade": {
+        "owner": "Klimowich John",
+        "ticker": "CLBK",
+        "code": "A",
+        "shares": 69.2935,
+        "price": 9.88,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001728713-26-000007:wk-form4_1798547203.xml",
       "filed": "2026-12-24",
       "names": [
@@ -242,193 +429,6 @@
         "code": "A",
         "shares": 1597445,
         "price": 3.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001714174-26-000131:wk-form4_1798549434.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Licht Jordan David  (CIK 0001982792)",
-        "Burford Capital Ltd  (BUR)  (CIK 0001714174)"
-      ],
-      "trade": {
-        "owner": "Licht Jordan David",
-        "ticker": "BUR",
-        "code": "A",
-        "shares": 1597445,
-        "price": 3.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001703359-26-000012:ownership.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "FIKE CARIN L  (CIK 0001703359)",
-        "KROGER CO  (KR)  (CIK 0000056873)"
-      ],
-      "trade": {
-        "owner": "FIKE CARIN L",
-        "ticker": "KR",
-        "code": "S",
-        "shares": 908,
-        "price": 69.75,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001653242-26-000191:wk-form4_1798559200.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Lynch Mark T  (CIK 0001829065)",
-        "Bank of N.T. Butterfield & Son Ltd  (NTB)  (CIK 0001653242)"
-      ],
-      "trade": {
-        "owner": "Lynch Mark T",
-        "ticker": "NTB",
-        "code": "P",
-        "shares": 1818,
-        "price": 51.15,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081401:wk-form4_1798576634.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Molina Albert M.  (CIK 0002100529)",
-        "RCI HOSPITALITY HOLDINGS, INC.  (RICK)  (CIK 0000935419)"
-      ],
-      "trade": {
-        "owner": "Molina Albert M.",
-        "ticker": "RICK",
-        "code": "P",
-        "shares": 400,
-        "price": 21.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081399:wk-form4_1798576072.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Cohn Andrew M.  (CIK 0001696663)",
-        "Global Water Resources, Inc.  (GWRS)  (CIK 0001434728)"
-      ],
-      "trade": {
-        "owner": "Cohn Andrew M.",
-        "ticker": "GWRS",
-        "code": "P",
-        "shares": 499,
-        "price": 6.48,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081384:wk-form4_1798565447.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Shah Sneha S.  (CIK 0002147135)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "Shah Sneha S.",
-        "ticker": "SEIC",
-        "code": "S",
-        "shares": 706,
-        "price": 100.84,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081363:wk-form4_1798549799.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Zeif Yoav  (CIK 0001972642)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "Zeif Yoav",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 160000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081362:wk-form4_1798549775.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "McEleney John Joseph  (CIK 0001421477)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "McEleney John Joseph",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 9333,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081361:wk-form4_1798549740.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Shorr Adina  (CIK 0001972599)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "Shorr Adina",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 9333,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081360:wk-form4_1798549716.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "SEROUSSI YAIR  (CIK 0001217656)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "SEROUSSI YAIR",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 9333,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081358:wk-form4_1798549693.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Ofer Dov  (CIK 0001970827)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "Ofer Dov",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 9333,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }

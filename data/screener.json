@@ -4,8 +4,9 @@
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
-    "stale": false,
-    "unavailable": false
+    "stale": true,
+    "unavailable": false,
+    "error": "429 https://proxy.cors.dev/https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=most_actives&count=25"
   },
   "rows": [
     {

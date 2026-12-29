@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T21:17:12.560Z",
+    "asOf": "2026-12-29T21:19:13.076Z",
     "source": "worker /v1/history",
     "rows": 2000,
     "delay": "about 15 min",
@@ -8,1594 +8,6 @@
     "unavailable": false
   },
   "rows": [
-    {
-      "time": "2026-12-29T20:19:56.330874466Z",
-      "contract": "QQQ261229C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 97,
-      "price": 0.84,
-      "premium": 8148,
-      "delta": 0.592,
-      "exchange": "A",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:06.981119585Z",
-      "contract": "QQQ261229C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 86,
-      "price": 0.85,
-      "premium": 7309.999999999999,
-      "delta": 0.592,
-      "exchange": "M",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:13.506373142Z",
-      "contract": "QQQ261229C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 83,
-      "price": 0.82,
-      "premium": 6806,
-      "delta": 0.592,
-      "exchange": "X",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:36.834575862Z",
-      "contract": "QQQ261229C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 96,
-      "price": 0.76,
-      "premium": 7296.000000000001,
-      "delta": 0.592,
-      "exchange": "M",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:29.305512604Z",
-      "contract": "QQQ261229P00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 674,
-      "right": "put",
-      "side": "BID",
-      "size": 200,
-      "price": 0.33,
-      "premium": 6600,
-      "delta": -0.4243,
-      "exchange": "E",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:32.256366937Z",
-      "contract": "QQQ261229P00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 674,
-      "right": "put",
-      "side": "BID",
-      "size": 162,
-      "price": 0.34,
-      "premium": 5508.000000000001,
-      "delta": -0.4243,
-      "exchange": "X",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:04.31829217Z",
-      "contract": "SPY261229C00736000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 736,
-      "right": "call",
-      "side": "ASK",
-      "size": 134,
-      "price": 0.46,
-      "premium": 6164,
-      "delta": 0.5023,
-      "exchange": "D",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:22.389646297Z",
-      "contract": "SPY261229C00736000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 736,
-      "right": "call",
-      "side": "ASK",
-      "size": 126,
-      "price": 0.45,
-      "premium": 5670,
-      "delta": 0.5023,
-      "exchange": "U",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:27.417043997Z",
-      "contract": "SPY261229P00738000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 738,
-      "right": "put",
-      "side": "BID",
-      "size": 30,
-      "price": 1.93,
-      "premium": 5790,
-      "delta": -0.935,
-      "exchange": "A",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:24.165418485Z",
-      "contract": "TSLA261230P00387500",
-      "root": "TSLA",
-      "expiry": "2026-12-30",
-      "strike": 387.5,
-      "right": "put",
-      "side": "BID",
-      "size": 13,
-      "price": 4.8,
-      "premium": 6240,
-      "delta": -0.7114,
-      "exchange": "E",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:33.893356762Z",
-      "contract": "QQQ261229P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 50,
-      "price": 1.66,
-      "premium": 8300,
-      "delta": -0.874,
-      "exchange": "X",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:46.886212797Z",
-      "contract": "SPY261229C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 40,
-      "price": 3.25,
-      "premium": 13000,
-      "delta": 0.9675,
-      "exchange": "M",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:07.227558836Z",
-      "contract": "SPY261229C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.21,
-      "premium": 6420,
-      "delta": 0.9675,
-      "exchange": "P",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:07.229604164Z",
-      "contract": "SPY261229C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.21,
-      "premium": 6420,
-      "delta": 0.9675,
-      "exchange": "U",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:20.021220162Z",
-      "contract": "SPY261229C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.19,
-      "premium": 6380,
-      "delta": 0.9675,
-      "exchange": "P",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:20.022065268Z",
-      "contract": "SPY261229C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-29",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.19,
-      "premium": 6380,
-      "delta": 0.9675,
-      "exchange": "U",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:26.853888661Z",
-      "contract": "SPY261231C00735000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 735,
-      "right": "call",
-      "side": "ASK",
-      "size": 30,
-      "price": 3.56,
-      "premium": 10680,
-      "delta": 0.5896,
-      "exchange": "A",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:36.749045599Z",
-      "contract": "QQQ261229C00673000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 673,
-      "right": "call",
-      "side": "ASK",
-      "size": 39,
-      "price": 1.51,
-      "premium": 5889,
-      "delta": 0.8127,
-      "exchange": "E",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:37.049901522Z",
-      "contract": "QQQ261229C00673000",
-      "root": "QQQ",
-      "expiry": "2026-12-29",
-      "strike": 673,
-      "right": "call",
-      "side": "ASK",
-      "size": 59,
-      "price": 1.54,
-      "premium": 9086,
-      "delta": 0.8127,
-      "exchange": "C",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:33.58848729Z",
-      "contract": "SPY261231C00737000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 737,
-      "right": "call",
-      "side": "ASK",
-      "size": 25,
-      "price": 2.37,
-      "premium": 5925,
-      "delta": 0.471,
-      "exchange": "B",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:06.191720454Z",
-      "contract": "TSLA261230C00385000",
-      "root": "TSLA",
-      "expiry": "2026-12-30",
-      "strike": 385,
-      "right": "call",
-      "side": "ASK",
-      "size": 84,
-      "price": 2.2,
-      "premium": 18480,
-      "delta": 0.4262,
-      "exchange": "Z",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:06.527896923Z",
-      "contract": "TSLA261230C00385000",
-      "root": "TSLA",
-      "expiry": "2026-12-30",
-      "strike": 385,
-      "right": "call",
-      "side": "ASK",
-      "size": 25,
-      "price": 2.25,
-      "premium": 5625,
-      "delta": 0.4262,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:08.495890022Z",
-      "contract": "TSLA261230C00385000",
-      "root": "TSLA",
-      "expiry": "2026-12-30",
-      "strike": 385,
-      "right": "call",
-      "side": "ASK",
-      "size": 43,
-      "price": 2.29,
-      "premium": 9847,
-      "delta": 0.4262,
-      "exchange": "C",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:45.103054427Z",
-      "contract": "QQQ261230P00675000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 675,
-      "right": "put",
-      "side": "BID",
-      "size": 22,
-      "price": 2.63,
-      "premium": 5786,
-      "delta": -0.5399,
-      "exchange": "U",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:31.386619156Z",
-      "contract": "QQQ261230P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 30,
-      "price": 3.2,
-      "premium": 9600,
-      "delta": -0.6057,
-      "exchange": "S",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:35.238018137Z",
-      "contract": "QQQ270115C00680000",
-      "root": "QQQ",
-      "expiry": "2027-01-15",
-      "strike": 680,
-      "right": "call",
-      "side": "ASK",
-      "size": 10,
-      "price": 8.2,
-      "premium": 8200,
-      "delta": 0.4469,
-      "exchange": "M",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:19.189651051Z",
-      "contract": "QQQ261230C00675000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 675,
-      "right": "call",
-      "side": "ASK",
-      "size": 31,
-      "price": 2.25,
-      "premium": 6975,
-      "delta": 0.4646,
-      "exchange": "S",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:40.623162797Z",
-      "contract": "QQQ261230C00675000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 675,
-      "right": "call",
-      "side": "ASK",
-      "size": 96,
-      "price": 2.19,
-      "premium": 21024,
-      "delta": 0.4646,
-      "exchange": "C",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:38.031092464Z",
-      "contract": "AVGO261231C00385000",
-      "root": "AVGO",
-      "expiry": "2026-12-31",
-      "strike": 385,
-      "right": "call",
-      "side": "BID",
-      "size": 4,
-      "price": 14.45,
-      "premium": 5780,
-      "delta": 0.876,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bearish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:38.037787813Z",
-      "contract": "AVGO261231C00385000",
-      "root": "AVGO",
-      "expiry": "2026-12-31",
-      "strike": 385,
-      "right": "call",
-      "side": "BID",
-      "size": 48,
-      "price": 14.45,
-      "premium": 69359.99999999999,
-      "delta": 0.876,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bearish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:11.916148171Z",
-      "contract": "QQQ261230C00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 676,
-      "right": "call",
-      "side": "ASK",
-      "size": 31,
-      "price": 1.77,
-      "premium": 5487,
-      "delta": 0.3992,
-      "exchange": "M",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:11.921123448Z",
-      "contract": "QQQ261230C00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 676,
-      "right": "call",
-      "side": "ASK",
-      "size": 347,
-      "price": 1.77,
-      "premium": 61419.00000000001,
-      "delta": 0.3992,
-      "exchange": "M",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:19:52.47836271Z",
-      "contract": "QQQ261230C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 30,
-      "price": 2.81,
-      "premium": 8430,
-      "delta": 0.5284,
-      "exchange": "H",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:54.993365416Z",
-      "contract": "QQQ261230C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 2.81,
-      "premium": 5620,
-      "delta": 0.5284,
-      "exchange": "X",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:16.922978777Z",
-      "contract": "QQQ261230C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 30,
-      "price": 2.77,
-      "premium": 8310,
-      "delta": 0.5284,
-      "exchange": "E",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:17.043054116Z",
-      "contract": "QQQ261230C00674000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 674,
-      "right": "call",
-      "side": "ASK",
-      "size": 29,
-      "price": 2.77,
-      "premium": 8033,
-      "delta": 0.5284,
-      "exchange": "C",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:05.339227352Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 431,
-      "price": 1.91,
-      "premium": 82320.99999999999,
-      "delta": 0.409,
-      "exchange": "X",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.339517339Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 105,
-      "price": 1.91,
-      "premium": 20055,
-      "delta": 0.409,
-      "exchange": "M",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438892424Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 126,
-      "price": 1.92,
-      "premium": 24192,
-      "delta": 0.409,
-      "exchange": "E",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438892424Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 635,
-      "price": 1.92,
-      "premium": 121920,
-      "delta": 0.409,
-      "exchange": "W",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438902414Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 228,
-      "price": 1.92,
-      "premium": 43776,
-      "delta": 0.409,
-      "exchange": "W",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438967729Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 147,
-      "price": 1.92,
-      "premium": 28224,
-      "delta": 0.409,
-      "exchange": "Z",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438972394Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 68,
-      "price": 1.92,
-      "premium": 13056,
-      "delta": 0.409,
-      "exchange": "Z",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.597487567Z",
-      "contract": "SPY261231C00738000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 738,
-      "right": "call",
-      "side": "ASK",
-      "size": 2794,
-      "price": 1.92,
-      "premium": 536448,
-      "delta": 0.409,
-      "exchange": "I",
-      "conditions": [
-        "MLAT"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:19:43.058387285Z",
-      "contract": "QQQ270115P00670000",
-      "root": "QQQ",
-      "expiry": "2027-01-15",
-      "strike": 670,
-      "right": "put",
-      "side": "BID",
-      "size": 25,
-      "price": 7.96,
-      "premium": 19900,
-      "delta": -0.411,
-      "exchange": "H",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:45.290144927Z",
-      "contract": "NVDA261230C00140000",
-      "root": "NVDA",
-      "expiry": "2026-12-30",
-      "strike": 140,
-      "right": "call",
-      "side": "BID",
-      "size": 64,
-      "price": 1.18,
-      "premium": 7552,
-      "delta": 0.4962,
-      "exchange": "E",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bearish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:45.407334971Z",
-      "contract": "NVDA261230C00140000",
-      "root": "NVDA",
-      "expiry": "2026-12-30",
-      "strike": 140,
-      "right": "call",
-      "side": "ASK",
-      "size": 49,
-      "price": 1.19,
-      "premium": 5830.999999999999,
-      "delta": 0.4962,
-      "exchange": "C",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:35.240896372Z",
-      "contract": "NVDA261230C00140000",
-      "root": "NVDA",
-      "expiry": "2026-12-30",
-      "strike": 140,
-      "right": "call",
-      "side": "BID",
-      "size": 147,
-      "price": 1.18,
-      "premium": 17345.999999999996,
-      "delta": 0.4962,
-      "exchange": "D",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bearish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:35.241076406Z",
-      "contract": "NVDA261230C00140000",
-      "root": "NVDA",
-      "expiry": "2026-12-30",
-      "strike": 140,
-      "right": "call",
-      "side": "BID",
-      "size": 53,
-      "price": 1.18,
-      "premium": 6254,
-      "delta": 0.4962,
-      "exchange": "D",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bearish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:17.559218973Z",
-      "contract": "SPY261230C00734000",
-      "root": "SPY",
-      "expiry": "2026-12-30",
-      "strike": 734,
-      "right": "call",
-      "side": "ASK",
-      "size": 300,
-      "price": 3.25,
-      "premium": 97500,
-      "delta": 0.6664,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:19:58.171361589Z",
-      "contract": "NVDA261230P00139000",
-      "root": "NVDA",
-      "expiry": "2026-12-30",
-      "strike": 139,
-      "right": "put",
-      "side": "BID",
-      "size": 70,
-      "price": 0.77,
-      "premium": 5390,
-      "delta": -0.374,
-      "exchange": "I",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:49.791763616Z",
-      "contract": "QQQ270115P00680000",
-      "root": "QQQ",
-      "expiry": "2027-01-15",
-      "strike": 680,
-      "right": "put",
-      "side": "BID",
-      "size": 8,
-      "price": 12.15,
-      "premium": 9720,
-      "delta": -0.5679,
-      "exchange": "H",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:54.199212877Z",
-      "contract": "QQQ261231P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-31",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 45,
-      "price": 4.18,
-      "premium": 18810,
-      "delta": -0.5642,
-      "exchange": "D",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:19:54.572014072Z",
-      "contract": "QQQ261231P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-31",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 26,
-      "price": 4.18,
-      "premium": 10868,
-      "delta": -0.5642,
-      "exchange": "E",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:54.572019488Z",
-      "contract": "QQQ261231P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-31",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 13,
-      "price": 4.18,
-      "premium": 5434,
-      "delta": -0.5642,
-      "exchange": "E",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:54.572024065Z",
-      "contract": "QQQ261231P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-31",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 13,
-      "price": 4.18,
-      "premium": 5434,
-      "delta": -0.5642,
-      "exchange": "E",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:54.572024065Z",
-      "contract": "QQQ261231P00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-31",
-      "strike": 676,
-      "right": "put",
-      "side": "BID",
-      "size": 12,
-      "price": 4.18,
-      "premium": 5016,
-      "delta": -0.5642,
-      "exchange": "E",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:06.172130396Z",
-      "contract": "TSLA261230C00382500",
-      "root": "TSLA",
-      "expiry": "2026-12-30",
-      "strike": 382.5,
-      "right": "call",
-      "side": "ASK",
-      "size": 50,
-      "price": 3.5,
-      "premium": 17500,
-      "delta": 0.5726,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:06.273246017Z",
-      "contract": "TSLA261230C00382500",
-      "root": "TSLA",
-      "expiry": "2026-12-30",
-      "strike": 382.5,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.55,
-      "premium": 7100,
-      "delta": 0.5726,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:59.733365011Z",
-      "contract": "QQQ261230C00680000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 680,
-      "right": "call",
-      "side": "ASK",
-      "size": 100,
-      "price": 0.53,
-      "premium": 5300,
-      "delta": 0.1678,
-      "exchange": "X",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:11.902642493Z",
-      "contract": "META261230P00720000",
-      "root": "META",
-      "expiry": "2026-12-30",
-      "strike": 720,
-      "right": "put",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.45,
-      "premium": 6900,
-      "delta": -0.411,
-      "exchange": "N",
-      "conditions": [
-        "AUTO"
-      ],
-      "inferred": false,
-      "sentiment": "bearish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:19:44.769346418Z",
-      "contract": "SPY261231C00739000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 739,
-      "right": "call",
-      "side": "ASK",
-      "size": 40,
-      "price": 1.52,
-      "premium": 6080,
-      "delta": 0.3476,
-      "exchange": "J",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:05.339227352Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 431,
-      "price": 4.98,
-      "premium": 214638,
-      "delta": 0.6916,
-      "exchange": "X",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.339512317Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 105,
-      "price": 4.99,
-      "premium": 52395.00000000001,
-      "delta": 0.6916,
-      "exchange": "M",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.43888738Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 126,
-      "price": 4.99,
-      "premium": 62874,
-      "delta": 0.6916,
-      "exchange": "E",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.43888738Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 635,
-      "price": 4.99,
-      "premium": 316865,
-      "delta": 0.6916,
-      "exchange": "W",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438897375Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 228,
-      "price": 4.99,
-      "premium": 113772,
-      "delta": 0.6916,
-      "exchange": "W",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438962436Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 147,
-      "price": 4.99,
-      "premium": 73353.00000000001,
-      "delta": 0.6916,
-      "exchange": "Z",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.438972394Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 68,
-      "price": 4.99,
-      "premium": 33932,
-      "delta": 0.6916,
-      "exchange": "Z",
-      "conditions": [
-        "MLET"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "sweep"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:05.597492462Z",
-      "contract": "SPY261231C00733000",
-      "root": "SPY",
-      "expiry": "2026-12-31",
-      "strike": 733,
-      "right": "call",
-      "side": "ASK",
-      "size": 2794,
-      "price": 4.99,
-      "premium": 1394206.0000000002,
-      "delta": 0.6916,
-      "exchange": "I",
-      "conditions": [
-        "MLAT"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": [
-        "multileg",
-        "block"
-      ]
-    },
-    {
-      "time": "2026-12-29T20:20:33.82337416Z",
-      "contract": "AMD261231C00477500",
-      "root": "AMD",
-      "expiry": "2026-12-31",
-      "strike": 477.5,
-      "right": "call",
-      "side": "MID",
-      "size": 15,
-      "price": 8.25,
-      "premium": 12375,
-      "delta": 0.5116,
-      "exchange": "X",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "neutral",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:20.761375823Z",
-      "contract": "QQQ261230C00673000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 673,
-      "right": "call",
-      "side": "ASK",
-      "size": 20,
-      "price": 3.4,
-      "premium": 6800,
-      "delta": 0.5894,
-      "exchange": "B",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:20.761375823Z",
-      "contract": "QQQ261230C00673000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 673,
-      "right": "call",
-      "side": "ASK",
-      "size": 18,
-      "price": 3.4,
-      "premium": 6120,
-      "delta": 0.5894,
-      "exchange": "B",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:37.249007184Z",
-      "contract": "QQQ261230C00673000",
-      "root": "QQQ",
-      "expiry": "2026-12-30",
-      "strike": 673,
-      "right": "call",
-      "side": "ASK",
-      "size": 16,
-      "price": 3.34,
-      "premium": 5344,
-      "delta": 0.5894,
-      "exchange": "M",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
-    {
-      "time": "2026-12-29T20:20:37.346052515Z",
-      "contract": "QQQ261231C00676000",
-      "root": "QQQ",
-      "expiry": "2026-12-31",
-      "strike": 676,
-      "right": "call",
-      "side": "ASK",
-      "size": 44,
-      "price": 3.04,
-      "premium": 13376,
-      "delta": 0.4492,
-      "exchange": "C",
-      "conditions": [
-        "SLAN"
-      ],
-      "inferred": false,
-      "sentiment": "bullish",
-      "flags": []
-    },
     {
       "time": "2026-12-29T20:20:37.346052515Z",
       "contract": "QQQ261231C00676000",
@@ -41862,6 +40274,1558 @@
       "flags": [
         "block"
       ]
+    },
+    {
+      "time": "2026-12-29T20:37:20.338488045Z",
+      "contract": "TSLA261230P00382500",
+      "root": "TSLA",
+      "expiry": "2026-12-30",
+      "strike": 382.5,
+      "right": "put",
+      "side": "BID",
+      "size": 100,
+      "price": 1.9,
+      "premium": 19000,
+      "delta": -0.4091,
+      "exchange": "H",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:36:44.300013998Z",
+      "contract": "META261230C00430000",
+      "root": "META",
+      "expiry": "2026-12-30",
+      "strike": 430,
+      "right": "call",
+      "side": "MID",
+      "size": 1,
+      "price": 291.95,
+      "premium": 29195,
+      "delta": 1,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:36:56.471694112Z",
+      "contract": "META261230C00430000",
+      "root": "META",
+      "expiry": "2026-12-30",
+      "strike": 430,
+      "right": "call",
+      "side": "MID",
+      "size": 4,
+      "price": 291.92,
+      "premium": 116768,
+      "delta": 1,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg",
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:13.333934599Z",
+      "contract": "NVDA261231C00130000",
+      "root": "NVDA",
+      "expiry": "2026-12-31",
+      "strike": 130,
+      "right": "call",
+      "side": "BID",
+      "size": 10,
+      "price": 10.16,
+      "premium": 10160,
+      "delta": 0.9604,
+      "exchange": "C",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:16.942378337Z",
+      "contract": "NVDA261231C00130000",
+      "root": "NVDA",
+      "expiry": "2026-12-31",
+      "strike": 130,
+      "right": "call",
+      "side": "BID",
+      "size": 10,
+      "price": 10.16,
+      "premium": 10160,
+      "delta": 0.9604,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:36:43.426854589Z",
+      "contract": "QQQ261230C00676000",
+      "root": "QQQ",
+      "expiry": "2026-12-30",
+      "strike": 676,
+      "right": "call",
+      "side": "BID",
+      "size": 30,
+      "price": 1.83,
+      "premium": 5490.000000000001,
+      "delta": 0.4258,
+      "exchange": "A",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": [
+        "sweep"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:36:43.529374901Z",
+      "contract": "QQQ261230C00676000",
+      "root": "QQQ",
+      "expiry": "2026-12-30",
+      "strike": 676,
+      "right": "call",
+      "side": "BID",
+      "size": 55,
+      "price": 1.83,
+      "premium": 10065,
+      "delta": 0.4258,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:34.062028525Z",
+      "contract": "QQQ261231C00680000",
+      "root": "QQQ",
+      "expiry": "2026-12-31",
+      "strike": 680,
+      "right": "call",
+      "side": "ASK",
+      "size": 36,
+      "price": 1.56,
+      "premium": 5616,
+      "delta": 0.2898,
+      "exchange": "N",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "sweep"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:34.20070498Z",
+      "contract": "QQQ261231C00680000",
+      "root": "QQQ",
+      "expiry": "2026-12-31",
+      "strike": 680,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 1.56,
+      "premium": 7800,
+      "delta": 0.2898,
+      "exchange": "Q",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:08.736746088Z",
+      "contract": "SPY261229C00732000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 732,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 4.42,
+      "premium": 22100,
+      "delta": 0.9807,
+      "exchange": "U",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:20.912712313Z",
+      "contract": "SPY261230C00734000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 734,
+      "right": "call",
+      "side": "ASK",
+      "size": 99,
+      "price": 3.45,
+      "premium": 34155,
+      "delta": 0.6972,
+      "exchange": "M",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:41.489782069Z",
+      "contract": "TLT270319C00080000",
+      "root": "TLT",
+      "expiry": "2027-03-19",
+      "strike": 80,
+      "right": "call",
+      "side": "BID",
+      "size": 49,
+      "price": 1.51,
+      "premium": 7398.999999999999,
+      "delta": 0.4823,
+      "exchange": "N",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:32.162297755Z",
+      "contract": "SPY261229P00743000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 743,
+      "right": "put",
+      "side": "BID",
+      "size": 9,
+      "price": 6.54,
+      "premium": 5886,
+      "delta": -0.9897,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:36:54.627221371Z",
+      "contract": "SPY270219P00735000",
+      "root": "SPY",
+      "expiry": "2027-02-19",
+      "strike": 735,
+      "right": "put",
+      "side": "MID",
+      "size": 5,
+      "price": 12.45,
+      "premium": 6225,
+      "delta": -0.4416,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:21.812771125Z",
+      "contract": "SPY270219P00735000",
+      "root": "SPY",
+      "expiry": "2027-02-19",
+      "strike": 735,
+      "right": "put",
+      "side": "BID",
+      "size": 10,
+      "price": 12.41,
+      "premium": 12410,
+      "delta": -0.4416,
+      "exchange": "C",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "sweep"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:22.07946704Z",
+      "contract": "SPY270219P00735000",
+      "root": "SPY",
+      "expiry": "2027-02-19",
+      "strike": 735,
+      "right": "put",
+      "side": "BID",
+      "size": 10,
+      "price": 12.41,
+      "premium": 12410,
+      "delta": -0.4416,
+      "exchange": "X",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:22.648998028Z",
+      "contract": "SPY270219P00735000",
+      "root": "SPY",
+      "expiry": "2027-02-19",
+      "strike": 735,
+      "right": "put",
+      "side": "BID",
+      "size": 5,
+      "price": 12.41,
+      "premium": 6205,
+      "delta": -0.4416,
+      "exchange": "C",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:22.888133683Z",
+      "contract": "SPY270219P00735000",
+      "root": "SPY",
+      "expiry": "2027-02-19",
+      "strike": 735,
+      "right": "put",
+      "side": "BID",
+      "size": 6,
+      "price": 12.41,
+      "premium": 7446.000000000001,
+      "delta": -0.4416,
+      "exchange": "C",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:23.139364187Z",
+      "contract": "SPY270219P00735000",
+      "root": "SPY",
+      "expiry": "2027-02-19",
+      "strike": 735,
+      "right": "put",
+      "side": "BID",
+      "size": 6,
+      "price": 12.41,
+      "premium": 7446.000000000001,
+      "delta": -0.4416,
+      "exchange": "C",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:02.019359895Z",
+      "contract": "QQQ270104P00680000",
+      "root": "QQQ",
+      "expiry": "2027-01-04",
+      "strike": 680,
+      "right": "put",
+      "side": "ASK",
+      "size": 10,
+      "price": 7.29,
+      "premium": 7290.000000000001,
+      "delta": -0.6627,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:36:44.30000945Z",
+      "contract": "META261230C00425000",
+      "root": "META",
+      "expiry": "2026-12-30",
+      "strike": 425,
+      "right": "call",
+      "side": "MID",
+      "size": 1,
+      "price": 296.87,
+      "premium": 29687,
+      "delta": 1,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:36:56.471694112Z",
+      "contract": "META261230C00425000",
+      "root": "META",
+      "expiry": "2026-12-30",
+      "strike": 425,
+      "right": "call",
+      "side": "MID",
+      "size": 4,
+      "price": 296.9,
+      "premium": 118759.99999999999,
+      "delta": 1,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg",
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:30.873343108Z",
+      "contract": "SPY261231P00737000",
+      "root": "SPY",
+      "expiry": "2026-12-31",
+      "strike": 737,
+      "right": "put",
+      "side": "BID",
+      "size": 40,
+      "price": 2.64,
+      "premium": 10560,
+      "delta": -0.5254,
+      "exchange": "C",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:40.27641626Z",
+      "contract": "META261230C00455000",
+      "root": "META",
+      "expiry": "2026-12-30",
+      "strike": 455,
+      "right": "call",
+      "side": "MID",
+      "size": 1,
+      "price": 267.33,
+      "premium": 26733,
+      "delta": 1,
+      "exchange": "I",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:08.142350566Z",
+      "contract": "SPY261230C00732000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 732,
+      "right": "call",
+      "side": "ASK",
+      "size": 10,
+      "price": 5.04,
+      "premium": 5040,
+      "delta": 0.8129,
+      "exchange": "J",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:28.488267016Z",
+      "contract": "SPY270115C00737000",
+      "root": "SPY",
+      "expiry": "2027-01-15",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 10,
+      "price": 8.24,
+      "premium": 8240,
+      "delta": 0.5351,
+      "exchange": "H",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:36:48.484376351Z",
+      "contract": "NVDA261230P00146000",
+      "root": "NVDA",
+      "expiry": "2026-12-30",
+      "strike": 146,
+      "right": "put",
+      "side": "MID",
+      "size": 10,
+      "price": 6.02,
+      "premium": 6020,
+      "delta": -0.9458,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:02.562377293Z",
+      "contract": "NVDA261230P00146000",
+      "root": "NVDA",
+      "expiry": "2026-12-30",
+      "strike": 146,
+      "right": "put",
+      "side": "MID",
+      "size": 10,
+      "price": 6.09,
+      "premium": 6090,
+      "delta": -0.9458,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:31.172884491Z",
+      "contract": "NVDA261230P00146000",
+      "root": "NVDA",
+      "expiry": "2026-12-30",
+      "strike": 146,
+      "right": "put",
+      "side": "MID",
+      "size": 10,
+      "price": 6.06,
+      "premium": 6059.999999999999,
+      "delta": -0.9458,
+      "exchange": "M",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:33.137384429Z",
+      "contract": "TSLA261231C00385000",
+      "root": "TSLA",
+      "expiry": "2026-12-31",
+      "strike": 385,
+      "right": "call",
+      "side": "ASK",
+      "size": 35,
+      "price": 3.95,
+      "premium": 13825,
+      "delta": 0.4761,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:18.8414761Z",
+      "contract": "SPY270104C00735000",
+      "root": "SPY",
+      "expiry": "2027-01-04",
+      "strike": 735,
+      "right": "call",
+      "side": "ASK",
+      "size": 12,
+      "price": 4.64,
+      "premium": 5567.999999999999,
+      "delta": 0.5917,
+      "exchange": "B",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:32.10371568Z",
+      "contract": "SPY270129P00730000",
+      "root": "SPY",
+      "expiry": "2027-01-29",
+      "strike": 730,
+      "right": "put",
+      "side": "BID",
+      "size": 12,
+      "price": 7.5,
+      "premium": 9000,
+      "delta": -0.3756,
+      "exchange": "S",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:23.278310695Z",
+      "contract": "GOOGL261230P00285000",
+      "root": "GOOGL",
+      "expiry": "2026-12-30",
+      "strike": 285,
+      "right": "put",
+      "side": "BID",
+      "size": 91,
+      "price": 1.32,
+      "premium": 12012,
+      "delta": -0.413,
+      "exchange": "H",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:22.076990655Z",
+      "contract": "QQQ261229C00672000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 672,
+      "right": "call",
+      "side": "MID",
+      "size": 90,
+      "price": 2.8,
+      "premium": 25199.999999999996,
+      "delta": 0.9629,
+      "exchange": "N",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:34.718064259Z",
+      "contract": "SPY270104C00737000",
+      "root": "SPY",
+      "expiry": "2027-01-04",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 17,
+      "price": 3.48,
+      "premium": 5916,
+      "delta": 0.5028,
+      "exchange": "M",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:36:59.640943202Z",
+      "contract": "QQQ270108P00675000",
+      "root": "QQQ",
+      "expiry": "2027-01-08",
+      "strike": 675,
+      "right": "put",
+      "side": "ASK",
+      "size": 25,
+      "price": 7.18,
+      "premium": 17950,
+      "delta": -0.4845,
+      "exchange": "H",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:33.049447105Z",
+      "contract": "AMD270108C00470000",
+      "root": "AMD",
+      "expiry": "2027-01-08",
+      "strike": 470,
+      "right": "call",
+      "side": "BID",
+      "size": 7,
+      "price": 22.34,
+      "premium": 15638,
+      "delta": 0.5975,
+      "exchange": "B",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:33.049447105Z",
+      "contract": "AMD270108C00470000",
+      "root": "AMD",
+      "expiry": "2027-01-08",
+      "strike": 470,
+      "right": "call",
+      "side": "BID",
+      "size": 6,
+      "price": 22.34,
+      "premium": 13404,
+      "delta": 0.5975,
+      "exchange": "B",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:36:56.547317726Z",
+      "contract": "AMD261230C00477500",
+      "root": "AMD",
+      "expiry": "2026-12-30",
+      "strike": 477.5,
+      "right": "call",
+      "side": "BID",
+      "size": 10,
+      "price": 5.4,
+      "premium": 5400,
+      "delta": 0.5292,
+      "exchange": "D",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bearish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:01.086367323Z",
+      "contract": "SPY270104C00736000",
+      "root": "SPY",
+      "expiry": "2027-01-04",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 20,
+      "price": 4,
+      "premium": 8000,
+      "delta": 0.5482,
+      "exchange": "J",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:43.074018615Z",
+      "contract": "SPY261229P00739000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 739,
+      "right": "put",
+      "side": "BID",
+      "size": 171,
+      "price": 2.52,
+      "premium": 43092,
+      "delta": -0.972,
+      "exchange": "U",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:56.354673238Z",
+      "contract": "QQQ261229P00680000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 680,
+      "right": "put",
+      "side": "BID",
+      "size": 40,
+      "price": 5.1,
+      "premium": 20400,
+      "delta": -0.9942,
+      "exchange": "M",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:46.845935213Z",
+      "contract": "SPY261229C00736000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 100,
+      "price": 0.65,
+      "premium": 6500,
+      "delta": 0.6749,
+      "exchange": "A",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "sweep",
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:46.895505215Z",
+      "contract": "SPY261229C00736000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 100,
+      "price": 0.66,
+      "premium": 6600,
+      "delta": 0.6749,
+      "exchange": "C",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:20.229426684Z",
+      "contract": "SPY261229C00736000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 100,
+      "price": 0.63,
+      "premium": 6300,
+      "delta": 0.6749,
+      "exchange": "A",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:33.209653193Z",
+      "contract": "SPY261229C00736000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 100,
+      "price": 0.62,
+      "premium": 6200,
+      "delta": 0.6749,
+      "exchange": "S",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:22.413560758Z",
+      "contract": "SPY261229P00738000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 738,
+      "right": "put",
+      "side": "BID",
+      "size": 50,
+      "price": 1.56,
+      "premium": 7800,
+      "delta": -0.9283,
+      "exchange": "U",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:57.523565577Z",
+      "contract": "SPY261230C00736000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 40,
+      "price": 2.17,
+      "premium": 8680,
+      "delta": 0.543,
+      "exchange": "C",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:34.479518816Z",
+      "contract": "SPY261230C00736000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 736,
+      "right": "call",
+      "side": "ASK",
+      "size": 26,
+      "price": 2.17,
+      "premium": 5642,
+      "delta": 0.543,
+      "exchange": "M",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:52.565946227Z",
+      "contract": "QQQ261229P00677000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 677,
+      "right": "put",
+      "side": "BID",
+      "size": 39,
+      "price": 2.15,
+      "premium": 8385,
+      "delta": -0.938,
+      "exchange": "Q",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:49.194381441Z",
+      "contract": "SPY261230C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 1.65,
+      "premium": 8250,
+      "delta": 0.4567,
+      "exchange": "I",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "sweep"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:49.495321596Z",
+      "contract": "SPY261230C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 200,
+      "price": 1.64,
+      "premium": 32800,
+      "delta": 0.4567,
+      "exchange": "A",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:18.682730852Z",
+      "contract": "SPY261230C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 1.64,
+      "premium": 8200,
+      "delta": 0.4567,
+      "exchange": "C",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:24.265193766Z",
+      "contract": "SPY261230C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 37,
+      "price": 1.65,
+      "premium": 6105,
+      "delta": 0.4567,
+      "exchange": "D",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "sweep"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:24.265358726Z",
+      "contract": "SPY261230C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 31,
+      "price": 1.65,
+      "premium": 5115,
+      "delta": 0.4567,
+      "exchange": "X",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:33.273528225Z",
+      "contract": "SPY261230C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 1.64,
+      "premium": 8200,
+      "delta": 0.4567,
+      "exchange": "M",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:50.394866961Z",
+      "contract": "SPY261230P00736000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 736,
+      "right": "put",
+      "side": "BID",
+      "size": 33,
+      "price": 1.6,
+      "premium": 5280,
+      "delta": -0.4575,
+      "exchange": "A",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:50.394866961Z",
+      "contract": "SPY261230P00736000",
+      "root": "SPY",
+      "expiry": "2026-12-30",
+      "strike": 736,
+      "right": "put",
+      "side": "BID",
+      "size": 67,
+      "price": 1.6,
+      "premium": 10720,
+      "delta": -0.4575,
+      "exchange": "A",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:36.682059507Z",
+      "contract": "QQQ261229P00678000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 678,
+      "right": "put",
+      "side": "BID",
+      "size": 25,
+      "price": 3.13,
+      "premium": 7825,
+      "delta": -0.9769,
+      "exchange": "C",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:37.489150288Z",
+      "contract": "SPY261229C00735000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 735,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 1.51,
+      "premium": 7550,
+      "delta": 0.9053,
+      "exchange": "H",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:24.743334386Z",
+      "contract": "SPY261229P00737000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 737,
+      "right": "put",
+      "side": "BID",
+      "size": 80,
+      "price": 0.67,
+      "premium": 5360,
+      "delta": -0.7464,
+      "exchange": "P",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:43.713768592Z",
+      "contract": "SPY270108C00700000",
+      "root": "SPY",
+      "expiry": "2027-01-08",
+      "strike": 700,
+      "right": "call",
+      "side": "MID",
+      "size": 3,
+      "price": 37.63,
+      "premium": 11289.000000000002,
+      "delta": 0.9562,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:43.71377327Z",
+      "contract": "SPY270108C00700000",
+      "root": "SPY",
+      "expiry": "2027-01-08",
+      "strike": 700,
+      "right": "call",
+      "side": "MID",
+      "size": 4,
+      "price": 37.63,
+      "premium": 15052.000000000002,
+      "delta": 0.9562,
+      "exchange": "C",
+      "conditions": [
+        "MLAT"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:31.681182421Z",
+      "contract": "SPY270108C00700000",
+      "root": "SPY",
+      "expiry": "2027-01-08",
+      "strike": 700,
+      "right": "call",
+      "side": "MID",
+      "size": 2,
+      "price": 37.41,
+      "premium": 7481.999999999999,
+      "delta": 0.9562,
+      "exchange": "S",
+      "conditions": [
+        "MLET"
+      ],
+      "inferred": false,
+      "sentiment": "neutral",
+      "flags": [
+        "multileg"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:45.203768323Z",
+      "contract": "QQQ261229P00676000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 676,
+      "right": "put",
+      "side": "BID",
+      "size": 150,
+      "price": 1.22,
+      "premium": 18300,
+      "delta": -0.8237,
+      "exchange": "H",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:37:48.962994875Z",
+      "contract": "QQQ261229P00676000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 676,
+      "right": "put",
+      "side": "BID",
+      "size": 55,
+      "price": 1.22,
+      "premium": 6709.999999999999,
+      "delta": -0.8237,
+      "exchange": "M",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:07.781364009Z",
+      "contract": "QQQ261229P00676000",
+      "root": "QQQ",
+      "expiry": "2026-12-29",
+      "strike": 676,
+      "right": "put",
+      "side": "BID",
+      "size": 50,
+      "price": 1.26,
+      "premium": 6300,
+      "delta": -0.8237,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:57.465140549Z",
+      "contract": "SPY261229C00734000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 734,
+      "right": "call",
+      "side": "ASK",
+      "size": 24,
+      "price": 2.46,
+      "premium": 5904,
+      "delta": 0.9604,
+      "exchange": "N",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:36.943015132Z",
+      "contract": "SPY261229C00734000",
+      "root": "SPY",
+      "expiry": "2026-12-29",
+      "strike": 734,
+      "right": "call",
+      "side": "ASK",
+      "size": 36,
+      "price": 2.5,
+      "premium": 9000,
+      "delta": 0.9604,
+      "exchange": "M",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:03.221485815Z",
+      "contract": "NVDA261231C00140000",
+      "root": "NVDA",
+      "expiry": "2026-12-31",
+      "strike": 140,
+      "right": "call",
+      "side": "ASK",
+      "size": 50,
+      "price": 1.94,
+      "premium": 9700,
+      "delta": 0.5102,
+      "exchange": "C",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:51.824353861Z",
+      "contract": "QQQ261230C00675000",
+      "root": "QQQ",
+      "expiry": "2026-12-30",
+      "strike": 675,
+      "right": "call",
+      "side": "ASK",
+      "size": 29,
+      "price": 2.43,
+      "premium": 7047,
+      "delta": 0.4928,
+      "exchange": "M",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:16.99589003Z",
+      "contract": "SPY261231C00735000",
+      "root": "SPY",
+      "expiry": "2026-12-31",
+      "strike": 735,
+      "right": "call",
+      "side": "ASK",
+      "size": 117,
+      "price": 3.76,
+      "premium": 43991.99999999999,
+      "delta": 0.6134,
+      "exchange": "M",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": [
+        "sweep",
+        "block"
+      ]
+    },
+    {
+      "time": "2026-12-29T20:38:17.074140012Z",
+      "contract": "SPY261231C00735000",
+      "root": "SPY",
+      "expiry": "2026-12-31",
+      "strike": 735,
+      "right": "call",
+      "side": "ASK",
+      "size": 31,
+      "price": 3.76,
+      "premium": 11655.999999999998,
+      "delta": 0.6134,
+      "exchange": "E",
+      "conditions": [
+        "AUTO"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:38:12.285372957Z",
+      "contract": "QQQ261230P00676000",
+      "root": "QQQ",
+      "expiry": "2026-12-30",
+      "strike": 676,
+      "right": "put",
+      "side": "BID",
+      "size": 20,
+      "price": 2.9,
+      "premium": 5800,
+      "delta": -0.5748,
+      "exchange": "X",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
+    },
+    {
+      "time": "2026-12-29T20:37:54.248353738Z",
+      "contract": "SPY261231C00737000",
+      "root": "SPY",
+      "expiry": "2026-12-31",
+      "strike": 737,
+      "right": "call",
+      "side": "ASK",
+      "size": 75,
+      "price": 2.57,
+      "premium": 19275,
+      "delta": 0.4954,
+      "exchange": "J",
+      "conditions": [
+        "SLAN"
+      ],
+      "inferred": false,
+      "sentiment": "bullish",
+      "flags": []
     }
   ],
   "note": "Compact snapshot of prints still in worker memory. Empty until the new worker is deployed."
