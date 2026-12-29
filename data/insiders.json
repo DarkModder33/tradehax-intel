@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T19:53:40.902Z",
+    "asOf": "2026-12-29T20:48:24.531Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -162,6 +162,23 @@
       }
     },
     {
+      "id": "0001813364-26-000006:wk-form4_1798574240.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Hulett Jennifer  (CIK 0001813364)",
+        "GENUINE PARTS CO  (GPC)  (CIK 0000040987)"
+      ],
+      "trade": {
+        "owner": "Hulett Jennifer",
+        "ticker": "GPC",
+        "code": "S",
+        "shares": 2420,
+        "price": 119.08,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001784996-26-000129:wk-form4_1798563913.xml",
       "filed": "2026-12-28",
       "names": [
@@ -281,6 +298,40 @@
       }
     },
     {
+      "id": "0001628280-26-081401:wk-form4_1798576634.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Molina Albert M.  (CIK 0002100529)",
+        "RCI HOSPITALITY HOLDINGS, INC.  (RICK)  (CIK 0000935419)"
+      ],
+      "trade": {
+        "owner": "Molina Albert M.",
+        "ticker": "RICK",
+        "code": "P",
+        "shares": 400,
+        "price": 21.5,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081399:wk-form4_1798576072.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Cohn Andrew M.  (CIK 0001696663)",
+        "Global Water Resources, Inc.  (GWRS)  (CIK 0001434728)"
+      ],
+      "trade": {
+        "owner": "Cohn Andrew M.",
+        "ticker": "GWRS",
+        "code": "P",
+        "shares": 499,
+        "price": 6.48,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-081384:wk-form4_1798565447.xml",
       "filed": "2026-12-28",
       "names": [
@@ -378,57 +429,6 @@
         "code": "A",
         "shares": 9333,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081356:wk-form4_1798549670.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Cohen Yuval  (CIK 0001374287)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "Cohen Yuval",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 9333,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081355:wk-form4_1798549634.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Reis David M  (CIK 0001313854)",
-        "STRATASYS LTD.  (SSYS)  (CIK 0001517396)"
-      ],
-      "trade": {
-        "owner": "Reis David M",
-        "ticker": "SSYS",
-        "code": "A",
-        "shares": 9333,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001596063-26-000011:form4-12292026_041236.xml",
-      "filed": "2026-11-23",
-      "names": [
-        "Howe Douglas D  (CIK 0001596063)",
-        "BYLINE BANCORP, INC.  (BY)  (CIK 0001702750)"
-      ],
-      "trade": {
-        "owner": "Howe Douglas D",
-        "ticker": "BY",
-        "code": "P",
-        "shares": 3000,
-        "price": 37.465,
         "acquired": true,
         "form": "4"
       }
