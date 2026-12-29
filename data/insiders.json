@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T16:48:09.799Z",
+    "asOf": "2026-12-29T17:18:00.725Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -162,6 +162,23 @@
       }
     },
     {
+      "id": "0001784996-26-000129:wk-form4_1798563913.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Rosenbaum Michael George  (CIK 0001784996)",
+        "Guidewire Software, Inc.  (GWRE)  (CIK 0001528396)"
+      ],
+      "trade": {
+        "owner": "Rosenbaum Michael George",
+        "ticker": "GWRE",
+        "code": "S",
+        "shares": 1200,
+        "price": 131.36,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001753926-26-002508:ownership.xml",
       "filed": "2026-12-22",
       "names": [
@@ -226,6 +243,23 @@
         "shares": 1597445,
         "price": 3.13,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001703359-26-000012:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "FIKE CARIN L  (CIK 0001703359)",
+        "KROGER CO  (KR)  (CIK 0000056873)"
+      ],
+      "trade": {
+        "owner": "FIKE CARIN L",
+        "ticker": "KR",
+        "code": "S",
+        "shares": 908,
+        "price": 69.75,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -396,40 +430,6 @@
         "shares": 16094,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040802:rdgdoc.xml",
-      "filed": "2026-12-03",
-      "names": [
-        "St Lawrence William  (CIK 0001701515)",
-        "Elite Health Systems Inc.  (EHSI)  (CIK 0001089815)"
-      ],
-      "trade": {
-        "owner": "St Lawrence William",
-        "ticker": "EHSI",
-        "code": "A",
-        "shares": 75000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040795:rdgdoc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Cauley Robert E  (CIK 0001303084)",
-        "Orchid Island Capital, Inc.  (ORC)  (CIK 0001518621)"
-      ],
-      "trade": {
-        "owner": "Cauley Robert E",
-        "ticker": "ORC",
-        "code": "M",
-        "shares": 1276,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
