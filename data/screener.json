@@ -1,12 +1,11 @@
 {
   "meta": {
-    "asOf": "2026-12-29T21:17:11.518Z",
+    "asOf": "2026-12-29T21:49:49.042Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
-    "stale": true,
-    "unavailable": false,
-    "error": "429 https://proxy.cors.dev/https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=most_actives&count=25"
+    "stale": false,
+    "unavailable": false
   },
   "rows": [
     {
@@ -60,8 +59,8 @@
     },
     {
       "symbol": "NIO",
-      "price": 2.52,
-      "change": -0.787401,
+      "price": 2.53,
+      "change": -0.3937,
       "volume": 61007621,
       "name": "NIO Inc."
     },
@@ -136,6 +135,13 @@
       "name": "CoreWeave, Inc."
     },
     {
+      "symbol": "BMNR",
+      "price": 12.75,
+      "change": -4.06321,
+      "volume": 30319149,
+      "name": "BitMine Immersion Technologies,"
+    },
+    {
       "symbol": "AAL",
       "price": 12.17,
       "change": -0.6530606,
@@ -157,13 +163,6 @@
       "name": "Rigetti Computing, Inc."
     },
     {
-      "symbol": "BMNR",
-      "price": 12.75,
-      "change": -4.06321,
-      "volume": 30319149,
-      "name": "BitMine Immersion Technologies,"
-    },
-    {
       "symbol": "NOK",
       "price": 8.24,
       "change": 0.121509,
@@ -178,11 +177,11 @@
       "name": "Micron Technology, Inc."
     },
     {
-      "symbol": "NFLX",
-      "price": 63.03,
-      "change": -2.43034,
-      "volume": 28744867,
-      "name": "Netflix, Inc."
+      "symbol": "SNAP",
+      "price": 5.58,
+      "change": -1.41343,
+      "volume": 25426474,
+      "name": "Snap Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."

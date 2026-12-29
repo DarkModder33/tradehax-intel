@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T21:17:48.466Z",
+    "asOf": "2026-12-29T21:48:08.504Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002150555-26-000010:wk-form4_1798580098.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Shauli Avi  (CIK 0002150555)",
+        "RISKIFIED LTD.  (RSKD)  (CIK 0001851112)"
+      ],
+      "trade": {
+        "owner": "Shauli Avi",
+        "ticker": "RSKD",
+        "code": "S",
+        "shares": 15000,
+        "price": 10.7621,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117599-26-000011:wk-form4_1798579839.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Horich William Todd  (CIK 0002117599)",
+        "Supernus, Inc.  (SUPN)  (CIK 0001625297)"
+      ],
+      "trade": {
+        "owner": "Horich William Todd",
+        "ticker": "SUPN",
+        "code": "A",
+        "shares": 61604,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002109337-26-000027:primary_doc.xml",
       "filed": "2026-12-24",
@@ -21,6 +55,57 @@
         "code": "P",
         "shares": 2400,
         "price": 0.4856,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082597-26-000009:form4-12292026_091227.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Bisharat Jaleh  (CIK 0002082597)",
+        "WEALTHFRONT CORP  (WLTH)  (CIK 0001524566)"
+      ],
+      "trade": {
+        "owner": "Bisharat Jaleh",
+        "ticker": "WLTH",
+        "code": "M",
+        "shares": 7500,
+        "price": 2.91,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082564-26-000021:form4-12292026_091247.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Fortunato David  (CIK 0002082564)",
+        "WEALTHFRONT CORP  (WLTH)  (CIK 0001524566)"
+      ],
+      "trade": {
+        "owner": "Fortunato David",
+        "ticker": "WLTH",
+        "code": "S",
+        "shares": 33885,
+        "price": 10.1869,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002071214-26-000014:wk-form4_1798579864.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Blevins Christopher  (CIK 0002071214)",
+        "Solo Brands, Inc.  (SBDS)  (CIK 0001870600)"
+      ],
+      "trade": {
+        "owner": "Blevins Christopher",
+        "ticker": "SBDS",
+        "code": "M",
+        "shares": 3244,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
@@ -43,6 +128,74 @@
       }
     },
     {
+      "id": "0002064832-26-000389:form4.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "SCHUTTER EDWARD J  (CIK 0001254555)",
+        "TerrAscend Corp.  (TSNDF)  (CIK 0001778129)"
+      ],
+      "trade": {
+        "owner": "SCHUTTER EDWARD J",
+        "ticker": "TSNDF",
+        "code": "A",
+        "shares": 391964,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000387:form4.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Duarte Ira  (CIK 0001488864)",
+        "TerrAscend Corp.  (TSNDF)  (CIK 0001778129)"
+      ],
+      "trade": {
+        "owner": "Duarte Ira",
+        "ticker": "TSNDF",
+        "code": "A",
+        "shares": 420535,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000385:form4.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "DioGuardi Kara  (CIK 0001915483)",
+        "TerrAscend Corp.  (TSNDF)  (CIK 0001778129)"
+      ],
+      "trade": {
+        "owner": "DioGuardi Kara",
+        "ticker": "TSNDF",
+        "code": "A",
+        "shares": 378571,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000383:form4.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Collard Craig A  (CIK 0001363558)",
+        "TerrAscend Corp.  (TSNDF)  (CIK 0001778129)"
+      ],
+      "trade": {
+        "owner": "Collard Craig A",
+        "ticker": "TSNDF",
+        "code": "A",
+        "shares": 805357,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002052994-26-000007:wk-form4_1798578745.xml",
       "filed": "2026-12-26",
       "names": [
@@ -56,6 +209,23 @@
         "shares": 47860,
         "price": 10.7,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002051876-26-000005:wk-form4_1798579985.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Vanzura Elisabeth  (CIK 0002051876)",
+        "Solo Brands, Inc.  (SBDS)  (CIK 0001870600)"
+      ],
+      "trade": {
+        "owner": "Vanzura Elisabeth",
+        "ticker": "SBDS",
+        "code": "M",
+        "shares": 3244,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -213,222 +383,52 @@
       }
     },
     {
-      "id": "0001834679-26-000025:wk-form4_1798578600.xml",
-      "filed": "2026-12-28",
+      "id": "0001916473-26-000056:form4-12292026_091255.xml",
+      "filed": "2026-12-24",
       "names": [
-        "Assaderaghi Fariborz  (CIK 0001834679)",
-        "SITIME Corp  (SITM)  (CIK 0001451809)"
+        "Modi Rajeev A.  (CIK 0001916473)",
+        "Elanco Animal Health Inc  (ELAN)  (CIK 0001739104)"
       ],
       "trade": {
-        "owner": "Assaderaghi Fariborz",
-        "ticker": "SITM",
-        "code": "S",
-        "shares": 504,
-        "price": 156.6702,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001830165-26-000054:wk-form4_1798556296.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Scheiwer Mark J  (CIK 0001830165)",
-        "SCOTTS MIRACLE-GRO CO  (SMG)  (CIK 0000825542)"
-      ],
-      "trade": {
-        "owner": "Scheiwer Mark J",
-        "ticker": "SMG",
+        "owner": "Modi Rajeev A.",
+        "ticker": "ELAN",
         "code": "A",
-        "shares": 14.5,
-        "price": 51.72,
+        "shares": 54.8229,
+        "price": 26.94,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001827672-26-000020:wk-form4_1798578191.xml",
-      "filed": "2026-12-24",
+      "id": "0001876361-26-000011:wk-form4_1798580247.xml",
+      "filed": "2026-12-28",
       "names": [
-        "Azamian Bobak R.  (CIK 0001827672)",
-        "Tarsus Pharmaceuticals, Inc.  (TARS)  (CIK 0001819790)"
+        "Soroye Olumide  (CIK 0001876361)",
+        "Fortive Corp  (FTV)  (CIK 0001659166)"
       ],
       "trade": {
-        "owner": "Azamian Bobak R.",
-        "ticker": "TARS",
-        "code": "S",
-        "shares": 300,
-        "price": 80.18,
-        "acquired": false,
+        "owner": "Soroye Olumide",
+        "ticker": "FTV",
+        "code": "A",
+        "shares": 12.832,
+        "price": 65.04,
+        "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001817756-26-000013:wk-form4_1798578348.xml",
-      "filed": "2026-12-28",
+      "id": "0001836067-26-000016:wk-form4_1798579631.xml",
+      "filed": "2026-12-24",
       "names": [
-        "Colglazier Michael A  (CIK 0001817756)",
-        "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)"
+        "Rubin Jonathan  (CIK 0001836067)",
+        "Supernus, Inc.  (SUPN)  (CIK 0001625297)"
       ],
       "trade": {
-        "owner": "Colglazier Michael A",
-        "ticker": "SPCE",
-        "code": "M",
-        "shares": 2272,
+        "owner": "Rubin Jonathan",
+        "ticker": "SUPN",
+        "code": "A",
+        "shares": 53903,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001814053-26-000004:primary_doc.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Bimes Randy S.  (CIK 0001814053)",
-        "QNB CORP.  (QNBC)  (CIK 0000750558)"
-      ],
-      "trade": {
-        "owner": "Bimes Randy S.",
-        "ticker": "QNBC",
-        "code": "P",
-        "shares": 241.371,
-        "price": 41.43,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001813364-26-000006:wk-form4_1798574240.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Hulett Jennifer  (CIK 0001813364)",
-        "GENUINE PARTS CO  (GPC)  (CIK 0000040987)"
-      ],
-      "trade": {
-        "owner": "Hulett Jennifer",
-        "ticker": "GPC",
-        "code": "S",
-        "shares": 2420,
-        "price": 119.08,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001803599-26-000169:wk-form4_1798578129.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Becker James H  (CIK 0002168717)",
-        "Concentrix Corp  (CNXC)  (CIK 0001803599)"
-      ],
-      "trade": {
-        "owner": "Becker James H",
-        "ticker": "CNXC",
-        "code": "A",
-        "shares": 1966,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001784996-26-000129:wk-form4_1798563913.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Rosenbaum Michael George  (CIK 0001784996)",
-        "Guidewire Software, Inc.  (GWRE)  (CIK 0001528396)"
-      ],
-      "trade": {
-        "owner": "Rosenbaum Michael George",
-        "ticker": "GWRE",
-        "code": "S",
-        "shares": 1200,
-        "price": 131.36,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001753926-26-002508:ownership.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Cascadia Holdings Ltd  (CIK 0002009695)",
-        "High Roller Technologies, Inc.  (ROLR)  (CIK 0001947210)"
-      ],
-      "trade": {
-        "owner": "Cascadia Holdings Ltd",
-        "ticker": "ROLR",
-        "code": "J",
-        "shares": 787648,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001729897-26-000065:wk-form4_1798577448.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Kemly Thomas J.  (CIK 0001729897)",
-        "Columbia Financial, Inc./MD/  (CLBK)  (CIK 0002115119)"
-      ],
-      "trade": {
-        "owner": "Kemly Thomas J.",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 188.0253,
-        "price": 9.88,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001729859-26-000068:wk-form4_1798577419.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Klimowich John  (CIK 0001729859)",
-        "Columbia Financial, Inc./MD/  (CLBK)  (CIK 0002115119)"
-      ],
-      "trade": {
-        "owner": "Klimowich John",
-        "ticker": "CLBK",
-        "code": "A",
-        "shares": 69.2935,
-        "price": 9.88,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001728713-26-000007:wk-form4_1798547203.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Egan Margaret C.  (CIK 0001728713)",
-        "Hyatt Hotels Corp  (H)  (CIK 0001468174)"
-      ],
-      "trade": {
-        "owner": "Egan Margaret C.",
-        "ticker": "H",
-        "code": "G",
-        "shares": 561,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001714174-26-000132:wk-form4_1798549488.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Lenkner Travis  (CIK 0002043373)",
-        "Burford Capital Ltd  (BUR)  (CIK 0001714174)"
-      ],
-      "trade": {
-        "owner": "Lenkner Travis",
-        "ticker": "BUR",
-        "code": "A",
-        "shares": 1597445,
-        "price": 3.13,
         "acquired": true,
         "form": "4"
       }
