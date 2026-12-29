@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T15:47:56.716Z",
+    "asOf": "2026-12-29T16:17:54.654Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -22,6 +22,108 @@
         "shares": 2400,
         "price": 0.4856,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002070264-26-000013:wk-form4_1798559834.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Truex Melinda Jo  (CIK 0002070264)",
+        "LAKELAND FINANCIAL CORP  (LKFN)  (CIK 0000721994)"
+      ],
+      "trade": {
+        "owner": "Truex Melinda Jo",
+        "ticker": "LKFN",
+        "code": "G",
+        "shares": 875,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001087:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Sever Michal  (CIK 0002110874)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Sever Michal",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 685,
+        "price": 52.06,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001086:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Manor Sagit  (CIK 0001999977)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Manor Sagit",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 294,
+        "price": 52.6651,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001085:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Tepper Oren  (CIK 0002081585)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Tepper Oren",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 131,
+        "price": 52.5869,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001084:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Furman Carly Lisanne  (CIK 0002081572)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Furman Carly Lisanne",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 219,
+        "price": 52.5928,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001976408-26-001083:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Greenberg Aaron Samuel  (CIK 0002081569)",
+        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
+      ],
+      "trade": {
+        "owner": "Greenberg Aaron Samuel",
+        "ticker": "NYAX",
+        "code": "S",
+        "shares": 54,
+        "price": 52.5788,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -327,108 +429,6 @@
         "code": "P",
         "shares": 41.9815,
         "price": 11.91,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001376339-26-000101:wk-form4_1798553397.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Capper Joseph H  (CIK 0001456817)",
-        "MIMEDX GROUP, INC.  (MDXG)  (CIK 0001376339)"
-      ],
-      "trade": {
-        "owner": "Capper Joseph H",
-        "ticker": "MDXG",
-        "code": "P",
-        "shares": 286500,
-        "price": 3.3451,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-133349:ownership.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Ng Chen Lok  (CIK 0002070001)",
-        "SAGTEC GLOBAL Ltd  (SAGT)  (CIK 0002029138)"
-      ],
-      "trade": {
-        "owner": "Ng Chen Lok",
-        "ticker": "SAGT",
-        "code": "P",
-        "shares": 3850000,
-        "price": 1.5,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-511239:ownership.xml",
-      "filed": "2026-12-25",
-      "names": [
-        "Jiang Fan (FJ)  (CIK 0002115804)",
-        "Alibaba Group Holding Ltd  (BABA, BABAF, BBAAY)  (CIK 0001577552)"
-      ],
-      "trade": {
-        "owner": "Jiang Fan (FJ)",
-        "ticker": "BABA",
-        "code": "M",
-        "shares": 7336,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-511238:ownership.xml",
-      "filed": "2026-12-25",
-      "names": [
-        "Xu Hong  (CIK 0002114529)",
-        "Alibaba Group Holding Ltd  (BABA, BABAF, BBAAY)  (CIK 0001577552)"
-      ],
-      "trade": {
-        "owner": "Xu Hong",
-        "ticker": "BABA",
-        "code": "M",
-        "shares": 10000,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-511235:ownership.xml",
-      "filed": "2026-12-25",
-      "names": [
-        "Jiang Fang  (CIK 0002114927)",
-        "Alibaba Group Holding Ltd  (BABA, BABAF, BBAAY)  (CIK 0001577552)"
-      ],
-      "trade": {
-        "owner": "Jiang Fang",
-        "ticker": "BABA",
-        "code": "M",
-        "shares": 1664,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-511231:ownership.xml",
-      "filed": "2026-12-25",
-      "names": [
-        "Yu Siying  (CIK 0002114147)",
-        "Alibaba Group Holding Ltd  (BABA, BABAF, BBAAY)  (CIK 0001577552)"
-      ],
-      "trade": {
-        "owner": "Yu Siying",
-        "ticker": "BABA",
-        "code": "M",
-        "shares": 3336,
-        "price": null,
         "acquired": true,
         "form": "4"
       }
