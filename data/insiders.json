@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T13:48:02.844Z",
+    "asOf": "2026-12-29T14:18:04.100Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -213,6 +213,23 @@
       }
     },
     {
+      "id": "0001582883-26-000010:wk-form4_1798552602.xml",
+      "filed": "2026-12-27",
+      "names": [
+        "Smith Lee Matthew  (CIK 0001582883)",
+        "FLAGSTAR BANK, NATIONAL ASSOCIATION  (FLG, FLG-PA, FLG-PU)  (CIK 0000910073)"
+      ],
+      "trade": {
+        "owner": "Smith Lee Matthew",
+        "ticker": "NYSE:FLG",
+        "code": "F",
+        "shares": 16094,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001437749-26-040795:rdgdoc.xml",
       "filed": "2026-12-28",
       "names": [
@@ -242,6 +259,40 @@
         "code": "M",
         "shares": 1189,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001435109-26-000182:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Staloch Alison  (CIK 0001867181)",
+        "Fundrise Real Estate Interval Fund, LLC  (CIK 0001777677)"
+      ],
+      "trade": {
+        "owner": "Staloch Alison",
+        "ticker": "NONE",
+        "code": "P",
+        "shares": 41.9815,
+        "price": 11.91,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001376339-26-000101:wk-form4_1798553397.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Capper Joseph H  (CIK 0001456817)",
+        "MIMEDX GROUP, INC.  (MDXG)  (CIK 0001376339)"
+      ],
+      "trade": {
+        "owner": "Capper Joseph H",
+        "ticker": "MDXG",
+        "code": "P",
+        "shares": 286500,
+        "price": 3.3451,
         "acquired": true,
         "form": "4"
       }
@@ -378,57 +429,6 @@
         "code": "S",
         "shares": 10100,
         "price": 116.24,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141169:tm2630929-18_4seq1.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
-        "AFLAC INC  (AFL)  (CIK 0000004977)"
-      ],
-      "trade": {
-        "owner": "Japan Post Holdings Co., Ltd.",
-        "ticker": "AFL",
-        "code": "S",
-        "shares": 10280,
-        "price": 115.24,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141144:tm2632789-1_4seq1.xml",
-      "filed": "2026-12-25",
-      "names": [
-        "Dunde Yu  (CIK 0001629914)",
-        "Tuniu Corp  (TOUR)  (CIK 0001597095)"
-      ],
-      "trade": {
-        "owner": "Dunde Yu",
-        "ticker": "TOUR",
-        "code": "L",
-        "shares": 1024,
-        "price": 7.832,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002170750-26-000006:form4-12292026_021211.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "La Morte Tara  (CIK 0002170750)",
-        "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604)"
-      ],
-      "trade": {
-        "owner": "La Morte Tara",
-        "ticker": "BTGO",
-        "code": "F",
-        "shares": 294,
-        "price": 3.57,
         "acquired": false,
         "form": "4"
       }
