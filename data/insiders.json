@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T12:48:01.389Z",
+    "asOf": "2026-12-29T13:18:02.558Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -56,40 +56,6 @@
         "shares": 561,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040795:rdgdoc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Cauley Robert E  (CIK 0001303084)",
-        "Orchid Island Capital, Inc.  (ORC)  (CIK 0001518621)"
-      ],
-      "trade": {
-        "owner": "Cauley Robert E",
-        "ticker": "ORC",
-        "code": "M",
-        "shares": 1276,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001437749-26-040793:rdgdoc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Haas G Hunter IV  (CIK 0001432283)",
-        "Orchid Island Capital, Inc.  (ORC)  (CIK 0001518621)"
-      ],
-      "trade": {
-        "owner": "Haas G Hunter IV",
-        "ticker": "ORC",
-        "code": "M",
-        "shares": 1189,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     },
@@ -429,6 +395,40 @@
         "code": "F",
         "shares": 93624,
         "price": 2.01,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002080703-26-000007:wk-form4_1798492586.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Smollen John  (CIK 0002080703)",
+        "MIAMI INTERNATIONAL HOLDINGS, INC.  (MIAX)  (CIK 0001438472)"
+      ],
+      "trade": {
+        "owner": "Smollen John",
+        "ticker": "MIAX",
+        "code": "S",
+        "shares": 61590,
+        "price": 40.12,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002080452-26-000017:wk-form4_1798497280.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Leibrock Robert William  (CIK 0002080452)",
+        "ACI WORLDWIDE, INC.  (ACIW)  (CIK 0000935036)"
+      ],
+      "trade": {
+        "owner": "Leibrock Robert William",
+        "ticker": "ACIW",
+        "code": "D",
+        "shares": 3176,
+        "price": 44.08,
         "acquired": false,
         "form": "4"
       }
