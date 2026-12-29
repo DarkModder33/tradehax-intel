@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T17:18:00.725Z",
+    "asOf": "2026-12-29T17:47:54.642Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -281,6 +281,23 @@
       }
     },
     {
+      "id": "0001628280-26-081384:wk-form4_1798565447.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Shah Sneha S.  (CIK 0002147135)",
+        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
+      ],
+      "trade": {
+        "owner": "Shah Sneha S.",
+        "ticker": "SEIC",
+        "code": "S",
+        "shares": 706,
+        "price": 100.84,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-081363:wk-form4_1798549799.xml",
       "filed": "2026-12-23",
       "names": [
@@ -413,23 +430,6 @@
         "shares": 3000,
         "price": 37.465,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001582883-26-000010:wk-form4_1798552602.xml",
-      "filed": "2026-12-27",
-      "names": [
-        "Smith Lee Matthew  (CIK 0001582883)",
-        "FLAGSTAR BANK, NATIONAL ASSOCIATION  (FLG, FLG-PA, FLG-PU)  (CIK 0000910073)"
-      ],
-      "trade": {
-        "owner": "Smith Lee Matthew",
-        "ticker": "NYSE:FLG",
-        "code": "F",
-        "shares": 16094,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
