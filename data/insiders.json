@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T20:24:41.072Z",
+    "asOf": "2026-12-30T20:41:08.250Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -45,6 +45,23 @@
         "shares": 86457,
         "price": 5.13,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002126186-26-000003:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Portman David J.  (CIK 0002126186)",
+        "LeonaBio, Inc.  (LONA)  (CIK 0001620463)"
+      ],
+      "trade": {
+        "owner": "Portman David J.",
+        "ticker": "LONA",
+        "code": "P",
+        "shares": 2543762,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -419,23 +436,6 @@
         "shares": 20000,
         "price": 4.56,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001406572-26-000008:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Simpson Shelley  (CIK 0001406572)",
-        "HUNT J B TRANSPORT SERVICES INC  (JBHT)  (CIK 0000728535)"
-      ],
-      "trade": {
-        "owner": "Simpson Shelley",
-        "ticker": "JBHT",
-        "code": "G",
-        "shares": 300,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
