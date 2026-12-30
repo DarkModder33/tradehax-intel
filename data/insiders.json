@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T19:27:52.768Z",
+    "asOf": "2026-12-30T20:18:05.636Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -113,6 +113,23 @@
         "shares": 20000,
         "price": 8.59,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001953760-26-000002:primary_doc.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Meli Ali  (CIK 0001953760)",
+        "Monachil Credit Income Fund  (CIK 0001867714)"
+      ],
+      "trade": {
+        "owner": "Meli Ali",
+        "ticker": "MONIX",
+        "code": "P",
+        "shares": 5500,
+        "price": 10.05,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -338,6 +355,40 @@
       }
     },
     {
+      "id": "0001425450-26-000108:wk-form4_1798660494.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Bailey David R  (CIK 0001719296)",
+        "ORTHOPEDIATRICS CORP  (KIDS)  (CIK 0001425450)"
+      ],
+      "trade": {
+        "owner": "Bailey David R",
+        "ticker": "KIDS",
+        "code": "G",
+        "shares": 4326,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001408073-26-000004:section16.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "McKee Chris  (CIK 0001408073)",
+        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
+      ],
+      "trade": {
+        "owner": "McKee Chris",
+        "ticker": "CXDO",
+        "code": "A",
+        "shares": 20000,
+        "price": 4.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001406572-26-000008:primarydocument.xml",
       "filed": "2026-12-29",
       "names": [
@@ -385,57 +436,6 @@
         "shares": 93900,
         "price": 14.17,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001214659-26-015995:marketforms-74600.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Shah Vivek  (CIK 0001491021)",
-        "ZIFF DAVIS, INC.  (ZD)  (CIK 0001084048)"
-      ],
-      "trade": {
-        "owner": "Shah Vivek",
-        "ticker": "ZD",
-        "code": "S",
-        "shares": 2650,
-        "price": 47.74,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-133864:ownership.xml",
-      "filed": "2026-11-01",
-      "names": [
-        "Zalayet Ronen  (CIK 0001988933)",
-        "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)"
-      ],
-      "trade": {
-        "owner": "Zalayet Ronen",
-        "ticker": "NEXR",
-        "code": "A",
-        "shares": 5739,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-133863:ownership.xml",
-      "filed": "2026-11-01",
-      "names": [
-        "Bergman Naor  (CIK 0001988934)",
-        "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)"
-      ],
-      "trade": {
-        "owner": "Bergman Naor",
-        "ticker": "NEXR",
-        "code": "A",
-        "shares": 5739,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
