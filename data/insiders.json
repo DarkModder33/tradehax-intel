@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T15:47:58.960Z",
+    "asOf": "2026-12-30T16:18:02.853Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -145,6 +145,23 @@
       }
     },
     {
+      "id": "0001493152-26-058753:ownership.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Equels Thomas K  (CIK 0001450324)",
+        "AIM ImmunoTech Inc.  (AIM)  (CIK 0000946644)"
+      ],
+      "trade": {
+        "owner": "Equels Thomas K",
+        "ticker": "AIM",
+        "code": "P",
+        "shares": 50000,
+        "price": 0.155,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001493152-26-058699:ownership.xml",
       "filed": "2026-12-29",
       "names": [
@@ -157,6 +174,23 @@
         "code": "S",
         "shares": 1300,
         "price": 12.84,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-040872:rdgdoc.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Davis Scott P.  (CIK 0002130827)",
+        "Stock Yards Bancorp, Inc.  (SYBT)  (CIK 0000835324)"
+      ],
+      "trade": {
+        "owner": "Davis Scott P.",
+        "ticker": "SYBT",
+        "code": "G",
+        "shares": 150,
+        "price": null,
         "acquired": false,
         "form": "4"
       }
@@ -394,40 +428,6 @@
         "ticker": "CRGO",
         "code": "A",
         "shares": 80645,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141503:tm2632900-3_4seq1.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "OBERLANDER MICHAEL I  (CIK 0001227961)",
-        "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)"
-      ],
-      "trade": {
-        "owner": "OBERLANDER MICHAEL I",
-        "ticker": "CRGO",
-        "code": "A",
-        "shares": 45000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141502:tm2632900-2_4seq1.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Pinillos Manrique de Lara Pablo  (CIK 0002115137)",
-        "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)"
-      ],
-      "trade": {
-        "owner": "Pinillos Manrique de Lara Pablo",
-        "ticker": "CRGO",
-        "code": "A",
-        "shares": 75000,
         "price": 0,
         "acquired": true,
         "form": "4"
