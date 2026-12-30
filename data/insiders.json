@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T13:18:04.523Z",
+    "asOf": "2026-12-30T13:48:32.577Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -39,6 +39,23 @@
         "shares": 20000,
         "price": 8.59,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081463:wk-form4_1798638206.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Troim Tor Olav  (CIK 0001709630)",
+        "Borr Drilling Ltd  (BORR)  (CIK 0001715497)"
+      ],
+      "trade": {
+        "owner": "Troim Tor Olav",
+        "ticker": "BORR",
+        "code": "P",
+        "shares": 4000000,
+        "price": 4.55,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -94,6 +111,57 @@
       }
     },
     {
+      "id": "0001213900-26-133864:ownership.xml",
+      "filed": "2026-11-01",
+      "names": [
+        "Zalayet Ronen  (CIK 0001988933)",
+        "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)"
+      ],
+      "trade": {
+        "owner": "Zalayet Ronen",
+        "ticker": "NEXR",
+        "code": "A",
+        "shares": 5739,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-133863:ownership.xml",
+      "filed": "2026-11-01",
+      "names": [
+        "Bergman Naor  (CIK 0001988934)",
+        "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)"
+      ],
+      "trade": {
+        "owner": "Bergman Naor",
+        "ticker": "NEXR",
+        "code": "A",
+        "shares": 5739,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-133862:ownership.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Weiss Amitay  (CIK 0001826620)",
+        "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)"
+      ],
+      "trade": {
+        "owner": "Weiss Amitay",
+        "ticker": "NEXR",
+        "code": "A",
+        "shares": 1160,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-133809:ownership.xml",
       "filed": "2026-12-28",
       "names": [
@@ -123,6 +191,23 @@
         "code": "A",
         "shares": 78002,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-514068:ownership.xml",
+      "filed": "2026-12-18",
+      "names": [
+        "Liu Chang  (CIK 0001843196)",
+        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
+      ],
+      "trade": {
+        "owner": "Liu Chang",
+        "ticker": "YQ",
+        "code": "L",
+        "shares": 500,
+        "price": 2.2121,
         "acquired": true,
         "form": "4"
       }
@@ -345,91 +430,6 @@
         "shares": 17829,
         "price": 6.28,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141463:tm2632943-1_4seq1.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Zhao Jiazhen  (CIK 0001983928)",
-        "PDD Holdings Inc.  (PDD)  (CIK 0001737806)"
-      ],
-      "trade": {
-        "owner": "Zhao Jiazhen",
-        "ticker": "PDD",
-        "code": "M",
-        "shares": 60000,
-        "price": 0.03,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002157265-26-000004:form4-12292026_111257.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "Finger Jason  (CIK 0002157265)",
-        "Powerus Corp  (PUSA)  (CIK 0002009312)"
-      ],
-      "trade": {
-        "owner": "Finger Jason",
-        "ticker": "PUSA",
-        "code": "J",
-        "shares": 166775,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002150555-26-000010:wk-form4_1798580098.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Shauli Avi  (CIK 0002150555)",
-        "RISKIFIED LTD.  (RSKD)  (CIK 0001851112)"
-      ],
-      "trade": {
-        "owner": "Shauli Avi",
-        "ticker": "RSKD",
-        "code": "S",
-        "shares": 15000,
-        "price": 10.7621,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002131351-26-000018:form4-12292026_101211.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Weeks Brad Allan  (CIK 0002131351)",
-        "VIVOS INC  (RDGL)  (CIK 0001449349)"
-      ],
-      "trade": {
-        "owner": "Weeks Brad Allan",
-        "ticker": "RDGL",
-        "code": "P",
-        "shares": 125000,
-        "price": 0.04,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002117599-26-000011:wk-form4_1798579839.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Horich William Todd  (CIK 0002117599)",
-        "Supernus, Inc.  (SUPN)  (CIK 0001625297)"
-      ],
-      "trade": {
-        "owner": "Horich William Todd",
-        "ticker": "SUPN",
-        "code": "A",
-        "shares": 61604,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
