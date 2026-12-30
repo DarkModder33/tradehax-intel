@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T12:50:26.036Z",
+    "asOf": "2026-12-30T13:19:17.577Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
@@ -37,13 +37,6 @@
       "name": "Space Exploration Technologies "
     },
     {
-      "symbol": "IONQ",
-      "price": 32.05,
-      "change": 8.38688,
-      "volume": 66937780,
-      "name": "IonQ, Inc."
-    },
-    {
       "symbol": "IREN",
       "price": 14.12,
       "change": 1.07373,
@@ -56,6 +49,13 @@
       "change": -1.3455,
       "volume": 69382669,
       "name": "Sandisk Corporation"
+    },
+    {
+      "symbol": "IONQ",
+      "price": 32.05,
+      "change": 8.38688,
+      "volume": 66937780,
+      "name": "IonQ, Inc."
     },
     {
       "symbol": "NIO",
@@ -114,13 +114,6 @@
       "name": "TeraWulf Inc."
     },
     {
-      "symbol": "CRWV",
-      "price": 56.46,
-      "change": -2.30144,
-      "volume": 34861150,
-      "name": "CoreWeave, Inc."
-    },
-    {
       "symbol": "BBD",
       "price": 2.5,
       "change": -0.398406,
@@ -128,18 +121,18 @@
       "name": "Banco Bradesco Sa"
     },
     {
-      "symbol": "NFLX",
-      "price": 63.03,
-      "change": -2.43034,
-      "volume": 32682566,
-      "name": "Netflix, Inc."
-    },
-    {
       "symbol": "NU",
       "price": 13.02,
       "change": -1.58729,
       "volume": 32172729,
       "name": "Nu Holdings Ltd."
+    },
+    {
+      "symbol": "CRWV",
+      "price": 56.46,
+      "change": -2.30144,
+      "volume": 34861150,
+      "name": "CoreWeave, Inc."
     },
     {
       "symbol": "RGTI",
@@ -170,6 +163,13 @@
       "name": "Transocean Ltd (Switzerland)"
     },
     {
+      "symbol": "NOK",
+      "price": 8.24,
+      "change": 0.121509,
+      "volume": 27815188,
+      "name": "Nokia Corporation Sponsored"
+    },
+    {
       "symbol": "MU",
       "price": 712.35,
       "change": -4.544,
@@ -177,11 +177,11 @@
       "name": "Micron Technology, Inc."
     },
     {
-      "symbol": "NOK",
-      "price": 8.24,
-      "change": 0.121509,
-      "volume": 27815188,
-      "name": "Nokia Corporation Sponsored"
+      "symbol": "SNAP",
+      "price": 5.58,
+      "change": -1.41343,
+      "volume": 25431326,
+      "name": "Snap Inc."
     }
   ],
   "note": "A predefined list, not the full nightly universe."
