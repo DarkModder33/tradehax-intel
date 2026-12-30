@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T20:41:08.250Z",
+    "asOf": "2026-12-30T21:18:34.599Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -61,6 +61,57 @@
         "code": "P",
         "shares": 2543762,
         "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002110281-26-000033:form4a-12302026_041201.xml",
+      "filed": "2026-03-30",
+      "names": [
+        "O'Hara John Charles  (CIK 0002110281)",
+        "SEALSQ Corp  (LAES)  (CIK 0001951222)"
+      ],
+      "trade": {
+        "owner": "O'Hara John Charles",
+        "ticker": "LAES",
+        "code": "M",
+        "shares": 100000,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002078870-26-000010:wk-form4_1798664757.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Malone Mary Alice Dorrance JR  (CIK 0002078870)",
+        "CAMPBELL'S Co  (CPB)  (CIK 0000016732)"
+      ],
+      "trade": {
+        "owner": "Malone Mary Alice Dorrance JR",
+        "ticker": "CPB",
+        "code": "A",
+        "shares": 1971,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002056554-26-000016:wk-form4_1798664907.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Komasinski Michael  (CIK 0002056554)",
+        "Criteo S.A.  (CRTO)  (CIK 0001576427)"
+      ],
+      "trade": {
+        "owner": "Komasinski Michael",
+        "ticker": "CRTO",
+        "code": "S",
+        "shares": 12254,
+        "price": 26.55,
         "acquired": false,
         "form": "4"
       }
@@ -151,290 +202,231 @@
       }
     },
     {
-      "id": "0001643192-26-000003:form4-12302026_051246.xml",
+      "id": "0001940579-26-000010:wk-form4_1798664821.xml",
       "filed": "2026-12-29",
       "names": [
-        "Dayton Judd  (CIK 0001643192)",
-        "FITLIFE BRANDS, INC.  (FTLF)  (CIK 0001374328)"
+        "Dorrance Bennett JR  (CIK 0001940579)",
+        "CAMPBELL'S Co  (CPB)  (CIK 0000016732)"
       ],
       "trade": {
-        "owner": "Dayton Judd",
-        "ticker": "FTLF",
-        "code": "M",
-        "shares": 27500,
-        "price": 0.35,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081470:wk-form4_1798641165.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Penn Laurence  (CIK 0001474801)",
-        "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)"
-      ],
-      "trade": {
-        "owner": "Penn Laurence",
-        "ticker": "EFC",
-        "code": "P",
-        "shares": 10000,
-        "price": 11.5973,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081467:wk-form4_1798640664.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Flores Junco Jose Francisco  (CIK 0002116871)",
-        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
-      ],
-      "trade": {
-        "owner": "Flores Junco Jose Francisco",
-        "ticker": "SECZ",
-        "code": "M",
-        "shares": 1840,
-        "price": 0.32,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081463:wk-form4_1798638206.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Troim Tor Olav  (CIK 0001709630)",
-        "Borr Drilling Ltd  (BORR)  (CIK 0001715497)"
-      ],
-      "trade": {
-        "owner": "Troim Tor Olav",
-        "ticker": "BORR",
-        "code": "P",
-        "shares": 4000000,
-        "price": 4.55,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081460:wk-form4_1798632680.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "DORAN WILLIAM  (CIK 0001191719)",
-        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
-      ],
-      "trade": {
-        "owner": "DORAN WILLIAM",
-        "ticker": "SEIC",
-        "code": "G",
-        "shares": 2050,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001503584-26-000024:form4.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Konstantakopoulos Konstantinos  (CIK 0001513017)",
-        "Costamare Inc.  (CMRE, CMRE-PB, CMRE-PC, CMRE-PD)  (CIK 0001503584)"
-      ],
-      "trade": {
-        "owner": "Konstantakopoulos Konstantinos",
-        "ticker": "CMRE",
-        "code": "J",
-        "shares": 74800,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058753:ownership.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Equels Thomas K  (CIK 0001450324)",
-        "AIM ImmunoTech Inc.  (AIM)  (CIK 0000946644)"
-      ],
-      "trade": {
-        "owner": "Equels Thomas K",
-        "ticker": "AIM",
-        "code": "P",
-        "shares": 50000,
-        "price": 0.155,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058699:ownership.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Duggan Kerry C  (CIK 0001861456)",
-        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
-      ],
-      "trade": {
-        "owner": "Duggan Kerry C",
-        "ticker": "PESI",
-        "code": "S",
-        "shares": 1300,
-        "price": 12.84,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001464629-26-000003:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Hunsicker Judith A  (CIK 0001464629)",
-        "Embassy Bancorp, Inc.  (EMYB)  (CIK 0001449794)"
-      ],
-      "trade": {
-        "owner": "Hunsicker Judith A",
-        "ticker": "EMYB",
-        "code": "F",
-        "shares": 679,
-        "price": 20.3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001456777-26-000007:section16.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Puri Anil K.  (CIK 0001456777)",
-        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
-      ],
-      "trade": {
-        "owner": "Puri Anil K.",
-        "ticker": "CXDO",
+        "owner": "Dorrance Bennett JR",
+        "ticker": "CPB",
         "code": "A",
-        "shares": 10000,
-        "price": 4.56,
+        "shares": 2015,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001437749-26-040887:rdgdoc.xml",
+      "id": "0001870974-26-000040:form4-12302026_041201.xml",
       "filed": "2026-12-28",
       "names": [
-        "Barton Don  (CIK 0001442259)",
-        "Oak Valley Bancorp  (OVLY)  (CIK 0001431567)"
+        "Ghamsari Nima  (CIK 0001870974)",
+        "Blend Labs, Inc.  (BLND)  (CIK 0001855747)"
       ],
       "trade": {
-        "owner": "Barton Don",
-        "ticker": "OVLY",
+        "owner": "Ghamsari Nima",
+        "ticker": "BLND",
         "code": "S",
-        "shares": 375,
-        "price": 30.3075,
+        "shares": 38087,
+        "price": 0.611,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001437749-26-040878:rdgdoc.xml",
-      "filed": "2026-12-29",
+      "id": "0001855623-26-000027:wk-form4a_1798665354.xml",
+      "filed": "2026-03-03",
       "names": [
-        "Allen Anita L  (CIK 0002026778)",
-        "RENN Fund, Inc.  (RCG)  (CIK 0000919567)"
+        "Bealmear Richard Craig  (CIK 0001855623)",
+        "Oklo Inc.  (OKLO)  (CIK 0001849056)"
       ],
-      "trade": {
-        "owner": "Allen Anita L",
-        "ticker": "RCG",
-        "code": "P",
-        "shares": 6,
-        "price": 2.7,
-        "acquired": true,
-        "form": "4"
-      }
+      "trade": null
     },
     {
-      "id": "0001437749-26-040872:rdgdoc.xml",
-      "filed": "2026-12-30",
+      "id": "0001847946-26-000018:wk-form4_1798664715.xml",
+      "filed": "2026-12-28",
       "names": [
-        "Davis Scott P.  (CIK 0002130827)",
-        "Stock Yards Bancorp, Inc.  (SYBT)  (CIK 0000835324)"
+        "Krishnan Ram R.  (CIK 0001847946)",
+        "EMERSON ELECTRIC CO  (EMR)  (CIK 0000032604)"
       ],
       "trade": {
-        "owner": "Davis Scott P.",
-        "ticker": "SYBT",
+        "owner": "Krishnan Ram R.",
+        "ticker": "EMR",
         "code": "G",
-        "shares": 150,
+        "shares": 24691,
         "price": null,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001437749-26-040869:rdgdoc.xml",
+      "id": "0001834776-26-000010:wk-form4_1798664739.xml",
       "filed": "2026-12-29",
       "names": [
-        "Brennan Alice C  (CIK 0001770906)",
-        "RENN Fund, Inc.  (RCG)  (CIK 0000919567)"
+        "Hill Grant  (CIK 0001834776)",
+        "CAMPBELL'S Co  (CPB)  (CIK 0000016732)"
       ],
       "trade": {
-        "owner": "Brennan Alice C",
-        "ticker": "RCG",
-        "code": "P",
-        "shares": 21,
-        "price": 2.67,
+        "owner": "Hill Grant",
+        "ticker": "CPB",
+        "code": "A",
+        "shares": 3376,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001434653-26-000010:wk-form4_1798662024.xml",
-      "filed": "2026-12-28",
+      "id": "0001773914-26-000055:wk-form4_1798664624.xml",
+      "filed": "2026-12-29",
       "names": [
-        "Garcia Rodriguez Roberto  (CIK 0001434653)",
-        "OFG BANCORP  (OFG)  (CIK 0001030469)"
+        "Silbermann Benjamin  (CIK 0001773914)",
+        "PINTEREST, INC.  (PINS)  (CIK 0001506293)"
       ],
       "trade": {
-        "owner": "Garcia Rodriguez Roberto",
-        "ticker": "OFG",
-        "code": "P",
-        "shares": 1842,
-        "price": 43.2,
+        "owner": "Silbermann Benjamin",
+        "ticker": "PINS",
+        "code": "C",
+        "shares": 46875,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
     },
     {
-      "id": "0001425450-26-000108:wk-form4_1798660494.xml",
+      "id": "0001754758-26-000008:wk-form4_1798664857.xml",
       "filed": "2026-12-29",
       "names": [
-        "Bailey David R  (CIK 0001719296)",
-        "ORTHOPEDIATRICS CORP  (KIDS)  (CIK 0001425450)"
+        "Hofstetter Sarah  (CIK 0001754758)",
+        "CAMPBELL'S Co  (CPB)  (CIK 0000016732)"
       ],
       "trade": {
-        "owner": "Bailey David R",
-        "ticker": "KIDS",
-        "code": "G",
-        "shares": 4326,
+        "owner": "Hofstetter Sarah",
+        "ticker": "CPB",
+        "code": "A",
+        "shares": 1971.2,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001721965-26-000008:wk-form4_1798664819.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Boss John G.  (CIK 0001721965)",
+        "Calumet, Inc. /DE  (CLMT)  (CIK 0002013745)"
+      ],
+      "trade": {
+        "owner": "Boss John G.",
+        "ticker": "CLMT",
+        "code": "M",
+        "shares": 7490,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009824:ownership.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Drori Rachel  (CIK 0002095937)",
+        "Lifeway Foods, Inc.  (LWAY)  (CIK 0000814586)"
+      ],
+      "trade": {
+        "owner": "Drori Rachel",
+        "ticker": "LWAY",
+        "code": "M",
+        "shares": 2512,
         "price": 0,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001408073-26-000004:section16.xml",
-      "filed": "2026-12-28",
+      "id": "0001683168-26-009823:ownership.xml",
+      "filed": "2026-12-30",
       "names": [
-        "McKee Chris  (CIK 0001408073)",
-        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
+        "Hultquist Susan  (CIK 0002102699)",
+        "Lifeway Foods, Inc.  (LWAY)  (CIK 0000814586)"
       ],
       "trade": {
-        "owner": "McKee Chris",
-        "ticker": "CXDO",
+        "owner": "Hultquist Susan",
+        "ticker": "LWAY",
+        "code": "M",
+        "shares": 2512,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009822:ownership.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "McWhorter Dorri  (CIK 0001817049)",
+        "Lifeway Foods, Inc.  (LWAY)  (CIK 0000814586)"
+      ],
+      "trade": {
+        "owner": "McWhorter Dorri",
+        "ticker": "LWAY",
+        "code": "M",
+        "shares": 2512,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009821:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Sarvikas Juho  (CIK 0002050984)",
+        "INSEEGO CORP.  (INSG)  (CIK 0001022652)"
+      ],
+      "trade": {
+        "owner": "Sarvikas Juho",
+        "ticker": "INSG",
         "code": "A",
-        "shares": 20000,
-        "price": 4.56,
+        "shares": 273004,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009820:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "McClaskey James Paul  (CIK 0001920558)",
+        "INSEEGO CORP.  (INSG)  (CIK 0001022652)"
+      ],
+      "trade": {
+        "owner": "McClaskey James Paul",
+        "ticker": "INSG",
+        "code": "A",
+        "shares": 18750,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001683168-26-009819:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Gatoff Steven  (CIK 0001465929)",
+        "INSEEGO CORP.  (INSG)  (CIK 0001022652)"
+      ],
+      "trade": {
+        "owner": "Gatoff Steven",
+        "ticker": "INSG",
+        "code": "A",
+        "shares": 143686,
+        "price": 0,
         "acquired": true,
         "form": "4"
       }
