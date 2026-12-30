@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T20:18:05.636Z",
+    "asOf": "2026-12-30T20:24:41.072Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -304,6 +304,23 @@
       }
     },
     {
+      "id": "0001437749-26-040887:rdgdoc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Barton Don  (CIK 0001442259)",
+        "Oak Valley Bancorp  (OVLY)  (CIK 0001431567)"
+      ],
+      "trade": {
+        "owner": "Barton Don",
+        "ticker": "OVLY",
+        "code": "S",
+        "shares": 375,
+        "price": 30.3075,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001437749-26-040878:rdgdoc.xml",
       "filed": "2026-12-29",
       "names": [
@@ -355,6 +372,23 @@
       }
     },
     {
+      "id": "0001434653-26-000010:wk-form4_1798662024.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Garcia Rodriguez Roberto  (CIK 0001434653)",
+        "OFG BANCORP  (OFG)  (CIK 0001030469)"
+      ],
+      "trade": {
+        "owner": "Garcia Rodriguez Roberto",
+        "ticker": "OFG",
+        "code": "P",
+        "shares": 1842,
+        "price": 43.2,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001425450-26-000108:wk-form4_1798660494.xml",
       "filed": "2026-12-29",
       "names": [
@@ -401,40 +435,6 @@
         "code": "G",
         "shares": 300,
         "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001382293-26-000005:section16.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Goergen Todd Andrew  (CIK 0001382293)",
-        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
-      ],
-      "trade": {
-        "owner": "Goergen Todd Andrew",
-        "ticker": "CXDO",
-        "code": "A",
-        "shares": 20000,
-        "price": 4.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001292814-26-005668:ownership.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "de Oliveira Andre Luis Duarte  (CIK 0002125973)",
-        "BANK BRADESCO  (BBD, BBDO)  (CIK 0001160330)"
-      ],
-      "trade": {
-        "owner": "de Oliveira Andre Luis Duarte",
-        "ticker": "BBD",
-        "code": "S",
-        "shares": 93900,
-        "price": 14.17,
         "acquired": false,
         "form": "4"
       }
