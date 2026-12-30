@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T14:18:01.783Z",
+    "asOf": "2026-12-30T14:47:54.387Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -39,6 +39,40 @@
         "shares": 20000,
         "price": 8.59,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081470:wk-form4_1798641165.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Penn Laurence  (CIK 0001474801)",
+        "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)"
+      ],
+      "trade": {
+        "owner": "Penn Laurence",
+        "ticker": "EFC",
+        "code": "P",
+        "shares": 10000,
+        "price": 11.5973,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081467:wk-form4_1798640664.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Flores Junco Jose Francisco  (CIK 0002116871)",
+        "Securitize Corp.  (SECZ)  (CIK 0002094496)"
+      ],
+      "trade": {
+        "owner": "Flores Junco Jose Francisco",
+        "ticker": "SECZ",
+        "code": "M",
+        "shares": 1840,
+        "price": 0.32,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -107,6 +141,23 @@
         "shares": 1300,
         "price": 12.84,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001437749-26-040869:rdgdoc.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Brennan Alice C  (CIK 0001770906)",
+        "RENN Fund, Inc.  (RCG)  (CIK 0000919567)"
+      ],
+      "trade": {
+        "owner": "Brennan Alice C",
+        "ticker": "RCG",
+        "code": "P",
+        "shares": 21,
+        "price": 2.67,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -379,57 +430,6 @@
         "shares": 30000,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141487:tm2632951-1_4seq1.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "WAN HUI RUI  (CIK 0002115589)",
-        "Yuanbao Inc.  (YB)  (CIK 0001995520)"
-      ],
-      "trade": {
-        "owner": "WAN HUI RUI",
-        "ticker": "YB",
-        "code": "M",
-        "shares": 10800,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141473:tm2632942-1_4seq1.xml",
-      "filed": "2026-12-20",
-      "names": [
-        "Pan Qing  (CIK 0002111246)",
-        "NOAH HOLDINGS LTD  (NOAH)  (CIK 0001499543)"
-      ],
-      "trade": {
-        "owner": "Pan Qing",
-        "ticker": "NOAH",
-        "code": "M",
-        "shares": 62500,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141466:tm2632866-1_4seq1.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Tang Kwok Hin  (CIK 0001975740)",
-        "Aurora Mobile Ltd  (JG)  (CIK 0001737339)"
-      ],
-      "trade": {
-        "owner": "Tang Kwok Hin",
-        "ticker": "JG",
-        "code": "S",
-        "shares": 17829,
-        "price": 6.28,
-        "acquired": false,
         "form": "4"
       }
     }
