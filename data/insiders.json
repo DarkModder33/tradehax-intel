@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-29T22:48:00.716Z",
+    "asOf": "2026-12-30T02:10:03.406Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002157265-26-000004:form4-12292026_111257.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Finger Jason  (CIK 0002157265)",
+        "Powerus Corp  (PUSA)  (CIK 0002009312)"
+      ],
+      "trade": {
+        "owner": "Finger Jason",
+        "ticker": "PUSA",
+        "code": "J",
+        "shares": 166775,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002150555-26-000010:wk-form4_1798580098.xml",
       "filed": "2026-12-29",
@@ -72,6 +89,74 @@
         "code": "P",
         "shares": 2400,
         "price": 0.4856,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108300-26-000006:wk-form4_1798588677.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Tutundjian Andre G.  (CIK 0002108300)",
+        "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)"
+      ],
+      "trade": {
+        "owner": "Tutundjian Andre G.",
+        "ticker": "LFTO",
+        "code": "M",
+        "shares": 2579,
+        "price": 4.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108300-26-000004:wk-form4a_1798588645.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Tutundjian Andre G.  (CIK 0002108300)",
+        "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)"
+      ],
+      "trade": {
+        "owner": "Tutundjian Andre G.",
+        "ticker": "LFTO",
+        "code": "M",
+        "shares": 1720,
+        "price": 4.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104456-26-000033:wk-form4_1798596235.xml",
+      "filed": "2026-09-14",
+      "names": [
+        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
+        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
+      ],
+      "trade": {
+        "owner": "Alvarez Divo Carlos Eduardo",
+        "ticker": "EXFY",
+        "code": "A",
+        "shares": 4982,
+        "price": 2.17,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104456-26-000029:wk-form4_1798590765.xml",
+      "filed": "2026-06-12",
+      "names": [
+        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
+        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
+      ],
+      "trade": {
+        "owner": "Alvarez Divo Carlos Eduardo",
+        "ticker": "EXFY",
+        "code": "A",
+        "shares": 16749,
+        "price": 1.27,
         "acquired": true,
         "form": "4"
       }
@@ -264,6 +349,40 @@
       }
     },
     {
+      "id": "0002000222-26-000011:wk-form4_1798591886.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Flores James Caldwell  (CIK 0002000222)",
+        "Sable Offshore Corp.  (SOC)  (CIK 0001831481)"
+      ],
+      "trade": {
+        "owner": "Flores James Caldwell",
+        "ticker": "SOC",
+        "code": "A",
+        "shares": 428571,
+        "price": 0.7,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002000210-26-000009:wk-form4_1798592004.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Duenner Anthony  (CIK 0002000210)",
+        "Sable Offshore Corp.  (SOC)  (CIK 0001831481)"
+      ],
+      "trade": {
+        "owner": "Duenner Anthony",
+        "ticker": "SOC",
+        "code": "A",
+        "shares": 500000,
+        "price": 0.7,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001976408-26-001087:primary_doc.xml",
       "filed": "2026-12-28",
       "names": [
@@ -310,125 +429,6 @@
         "code": "S",
         "shares": 131,
         "price": 52.5869,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001084:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Furman Carly Lisanne  (CIK 0002081572)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Furman Carly Lisanne",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 219,
-        "price": 52.5928,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001976408-26-001083:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Greenberg Aaron Samuel  (CIK 0002081569)",
-        "Nayax Ltd.  (NYAX)  (CIK 0001901279)"
-      ],
-      "trade": {
-        "owner": "Greenberg Aaron Samuel",
-        "ticker": "NYAX",
-        "code": "S",
-        "shares": 54,
-        "price": 52.5788,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001955335-26-000015:wk-form4_1798578312.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Kim Sarah E  (CIK 0001955335)",
-        "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)"
-      ],
-      "trade": {
-        "owner": "Kim Sarah E",
-        "ticker": "SPCE",
-        "code": "F",
-        "shares": 17,
-        "price": 1.14,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001955242-26-000014:form4-12292026_091227.xml",
-      "filed": "2026-12-23",
-      "names": [
-        "GARDNER MARK A  (CIK 0001955242)",
-        "GeneDx Holdings Corp.  (WGS)  (CIK 0001818331)"
-      ],
-      "trade": {
-        "owner": "GARDNER MARK A",
-        "ticker": "WGS",
-        "code": "A",
-        "shares": 41161,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001916877-26-000014:wk-form4_1798578363.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Chitale Aparna  (CIK 0001916877)",
-        "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)"
-      ],
-      "trade": {
-        "owner": "Chitale Aparna",
-        "ticker": "SPCE",
-        "code": "M",
-        "shares": 525,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001916473-26-000056:form4-12292026_091255.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Modi Rajeev A.  (CIK 0001916473)",
-        "Elanco Animal Health Inc  (ELAN)  (CIK 0001739104)"
-      ],
-      "trade": {
-        "owner": "Modi Rajeev A.",
-        "ticker": "ELAN",
-        "code": "A",
-        "shares": 54.8229,
-        "price": 26.94,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001895101-26-000025:form4-12292026_101217.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Eltoukhy Adam  (CIK 0001895101)",
-        "Samsara Inc.  (IOT)  (CIK 0001642896)"
-      ],
-      "trade": {
-        "owner": "Eltoukhy Adam",
-        "ticker": "IOT",
-        "code": "S",
-        "shares": 7304,
-        "price": 43.1274,
         "acquired": false,
         "form": "4"
       }
