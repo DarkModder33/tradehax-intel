@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T19:18:00.620Z",
+    "asOf": "2026-12-30T19:27:52.768Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -78,6 +78,23 @@
         "code": "P",
         "shares": 5697,
         "price": 6.8049,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002003979-26-000006:section16.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Jackson Kevin Ar nold  (CIK 0002003979)",
+        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
+      ],
+      "trade": {
+        "owner": "Jackson Kevin Ar nold",
+        "ticker": "CXDO",
+        "code": "A",
+        "shares": 10000,
+        "price": 4.56,
         "acquired": true,
         "form": "4"
       }
@@ -253,6 +270,23 @@
       }
     },
     {
+      "id": "0001456777-26-000007:section16.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Puri Anil K.  (CIK 0001456777)",
+        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
+      ],
+      "trade": {
+        "owner": "Puri Anil K.",
+        "ticker": "CXDO",
+        "code": "A",
+        "shares": 10000,
+        "price": 4.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001437749-26-040878:rdgdoc.xml",
       "filed": "2026-12-29",
       "names": [
@@ -321,6 +355,40 @@
       }
     },
     {
+      "id": "0001382293-26-000005:section16.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Goergen Todd Andrew  (CIK 0001382293)",
+        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
+      ],
+      "trade": {
+        "owner": "Goergen Todd Andrew",
+        "ticker": "CXDO",
+        "code": "A",
+        "shares": 20000,
+        "price": 4.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001292814-26-005668:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "de Oliveira Andre Luis Duarte  (CIK 0002125973)",
+        "BANK BRADESCO  (BBD, BBDO)  (CIK 0001160330)"
+      ],
+      "trade": {
+        "owner": "de Oliveira Andre Luis Duarte",
+        "ticker": "BBD",
+        "code": "S",
+        "shares": 93900,
+        "price": 14.17,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001214659-26-015995:marketforms-74600.xml",
       "filed": "2026-12-30",
       "names": [
@@ -367,74 +435,6 @@
         "code": "A",
         "shares": 5739,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-133862:ownership.xml",
-      "filed": "2026-12-24",
-      "names": [
-        "Weiss Amitay  (CIK 0001826620)",
-        "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)"
-      ],
-      "trade": {
-        "owner": "Weiss Amitay",
-        "ticker": "NEXR",
-        "code": "A",
-        "shares": 1160,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-133809:ownership.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Fong Hei Yue Tina  (CIK 0002009968)",
-        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
-      ],
-      "trade": {
-        "owner": "Fong Hei Yue Tina",
-        "ticker": "NIVF",
-        "code": "A",
-        "shares": 78002,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-133805:ownership.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Siu Wing Fung Alfred  (CIK 0002009969)",
-        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
-      ],
-      "trade": {
-        "owner": "Siu Wing Fung Alfred",
-        "ticker": "NIVF",
-        "code": "A",
-        "shares": 78002,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-514068:ownership.xml",
-      "filed": "2026-12-18",
-      "names": [
-        "Liu Chang  (CIK 0001843196)",
-        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
-      ],
-      "trade": {
-        "owner": "Liu Chang",
-        "ticker": "YQ",
-        "code": "L",
-        "shares": 500,
-        "price": 2.2121,
         "acquired": true,
         "form": "4"
       }
