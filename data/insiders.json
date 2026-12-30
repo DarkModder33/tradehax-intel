@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30T17:18:36.229Z",
+    "asOf": "2026-12-30T17:47:57.837Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -79,6 +79,23 @@
         "shares": 20000,
         "price": 8.59,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001643192-26-000003:form4-12302026_051246.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Dayton Judd  (CIK 0001643192)",
+        "FITLIFE BRANDS, INC.  (FTLF)  (CIK 0001374328)"
+      ],
+      "trade": {
+        "owner": "Dayton Judd",
+        "ticker": "FTLF",
+        "code": "M",
+        "shares": 27500,
+        "price": 0.35,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -253,6 +270,23 @@
       }
     },
     {
+      "id": "0001214659-26-015995:marketforms-74600.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Shah Vivek  (CIK 0001491021)",
+        "ZIFF DAVIS, INC.  (ZD)  (CIK 0001084048)"
+      ],
+      "trade": {
+        "owner": "Shah Vivek",
+        "ticker": "ZD",
+        "code": "S",
+        "shares": 2650,
+        "price": 47.74,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001213900-26-133864:ownership.xml",
       "filed": "2026-11-01",
       "names": [
@@ -401,40 +435,6 @@
         "code": "P",
         "shares": 1300,
         "price": 5.442,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141510:tm2632900-7_4seq1.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Hershko Rotem  (CIK 0002123927)",
-        "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)"
-      ],
-      "trade": {
-        "owner": "Hershko Rotem",
-        "ticker": "CRGO",
-        "code": "A",
-        "shares": 64516,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141509:tm2632900-6_4seq1.xml",
-      "filed": "2026-12-17",
-      "names": [
-        "Broida Tzvia  (CIK 0001964101)",
-        "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)"
-      ],
-      "trade": {
-        "owner": "Broida Tzvia",
-        "ticker": "CRGO",
-        "code": "A",
-        "shares": 64516,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }

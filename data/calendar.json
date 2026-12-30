@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2026-12-30T17:20:12.797Z",
+    "asOf": "2026-12-30T17:49:26.301Z",
     "source": "Nasdaq calendars",
-    "rows": 32,
+    "rows": 33,
     "delay": "daily",
     "unavailable": false
   },
@@ -28,7 +28,7 @@
       "time": "time-not-supplied",
       "symbol": "TAYD",
       "name": "Taylor Devices, Inc.",
-      "marketCap": "$195,213,040",
+      "marketCap": "$189,593,072",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.88",
       "noOfEsts": "1"
@@ -41,7 +41,7 @@
       "time": "time-not-supplied",
       "symbol": "CAAS",
       "name": "China Automotive Systems, Inc.",
-      "marketCap": "$121,587,928",
+      "marketCap": "$126,415,240",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -54,7 +54,7 @@
       "time": "time-not-supplied",
       "symbol": "NRT",
       "name": "North European Oil Royality Trust",
-      "marketCap": "$57,533,092",
+      "marketCap": "$56,338,316",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -67,7 +67,7 @@
       "time": "time-not-supplied",
       "symbol": "SJ",
       "name": "Scienjoy Holding Corporation",
-      "marketCap": "$38,641,120",
+      "marketCap": "$39,392,712",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -80,7 +80,20 @@
       "time": "time-not-supplied",
       "symbol": "AACG",
       "name": "ATA Creativity Global",
-      "marketCap": "$34,040,312",
+      "marketCap": "$38,682,172",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "1"
+    },
+    {
+      "kind": "earnings",
+      "date": "2026-12-30",
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.30)",
+      "time": "time-not-supplied",
+      "symbol": "JOB",
+      "name": "GEE Group Inc.",
+      "marketCap": "$27,614,164",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -93,7 +106,7 @@
       "time": "time-not-supplied",
       "symbol": "RCON",
       "name": "Recon Technology, Ltd.",
-      "marketCap": "$21,310,320",
+      "marketCap": "$22,528,876",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -106,7 +119,7 @@
       "time": "time-not-supplied",
       "symbol": "BRLS",
       "name": "Borealis Foods Inc.",
-      "marketCap": "$20,164,776",
+      "marketCap": "$19,832,096",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -119,7 +132,7 @@
       "time": "time-not-supplied",
       "symbol": "DOGZ",
       "name": "Dogness (International) Corporation",
-      "marketCap": "$12,597,008",
+      "marketCap": "$12,374,988",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -132,7 +145,7 @@
       "time": "time-not-supplied",
       "symbol": "OPHI",
       "name": "OptiPhi Computing Ltd.",
-      "marketCap": "$11,573,846",
+      "marketCap": "$12,016,845",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -145,7 +158,7 @@
       "time": "time-not-supplied",
       "symbol": "ALAR",
       "name": "Alarum Technologies Ltd.",
-      "marketCap": "$6,012,091",
+      "marketCap": "$6,136,799",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -158,7 +171,7 @@
       "time": "time-not-supplied",
       "symbol": "EDVA",
       "name": "Endovia Health Sciences, Inc.",
-      "marketCap": "$1,529,282",
+      "marketCap": "$1,606,888",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -171,7 +184,7 @@
       "time": "time-not-supplied",
       "symbol": "BRTX",
       "name": "BioRestorative Therapies, Inc.",
-      "marketCap": "$1,339,694",
+      "marketCap": "$1,349,638",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
@@ -390,15 +403,15 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2026-12-30T17:20:12.797Z",
+      "asOf": "2026-12-30T17:49:26.301Z",
       "source": "Nasdaq calendar/earnings",
-      "rows": 14,
+      "rows": 15,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "economic": {
-      "asOf": "2026-12-30T17:20:12.920Z",
+      "asOf": "2026-12-30T17:49:26.344Z",
       "source": "Nasdaq calendar/economicevents",
       "rows": 18,
       "delay": "daily",
