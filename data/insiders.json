@@ -1,12 +1,438 @@
 {
   "meta": {
-    "asOf": "2026-12-30T03:02:21.346Z",
+    "asOf": "2026-12-30T12:17:57.623Z",
     "source": "SEC EDGAR Form 4",
-    "rows": 0,
+    "rows": 25,
     "delay": "hours",
     "stale": false,
     "unavailable": false
   },
-  "rows": [],
+  "rows": [
+    {
+      "id": "0002029760-26-000012:primary_doc.xml",
+      "filed": "2026-12-22",
+      "names": [
+        "Huang Jack Jiajia  (CIK 0002029760)",
+        "51Talk Online Education Group  (COE)  (CIK 0001659494)"
+      ],
+      "trade": {
+        "owner": "Huang Jack Jiajia",
+        "ticker": "COE",
+        "code": "P",
+        "shares": 4560,
+        "price": 9.56,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001972190-26-000004:wk-form4_1798630356.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Chouli Sharon  (CIK 0001972190)",
+        "Cognyte Software Ltd.  (CGNT)  (CIK 0001824814)"
+      ],
+      "trade": {
+        "owner": "Chouli Sharon",
+        "ticker": "CGNT",
+        "code": "S",
+        "shares": 20000,
+        "price": 8.59,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081460:wk-form4_1798632680.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "DORAN WILLIAM  (CIK 0001191719)",
+        "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)"
+      ],
+      "trade": {
+        "owner": "DORAN WILLIAM",
+        "ticker": "SEIC",
+        "code": "G",
+        "shares": 2050,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-058699:ownership.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Duggan Kerry C  (CIK 0001861456)",
+        "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)"
+      ],
+      "trade": {
+        "owner": "Duggan Kerry C",
+        "ticker": "PESI",
+        "code": "S",
+        "shares": 1300,
+        "price": 12.84,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-133809:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Fong Hei Yue Tina  (CIK 0002009968)",
+        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
+      ],
+      "trade": {
+        "owner": "Fong Hei Yue Tina",
+        "ticker": "NIVF",
+        "code": "A",
+        "shares": 78002,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-133805:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Siu Wing Fung Alfred  (CIK 0002009969)",
+        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
+      ],
+      "trade": {
+        "owner": "Siu Wing Fung Alfred",
+        "ticker": "NIVF",
+        "code": "A",
+        "shares": 78002,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-513915:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Yang Donghao  (CIK 0001501343)",
+        "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)"
+      ],
+      "trade": {
+        "owner": "Yang Donghao",
+        "ticker": "YSG",
+        "code": "P",
+        "shares": 706640,
+        "price": 0.125,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001193125-26-513912:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "HO LAWRENCE YAU LUNG  (CIK 0001958709)",
+        "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)"
+      ],
+      "trade": {
+        "owner": "HO LAWRENCE YAU LUNG",
+        "ticker": "MSC",
+        "code": "P",
+        "shares": 9740,
+        "price": 0.2657,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005933:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Nissan Yitzhak  (CIK 0001970576)",
+        "ELTEK LTD  (ELTK)  (CIK 0001024672)"
+      ],
+      "trade": {
+        "owner": "Nissan Yitzhak",
+        "ticker": "ELTK",
+        "code": "P",
+        "shares": 1300,
+        "price": 5.442,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141487:tm2632951-1_4seq1.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "WAN HUI RUI  (CIK 0002115589)",
+        "Yuanbao Inc.  (YB)  (CIK 0001995520)"
+      ],
+      "trade": {
+        "owner": "WAN HUI RUI",
+        "ticker": "YB",
+        "code": "M",
+        "shares": 10800,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141473:tm2632942-1_4seq1.xml",
+      "filed": "2026-12-20",
+      "names": [
+        "Pan Qing  (CIK 0002111246)",
+        "NOAH HOLDINGS LTD  (NOAH)  (CIK 0001499543)"
+      ],
+      "trade": {
+        "owner": "Pan Qing",
+        "ticker": "NOAH",
+        "code": "M",
+        "shares": 62500,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141466:tm2632866-1_4seq1.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Tang Kwok Hin  (CIK 0001975740)",
+        "Aurora Mobile Ltd  (JG)  (CIK 0001737339)"
+      ],
+      "trade": {
+        "owner": "Tang Kwok Hin",
+        "ticker": "JG",
+        "code": "S",
+        "shares": 17829,
+        "price": 6.28,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141463:tm2632943-1_4seq1.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Zhao Jiazhen  (CIK 0001983928)",
+        "PDD Holdings Inc.  (PDD)  (CIK 0001737806)"
+      ],
+      "trade": {
+        "owner": "Zhao Jiazhen",
+        "ticker": "PDD",
+        "code": "M",
+        "shares": 60000,
+        "price": 0.03,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002157265-26-000004:form4-12292026_111257.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Finger Jason  (CIK 0002157265)",
+        "Powerus Corp  (PUSA)  (CIK 0002009312)"
+      ],
+      "trade": {
+        "owner": "Finger Jason",
+        "ticker": "PUSA",
+        "code": "J",
+        "shares": 166775,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002150555-26-000010:wk-form4_1798580098.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Shauli Avi  (CIK 0002150555)",
+        "RISKIFIED LTD.  (RSKD)  (CIK 0001851112)"
+      ],
+      "trade": {
+        "owner": "Shauli Avi",
+        "ticker": "RSKD",
+        "code": "S",
+        "shares": 15000,
+        "price": 10.7621,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002131351-26-000018:form4-12292026_101211.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Weeks Brad Allan  (CIK 0002131351)",
+        "VIVOS INC  (RDGL)  (CIK 0001449349)"
+      ],
+      "trade": {
+        "owner": "Weeks Brad Allan",
+        "ticker": "RDGL",
+        "code": "P",
+        "shares": 125000,
+        "price": 0.04,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002117599-26-000011:wk-form4_1798579839.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Horich William Todd  (CIK 0002117599)",
+        "Supernus, Inc.  (SUPN)  (CIK 0001625297)"
+      ],
+      "trade": {
+        "owner": "Horich William Todd",
+        "ticker": "SUPN",
+        "code": "A",
+        "shares": 61604,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002109337-26-000027:primary_doc.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "WANG CHUN KAI  (CIK 0002109337)",
+        "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)"
+      ],
+      "trade": {
+        "owner": "WANG CHUN KAI",
+        "ticker": "OWLS",
+        "code": "P",
+        "shares": 2400,
+        "price": 0.4856,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108300-26-000006:wk-form4_1798588677.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "Tutundjian Andre G.  (CIK 0002108300)",
+        "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)"
+      ],
+      "trade": {
+        "owner": "Tutundjian Andre G.",
+        "ticker": "LFTO",
+        "code": "M",
+        "shares": 2579,
+        "price": 4.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002108300-26-000004:wk-form4a_1798588645.xml",
+      "filed": "2026-12-01",
+      "names": [
+        "Tutundjian Andre G.  (CIK 0002108300)",
+        "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)"
+      ],
+      "trade": {
+        "owner": "Tutundjian Andre G.",
+        "ticker": "LFTO",
+        "code": "M",
+        "shares": 1720,
+        "price": 4.84,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104456-26-000037:wk-form4_1798597925.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
+        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
+      ],
+      "trade": {
+        "owner": "Alvarez Divo Carlos Eduardo",
+        "ticker": "EXFY",
+        "code": "S",
+        "shares": 21095,
+        "price": 1.37,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104456-26-000035:wk-form4_1798597778.xml",
+      "filed": "2026-12-15",
+      "names": [
+        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
+        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
+      ],
+      "trade": {
+        "owner": "Alvarez Divo Carlos Eduardo",
+        "ticker": "EXFY",
+        "code": "A",
+        "shares": 54086,
+        "price": 1.42,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104456-26-000033:wk-form4_1798596235.xml",
+      "filed": "2026-09-14",
+      "names": [
+        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
+        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
+      ],
+      "trade": {
+        "owner": "Alvarez Divo Carlos Eduardo",
+        "ticker": "EXFY",
+        "code": "A",
+        "shares": 4982,
+        "price": 2.17,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002104456-26-000029:wk-form4_1798590765.xml",
+      "filed": "2026-06-12",
+      "names": [
+        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
+        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
+      ],
+      "trade": {
+        "owner": "Alvarez Divo Carlos Eduardo",
+        "ticker": "EXFY",
+        "code": "A",
+        "shares": 16749,
+        "price": 1.27,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002082597-26-000009:form4-12292026_091227.xml",
+      "filed": "2026-12-24",
+      "names": [
+        "Bisharat Jaleh  (CIK 0002082597)",
+        "WEALTHFRONT CORP  (WLTH)  (CIK 0001524566)"
+      ],
+      "trade": {
+        "owner": "Bisharat Jaleh",
+        "ticker": "WLTH",
+        "code": "M",
+        "shares": 7500,
+        "price": 2.91,
+        "acquired": true,
+        "form": "4"
+      }
+    }
+  ],
   "note": "Fair-access User-Agent. XML parse is best effort."
 }
