@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T13:48:27.267Z",
+    "asOf": "2026-12-31T14:18:04.852Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -56,6 +56,23 @@
         "shares": 62500,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001628280-26-081531:wk-form4_1798725626.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Brooks Judson Ryan  (CIK 0001761609)",
+        "Construction Partners, Inc.  (ROAD)  (CIK 0001718227)"
+      ],
+      "trade": {
+        "owner": "Brooks Judson Ryan",
+        "ticker": "ROAD",
+        "code": "G",
+        "shares": 1000,
+        "price": 0,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -196,6 +213,23 @@
       }
     },
     {
+      "id": "0001193125-26-515831:ownership.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Liu Chang  (CIK 0001843196)",
+        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
+      ],
+      "trade": {
+        "owner": "Liu Chang",
+        "ticker": "YQ",
+        "code": "L",
+        "shares": 1212,
+        "price": 2.2086,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001178913-26-005946:ownership.xml",
       "filed": "2026-12-31",
       "names": [
@@ -207,6 +241,23 @@
         "ticker": "NEXN",
         "code": "A",
         "shares": 11411,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141856:tm2632420-8_4seq1.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Pooler Joseph W. Jr.  (CIK 0001478247)",
+        "Cohen & Co Inc.  (COHN)  (CIK 0001270436)"
+      ],
+      "trade": {
+        "owner": "Pooler Joseph W. Jr.",
+        "ticker": "COHN",
+        "code": "A",
+        "shares": 16000,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -385,57 +436,6 @@
         "shares": 2543762,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002110281-26-000033:form4a-12302026_041201.xml",
-      "filed": "2026-03-30",
-      "names": [
-        "O'Hara John Charles  (CIK 0002110281)",
-        "SEALSQ Corp  (LAES)  (CIK 0001951222)"
-      ],
-      "trade": {
-        "owner": "O'Hara John Charles",
-        "ticker": "LAES",
-        "code": "M",
-        "shares": 100000,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002104456-26-000039:wk-form4_1798674411.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Alvarez Divo Carlos Eduardo  (CIK 0002104456)",
-        "Expensify, Inc.  (EXFY)  (CIK 0001476840)"
-      ],
-      "trade": {
-        "owner": "Alvarez Divo Carlos Eduardo",
-        "ticker": "EXFY",
-        "code": "S",
-        "shares": 71844,
-        "price": 1.37,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002078870-26-000010:wk-form4_1798664757.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Malone Mary Alice Dorrance JR  (CIK 0002078870)",
-        "CAMPBELL'S Co  (CPB)  (CIK 0000016732)"
-      ],
-      "trade": {
-        "owner": "Malone Mary Alice Dorrance JR",
-        "ticker": "CPB",
-        "code": "A",
-        "shares": 1971,
-        "price": 0,
-        "acquired": true,
         "form": "4"
       }
     }
