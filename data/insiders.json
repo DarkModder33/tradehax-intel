@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T17:48:02.797Z",
+    "asOf": "2026-12-31T19:17:57.817Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -38,6 +38,23 @@
         "code": "A",
         "shares": 118.902,
         "price": 14.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064118-26-000006:primarydocument.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Finn Mark Steven  (CIK 0002064118)",
+        "BARRETT BUSINESS SERVICES INC  (BBSI)  (CIK 0000902791)"
+      ],
+      "trade": {
+        "owner": "Finn Mark Steven",
+        "ticker": "BBSI",
+        "code": "P",
+        "shares": 500,
+        "price": 27.59,
         "acquired": true,
         "form": "4"
       }
@@ -196,6 +213,23 @@
       }
     },
     {
+      "id": "0001841752-26-000038:wk-form4_1798740646.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Smith Maurice S  (CIK 0001841752)",
+        "HALLIBURTON CO  (HAL)  (CIK 0000045012)"
+      ],
+      "trade": {
+        "owner": "Smith Maurice S",
+        "ticker": "HAL",
+        "code": "A",
+        "shares": 1447.034,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001840036-26-000005:primarydocument.xml",
       "filed": "2026-12-29",
       "names": [
@@ -208,6 +242,23 @@
         "code": "G",
         "shares": 21284,
         "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001822993-26-000215:form4.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Anderson Craig A.  (CIK 0002026313)",
+        "Jackson Financial Inc.  (JXN, JXN-PA)  (CIK 0001822993)"
+      ],
+      "trade": {
+        "owner": "Anderson Craig A.",
+        "ticker": "JXN",
+        "code": "F",
+        "shares": 20.24,
+        "price": 111.86,
         "acquired": false,
         "form": "4"
       }
@@ -285,6 +336,23 @@
       }
     },
     {
+      "id": "0001676421-26-000011:ownership.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "O'Reilly Timothy M  (CIK 0001676421)",
+        "Invesco Municipal Opportunity Trust  (VMO)  (CIK 0000884152)"
+      ],
+      "trade": {
+        "owner": "O'Reilly Timothy M",
+        "ticker": "VMO",
+        "code": "A",
+        "shares": 4175,
+        "price": 8.037,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001649989-26-000018:primary_doc.xml",
       "filed": "2026-12-29",
       "names": [
@@ -319,6 +387,23 @@
       }
     },
     {
+      "id": "0001628280-26-081547:wk-form4_1798741396.xml",
+      "filed": "2026-12-23",
+      "names": [
+        "JANEY GREGORY S  (CIK 0001796389)",
+        "TORO CO  (TTC)  (CIK 0000737758)"
+      ],
+      "trade": {
+        "owner": "JANEY GREGORY S",
+        "ticker": "TTC",
+        "code": "G",
+        "shares": 615,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-081531:wk-form4_1798725626.xml",
       "filed": "2026-12-30",
       "names": [
@@ -348,91 +433,6 @@
         "code": "A",
         "shares": 118.902,
         "price": 14.62,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001509370-26-000010:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Golston Allan C.  (CIK 0001509370)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "Golston Allan C.",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 68.1967,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001498935-26-000008:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "MacLellan Robert F.  (CIK 0001498935)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "MacLellan Robert F.",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 238.1935,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058986:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "GROSSMAN JONAS  (CIK 0001423905)",
-        "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)"
-      ],
-      "trade": {
-        "owner": "GROSSMAN JONAS",
-        "ticker": "ZOOZ",
-        "code": "A",
-        "shares": 38824,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058985:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Zhao Ying Christine  (CIK 0001830101)",
-        "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)"
-      ],
-      "trade": {
-        "owner": "Zhao Ying Christine",
-        "ticker": "ZOOZ",
-        "code": "A",
-        "shares": 38824,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058979:ownership.xml",
-      "filed": "2026-01-15",
-      "names": [
-        "Jones Chauncey Tallaferro  (CIK 0002022405)",
-        "American Picture House Corp  (APHP)  (CIK 0001771995)"
-      ],
-      "trade": {
-        "owner": "Jones Chauncey Tallaferro",
-        "ticker": "APHP",
-        "code": "A",
-        "shares": 150000,
-        "price": 0.1,
         "acquired": true,
         "form": "4"
       }
