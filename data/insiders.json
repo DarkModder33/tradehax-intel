@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T14:18:04.852Z",
+    "asOf": "2026-12-31T14:48:05.886Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,40 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002051485-26-000010:wk-form4_1798726900.xml",
+      "filed": "2026-08-28",
+      "names": [
+        "Guerrero Paula L  (CIK 0002051485)",
+        "CITIZENS, INC.  (CIA)  (CIK 0000024090)"
+      ],
+      "trade": {
+        "owner": "Guerrero Paula L",
+        "ticker": "CIA",
+        "code": "L",
+        "shares": 255.5181,
+        "price": 3.88,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001988737-26-000006:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Smith Cynthia F  (CIK 0001988737)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "Smith Cynthia F",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 86.7476,
+        "price": 94.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001969473-26-000004:primary_doc.xml",
       "filed": "2026-12-31",
@@ -43,6 +77,23 @@
       }
     },
     {
+      "id": "0001737206-26-000009:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Verma Richard R.  (CIK 0001737206)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "Verma Richard R.",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 68.1967,
+        "price": 94.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001649989-26-000017:primary_doc.xml",
       "filed": "2026-12-29",
       "names": [
@@ -73,6 +124,57 @@
         "shares": 1000,
         "price": 0,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001509370-26-000010:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Golston Allan C.  (CIK 0001509370)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "Golston Allan C.",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 68.1967,
+        "price": 94.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001498935-26-000008:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "MacLellan Robert F.  (CIK 0001498935)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "MacLellan Robert F.",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 238.1935,
+        "price": 94.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-058979:ownership.xml",
+      "filed": "2026-01-15",
+      "names": [
+        "Jones Chauncey Tallaferro  (CIK 0002022405)",
+        "American Picture House Corp  (APHP)  (CIK 0001771995)"
+      ],
+      "trade": {
+        "owner": "Jones Chauncey Tallaferro",
+        "ticker": "APHP",
+        "code": "A",
+        "shares": 150000,
+        "price": 0.1,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -140,6 +242,23 @@
         "code": "P",
         "shares": 5000,
         "price": 5.1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001216704-26-000006:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "WILSON ALAN D  (CIK 0001216704)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "WILSON ALAN D",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 583.1717,
+        "price": 94.38,
         "acquired": true,
         "form": "4"
       }
@@ -213,6 +332,40 @@
       }
     },
     {
+      "id": "0001207928-26-000013:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "DONNELLY WILLIAM P  (CIK 0001207928)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "DONNELLY WILLIAM P",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 183.8531,
+        "price": 94.28,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001194455-26-000017:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "WIJNBERG SANDRA S  (CIK 0001194455)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "WIJNBERG SANDRA S",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 183.5303,
+        "price": 94.38,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001193125-26-515831:ownership.xml",
       "filed": "2026-12-29",
       "names": [
@@ -225,6 +378,23 @@
         "code": "L",
         "shares": 1212,
         "price": 2.2086,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001184258-26-000006:primarydocument.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "STEVENS ROBERT J  (CIK 0001184258)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+      ],
+      "trade": {
+        "owner": "STEVENS ROBERT J",
+        "ticker": "TROW",
+        "code": "A",
+        "shares": 352.0714,
+        "price": 94.38,
         "acquired": true,
         "form": "4"
       }
@@ -247,195 +417,19 @@
       }
     },
     {
-      "id": "0001104659-26-141856:tm2632420-8_4seq1.xml",
-      "filed": "2026-12-31",
+      "id": "0001160193-26-000006:primarydocument.xml",
+      "filed": "2026-12-29",
       "names": [
-        "Pooler Joseph W. Jr.  (CIK 0001478247)",
-        "Cohen & Co Inc.  (COHN)  (CIK 0001270436)"
+        "DUBLON DINA  (CIK 0001160193)",
+        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
       ],
       "trade": {
-        "owner": "Pooler Joseph W. Jr.",
-        "ticker": "COHN",
+        "owner": "DUBLON DINA",
+        "ticker": "TROW",
         "code": "A",
-        "shares": 16000,
-        "price": 0,
+        "shares": 135.0375,
+        "price": 94.38,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141854:tm2630929-21_4seq1.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
-        "AFLAC INC  (AFL)  (CIK 0000004977)"
-      ],
-      "trade": {
-        "owner": "Japan Post Holdings Co., Ltd.",
-        "ticker": "AFL",
-        "code": "S",
-        "shares": 10700,
-        "price": 117.3,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141818:tm2633019-1_4seq1.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Wu Yuao  (CIK 0002120901)",
-        "Amber International Holding Ltd  (AMBR)  (CIK 0001697818)"
-      ],
-      "trade": {
-        "owner": "Wu Yuao",
-        "ticker": "AMBR",
-        "code": "J",
-        "shares": 125003,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001104659-26-141810:tm2633023-1_4seq1.xml",
-      "filed": "2026-12-31",
-      "names": [
-        "JI QI  (CIK 0001528855)",
-        "H World Group Ltd  (HTHT, HWLDF)  (CIK 0001483994)"
-      ],
-      "trade": {
-        "owner": "JI QI",
-        "ticker": "HTHT",
-        "code": "M",
-        "shares": 3218180,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002162273-26-000008:form4-12302026_061201.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Flynn Katherine E  (CIK 0002162273)",
-        "EchoStar CORP  (ECHO)  (CIK 0001415404)"
-      ],
-      "trade": {
-        "owner": "Flynn Katherine E",
-        "ticker": "ECHO",
-        "code": "G",
-        "shares": 370,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002162082-26-000012:form4.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Jeanine M. Carson Living Trust  (CIK 0002165232)",
-        "Carson, LLC  (CIK 0002162082)",
-        "Carson Group, Inc.  (CIK 0002165158)",
-        "Omani R. Carson Living Trust  (CIK 0002165314)",
-        "Momentis, LLC  (CIK 0002165249)",
-        "Carson Jeanine Marie  (CIK 0002165269)",
-        "Carson Omani Rose  (CIK 0002165288)",
-        "GAIA, INC  (GAIA)  (CIK 0001089872)"
-      ],
-      "trade": {
-        "owner": "Carson, LLC",
-        "ticker": "GAIA",
-        "code": "P",
-        "shares": 17920,
-        "price": 1.25,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002144747-26-000004:wk-form4_1798679485.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Elliott Aaron Matthew  (CIK 0002144747)",
-        "Freenome, Inc.  (FRNM)  (CIK 0002017526)"
-      ],
-      "trade": {
-        "owner": "Elliott Aaron Matthew",
-        "ticker": "FRNM",
-        "code": "S",
-        "shares": 13318,
-        "price": 10.2993,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002136327-26-000007:wk-form4_1798653474.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Rogers Alfred Tate Jr  (CIK 0002136327)",
-        "BayFirst Financial Corp.  (BAFN)  (CIK 0001649739)"
-      ],
-      "trade": {
-        "owner": "Rogers Alfred Tate Jr",
-        "ticker": "BAFN",
-        "code": "A",
-        "shares": 86457,
-        "price": 5.13,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002135005-26-000004:wk-form4_1798681688.xml",
-      "filed": "2026-11-16",
-      "names": [
-        "Torres Michael Ivan  (CIK 0002135005)",
-        "DROPBOX, INC.  (DBX)  (CIK 0001467623)"
-      ],
-      "trade": {
-        "owner": "Torres Michael Ivan",
-        "ticker": "DBX",
-        "code": "F",
-        "shares": 17708,
-        "price": 33.53,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002128469-26-000010:primary_doc.xml",
-      "filed": "2026-11-24",
-      "names": [
-        "Purcell Lynn Sebastian  (CIK 0002128469)",
-        "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)"
-      ],
-      "trade": {
-        "owner": "Purcell Lynn Sebastian",
-        "ticker": "CNXU",
-        "code": "D",
-        "shares": 204892,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002126186-26-000003:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Portman David J.  (CIK 0002126186)",
-        "LeonaBio, Inc.  (LONA)  (CIK 0001620463)"
-      ],
-      "trade": {
-        "owner": "Portman David J.",
-        "ticker": "LONA",
-        "code": "P",
-        "shares": 2543762,
-        "price": 0,
-        "acquired": false,
         "form": "4"
       }
     }
