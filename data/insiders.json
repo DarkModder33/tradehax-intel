@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T19:17:57.817Z",
+    "asOf": "2026-12-31T19:47:54.964Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -336,6 +336,23 @@
       }
     },
     {
+      "id": "0001683168-26-009847:ownership.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Cunningham Alex H.  (CIK 0002013098)",
+        "Cardiff Lexington Corp  (CDIX)  (CIK 0000811222)"
+      ],
+      "trade": {
+        "owner": "Cunningham Alex H.",
+        "ticker": "CDIX",
+        "code": "J",
+        "shares": 556528,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001676421-26-000011:ownership.xml",
       "filed": "2026-12-29",
       "names": [
@@ -387,6 +404,23 @@
       }
     },
     {
+      "id": "0001628280-26-081553:wk-form4_1798745907.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Van Deman Eric Matthew  (CIK 0002102403)",
+        "HALLADOR ENERGY CO  (HNRG)  (CIK 0000788965)"
+      ],
+      "trade": {
+        "owner": "Van Deman Eric Matthew",
+        "ticker": "HRNG",
+        "code": "F",
+        "shares": 2082,
+        "price": 9.99,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001628280-26-081547:wk-form4_1798741396.xml",
       "filed": "2026-12-23",
       "names": [
@@ -400,40 +434,6 @@
         "shares": 615,
         "price": 0,
         "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081531:wk-form4_1798725626.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Brooks Judson Ryan  (CIK 0001761609)",
-        "Construction Partners, Inc.  (ROAD)  (CIK 0001718227)"
-      ],
-      "trade": {
-        "owner": "Brooks Judson Ryan",
-        "ticker": "ROAD",
-        "code": "G",
-        "shares": 1000,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001578926-26-000060:wk-form4_1798735655.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Skiadas Anthony T  (CIK 0001578926)",
-        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
-      ],
-      "trade": {
-        "owner": "Skiadas Anthony T",
-        "ticker": "VZ",
-        "code": "A",
-        "shares": 118.902,
-        "price": 14.62,
-        "acquired": true,
         "form": "4"
       }
     }
