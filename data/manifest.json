@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T14:49:51.615Z",
+  "generatedAt": "2026-12-31T15:19:40.294Z",
   "datasets": {
     "insiders": {
-      "asOf": "2026-12-31T14:48:05.886Z",
+      "asOf": "2026-12-31T15:17:59.118Z",
       "source": "SEC EDGAR Form 4",
       "rows": 25,
       "delay": "hours",
@@ -10,15 +10,15 @@
       "unavailable": false
     },
     "congress": {
-      "asOf": "2026-12-31T14:48:06.190Z",
+      "asOf": "2026-12-31T15:17:59.891Z",
       "source": "House Clerk periodic transaction reports",
-      "rows": 4051,
+      "rows": 4042,
       "delay": "daily",
       "stale": false,
       "unavailable": false
     },
     "institutions": {
-      "asOf": "2026-12-31T14:48:07.588Z",
+      "asOf": "2026-12-31T15:18:01.641Z",
       "source": "SEC 13F-HR index",
       "rows": 20,
       "delay": "quarterly",
@@ -26,7 +26,7 @@
       "unavailable": false
     },
     "oi-change": {
-      "asOf": "2026-12-31T14:48:32.881Z",
+      "asOf": "2026-12-31T15:18:26.462Z",
       "source": "Cboe delayed open interest",
       "rows": 500,
       "delay": "daily",
@@ -38,7 +38,7 @@
       "comparisonDay": "2026-12-31"
     },
     "iv": {
-      "asOf": "2026-12-31T14:49:08.815Z",
+      "asOf": "2026-12-31T15:18:58.234Z",
       "source": "Cboe iv30",
       "rows": 50,
       "delay": "about 15 min",
@@ -47,7 +47,7 @@
       "coverage": 0.9803921568627451
     },
     "shorts": {
-      "asOf": "2026-12-31T14:49:26.287Z",
+      "asOf": "2026-12-31T15:19:12.962Z",
       "source": "FINRA consolidated short interest",
       "rows": 51,
       "delay": "twice monthly",
@@ -56,7 +56,7 @@
       "coverage": 1
     },
     "ftd": {
-      "asOf": "2026-12-31T14:49:27.157Z",
+      "asOf": "2026-12-31T15:19:13.516Z",
       "source": "SEC fails-to-deliver",
       "rows": 335,
       "delay": "about 3 weeks",
@@ -65,7 +65,7 @@
       "coverage": 1
     },
     "ats": {
-      "asOf": "2026-12-31T14:49:46.712Z",
+      "asOf": "2026-12-31T15:19:35.449Z",
       "source": "FINRA ATS weekly",
       "rows": 100,
       "delay": "2 to 4 weeks",
@@ -74,7 +74,7 @@
       "coverage": 0.9803921568627451
     },
     "calendar": {
-      "asOf": "2026-12-31T14:49:46.752Z",
+      "asOf": "2026-12-31T15:19:35.604Z",
       "source": "Nasdaq calendars",
       "rows": 50,
       "delay": "daily",
@@ -89,7 +89,7 @@
       "unavailable": false
     },
     "macro": {
-      "asOf": "2026-12-31T14:49:48.651Z",
+      "asOf": "2026-12-31T15:19:37.614Z",
       "source": "FRED public CSV",
       "rows": 13,
       "delay": "daily",
@@ -98,7 +98,7 @@
       "coverage": 1
     },
     "etf-flows": {
-      "asOf": "2026-12-31T14:49:48.907Z",
+      "asOf": "2026-12-31T15:19:37.950Z",
       "source": "SPDR NAV history",
       "rows": 20,
       "delay": "daily",
@@ -107,15 +107,15 @@
       "coverage": 0.08333333333333333
     },
     "screener": {
-      "asOf": "2026-12-31T14:49:49.087Z",
+      "asOf": "2026-12-31T15:19:38.224Z",
       "source": "Yahoo most actives",
-      "rows": 13,
+      "rows": 25,
       "delay": "delayed",
       "stale": false,
       "unavailable": false
     },
     "universe": {
-      "asOf": "2026-12-31T14:49:49.507Z",
+      "asOf": "2026-12-31T15:19:38.394Z",
       "source": "Nasdaq screener",
       "rows": 3534,
       "delay": "daily",
@@ -124,7 +124,7 @@
       "coverage": 1
     },
     "seasonality": {
-      "asOf": "2026-12-31T14:49:50.750Z",
+      "asOf": "2026-12-31T15:19:39.927Z",
       "source": "Yahoo monthly closes",
       "rows": 144,
       "delay": "daily",
@@ -133,7 +133,7 @@
       "coverage": 1
     },
     "flow-history": {
-      "asOf": "2026-12-31T14:49:51.302Z",
+      "asOf": "2026-12-31T15:19:40.259Z",
       "source": "worker /v1/history",
       "rows": 2000,
       "delay": "about 15 min",
@@ -141,7 +141,7 @@
       "unavailable": false
     },
     "technicals": {
-      "asOf": "2026-12-31T14:49:51.615Z",
+      "asOf": "2026-12-31T15:19:40.293Z",
       "source": "Alpaca SIP daily bars via worker",
       "rows": 51,
       "delay": "daily",
