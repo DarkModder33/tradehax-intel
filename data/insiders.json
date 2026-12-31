@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T13:18:30.968Z",
+    "asOf": "2026-12-31T13:48:27.267Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -26,6 +26,23 @@
       }
     },
     {
+      "id": "0001962944-26-000011:form4.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Flatley Edith Morgan  (CIK 0001962944)",
+        "MCDONALDS CORP  (MCD)  (CIK 0000063908)"
+      ],
+      "trade": {
+        "owner": "Flatley Edith Morgan",
+        "ticker": "MCD",
+        "code": "S",
+        "shares": 1774,
+        "price": 290,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001649989-26-000017:primary_doc.xml",
       "filed": "2026-12-29",
       "names": [
@@ -37,6 +54,40 @@
         "ticker": "OTLK",
         "code": "A",
         "shares": 62500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-058966:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "COHEN AVI  (CIK 0001269919)",
+        "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)"
+      ],
+      "trade": {
+        "owner": "COHEN AVI",
+        "ticker": "ZOOZ",
+        "code": "A",
+        "shares": 52941,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001493152-26-058965:ownership.xml",
+      "filed": "2026-12-09",
+      "names": [
+        "Franco Alberto  (CIK 0001774580)",
+        "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)"
+      ],
+      "trade": {
+        "owner": "Franco Alberto",
+        "ticker": "ZOOZ",
+        "code": "A",
+        "shares": 38824,
         "price": 0,
         "acquired": true,
         "form": "4"
@@ -158,6 +209,23 @@
         "shares": 11411,
         "price": 0,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141854:tm2630929-21_4seq1.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Japan Post Holdings Co., Ltd.  (CIK 0001783464)",
+        "AFLAC INC  (AFL)  (CIK 0000004977)"
+      ],
+      "trade": {
+        "owner": "Japan Post Holdings Co., Ltd.",
+        "ticker": "AFL",
+        "code": "S",
+        "shares": 10700,
+        "price": 117.3,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -367,74 +435,6 @@
         "code": "A",
         "shares": 1971,
         "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002056554-26-000016:wk-form4_1798664907.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Komasinski Michael  (CIK 0002056554)",
-        "Criteo S.A.  (CRTO)  (CIK 0001576427)"
-      ],
-      "trade": {
-        "owner": "Komasinski Michael",
-        "ticker": "CRTO",
-        "code": "S",
-        "shares": 12254,
-        "price": 26.55,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002054671-26-000008:form4-12302026_091246.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Burson Andrea Richards  (CIK 0002054671)",
-        "NCR Atleos Corp  (NATL)  (CIK 0001974138)"
-      ],
-      "trade": {
-        "owner": "Burson Andrea Richards",
-        "ticker": "NATL",
-        "code": "M",
-        "shares": 18764,
-        "price": 50,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002034458-26-000017:form4-12302026_091229.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Katz Zachary  (CIK 0002034458)",
-        "Grindr Inc.  (GRND)  (CIK 0001820144)"
-      ],
-      "trade": {
-        "owner": "Katz Zachary",
-        "ticker": "GRND",
-        "code": "D",
-        "shares": 15000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002029760-26-000012:primary_doc.xml",
-      "filed": "2026-12-22",
-      "names": [
-        "Huang Jack Jiajia  (CIK 0002029760)",
-        "51Talk Online Education Group  (COE)  (CIK 0001659494)"
-      ],
-      "trade": {
-        "owner": "Huang Jack Jiajia",
-        "ticker": "COE",
-        "code": "P",
-        "shares": 4560,
-        "price": 9.56,
         "acquired": true,
         "form": "4"
       }
