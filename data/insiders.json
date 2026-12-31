@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T21:47:51.719Z",
+    "asOf": "2026-12-31T22:17:58.018Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0002135300-26-000008:form4-12312026_091217.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Hemphill Gregg  (CIK 0002135300)",
+        "Newton Golf Company, Inc.  (NWTG)  (CIK 0001934245)"
+      ],
+      "trade": {
+        "owner": "Hemphill Gregg",
+        "ticker": "NWTG",
+        "code": "A",
+        "shares": 50014,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002114106-26-000004:primary_doc.xml",
       "filed": "2026-12-30",
@@ -26,6 +43,57 @@
       }
     },
     {
+      "id": "0002111103-26-000053:wk-form4_1798735509.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Villanueva Rodriguez Alfonso  (CIK 0002111103)",
+        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
+      ],
+      "trade": {
+        "owner": "Villanueva Rodriguez Alfonso",
+        "ticker": "VZ",
+        "code": "A",
+        "shares": 118.902,
+        "price": 14.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064832-26-000391:form4.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "McGuire Patrick  (CIK 0002112688)",
+        "Organogenesis Holdings Inc.  (ORGO)  (CIK 0001661181)"
+      ],
+      "trade": {
+        "owner": "McGuire Patrick",
+        "ticker": "ORGO",
+        "code": "F",
+        "shares": 1885,
+        "price": 0.574,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002064118-26-000006:primarydocument.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Finn Mark Steven  (CIK 0002064118)",
+        "BARRETT BUSINESS SERVICES INC  (BBSI)  (CIK 0000902791)"
+      ],
+      "trade": {
+        "owner": "Finn Mark Steven",
+        "ticker": "BBSI",
+        "code": "P",
+        "shares": 500,
+        "price": 27.59,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
       "id": "0002051485-26-000010:wk-form4_1798726900.xml",
       "filed": "2026-08-28",
       "names": [
@@ -39,6 +107,91 @@
         "shares": 255.5181,
         "price": 3.88,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002050921-26-000002:wk-form4_1798737022.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Pak Yeong Gwon  (CIK 0002050921)",
+        "OP Bancorp  (OPBK)  (CIK 0001722010)"
+      ],
+      "trade": {
+        "owner": "Pak Yeong Gwon",
+        "ticker": "OPBK",
+        "code": "M",
+        "shares": 1283,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002045513-26-000004:wk-form4_1798751646.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Sale Hillary A  (CIK 0002045513)",
+        "Western Asset Diversified Income Fund (WDI)  (WDI)  (CIK 0001819559)"
+      ],
+      "trade": {
+        "owner": "Sale Hillary A",
+        "ticker": "WDI",
+        "code": "P",
+        "shares": 280,
+        "price": 10.635,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002026033-26-000011:primarydocument.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Jones Bryn Llywelyn  (CIK 0002026033)",
+        "5E Advanced Materials, Inc.  (FEAM, FEAV)  (CIK 0001888654)"
+      ],
+      "trade": {
+        "owner": "Jones Bryn Llywelyn",
+        "ticker": "FEAM",
+        "code": "A",
+        "shares": 8540,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002021913-26-000012:primarydocument.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Dick Barry  (CIK 0002021913)",
+        "5E Advanced Materials, Inc.  (FEAM, FEAV)  (CIK 0001888654)"
+      ],
+      "trade": {
+        "owner": "Dick Barry",
+        "ticker": "FEAM",
+        "code": "A",
+        "shares": 9963,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002009110-26-000017:wk-form4_1798752427.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Puccio Richard C Jr  (CIK 0002009110)",
+        "ANALOG DEVICES INC  (ADI)  (CIK 0000006281)"
+      ],
+      "trade": {
+        "owner": "Puccio Richard C Jr",
+        "ticker": "ADI",
+        "code": "S",
+        "shares": 1500,
+        "price": 356.81,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -77,6 +230,23 @@
       }
     },
     {
+      "id": "0001974022-26-000014:form4-12312026_041201.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Ling Winnie  (CIK 0001974022)",
+        "Blend Labs, Inc.  (BLND)  (CIK 0001855747)"
+      ],
+      "trade": {
+        "owner": "Ling Winnie",
+        "ticker": "BLND",
+        "code": "S",
+        "shares": 5000,
+        "price": 0.54,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
       "id": "0001969473-26-000004:primary_doc.xml",
       "filed": "2026-12-31",
       "names": [
@@ -90,6 +260,40 @@
         "shares": 30000,
         "price": 30.0693,
         "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001968243-26-000064:wk-form4_1798735905.xml",
+      "filed": "2026-12-30",
+      "names": [
+        "Russo Joseph J.  (CIK 0001968243)",
+        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
+      ],
+      "trade": {
+        "owner": "Russo Joseph J.",
+        "ticker": "VZ",
+        "code": "A",
+        "shares": 75.498,
+        "price": 14.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001966393-26-000005:form4-12312026_091231.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Hoge Brett Widney  (CIK 0001966393)",
+        "Newton Golf Company, Inc.  (NWTG)  (CIK 0001934245)"
+      ],
+      "trade": {
+        "owner": "Hoge Brett Widney",
+        "ticker": "NWTG",
+        "code": "A",
+        "shares": 50014,
+        "price": 0,
+        "acquired": true,
         "form": "4"
       }
     },
@@ -111,324 +315,125 @@
       }
     },
     {
-      "id": "0001737206-26-000009:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Verma Richard R.  (CIK 0001737206)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "Verma Richard R.",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 68.1967,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001649989-26-000018:primary_doc.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Huang Andong  (CIK 0001815678)",
-        "Outlook Therapeutics, Inc.  (OTLK)  (CIK 0001649989)"
-      ],
-      "trade": {
-        "owner": "Huang Andong",
-        "ticker": "OTLK",
-        "code": "A",
-        "shares": 62500,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001649989-26-000017:primary_doc.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Sukhtian Faisal Ghiath  (CIK 0001716033)",
-        "Outlook Therapeutics, Inc.  (OTLK)  (CIK 0001649989)"
-      ],
-      "trade": {
-        "owner": "Sukhtian Faisal Ghiath",
-        "ticker": "OTLK",
-        "code": "A",
-        "shares": 62500,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001628280-26-081531:wk-form4_1798725626.xml",
+      "id": "0001950027-26-000063:wk-form4_1798735398.xml",
       "filed": "2026-12-30",
       "names": [
-        "Brooks Judson Ryan  (CIK 0001761609)",
-        "Construction Partners, Inc.  (ROAD)  (CIK 0001718227)"
+        "Venkatesh Vandana  (CIK 0001950027)",
+        "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)"
       ],
       "trade": {
-        "owner": "Brooks Judson Ryan",
-        "ticker": "ROAD",
-        "code": "G",
-        "shares": 1000,
+        "owner": "Venkatesh Vandana",
+        "ticker": "VZ",
+        "code": "A",
+        "shares": 87.335,
+        "price": 14.62,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001928835-26-000003:primary_doc.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Jones Jack W.  (CIK 0001928835)",
+        "FIRST KEYSTONE CORP  (FKYS)  (CIK 0000737875)"
+      ],
+      "trade": {
+        "owner": "Jones Jack W.",
+        "ticker": "FKYS",
+        "code": "P",
+        "shares": 500,
+        "price": 18.78,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001901420-26-000010:form4-12312026_091231.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "de Sa Paul  (CIK 0001901420)",
+        "COGENT COMMUNICATIONS HOLDINGS, INC.  (CCOI)  (CIK 0001158324)"
+      ],
+      "trade": {
+        "owner": "de Sa Paul",
+        "ticker": "CCOI",
+        "code": "A",
+        "shares": 3445,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001888654-26-000004:primary_doc.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "WILDER C JOHN  (CIK 0001077495)",
+        "Bluescape Energy Partners LLC  (CIK 0001629283)",
+        "Bluescape Resources Co LLC  (CIK 0001629286)",
+        "Bluescape Energy Partners IV GP LLC  (CIK 0001942819)",
+        "Bluescape Resources GP Holdings LLC  (CIK 0001694685)",
+        "BEP Special Situations IV LLC  (CIK 0001942792)",
+        "5E Advanced Materials, Inc.  (FEAM, FEAV)  (CIK 0001888654)"
+      ],
+      "trade": {
+        "owner": "BEP Special Situations IV LLC",
+        "ticker": "FEAM",
+        "code": "A",
+        "shares": 4745,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001876042-26-000337:wk-form4_1798751318.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Fox-Geen Jeremy  (CIK 0001818008)",
+        "Circle Internet Group, Inc.  (CRCL)  (CIK 0001876042)"
+      ],
+      "trade": {
+        "owner": "Fox-Geen Jeremy",
+        "ticker": "CRCL",
+        "code": "J",
+        "shares": 221830,
+        "price": null,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001509370-26-000010:primarydocument.xml",
+      "id": "0001846661-26-000007:wk-form4_1798752654.xml",
       "filed": "2026-12-29",
       "names": [
-        "Golston Allan C.  (CIK 0001509370)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
+        "Evans James B.  (CIK 0001846661)",
+        "NORTHERN OIL & GAS, INC.  (NOG)  (CIK 0001104485)"
       ],
       "trade": {
-        "owner": "Golston Allan C.",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 68.1967,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001498935-26-000008:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "MacLellan Robert F.  (CIK 0001498935)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "MacLellan Robert F.",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 238.1935,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058979:ownership.xml",
-      "filed": "2026-01-15",
-      "names": [
-        "Jones Chauncey Tallaferro  (CIK 0002022405)",
-        "American Picture House Corp  (APHP)  (CIK 0001771995)"
-      ],
-      "trade": {
-        "owner": "Jones Chauncey Tallaferro",
-        "ticker": "APHP",
-        "code": "A",
-        "shares": 150000,
-        "price": 0.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058966:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "COHEN AVI  (CIK 0001269919)",
-        "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)"
-      ],
-      "trade": {
-        "owner": "COHEN AVI",
-        "ticker": "ZOOZ",
-        "code": "A",
-        "shares": 52941,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058965:ownership.xml",
-      "filed": "2026-12-09",
-      "names": [
-        "Franco Alberto  (CIK 0001774580)",
-        "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)"
-      ],
-      "trade": {
-        "owner": "Franco Alberto",
-        "ticker": "ZOOZ",
-        "code": "A",
-        "shares": 38824,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001493152-26-058945:ownership.xml",
-      "filed": "2024-02-08",
-      "names": [
-        "Hirsch Daniel Jay  (CIK 0001945542)",
-        "American Picture House Corp  (APHP)  (CIK 0001771995)"
-      ],
-      "trade": {
-        "owner": "Hirsch Daniel Jay",
-        "ticker": "APHP",
-        "code": "A",
-        "shares": 873250,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001445826-26-000025:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Epstein David R  (CIK 0001445826)",
-        "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)"
-      ],
-      "trade": {
-        "owner": "Epstein David R",
-        "ticker": "AGMB",
-        "code": "P",
-        "shares": 5000,
-        "price": 5.1,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001216704-26-000006:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "WILSON ALAN D  (CIK 0001216704)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "WILSON ALAN D",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 583.1717,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-134252:ownership.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Fong Hei Yue Tina  (CIK 0002009968)",
-        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
-      ],
-      "trade": {
-        "owner": "Fong Hei Yue Tina",
-        "ticker": "NIVF",
-        "code": "M",
-        "shares": 78002,
-        "price": 0,
+        "owner": "Evans James B.",
+        "ticker": "N O G",
+        "code": "F",
+        "shares": 4978,
+        "price": 21.17,
         "acquired": false,
         "form": "4"
       }
     },
     {
-      "id": "0001213900-26-134250:ownership.xml",
-      "filed": "2026-12-28",
+      "id": "0001841752-26-000038:wk-form4_1798740646.xml",
+      "filed": "2026-12-30",
       "names": [
-        "Siu Wing Fung Alfred  (CIK 0002009969)",
-        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
+        "Smith Maurice S  (CIK 0001841752)",
+        "HALLIBURTON CO  (HAL)  (CIK 0000045012)"
       ],
       "trade": {
-        "owner": "Siu Wing Fung Alfred",
-        "ticker": "NIVF",
-        "code": "M",
-        "shares": 78002,
-        "price": 0,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-134246:ownership.xml",
-      "filed": "2026-05-04",
-      "names": [
-        "Chao Marie Wen-Chi  (CIK 0002128223)",
-        "FST Corp.  (KBSX, FSTWF)  (CIK 0002014254)"
-      ],
-      "trade": {
-        "owner": "Chao Marie Wen-Chi",
-        "ticker": "KBSX",
-        "code": "P",
-        "shares": 100,
-        "price": 1.34,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001213900-26-134245:ownership.xml",
-      "filed": "2026-07-16",
-      "names": [
-        "Tadla Sebastian Waldemar  (CIK 0002127899)",
-        "FST Corp.  (KBSX, FSTWF)  (CIK 0002014254)"
-      ],
-      "trade": {
-        "owner": "Tadla Sebastian Waldemar",
-        "ticker": "KBSX",
-        "code": "P",
-        "shares": 13,
-        "price": 0.96,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001207928-26-000013:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "DONNELLY WILLIAM P  (CIK 0001207928)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "DONNELLY WILLIAM P",
-        "ticker": "TROW",
+        "owner": "Smith Maurice S",
+        "ticker": "HAL",
         "code": "A",
-        "shares": 183.8531,
-        "price": 94.28,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001194455-26-000017:primarydocument.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "WIJNBERG SANDRA S  (CIK 0001194455)",
-        "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)"
-      ],
-      "trade": {
-        "owner": "WIJNBERG SANDRA S",
-        "ticker": "TROW",
-        "code": "A",
-        "shares": 183.5303,
-        "price": 94.38,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001193125-26-515831:ownership.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Liu Chang  (CIK 0001843196)",
-        "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)"
-      ],
-      "trade": {
-        "owner": "Liu Chang",
-        "ticker": "YQ",
-        "code": "L",
-        "shares": 1212,
-        "price": 2.2086,
+        "shares": 1447.034,
+        "price": null,
         "acquired": true,
         "form": "4"
       }
