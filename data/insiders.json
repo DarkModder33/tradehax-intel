@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T12:48:05.893Z",
+    "asOf": "2026-12-31T13:18:30.968Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001969473-26-000004:primary_doc.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Begleris Christos  (CIK 0001969473)",
+        "Star Bulk Carriers Corp.  (SBLK)  (CIK 0001386716)"
+      ],
+      "trade": {
+        "owner": "Begleris Christos",
+        "ticker": "SBLK",
+        "code": "S",
+        "shares": 30000,
+        "price": 30.0693,
+        "acquired": false,
+        "form": "4"
+      }
+    },
     {
       "id": "0001649989-26-000017:primary_doc.xml",
       "filed": "2026-12-29",
@@ -418,23 +435,6 @@
         "code": "P",
         "shares": 4560,
         "price": 9.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002011620-26-000008:primary_doc.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Quint Digital Ltd  (CIK 0002011620)",
-        "LEE ENTERPRISES, Inc  (LEE)  (CIK 0000058361)"
-      ],
-      "trade": {
-        "owner": "Quint Digital Ltd",
-        "ticker": "LEE",
-        "code": "P",
-        "shares": 5697,
-        "price": 6.8049,
         "acquired": true,
         "form": "4"
       }
