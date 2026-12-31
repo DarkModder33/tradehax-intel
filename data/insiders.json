@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T03:06:19.465Z",
+    "asOf": "2026-12-31T12:17:54.932Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,74 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001493152-26-058945:ownership.xml",
+      "filed": "2024-02-08",
+      "names": [
+        "Hirsch Daniel Jay  (CIK 0001945542)",
+        "American Picture House Corp  (APHP)  (CIK 0001771995)"
+      ],
+      "trade": {
+        "owner": "Hirsch Daniel Jay",
+        "ticker": "APHP",
+        "code": "A",
+        "shares": 873250,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001178913-26-005946:ownership.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "Johnson Chancelee Roth  (CIK 0002153879)",
+        "Nexxen International Ltd.  (NEXN)  (CIK 0001849396)"
+      ],
+      "trade": {
+        "owner": "Johnson Chancelee Roth",
+        "ticker": "NEXN",
+        "code": "A",
+        "shares": 11411,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141818:tm2633019-1_4seq1.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Wu Yuao  (CIK 0002120901)",
+        "Amber International Holding Ltd  (AMBR)  (CIK 0001697818)"
+      ],
+      "trade": {
+        "owner": "Wu Yuao",
+        "ticker": "AMBR",
+        "code": "J",
+        "shares": 125003,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001104659-26-141810:tm2633023-1_4seq1.xml",
+      "filed": "2026-12-31",
+      "names": [
+        "JI QI  (CIK 0001528855)",
+        "H World Group Ltd  (HTHT, HWLDF)  (CIK 0001483994)"
+      ],
+      "trade": {
+        "owner": "JI QI",
+        "ticker": "HTHT",
+        "code": "M",
+        "shares": 3218180,
+        "price": null,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0002162273-26-000008:form4-12302026_061201.xml",
       "filed": "2026-12-28",
@@ -367,74 +435,6 @@
         "code": "P",
         "shares": 5500,
         "price": 10.05,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001940579-26-000010:wk-form4_1798664821.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Dorrance Bennett JR  (CIK 0001940579)",
-        "CAMPBELL'S Co  (CPB)  (CIK 0000016732)"
-      ],
-      "trade": {
-        "owner": "Dorrance Bennett JR",
-        "ticker": "CPB",
-        "code": "A",
-        "shares": 2015,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001913748-26-000008:form4-12302026_091215.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Schilling Natalie K  (CIK 0001913748)",
-        "EDISON INTERNATIONAL  (EIX)  (CIK 0000827052)"
-      ],
-      "trade": {
-        "owner": "Schilling Natalie K",
-        "ticker": "EIX",
-        "code": "M",
-        "shares": 177,
-        "price": null,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001885246-26-000012:form4-12312026_121233.xml",
-      "filed": "2026-12-30",
-      "names": [
-        "Jammet Nicolas  (CIK 0001885246)",
-        "Sweetgreen, Inc.  (SG)  (CIK 0001477815)"
-      ],
-      "trade": {
-        "owner": "Jammet Nicolas",
-        "ticker": "SG",
-        "code": "S",
-        "shares": 40000,
-        "price": 13.0468,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001882035-26-000007:form4-12302026_091201.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Robertson Scott M.  (CIK 0001882035)",
-        "Ambros Therapeutics, Inc.  (AMBX, HOWL)  (CIK 0001785530)"
-      ],
-      "trade": {
-        "owner": "Robertson Scott M.",
-        "ticker": "AMBX",
-        "code": "A",
-        "shares": 29445,
-        "price": 0,
         "acquired": true,
         "form": "4"
       }
