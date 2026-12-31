@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T01:39:11.629Z",
+    "asOf": "2026-12-31T03:06:19.465Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -79,6 +79,23 @@
         "shares": 86457,
         "price": 5.13,
         "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0002135005-26-000004:wk-form4_1798681688.xml",
+      "filed": "2026-11-16",
+      "names": [
+        "Torres Michael Ivan  (CIK 0002135005)",
+        "DROPBOX, INC.  (DBX)  (CIK 0001467623)"
+      ],
+      "trade": {
+        "owner": "Torres Michael Ivan",
+        "ticker": "DBX",
+        "code": "F",
+        "shares": 17708,
+        "price": 33.53,
+        "acquired": false,
         "form": "4"
       }
     },
@@ -419,23 +436,6 @@
         "shares": 29445,
         "price": 0,
         "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001870974-26-000040:form4-12302026_041201.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Ghamsari Nima  (CIK 0001870974)",
-        "Blend Labs, Inc.  (BLND)  (CIK 0001855747)"
-      ],
-      "trade": {
-        "owner": "Ghamsari Nima",
-        "ticker": "BLND",
-        "code": "S",
-        "shares": 38087,
-        "price": 0.611,
-        "acquired": false,
         "form": "4"
       }
     }
