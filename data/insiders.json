@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-31T12:17:54.932Z",
+    "asOf": "2026-12-31T12:48:05.893Z",
     "source": "SEC EDGAR Form 4",
     "rows": 25,
     "delay": "hours",
@@ -8,6 +8,23 @@
     "unavailable": false
   },
   "rows": [
+    {
+      "id": "0001649989-26-000017:primary_doc.xml",
+      "filed": "2026-12-29",
+      "names": [
+        "Sukhtian Faisal Ghiath  (CIK 0001716033)",
+        "Outlook Therapeutics, Inc.  (OTLK)  (CIK 0001649989)"
+      ],
+      "trade": {
+        "owner": "Sukhtian Faisal Ghiath",
+        "ticker": "OTLK",
+        "code": "A",
+        "shares": 62500,
+        "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
     {
       "id": "0001493152-26-058945:ownership.xml",
       "filed": "2024-02-08",
@@ -21,6 +38,91 @@
         "code": "A",
         "shares": 873250,
         "price": 0,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001445826-26-000025:primary_doc.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Epstein David R  (CIK 0001445826)",
+        "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)"
+      ],
+      "trade": {
+        "owner": "Epstein David R",
+        "ticker": "AGMB",
+        "code": "P",
+        "shares": 5000,
+        "price": 5.1,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-134252:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Fong Hei Yue Tina  (CIK 0002009968)",
+        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
+      ],
+      "trade": {
+        "owner": "Fong Hei Yue Tina",
+        "ticker": "NIVF",
+        "code": "M",
+        "shares": 78002,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-134250:ownership.xml",
+      "filed": "2026-12-28",
+      "names": [
+        "Siu Wing Fung Alfred  (CIK 0002009969)",
+        "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)"
+      ],
+      "trade": {
+        "owner": "Siu Wing Fung Alfred",
+        "ticker": "NIVF",
+        "code": "M",
+        "shares": 78002,
+        "price": 0,
+        "acquired": false,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-134246:ownership.xml",
+      "filed": "2026-05-04",
+      "names": [
+        "Chao Marie Wen-Chi  (CIK 0002128223)",
+        "FST Corp.  (KBSX, FSTWF)  (CIK 0002014254)"
+      ],
+      "trade": {
+        "owner": "Chao Marie Wen-Chi",
+        "ticker": "KBSX",
+        "code": "P",
+        "shares": 100,
+        "price": 1.34,
+        "acquired": true,
+        "form": "4"
+      }
+    },
+    {
+      "id": "0001213900-26-134245:ownership.xml",
+      "filed": "2026-07-16",
+      "names": [
+        "Tadla Sebastian Waldemar  (CIK 0002127899)",
+        "FST Corp.  (KBSX, FSTWF)  (CIK 0002014254)"
+      ],
+      "trade": {
+        "owner": "Tadla Sebastian Waldemar",
+        "ticker": "KBSX",
+        "code": "P",
+        "shares": 13,
+        "price": 0.96,
         "acquired": true,
         "form": "4"
       }
@@ -333,108 +435,6 @@
         "code": "P",
         "shares": 5697,
         "price": 6.8049,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0002003979-26-000006:section16.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Jackson Kevin Ar nold  (CIK 0002003979)",
-        "Crexendo, Inc.  (CXDO)  (CIK 0001075736)"
-      ],
-      "trade": {
-        "owner": "Jackson Kevin Ar nold",
-        "ticker": "CXDO",
-        "code": "A",
-        "shares": 10000,
-        "price": 4.56,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001972190-26-000004:wk-form4_1798630356.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Chouli Sharon  (CIK 0001972190)",
-        "Cognyte Software Ltd.  (CGNT)  (CIK 0001824814)"
-      ],
-      "trade": {
-        "owner": "Chouli Sharon",
-        "ticker": "CGNT",
-        "code": "S",
-        "shares": 20000,
-        "price": 8.59,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001957554-26-000015:form4-12302026_091220.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Balthaser Kevin  (CIK 0001957554)",
-        "Aclaris Therapeutics, Inc.  (ACRS)  (CIK 0001557746)"
-      ],
-      "trade": {
-        "owner": "Balthaser Kevin",
-        "ticker": "ACRS",
-        "code": "S",
-        "shares": 100257,
-        "price": 3.6962,
-        "acquired": false,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001956314-26-000006:form4-12302026_091235.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Garg Trit  (CIK 0001956314)",
-        "Ambros Therapeutics, Inc.  (AMBX, HOWL)  (CIK 0001785530)"
-      ],
-      "trade": {
-        "owner": "Garg Trit",
-        "ticker": "AMBX",
-        "code": "A",
-        "shares": 32953,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001954216-26-000009:form4-12302026_091207.xml",
-      "filed": "2026-12-28",
-      "names": [
-        "Balance Austin J  (CIK 0001954216)",
-        "Grindr Inc.  (GRND)  (CIK 0001820144)"
-      ],
-      "trade": {
-        "owner": "Balance Austin J",
-        "ticker": "GRND",
-        "code": "A",
-        "shares": 100000,
-        "price": 0,
-        "acquired": true,
-        "form": "4"
-      }
-    },
-    {
-      "id": "0001953760-26-000002:primary_doc.xml",
-      "filed": "2026-12-29",
-      "names": [
-        "Meli Ali  (CIK 0001953760)",
-        "Monachil Credit Income Fund  (CIK 0001867714)"
-      ],
-      "trade": {
-        "owner": "Meli Ali",
-        "ticker": "MONIX",
-        "code": "P",
-        "shares": 5500,
-        "price": 10.05,
         "acquired": true,
         "form": "4"
       }
