@@ -1,74 +1,73 @@
 {
   "meta": {
-    "asOf": "2026-12-31T22:49:17.396Z",
+    "asOf": "2027-01-01T03:17:39.286Z",
     "source": "Yahoo most actives",
     "rows": 25,
     "delay": "delayed",
-    "stale": true,
-    "unavailable": false,
-    "error": "429 https://proxy.cors.dev/https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=most_actives&count=25"
+    "stale": false,
+    "unavailable": false
   },
   "rows": [
     {
       "symbol": "NVDA",
       "price": 134.85,
-      "change": -1.3316691,
+      "change": -1.33167,
       "volume": 139787428,
       "name": "NVIDIA Corporation"
     },
     {
       "symbol": "ANT",
       "price": 144.7,
-      "change": -5.652995,
+      "change": -5.653,
       "volume": 107293657,
       "name": "Anthropic, PBC"
     },
     {
       "symbol": "SNDK",
       "price": 83.77,
-      "change": -2.080662,
+      "change": -2.08066,
       "volume": 68688460,
       "name": "Sandisk Corporation"
     },
     {
       "symbol": "INTC",
       "price": 55.52,
-      "change": -1.8561062,
+      "change": -1.85611,
       "volume": 57295094,
       "name": "Intel Corporation"
     },
     {
       "symbol": "SPCX",
       "price": 152.34,
-      "change": 0.8874148,
+      "change": 0.887415,
       "volume": 55290149,
       "name": "Space Exploration Technologies "
     },
     {
       "symbol": "GRAB",
       "price": 2.66,
-      "change": 1.9157162,
+      "change": 1.91572,
       "volume": 53995816,
       "name": "Grab Holdings Limited"
     },
     {
       "symbol": "IREN",
       "price": 12.63,
-      "change": -3.1441708,
+      "change": -3.14417,
       "volume": 57321122,
       "name": "IREN LIMITED"
     },
     {
       "symbol": "USAR",
       "price": 6.45,
-      "change": -2.7149367,
+      "change": -2.71494,
       "volume": 52290716,
       "name": "USA Rare Earth, Inc."
     },
     {
       "symbol": "SOFI",
       "price": 12.65,
-      "change": -0.39370227,
+      "change": -0.393702,
       "volume": 46358192,
       "name": "SoFi Technologies, Inc."
     },
@@ -89,7 +88,7 @@
     {
       "symbol": "AAL",
       "price": 11.91,
-      "change": -3.7186747,
+      "change": -3.71867,
       "volume": 42409158,
       "name": "American Airlines Group, Inc."
     },
@@ -103,7 +102,7 @@
     {
       "symbol": "MSTR",
       "price": 64.1,
-      "change": 2.6914456,
+      "change": 2.69145,
       "volume": 41498995,
       "name": "Strategy Inc"
     },
@@ -131,14 +130,14 @@
     {
       "symbol": "ONDS",
       "price": 4.83,
-      "change": -1.2269927,
+      "change": -1.22699,
       "volume": 35756573,
       "name": "Ondas Inc"
     },
     {
       "symbol": "CCC",
       "price": 7.76,
-      "change": 0.25840387,
+      "change": 0.258404,
       "volume": 34829831,
       "name": "CCC Intelligent Solutions Holdi"
     },
@@ -152,14 +151,14 @@
     {
       "symbol": "CIFR",
       "price": 6.22,
-      "change": -2.9641197,
+      "change": -2.96412,
       "volume": 34684538,
       "name": "Cipher Digital Inc."
     },
     {
       "symbol": "WULF",
       "price": 9.54,
-      "change": -2.553626,
+      "change": -2.55363,
       "volume": 34485123,
       "name": "TeraWulf Inc."
     },
