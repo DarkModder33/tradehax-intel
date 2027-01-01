@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "2027-01-01T03:17:37.480Z",
+    "asOf": "2027-01-01T13:23:57.814Z",
     "source": "Nasdaq calendars",
-    "rows": 39,
+    "rows": 41,
     "delay": "daily",
     "unavailable": false
   },
@@ -18,7 +18,7 @@
       "marketCap": "$92,600,928",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -57,7 +57,7 @@
       "marketCap": "$33,247,482",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -83,7 +83,7 @@
       "marketCap": "$4,529,317",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "N/A"
     },
     {
       "kind": "earnings",
@@ -279,6 +279,28 @@
     {
       "kind": "economic",
       "date": "2027-01-01",
+      "gmt": "16:30",
+      "country": "United States",
+      "eventName": "Fed's Balance Sheet",
+      "actual": "6,751B",
+      "consensus": " ",
+      "previous": "6,758B",
+      "description": "The Fed balance sheet is a statement listing the assets and liabilities of the Federal Reserve System. Details of the Fed's balance sheet are disclosed by the Fed in a weekly report called \"Factors Affecting Reserve Balances.\""
+    },
+    {
+      "kind": "economic",
+      "date": "2027-01-01",
+      "gmt": "16:30",
+      "country": "United States",
+      "eventName": "Reserve Balances with Federal Reserve Banks",
+      "actual": "2.954T",
+      "consensus": " ",
+      "previous": "3.006T",
+      "description": "Reserve Balances with Federal Reserve Banks is the amount of money that depository institutions maintain in their accounts at their regional Federal Reserve Banks."
+    },
+    {
+      "kind": "economic",
+      "date": "2027-01-01",
       "gmt": "19:00",
       "country": "South Korea",
       "eventName": "Exports",
@@ -455,7 +477,7 @@
   ],
   "parts": {
     "earnings": {
-      "asOf": "2027-01-01T03:17:37.480Z",
+      "asOf": "2027-01-01T13:23:57.814Z",
       "source": "Nasdaq calendar/earnings",
       "rows": 8,
       "delay": "daily",
@@ -463,9 +485,9 @@
       "unavailable": false
     },
     "economic": {
-      "asOf": "2027-01-01T03:17:37.497Z",
+      "asOf": "2027-01-01T13:23:57.952Z",
       "source": "Nasdaq calendar/economicevents",
-      "rows": 31,
+      "rows": 33,
       "delay": "daily",
       "stale": false,
       "unavailable": false
