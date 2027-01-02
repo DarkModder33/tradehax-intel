@@ -3174,9 +3174,17 @@
     "alert:congress|20036842|AMD|2026-11-13|buy|15001": [
       "telegram",
       "discord"
+    ],
+    "alert:congress|20036842|AAPL|2026-12-01|buy|15001": [
+      "telegram",
+      "discord"
+    ],
+    "alert:congress|20036842|AMD|2026-11-17|buy|15001": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2027-01-02T02:14:16.674Z",
+  "updatedAt": "2027-01-02T02:57:56.627Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -6272,6 +6280,14 @@
     "alert:congress|20036842|AMD|2026-11-13|buy|15001": {
       "telegram": "793",
       "discord": "1588742207207121128"
+    },
+    "alert:congress|20036842|AAPL|2026-12-01|buy|15001": {
+      "telegram": "794",
+      "discord": "1588753187169640540"
+    },
+    "alert:congress|20036842|AMD|2026-11-17|buy|15001": {
+      "telegram": "795",
+      "discord": "1588753190549979148"
     }
   },
   "alertDays": {
@@ -6279,7 +6295,7 @@
     "2026-12-29": 12,
     "2026-12-30": 24,
     "2026-12-31": 20,
-    "2027-01-01": 2
+    "2027-01-01": 4
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
