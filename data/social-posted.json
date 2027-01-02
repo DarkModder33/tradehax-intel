@@ -3166,9 +3166,17 @@
     "alert:block|GLD270115P00400000|2026-12-31T20:50:05.719238282Z": [
       "telegram",
       "discord"
+    ],
+    "alert:congress|20036842|AAPL|2026-11-30|buy|250001": [
+      "telegram",
+      "discord"
+    ],
+    "alert:congress|20036842|AMD|2026-11-13|buy|15001": [
+      "telegram",
+      "discord"
     ]
   },
-  "updatedAt": "2026-12-31T22:19:15.197Z",
+  "updatedAt": "2027-01-02T02:14:16.674Z",
   "messages": {
     "WMT|earnings|2026-11-19": {
       "telegram": "23",
@@ -6256,14 +6264,22 @@
     "alert:block|GLD270115P00400000|2026-12-31T20:50:05.719238282Z": {
       "telegram": "791",
       "discord": "1588320666040672388"
+    },
+    "alert:congress|20036842|AAPL|2026-11-30|buy|250001": {
+      "telegram": "792",
+      "discord": "1588742204187213885"
+    },
+    "alert:congress|20036842|AMD|2026-11-13|buy|15001": {
+      "telegram": "793",
+      "discord": "1588742207207121128"
     }
   },
   "alertDays": {
-    "2026-12-24": 18,
     "2026-12-28": 23,
     "2026-12-29": 12,
     "2026-12-30": 24,
-    "2026-12-31": 20
+    "2026-12-31": 20,
+    "2027-01-01": 2
   },
   "retracted": {
     "AAPL|flow|2026-11-30": {
